@@ -1,0 +1,87 @@
+{
+  "id": "SCHEMA-MACRO-INDUCTION-V1",
+  "frozenBeforeImplementation": true,
+  "date": "2026-11-27",
+  "purpose": "Induce a variable-slot subtree schema from explicit CALL/RET streams under a fixed prefix encoding, then test unseen substitutions; not grammar/stack emergence or a new function class beyond the no-macro stack.",
+  "data": {
+    "bindings": 3,
+    "surfaces": ["s1", "s2", "s3", "s4"],
+    "atomMaps": {
+      "s1": [0, 1, 2],
+      "s2": [1, 0, 2],
+      "s3": [1, 2, 0],
+      "s4": [0, 2, 1]
+    },
+    "operatorTruth": "leftAfterRight",
+    "noise": 0.05,
+    "repeatsPerExpressionBinding": 20,
+    "seeds": [11, 23, 37, 51, 73],
+    "streamEncoding": "leaf=surface; node(left,right)=CALL left right RET",
+    "trainExpressions": [
+      "(s1 o s3)",
+      "(s2 o s3)",
+      "(s1 o (s2 o s3))",
+      "((s1 o s3) o s1)",
+      "((s2 o s3) o s1)"
+    ],
+    "testExpressions": [
+      "(s4 o s3)",
+      "((s4 o s3) o s1)",
+      "(s1 o (s4 o s3))",
+      "(s2 o (s4 o s3))",
+      "((s4 o s3) o s4)"
+    ],
+    "expectedTrainFunctionalClasses": ["cycle012", "swap12"],
+    "expectedTestFunctionalClasses": ["swap02", "cycle021"],
+    "schemaTruth": "(X o s3)",
+    "trainSchemaSubstitutions": ["s1", "s2"],
+    "unseenTestSchemaSubstitution": "s4"
+  },
+  "model": {
+    "parser": "fixed visible CALL/RET prefix parser; grammar and stack are not learned",
+    "atomMapEstimator": "empirical mode from noisy surface×binding observations",
+    "operatorEstimator": "maximum likelihood over leftAfterRight/rightAfterLeft/ignoreRight/ignoreLeft",
+    "schemaEnumerator": "all one-wildcard-leaf subtree patterns with at least two distinct training substitutions",
+    "schemaSelection": "maximum net MDL saving; ties choose no schema",
+    "semanticUse": "substitute the argument into the learned schema function; no outcome lookup for unseen substitutions",
+    "labelPermutation": "atom/program IDs canonicalized by map order"
+  },
+  "baselines": {
+    "noMacroStack": "same atom maps and operator, direct tree evaluation",
+    "exactCache": "best exact repeated subtree macro; unseen substitutions fall back to no-macro stack",
+    "sameDataAndNoise": true
+  },
+  "mdl": {
+    "tokenBits": 3,
+    "schemaIdBits": 4,
+    "argumentTokenBits": 3,
+    "schemaCallBits": 7,
+    "schemaHeaderBits": "pattern inline bits including wildcard token + schema ID bits",
+    "exactHeaderBits": "exact subtree inline bits + macro ID bits",
+    "exactCallBits": 4,
+    "selection": "sum actual inline lengths versus one header plus sum actual call lengths; equal chooses no macro",
+    "testReporting": "conditional stream code and total code with header amortized once"
+  },
+  "gates": {
+    "Induction": {
+      "selectedSchemaMustBeWildcardS3": true,
+      "atLeastTwoTrainSubstitutions": true,
+      "testUsesUnseenSubstitutionS4": true,
+      "netTrainMdlSavingPositive": true
+    },
+    "Reuse": {
+      "schemaPredictionsMatchNoMacroOnAllTestCells": true,
+      "exactCacheFallsBackOnAtLeastOneUnseenSubstitution": true,
+      "testSchemaTreeCoverageMin": 0.8,
+      "netTestMdlSavingPositive": true
+    },
+    "Leakage": {
+      "trainTestWholeTreeKeysDisjoint": true,
+      "trainTestFunctionalClassesDisjoint": true,
+      "schemaCandidatesUseTrainOnly": true,
+      "testOutcomesUsedOnlyForEvaluation": true
+    },
+    "Overall": "Induction and Reuse and Leakage must all pass; no post-result changes."
+  },
+  "boundary": "Fixed prefix encoding and visible parser; schema macros are lossless compression and systematic substitution reuse, not grammar/stack emergence, open program induction, real semantics, G2/G7, digital life, or 通用智能."
+}

@@ -1,0 +1,8 @@
+{
+ "knowledge_only": "17/17",
+ "with_coref_layer4": "17/17",
+ "coref_layer": 4,
+ "carry_layer": 6,
+ "layer4_wk_nonzero_rows": 1,
+ "layer6_wk_reads_KFLAG": true
+}

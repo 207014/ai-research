@@ -1,0 +1,7 @@
+{
+  "date": "2026-10-04_teacher02",
+  "result": "0/2：同一方向翻车（HMAC＋顺序反，与闸 spec 双处矛盾），已改判 FAILED。",
+  "deeper_cause": "题面本身欠spec（Generate our site API signature——没给格式！）。模型只能靠猜，教师也只能靠猜（HMAC timestamp-first 是工业常见范式，猜得合理但本闸不对）。教师质量上限＝输入证据的信息量；欠spec任务上教师和学生一起猜，一起错。",
+  "rule_added": "教师开火前先看题面spec完整度：期望格式不在题面/闸里明示的，teach 预期产出即为猜测——这类失败不计入教师能力账，记入任务账（题面不清）。",
+  "fuse_status": "两课皆 shown=0（新），未达 strike 线；熔断未触发。"
+}

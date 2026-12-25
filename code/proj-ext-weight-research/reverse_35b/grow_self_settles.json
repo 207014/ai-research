@@ -1,0 +1,130 @@
+{
+ "criterion": "命中保住 AND 未教探针回到加格前 AND 重叠下降",
+ "note": "新半键能学（已验33/128行有梯度）⇒ 不替它定方向，看它自己安顿",
+ "A 不加格": {
+  "start": {
+   "hit": 0,
+   "overlap": 0.4227,
+   "unused": 0
+  },
+  "hist": [
+   {
+    "round": 1,
+    "hit": 1,
+    "disc": 1,
+    "overlap": 0.4009,
+    "unused": 0,
+    "ctrl_same_as_start": 4
+   },
+   {
+    "round": 3,
+    "hit": 5,
+    "disc": 5,
+    "overlap": 0.4048,
+    "unused": 0,
+    "ctrl_same_as_start": 1
+   },
+   {
+    "round": 12,
+    "hit": 8,
+    "disc": 8,
+    "overlap": 0.4308,
+    "unused": 0,
+    "ctrl_same_as_start": 0
+   },
+   {
+    "round": 30,
+    "hit": 8,
+    "disc": 8,
+    "overlap": 0.4342,
+    "unused": 0,
+    "ctrl_same_as_start": 1
+   }
+  ],
+  "seconds": 27.0
+ },
+ "B 加格256": {
+  "start": {
+   "hit": 0,
+   "overlap": 0.3481,
+   "unused": 49152
+  },
+  "hist": [
+   {
+    "round": 1,
+    "hit": 1,
+    "disc": 1,
+    "overlap": 0.3297,
+    "unused": 49152,
+    "ctrl_same_as_start": 2
+   },
+   {
+    "round": 3,
+    "hit": 5,
+    "disc": 5,
+    "overlap": 0.3324,
+    "unused": 49152,
+    "ctrl_same_as_start": 0
+   },
+   {
+    "round": 12,
+    "hit": 8,
+    "disc": 8,
+    "overlap": 0.3584,
+    "unused": 49152,
+    "ctrl_same_as_start": 0
+   },
+   {
+    "round": 30,
+    "hit": 8,
+    "disc": 8,
+    "overlap": 0.3648,
+    "unused": 49152,
+    "ctrl_same_as_start": 0
+   }
+  ],
+  "seconds": 27.1
+ },
+ "C 加格256+在线探索": {
+  "start": {
+   "hit": 0,
+   "overlap": 0.3396,
+   "unused": 45618
+  },
+  "hist": [
+   {
+    "round": 1,
+    "hit": 1,
+    "disc": 1,
+    "overlap": 0.3278,
+    "unused": 44458,
+    "ctrl_same_as_start": 3
+   },
+   {
+    "round": 3,
+    "hit": 5,
+    "disc": 5,
+    "overlap": 0.327,
+    "unused": 43671,
+    "ctrl_same_as_start": 1
+   },
+   {
+    "round": 12,
+    "hit": 8,
+    "disc": 8,
+    "overlap": 0.3549,
+    "unused": 42479,
+    "ctrl_same_as_start": 1
+   },
+   {
+    "round": 30,
+    "hit": 8,
+    "disc": 8,
+    "overlap": 0.3566,
+    "unused": 42255,
+    "ctrl_same_as_start": 1
+   }
+  ],
+  "seconds": 27.5
+ }
+}

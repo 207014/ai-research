@@ -1,0 +1,10 @@
+{
+  "date": "2026-10-04_hardcompflip",
+  "run": "组合守卫重跑 → VERIFIED r1（hints=1，persisted=1020，trial schema 10，归纳又触发 schema 12）",
+  "attribution": {
+    "1018_teacher": "shown 0→1，adopted 0→1（翻转证明✔，教师第三课转正）",
+    "1019_hand_dfs": "shown 0→1，adopted 0→1（翻转证明✔）"
+  },
+  "range_update": "算法级教训可翻转（骨架＋点名两经典 bug，逐字可抄）——禁区线从图推理后移到无脚手架的自由结构推理。教训射程：单行√局部√骨架√算法骨架√叶子△全局×。",
+  "teacher_record": "欠spec 0/2 改判 ＋ 完备 3/3 翻转（1012、1013、1018）。"
+}

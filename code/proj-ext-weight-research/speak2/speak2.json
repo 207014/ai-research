@@ -1,0 +1,143 @@
+{
+ "n_categories": 18,
+ "coverage": {
+  "city": 252,
+  "animal": 275,
+  "number": 47,
+  "color": 143,
+  "food": 13478,
+  "code": 36,
+  "country": 2784,
+  "greeting": 72,
+  "verb": 1227,
+  "person": 26170,
+  "time": 411,
+  "body": 112,
+  "nature": 110,
+  "emotion": 1171,
+  "tool": 531,
+  "material": 82,
+  "plant": 127,
+  "weather": 125
+ },
+ "total_covered": 47153,
+ "vocab": 150330,
+ "results": [
+  {
+   "token": "莫斯科",
+   "cat": "city",
+   "sim": 0.407,
+   "sentence": "莫斯科是一个城市，它坐落在一个国家和地区。"
+  },
+  {
+   "token": "老虎",
+   "cat": "animal",
+   "sim": 0.477,
+   "sentence": "老虎是一个动物，它是有生命的生物。"
+  },
+  {
+   "token": "7",
+   "cat": "number",
+   "sim": 0.881,
+   "sentence": "7是一个数字，它可以用来计数和运算。"
+  },
+  {
+   "token": "yellow",
+   "cat": "color",
+   "sim": 0.557,
+   "sentence": "yellow是一个颜色，它描述物体的色彩。"
+  },
+  {
+   "token": "面条",
+   "cat": "food",
+   "sim": 0.565,
+   "sentence": "面条是一个食物，它可以被人食用。"
+  },
+  {
+   "token": "Canada",
+   "cat": "country",
+   "sim": 0.674,
+   "sentence": "Canada是一个国家，它是一片领土和政权。"
+  },
+  {
+   "token": "跑步",
+   "cat": "verb",
+   "sim": 0.394,
+   "sentence": "跑步是一个动作，它表示一种行为。"
+  },
+  {
+   "token": "孔子",
+   "cat": "person",
+   "sim": 0.515,
+   "sentence": "孔子是一个人名，它指代一个人。"
+  },
+  {
+   "token": "明天",
+   "cat": "time",
+   "sim": 0.677,
+   "sentence": "明天是一个时间，它表示时刻或日期。"
+  },
+  {
+   "token": "心脏",
+   "cat": "body",
+   "sim": 0.394,
+   "sentence": "心脏是一个身体部位，它是身体的一部分。"
+  },
+  {
+   "token": "黄河",
+   "cat": null
+  },
+  {
+   "token": "爱情",
+   "cat": "emotion",
+   "sim": 0.41,
+   "sentence": "爱情是一个情感，它描述内心感受。"
+  },
+  {
+   "token": "锤子",
+   "cat": null
+  },
+  {
+   "token": "黄金",
+   "cat": "material",
+   "sim": 0.349,
+   "sentence": "黄金是一个材料，它用来制造物品。"
+  },
+  {
+   "token": "玫瑰",
+   "cat": "plant",
+   "sim": 0.444,
+   "sentence": "玫瑰是一个植物，它是生长的植物。"
+  },
+  {
+   "token": "暴雨",
+   "cat": "weather",
+   "sim": 0.381,
+   "sentence": "暴雨是一个天气，它描述大气状况。"
+  },
+  {
+   "token": "纽约",
+   "cat": "city",
+   "sim": 0.425,
+   "sentence": "纽约是一个城市，它坐落在一个国家和地区。"
+  },
+  {
+   "token": "狮子",
+   "cat": "animal",
+   "sim": 0.468,
+   "sentence": "狮子是一个动物，它是有生命的生物。"
+  },
+  {
+   "token": "9",
+   "cat": "number",
+   "sim": 0.86,
+   "sentence": "9是一个数字，它可以用来计数和运算。"
+  },
+  {
+   "token": "紫色",
+   "cat": "color",
+   "sim": 0.385,
+   "sentence": "紫色是一个颜色，它描述物体的色彩。"
+  }
+ ]
+}

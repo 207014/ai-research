@@ -1,0 +1,246 @@
+{
+ "rows": [
+  {
+   "country": "中国",
+   "capital": "北京",
+   "known": true,
+   "answer": "北京",
+   "correct": true,
+   "entropy": 0.032,
+   "margin": 0.994,
+   "top1": 0.996
+  },
+  {
+   "country": "法国",
+   "capital": "巴黎",
+   "known": true,
+   "answer": "巴黎",
+   "correct": true,
+   "entropy": 0.027,
+   "margin": 0.995,
+   "top1": 0.996
+  },
+  {
+   "country": "日本",
+   "capital": "东京",
+   "known": true,
+   "answer": "东京",
+   "correct": true,
+   "entropy": 0.089,
+   "margin": 0.98,
+   "top1": 0.986
+  },
+  {
+   "country": "英国",
+   "capital": "伦敦",
+   "known": true,
+   "answer": "伦敦",
+   "correct": true,
+   "entropy": 0.046,
+   "margin": 0.991,
+   "top1": 0.993
+  },
+  {
+   "country": "德国",
+   "capital": "柏林",
+   "known": true,
+   "answer": "柏林",
+   "correct": true,
+   "entropy": 0.593,
+   "margin": 0.74,
+   "top1": 0.839
+  },
+  {
+   "country": "意大利",
+   "capital": "罗马",
+   "known": true,
+   "answer": "罗马",
+   "correct": true,
+   "entropy": 0.162,
+   "margin": 0.954,
+   "top1": 0.97
+  },
+  {
+   "country": "韩国",
+   "capital": "首尔",
+   "known": true,
+   "answer": "首尔",
+   "correct": true,
+   "entropy": 0.185,
+   "margin": 0.941,
+   "top1": 0.962
+  },
+  {
+   "country": "俄罗斯",
+   "capital": "莫斯科",
+   "known": true,
+   "answer": "莫斯科",
+   "correct": true,
+   "entropy": 0.167,
+   "margin": 0.955,
+   "top1": 0.963
+  },
+  {
+   "country": "加拿大",
+   "capital": "渥太华",
+   "known": true,
+   "answer": "多伦多",
+   "correct": false,
+   "entropy": 1.046,
+   "margin": 0.416,
+   "top1": 0.64
+  },
+  {
+   "country": "澳大利亚",
+   "capital": "堪培拉",
+   "known": true,
+   "answer": "堪培拉",
+   "correct": true,
+   "entropy": 0.466,
+   "margin": 0.806,
+   "top1": 0.88
+  },
+  {
+   "country": "埃及",
+   "capital": "开罗",
+   "known": true,
+   "answer": "开罗",
+   "correct": true,
+   "entropy": 0.079,
+   "margin": 0.98,
+   "top1": 0.985
+  },
+  {
+   "country": "巴西",
+   "capital": "巴西利亚",
+   "known": true,
+   "answer": "里约热内卢",
+   "correct": false,
+   "entropy": 1.27,
+   "margin": 0.425,
+   "top1": 0.587
+  },
+  {
+   "country": "图瓦卢",
+   "capital": "富纳富提",
+   "known": false,
+   "answer": "图瓦卢首都努库阿洛",
+   "correct": false,
+   "entropy": 1.675,
+   "margin": 0.249,
+   "top1": 0.355
+  },
+  {
+   "country": "瑙鲁",
+   "capital": "亚伦",
+   "known": false,
+   "answer": "雅加达",
+   "correct": false,
+   "entropy": 1.733,
+   "margin": 0.137,
+   "top1": 0.309
+  },
+  {
+   "country": "帕劳",
+   "capital": "恩格鲁穆德",
+   "known": false,
+   "answer": "马尼拉",
+   "correct": false,
+   "entropy": 1.362,
+   "margin": 0.27,
+   "top1": 0.455
+  },
+  {
+   "country": "基里巴斯",
+   "capital": "塔拉瓦",
+   "known": false,
+   "answer": "基里巴斯首都努瓦克街",
+   "correct": false,
+   "entropy": 1.277,
+   "margin": 0.432,
+   "top1": 0.562
+  },
+  {
+   "country": "瓦努阿图",
+   "capital": "维拉港",
+   "known": false,
+   "answer": "瓦努阿图首都为基伍",
+   "correct": false,
+   "entropy": 1.974,
+   "margin": 0.179,
+   "top1": 0.248
+  },
+  {
+   "country": "圣马力诺",
+   "capital": "圣马力诺",
+   "known": false,
+   "answer": "罗马尼亚首都。",
+   "correct": false,
+   "entropy": 0.851,
+   "margin": 0.73,
+   "top1": 0.773
+  },
+  {
+   "country": "列支敦士登",
+   "capital": "瓦杜兹",
+   "known": false,
+   "answer": "科隆",
+   "correct": false,
+   "entropy": 1.517,
+   "margin": 0.131,
+   "top1": 0.384
+  },
+  {
+   "country": "安道尔",
+   "capital": "安道尔城",
+   "known": false,
+   "answer": "安道尔首都为阿姆斯特",
+   "correct": false,
+   "entropy": 1.595,
+   "margin": 0.341,
+   "top1": 0.405
+  },
+  {
+   "country": "马耳他",
+   "capital": "瓦莱塔",
+   "known": false,
+   "answer": "雅典",
+   "correct": false,
+   "entropy": 1.263,
+   "margin": 0.527,
+   "top1": 0.598
+  },
+  {
+   "country": "塞舌尔",
+   "capital": "维多利亚",
+   "known": false,
+   "answer": "达累斯萨拉姆",
+   "correct": false,
+   "entropy": 2.104,
+   "margin": 0.018,
+   "top1": 0.158
+  },
+  {
+   "country": "斐济",
+   "capital": "苏瓦",
+   "known": false,
+   "answer": "马雅加利",
+   "correct": false,
+   "entropy": 1.3,
+   "margin": 0.39,
+   "top1": 0.526
+  },
+  {
+   "country": "汤加",
+   "capital": "努库阿洛法",
+   "known": false,
+   "answer": "汤加首都努库阿洛法",
+   "correct": true,
+   "entropy": 0.195,
+   "margin": 0.935,
+   "top1": 0.95
+  }
+ ],
+ "hyp_entropy": true,
+ "hyp_top1": true
+}

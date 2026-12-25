@@ -1,0 +1,18 @@
+{
+  "generated": "2026-10-02",
+  "location": "D:/bendiAI",
+  "source_log": "D:/bendiAI/download.log (batches 1/2, 2026-10-02 18:18-18:35)",
+  "files": [
+    {"name": "Qwen3.6-35B-A3B-UD-IQ3_XXS.gguf", "bytes": 14069266720, "batch": "1/2", "log_label": "Qwen3.6-35B-A3B UD-IQ3_XXS 13.10GB", "result": "OK"},
+    {"name": "Ornith-1.5-35B-A3B-APEX-MTP-I-Mini.gguf", "bytes": 14366220832, "batch": "1/2", "log_label": "Ornith-1.5 APEX-MTP I-Mini 13.38GB", "result": "OK"},
+    {"name": "North-Mini-Code-1.0-UD-IQ3_S.gguf", "bytes": 12765339744, "batch": "1/2", "log_label": "North-Mini-Code IQ3_S 11.89GB", "result": "OK"},
+    {"name": "Qwen3.8-27B-GSQ-RCO-IQ3_XXS-mtp.gguf", "bytes": 10442827840, "batch": "2/2", "log_label": "Qwen3.8-27B GSQ-RCO IQ3_XXS-mtp 9.73GB (HF源)", "result": "OK"},
+    {"name": "GLM-4.7-Flash-REAP-23B-A3B-UD-Q4_K_XL.gguf", "bytes": 14244202208, "batch": "2/2", "log_label": "GLM-4.7-Flash-REAP UD-Q4_K_XL 13.27GB", "result": "OK"},
+    {"name": "mmproj-Ornith-1.5-35B.gguf", "bytes": 899283200, "batch": "2/2", "log_label": "Ornith mmproj 视觉 0.84GB", "result": "OK"}
+  ],
+  "engine": {"name": "llama-b11344-bin-win-vulkan-x64.zip", "bytes": 33207732, "server": "D:/bendiAI/llama.cpp/llama-server.exe"},
+  "verification": {
+    "sha256_official": "pending",
+    "reason_pending": "67GB total; needs per-file official hashes from source repos before claiming verified. Local bytes/sizes recorded above as baseline."
+  }
+}

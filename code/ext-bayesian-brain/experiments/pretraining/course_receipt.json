@@ -1,0 +1,95 @@
+{
+  "schema": "brain3-foundation-course-receipt/v1",
+  "course_number": 5,
+  "plan_identity": "03277cd4d7322d92b201b0a36211b9a01a701c0563761b4f16523ebe4f46b0f7",
+  "predecessor_plan_identity": "08e1a9e81b542af3f371e8deb277c6bfaa6fcdd6676efd3f7ee20d3233a5fa6d",
+  "predecessor_corpus_id": "b1d206a056b4e40ed74afa1fddeb95e3692ad00be27c5e92695c23632a6133b8",
+  "corpus_id": "dee80086c30417a402002a274be591123d91d08e030467f3a7537b1a36ee4a3b",
+  "epochs": 2,
+  "replay_policy": "quality2 training replay permitted; frozen Chinese-Clean final diagnostic excluded; frozen clean-Chinese development/confirmation blocks excluded; train/dev/confirmation disjoint",
+  "inherited_checkpoint_step": 338254,
+  "inherited_effective_lr": 1e-06,
+  "nominal_lr": 3e-06,
+  "course_start_lr": 1e-06,
+  "course_start_lr_ramp_language_blocks": 0,
+  "growth_gate": 1.0,
+  "curriculum_change": {
+    "reason": "make validation match the language-priority curriculum: clean continuous Chinese becomes a first-class Foundation domain",
+    "chinese_total_blocks": 17408,
+    "chinese_web_blocks": 9216,
+    "chinese_clean_prose_blocks": 8192,
+    "chinese_clean_unique_prose_blocks": 2833,
+    "chinese_clean_train_unique_blocks": 2817,
+    "chinese_clean_replay_factor": 2.9080582179623713,
+    "clean_chinese_dev_blocks": 8,
+    "clean_chinese_confirmation_blocks": 8
+  },
+  "guard_contract": {
+    "competency_guard_ce": 0.025,
+    "source_catastrophe_guard_ce": 0.1,
+    "chinese_core_domains": [
+      "ultrafineweb_zh",
+      "clean_chinese_prose"
+    ]
+  },
+  "competency_groups": {
+    "chinese_core": {
+      "domains": [
+        "ultrafineweb_zh",
+        "clean_chinese_prose"
+      ],
+      "target_ppl": null
+    },
+    "english_core": {
+      "domains": [
+        "ultrafineweb_en_l1hq",
+        "gutenberg_en"
+      ],
+      "target_ppl": null
+    },
+    "code_core": {
+      "domains": [
+        "github_code_codeparrot"
+      ],
+      "target_ppl": null
+    },
+    "math_core": {
+      "domains": [
+        "finemath_4plus",
+        "algebraic_stack",
+        "open_web_math"
+      ],
+      "target_ppl": null
+    },
+    "general_concepts": {
+      "domains": [
+        "wikipedia",
+        "pes2o_academic",
+        "arxiv",
+        "cosmopedia_v2"
+      ],
+      "target_ppl": null
+    }
+  },
+  "reasoning_contract": {
+    "depths": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      8
+    ],
+    "minimum_frequency_weights": [
+      5,
+      4,
+      4,
+      3,
+      2,
+      2
+    ],
+    "causal_rejection_window_tokens": 4,
+    "causal_rejection_weight": 0.2,
+    "causal_rejection_min_gain_ce": 0.05
+  }
+}

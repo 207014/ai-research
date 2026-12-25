@@ -1,0 +1,21 @@
+{
+  "task_id": "task-849f07632804",
+  "verdict": "VERIFIED",
+  "rounds": 1,
+  "hint_used": 1,
+  "evidence": "[verify=VERIFIED] VERIFIED: score ranges correct\n",
+  "code": "from ref_canonical import canonical\nimport hashlib\nimport numpy as np\n\ndef check_scores(rec):\n    \"\"\"\n    Validates that the input dictionary 'rec' contains 'importance' and 'confidence' keys,\n    and that both values are real numbers in the range [0.0, 1.0] inclusive.\n\n    Returns:\n        bool: True if both keys exist and values are valid, False otherwise.\n\n    Raises:\n        None: The function never raises exceptions.\n    \"\"\"\n    # Check if 'importance' and 'confidence' are present in the dictionary\n    if 'importance' not in rec or 'confidence' not in rec:\n        return False\n\n    # Get the values for 'importance' and 'confidence'\n    importance = rec['importance']\n    confidence = rec['confidence']\n\n    # Check if both values are real numbers (float or int) and in [0.0, 1.0]\n    if not (isinstance(importance, (int, float)) and isinstance(confidence, (int, float))):\n        return False\n\n    if not (0.0 <= importance <= 1.0 and 0.0 <= confidence <= 1.0):\n        return False\n\n    # Check for NaN values (if using float)\n    if np.isnan(importance) or np.isnan(confidence):\n        return False\n\n    # If all checks pass\n    return True",
+  "records": [
+    "7074e34512df4ff8977a77dcd4aeaab0"
+  ],
+  "persisted": [
+    17
+  ],
+  "fell_back": false,
+  "schema_ids": [
+    1
+  ],
+  "trial_ids": [
+    4
+  ]
+}

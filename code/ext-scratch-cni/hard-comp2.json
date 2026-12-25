@@ -1,0 +1,22 @@
+{
+  "task_id": "task-0cb788414996",
+  "verdict": "VERIFIED",
+  "rounds": 1,
+  "hint_used": 1,
+  "evidence": "[verify=VERIFIED] VERIFIED: composition guard correct\n",
+  "code": "def can_chain(a, b):\n    \"\"\"\n    Check if every input key of b matches an output type in a.\n    \n    Args:\n        a (dict): A dict with 'in' and 'out' field-type maps.\n        b (dict): A dict with 'in' and 'out' field-type maps.\n        \n    Returns:\n        bool: True if every input key of b matches an output type in a, False otherwise.\n    \"\"\"\n    a_out = a.get('out', {})\n    b_in = b.get('in', {})\n    \n    for key in b_in:\n        if key not in a_out:\n            return False\n        if a_out[key] != b_in[key]:\n            return False\n    return True\n\n\ndef find_cycle(deps):\n    \"\"\"\n    Find a directed cycle in the dependency graph.\n    \n    Args:\n        deps (dict): A dict mapping names to lists of names (missing keys are treated as empty lists).\n        \n    Returns:\n        list: A list of names forming a directed cycle, or None if no cycle exists.\n    \"\"\"\n    graph = {}\n    for node in deps:\n        graph[node] = deps.get(node, [])\n    \n    visited = set()\n    path = []\n    color = {}  # 0: white, 1: gray, 2: black\n    \n    def dfs(node):\n        if node in color:\n            if color[node] == 1:\n                # Cycle detected\n                idx = path.index(node)\n                return path[idx:]\n            return None\n        color[node] = 1\n        path.append(node)\n        \n        for neighbor in graph.get(node, []):\n            result = dfs(neighbor)\n            if result:\n                return result\n        color[node] = 2\n        path.pop()\n        return None\n    \n    for node in graph:\n        if node not in visited:\n            cycle = dfs(node)\n            if cycle:\n                return cycle\n            visited.add(node)\n    \n    return None",
+  "records": [
+    "5dee8cd3986c4f2a97a8a3ced99776db"
+  ],
+  "persisted": [
+    1020
+  ],
+  "fell_back": false,
+  "schema_ids": [
+    1
+  ],
+  "trial_ids": [
+    10
+  ],
+  "fallback_note": ""
+}

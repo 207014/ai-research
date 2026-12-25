@@ -1,0 +1,22 @@
+{
+  "task_id": "task-3a2a251ce4b3",
+  "verdict": "FAILED",
+  "rounds": 4,
+  "hint_used": 4,
+  "evidence": "[verify=FAILED] Traceback (most recent call last):\n  File \"C:\\scratch\\cni-x-proto\\tests\\test_canonical.py\", line 18, in <module>\n    assert canon({\"t\": dt}) == b'{\"t\":\"2026-01-02T03:04:05Z\"}', \"UTC RFC3339\"\n  File \"C:\\Users\\Yangx\\AppData\\Local\\Temp\\bendi2n4qzpr7.py\", line 29, in canonical\n    return json.dumps(_norm(obj), sort_keys=True, separators=( ',', ':' ), ensure_ascii=False).encode('utf-8')\n  File \"C:\\Users\\Yangx\\AppData\\Local\\Temp\\bendi2n4qzpr7.py\", line 6, in _norm\n    return {k: _norm(v) for k, v in o.items()}\n  File \"C:\\Users\\Yangx\\AppData\\Local\\Temp\\bendi2n4qzpr7.py\", line 6, in <dictcomp>\n    return {k: _norm(v) for k, v in o.items()}\n  File \"C:\\Users\\Yangx\\AppData\\Local\\Temp\\bendi2n4qzpr7.py\", line 21, in _norm\n    elif isinstance(o, datetime):\nNameError: name 'datetime' is not defined\n",
+  "code": "import json\nimport hashlib\n\ndef _norm(o):\n    if isinstance(o, dict):\n        return {k: _norm(v) for k, v in o.items()}\n    elif isinstance(o, (list, tuple)):\n        return [_norm(item) for item in o]\n    elif isinstance(o, float):\n        if not (-float('inf') < o < float('inf')):\n            raise ValueError(\"float must be finite\")\n        return o\n    elif isinstance(o, int):\n        return o\n    elif isinstance(o, str):\n        return o\n    elif isinstance(o, bool):\n        return o\n    elif o is None:\n        return o\n    elif isinstance(o, datetime):\n        # Normalize datetime to UTC string\n        utc = o.replace(tzinfo=timezone.utc)\n        return utc.strftime(\"%Y-%m-%dT%H:%M:%SZ\")\n    else:\n        raise TypeError(f\"Unsupported type: {type(o)}\")\n\ndef canonical(obj):\n    return json.dumps(_norm(obj), sort_keys=True, separators=( ',', ':' ), ensure_ascii=False).encode('utf-8')",
+  "records": [
+    "b3a99c1ea12a428895996efaf05d2f08",
+    "7ba3a08d5ff1452e89b968a892bea724",
+    "2f4b688ecd80490d86b343d6261c86b8",
+    "61e6616fc71043a38b970f618fc2c79f"
+  ],
+  "persisted": [],
+  "fell_back": false,
+  "schema_ids": [
+    1
+  ],
+  "trial_ids": [
+    6
+  ]
+}

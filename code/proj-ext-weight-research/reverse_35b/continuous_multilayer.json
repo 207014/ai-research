@@ -1,0 +1,32 @@
+{
+ "design": "5层串连续前向；每层当拍残差独立聚类K=8（路由键当拍可算）",
+ "layers": [
+  0,
+  9,
+  19,
+  29,
+  39
+ ],
+ "K": 8,
+ "routing": "只用该层当前残差方向选簇，无需未来层信息",
+ "fit": "activations_long3",
+ "held": "activations_long4",
+ "fit_block_cos": {
+  "L0": 1.0,
+  "L9": 0.1416,
+  "L19": 0.0981,
+  "L29": 0.0509,
+  "L39": 0.1654
+ },
+ "fit_residual_cos_mean": 0.2221,
+ "fit_residual_cos_last_layer": 0.0056,
+ "held_block_cos": {
+  "L0": 1.0,
+  "L9": 0.2225,
+  "L19": 0.1212,
+  "L29": 0.0153,
+  "L39": 0.0656
+ },
+ "held_residual_cos_mean": 0.2159,
+ "held_residual_cos_last_layer": -0.0139
+}

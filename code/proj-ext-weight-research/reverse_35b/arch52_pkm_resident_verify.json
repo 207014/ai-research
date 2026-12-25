@@ -1,0 +1,232 @@
+{
+ "scope": "块2 PKM化保真验收（resident引擎，整链自由跑held-out）",
+ "ref_35b_top1": 0.5039,
+ "engine": "resident OpenCL",
+ "sharp_sweep_all40_k32": [
+  {
+   "sharp": 4.0,
+   "top1": 0.0975
+  },
+  {
+   "sharp": 16.0,
+   "top1": 0.093
+  },
+  {
+   "sharp": 64.0,
+   "top1": 0.093
+  },
+  {
+   "sharp": 256.0,
+   "top1": 0.0919
+  }
+ ],
+ "elapsed_s": 149.6,
+ "private_gib": [
+  2.992,
+  1.093
+ ],
+ "single_L0": {
+  "top1": 0.4629,
+  "k": 32,
+  "sharp": 16.0,
+  "per": [
+   {
+    "id": "heldout_dialogue_0",
+    "top1": 0.3529
+   },
+   {
+    "id": "heldout_dialogue_1",
+    "top1": 0.4902
+   },
+   {
+    "id": "heldout_knowledge_0",
+    "top1": 0.6138
+   },
+   {
+    "id": "heldout_knowledge_1",
+    "top1": 0.7158
+   },
+   {
+    "id": "heldout_reasoning_0",
+    "top1": 0.6562
+   },
+   {
+    "id": "heldout_reasoning_1",
+    "top1": 0.7059
+   },
+   {
+    "id": "heldout_code_0",
+    "top1": 0.4333
+   },
+   {
+    "id": "heldout_instruction_0",
+    "top1": 0.229
+   },
+   {
+    "id": "heldout_continuation_0",
+    "top1": 0.237
+   },
+   {
+    "id": "heldout_continuation_1",
+    "top1": 0.3655
+   }
+  ]
+ },
+ "ksweep_all40": [
+  {
+   "k": 32,
+   "top1": 0.093
+  },
+  {
+   "k": 64,
+   "top1": 0.093
+  },
+  {
+   "k": 128,
+   "top1": 0.093
+  },
+  {
+   "k": 256,
+   "top1": 0.093
+  }
+ ],
+ "hybrid_last_n": [
+  {
+   "n_last": 4,
+   "top1": 0.4496
+  },
+  {
+   "n_last": 8,
+   "top1": 0.3278
+  },
+  {
+   "n_last": 16,
+   "top1": 0.2536
+  },
+  {
+   "n_last": 24,
+   "top1": 0.2193
+  }
+ ],
+ "step_ms": 183.2,
+ "baseline": {
+  "top1": 0.4961,
+  "n": 903,
+  "per": [
+   {
+    "id": "heldout_dialogue_0",
+    "top1": 0.3824
+   },
+   {
+    "id": "heldout_dialogue_1",
+    "top1": 0.549
+   },
+   {
+    "id": "heldout_knowledge_0",
+    "top1": 0.6552
+   },
+   {
+    "id": "heldout_knowledge_1",
+    "top1": 0.7268
+   },
+   {
+    "id": "heldout_reasoning_0",
+    "top1": 0.6562
+   },
+   {
+    "id": "heldout_reasoning_1",
+    "top1": 0.7059
+   },
+   {
+    "id": "heldout_code_0",
+    "top1": 0.4333
+   },
+   {
+    "id": "heldout_instruction_0",
+    "top1": 0.2519
+   },
+   {
+    "id": "heldout_continuation_0",
+    "top1": 0.2741
+   },
+   {
+    "id": "heldout_continuation_1",
+    "top1": 0.4345
+   }
+  ]
+ },
+ "hybrid_last_n_fine": [
+  {
+   "n_last": 1,
+   "top1": 0.4961
+  },
+  {
+   "n_last": 2,
+   "top1": 0.4784
+  },
+  {
+   "n_last": 3,
+   "top1": 0.4762
+  }
+ ],
+ "last1_generation": [
+  {
+   "id": "heldout_dialogue_0",
+   "prefix": "用户：我家猫最近不爱吃饭。\n助手：先看看有没有换粮或者环境变化，猫对气味很敏感。\n用户：那要不要马上送医院？",
+   "continuation": "\n助手：如果精神差、持续不吃超过24小时，或者有呕吐、腹泻、"
+  },
+  {
+   "id": "heldout_dialogue_1",
+   "prefix": "用户：帮我看看这句英文怎么读：Though the weather was cold, we went hiking.\n助手：注意 though 的咬舌音，cold 和 hiking 之间可以稍作停顿。\n用户：能再慢速示范一遍吗？",
+   "continuation": "\n助手：当然可以。Though /ðo�ə/... the /ðə/..."
+  },
+  {
+   "id": "heldout_knowledge_0",
+   "prefix": "阅读材料后回答：文中把现货价格分析方法分成哪两大流派？\n材料：互借鉴,关键是投资者选择合适自己特点的方法。\n(1)基本因素分析法\n1、适用人群\n基本因素分析法较注重中长线分析,较适合于掌握现货行情的大现货商和消息灵通的投资者使用\n2、定义\n是从商品的实际供求和需求对商品价格的影响这一角度来进行分析的方法。这种分析方法注重国家的有关政治、经济、金融政策、法律、法规的实施及商品的生产量、消费量、进口量和出口量等因素对商品供求状况直接或间接的影响程度。商品价格的波动主要是受市场供应和需求等基本因素的影响,即任何减少供应或增加消费的经济因素,将\n请回答：",
+   "continuation": "\n1、基本因素分析法偏重什么分析？\n2、基本因素分析法较注重中长"
+  },
+  {
+   "id": "heldout_knowledge_1",
+   "prefix": "根据材料回答：原壤是哪个时期哪国人？孔子对他的态度如何？\n材料：故1 《礼记·檀弓下》： 孔子之故人曰原壤，其母死，夫子助之沐椁。原壤登木曰：“久矣予之不托于音也。”歌曰：“狸首之斑然，执女手之卷然。”夫子为弗闻也者而过之。从者曰，“子未可以已乎？”夫子曰：“丘闻之，亲者毋失其为亲也，故者毋失其为故也。”译文：孔子的老相识有叫原壤的，他的母亲去世了，孔子帮他清洗棺木。原壤噔噔地敲击着棺木道：“我很久未唱歌抒怀了。”唱道：“斑白的狸猫之首，牵着你柔软的手。”孔子\n请回答：",
+   "continuation": "\n1. 原壤是哪个时期哪国人？\n春秋鲁国\n2. 孔子"
+  },
+  {
+   "id": "heldout_reasoning_0",
+   "prefix": "一个水池单开进水管四小时注满，单开出水管六小时放完，两管同开几小时注满？请分步推理。",
+   "continuation": "\n\n设水池总容量为1。进水效率为1/4（每小时注入水池的1"
+  }
+ ],
+ "last1_ksweep": [
+  {
+   "k": 8,
+   "top1": 0.4961
+  },
+  {
+   "k": 16,
+   "top1": 0.4961
+  },
+  {
+   "k": 32,
+   "top1": 0.4961
+  },
+  {
+   "k": 64,
+   "top1": 0.4961
+  }
+ ],
+ "last1_step_ms": 202.1,
+ "product_key_offline": {
+  "pca128_energy": 1.0,
+  "kmeans_centers": 60,
+  "occupied_cells": 95,
+  "total_cells": 3600,
+  "quantization_rel": 0.9251,
+  "quantization_cos": 0.017,
+  "note": "乘积键半键分解匹配几乎免费(7680MAC)但95格承载3575键⇒同格不同值平均=铺平(D4/F3)"
+ },
+ "speed_honest": {
+  "baseline_step_ms": 183.2,
+  "last1_pkm_step_ms": 202.1,
+  "note": "朴素全键PKM匹配7.3M fp32 MAC vs 8专家25.2M int8 MAC(int8 4x吞吐)⇒不省反慢"
+ }
+}

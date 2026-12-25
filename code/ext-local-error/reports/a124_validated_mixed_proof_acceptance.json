@@ -1,0 +1,12 @@
+{
+  "gate": "A124_validated_mixed_proof_engine_acceptance_current_API",
+  "scope": "one certified segment only; no 3x3 lifetime result, no morphology/division/training",
+  "checks": {
+    "all_nine_segment_forcing_intervals_valid": true,
+    "all_nine_mixed_affine_steps_finite": true,
+    "all_nine_infinite_tail_bounds_finite_nonnegative": true,
+    "all_first_tangent_steps_finite": true,
+    "row_C_half_trace_normalization_frozen": true
+  },
+  "passed": true
+}

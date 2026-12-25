@@ -1,0 +1,20 @@
+{
+  "task_id": "task-46fe24643beb",
+  "verdict": "VERIFIED",
+  "rounds": 4,
+  "hint_used": 4,
+  "evidence": "[verify=VERIFIED] VERIFIED: hash chain contract correct\n",
+  "code": "from ref_canonical import canonical\nimport hashlib\n\nGENESIS_HASH = hashlib.sha256(b\"CNI-X:event-chain:genesis\").hexdigest()\n\ndef append_event(events, event_type, payload):\n    if not events:\n        prev_event_hash = GENESIS_HASH\n    else:\n        prev_event_hash = events[-1]['event_hash']\n    \n    payload_hash = hashlib.sha256(canonical(payload)).hexdigest()\n    record = {\n        'seq': len(events) + 1,\n        'event_type': event_type,\n        'payload': payload,\n        'prev_event_hash': prev_event_hash,\n        'payload_hash': payload_hash,\n        'event_hash': hashlib.sha256(canonical({\n            'seq': len(events) + 1,\n            'event_type': event_type,\n            'payload': payload,\n            'prev_event_hash': prev_event_hash,\n            'payload_hash': payload_hash\n        })).hexdigest()\n    }\n    events.append(record)\n    return record\n\ndef verify_chain(events):\n    if not events:\n        return True\n    for i, event in enumerate(events):\n        if event['seq'] != i + 1:\n            return False\n        if i == 0:\n            if event['prev_event_hash'] != GENESIS_HASH:\n                return False\n        else:\n            if event['prev_event_hash'] != events[i - 1]['event_hash']:\n                return False\n        # Recompute payload hash\n        payload_hash = hashlib.sha256(canonical(event['payload'])).hexdigest()\n        if event['payload_hash'] != payload_hash:\n            return False\n        # Recompute event hash\n        event_hash = hashlib.sha256(canonical({\n            'seq': event['seq'],\n            'event_type': event['event_type'],\n            'payload': event['payload'],\n            'prev_event_hash': event['prev_event_hash'],\n            'payload_hash': payload_hash\n        })).hexdigest()\n        if event['event_hash'] != event_hash:\n            return False\n    return True",
+  "records": [
+    "39141787c7554fa197a3257f66724c29",
+    "d2e11c9ad5d94a10b3f1bfb1264f2412",
+    "8276924148c24d3196ca49ccc3b68ae4",
+    "3f2c7a97d062467f960bcfa7fd568411"
+  ],
+  "persisted": [
+    4
+  ],
+  "fell_back": false,
+  "schema_ids": [],
+  "trial_ids": []
+}

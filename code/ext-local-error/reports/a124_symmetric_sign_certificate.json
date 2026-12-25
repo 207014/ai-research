@@ -1,0 +1,41 @@
+{
+  "gate": "A124_D4_symmetric_zero_structure_three_signs",
+  "scope": "strict first-order signs only; no mixed coupling, morphology, division, learning, training, or scan",
+  "pre_registered_controls": {
+    "probe_mean_lifetime": "1",
+    "horizon_T": "20",
+    "proof_step_h": "1/100"
+  },
+  "decision_time_decimal": "2.25000000",
+  "directions": [
+    {
+      "label": "g_C",
+      "centre_decimal": "2.615520881434653105",
+      "radius_to_infinity_decimal": "1.162180892511920441",
+      "lower_decimal": "1.453339988922732664",
+      "upper_decimal": "3.777701773946573547",
+      "strictly_positive_proved": true,
+      "strictly_negative_proved": false
+    },
+    {
+      "label": "g_R",
+      "centre_decimal": "0.619025927813469206",
+      "radius_to_infinity_decimal": "0.559658938600102885",
+      "lower_decimal": "0.059366989213366321",
+      "upper_decimal": "1.178684866413572091",
+      "strictly_positive_proved": true,
+      "strictly_negative_proved": false
+    },
+    {
+      "label": "g_T",
+      "centre_decimal": "0.619021135584937987",
+      "radius_to_infinity_decimal": "0.549815126064410669",
+      "lower_decimal": "0.069206009520527317",
+      "upper_decimal": "1.168836261649348657",
+      "strictly_positive_proved": true,
+      "strictly_negative_proved": false
+    }
+  ],
+  "status": "all_positive_proved",
+  "all_three_positive_proved": true
+}

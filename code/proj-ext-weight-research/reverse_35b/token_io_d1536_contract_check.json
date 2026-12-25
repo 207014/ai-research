@@ -1,0 +1,113 @@
+{
+  "scope": "Token identity, immutable artifact checks, paired GPU projections and a restricted tied-head equation",
+  "device": "privateuseone:0",
+  "bundle": "C:\\权重研究\\transfer_35b_9b\\token_io_d1536_20261207",
+  "mapping_equal_to_tokenizers": true,
+  "matched_content": 20430,
+  "content_count": 31998,
+  "matched_bytes": 256,
+  "unmapped_controls": 30,
+  "source_projection_samples": 96,
+  "source_projection_max_abs": {
+    "input": 7.078051567077637e-08,
+    "output": 9.313225746154785e-08
+  },
+  "gpu_algebra_tests_passed": 3,
+  "token_probes": [
+    {
+      "text": "中国",
+      "life_ids": [
+        8873
+      ],
+      "source_ids": [
+        96328
+      ],
+      "status": [
+        "matched"
+      ]
+    },
+    {
+      "text": "北京",
+      "life_ids": [
+        12994
+      ],
+      "source_ids": [
+        98116
+      ],
+      "status": [
+        "matched"
+      ]
+    },
+    {
+      "text": "France",
+      "life_ids": [
+        326,
+        10225,
+        10143
+      ],
+      "source_ids": [
+        37,
+        6368,
+        341
+      ],
+      "status": [
+        "matched",
+        "matched",
+        "matched"
+      ]
+    },
+    {
+      "text": "hello",
+      "life_ids": [
+        360,
+        9063,
+        9320
+      ],
+      "source_ids": [
+        71,
+        300,
+        379
+      ],
+      "status": [
+        "matched",
+        "matched",
+        "matched"
+      ]
+    },
+    {
+      "text": "数学",
+      "life_ids": [
+        9677
+      ],
+      "source_ids": [
+        103711
+      ],
+      "status": [
+        "matched"
+      ]
+    },
+    {
+      "text": "代码",
+      "life_ids": [
+        10278
+      ],
+      "source_ids": [
+        98874
+      ],
+      "status": [
+        "matched"
+      ]
+    }
+  ],
+  "direct_tied_head": {
+    "equation": "E_projected * diag(gain) = U_projected",
+    "condition": "Fixed identical normalized terminal coordinates; no upstream adaptation allowed in this diagnostic",
+    "minimum_matrix_relative_l2": 0.999021788308038,
+    "max_abs": 0.14284709095954895,
+    "unreadable_columns": 0,
+    "gain_installed": false,
+    "does_not_test": "Native generation, semantic ability, alternative representations or a full nonlinear adapter"
+  },
+  "native_forward_verified": false,
+  "training_started": false
+}

@@ -1,0 +1,1056 @@
+{
+  "archive": "delivery\\2026-10-26\\brain3_final_20261026_v2.tar.gz",
+  "checkpoint_written": false,
+  "old_code_written": false,
+  "elapsed_seconds": 95.0,
+  "extracted_bytes": 2827585,
+  "members": [
+    {
+      "path": ".",
+      "bytes": 0,
+      "regular_file": false
+    },
+    {
+      "path": "./code",
+      "bytes": 0,
+      "regular_file": false
+    },
+    {
+      "path": "./code/brain3",
+      "bytes": 0,
+      "regular_file": false
+    },
+    {
+      "path": "./code/brain3/correction_loop.py",
+      "bytes": 10481,
+      "regular_file": true
+    },
+    {
+      "path": "./code/brain3/encoder.py",
+      "bytes": 6334,
+      "regular_file": true
+    },
+    {
+      "path": "./code/brain3/factorized_head.py",
+      "bytes": 3308,
+      "regular_file": true
+    },
+    {
+      "path": "./code/brain3/foundation_competency.py",
+      "bytes": 89621,
+      "regular_file": true
+    },
+    {
+      "path": "./code/brain3/foundation_corpus.py",
+      "bytes": 17542,
+      "regular_file": true
+    },
+    {
+      "path": "./code/brain3/learning_stages.py",
+      "bytes": 11888,
+      "regular_file": true
+    },
+    {
+      "path": "./code/brain3/liquid.py",
+      "bytes": 5015,
+      "regular_file": true
+    },
+    {
+      "path": "./code/brain3/lr_efficiency.py",
+      "bytes": 25686,
+      "regular_file": true
+    },
+    {
+      "path": "./code/brain3/memory_corpus.py",
+      "bytes": 19369,
+      "regular_file": true
+    },
+    {
+      "path": "./code/brain3/memory_evaluation.py",
+      "bytes": 9732,
+      "regular_file": true
+    },
+    {
+      "path": "./code/brain3/memory_interface.py",
+      "bytes": 10940,
+      "regular_file": true
+    },
+    {
+      "path": "./code/brain3/memory_training.py",
+      "bytes": 34839,
+      "regular_file": true
+    },
+    {
+      "path": "./code/brain3/metacognition.py",
+      "bytes": 4637,
+      "regular_file": true
+    },
+    {
+      "path": "./code/brain3/migrate_checkpoint.py",
+      "bytes": 6695,
+      "regular_file": true
+    },
+    {
+      "path": "./code/brain3/optim.py",
+      "bytes": 12840,
+      "regular_file": true
+    },
+    {
+      "path": "./code/brain3/persistent_memory.py",
+      "bytes": 53663,
+      "regular_file": true
+    },
+    {
+      "path": "./code/brain3/plastic_migration.py",
+      "bytes": 8083,
+      "regular_file": true
+    },
+    {
+      "path": "./code/brain3/pretraining.py",
+      "bytes": 163255,
+      "regular_file": true
+    },
+    {
+      "path": "./code/brain3/pretraining_policy.py",
+      "bytes": 34192,
+      "regular_file": true
+    },
+    {
+      "path": "./code/brain3/reasoning_tasks.py",
+      "bytes": 13630,
+      "regular_file": true
+    },
+    {
+      "path": "./code/brain3/reasoning_training.py",
+      "bytes": 47278,
+      "regular_file": true
+    },
+    {
+      "path": "./code/brain3/sensory.py",
+      "bytes": 8659,
+      "regular_file": true
+    },
+    {
+      "path": "./code/brain3/stage_promotion.py",
+      "bytes": 11697,
+      "regular_file": true
+    },
+    {
+      "path": "./code/brain3/structural_growth.py",
+      "bytes": 31017,
+      "regular_file": true
+    },
+    {
+      "path": "./code/brain3/structural_recovery.py",
+      "bytes": 30557,
+      "regular_file": true
+    },
+    {
+      "path": "./code/brain3/train_block.py",
+      "bytes": 5470,
+      "regular_file": true
+    },
+    {
+      "path": "./code/brain3/train_telemetry.py",
+      "bytes": 9098,
+      "regular_file": true
+    },
+    {
+      "path": "./code/brain3/verifiable_reward.py",
+      "bytes": 5627,
+      "regular_file": true
+    },
+    {
+      "path": "./code/brain3/vocabulary.py",
+      "bytes": 11179,
+      "regular_file": true
+    },
+    {
+      "path": "./code/brain3/__init__.py",
+      "bytes": 714,
+      "regular_file": true
+    },
+    {
+      "path": "./code/brain3/cognitive_actions.py",
+      "bytes": 4810,
+      "regular_file": true
+    },
+    {
+      "path": "./code/brain3/compute.py",
+      "bytes": 1743,
+      "regular_file": true
+    },
+    {
+      "path": "./code/brain3/consolidation.py",
+      "bytes": 7664,
+      "regular_file": true
+    },
+    {
+      "path": "./code/brain3/context_growth.py",
+      "bytes": 11709,
+      "regular_file": true
+    },
+    {
+      "path": "./code/brain3/context_memory.py",
+      "bytes": 4538,
+      "regular_file": true
+    },
+    {
+      "path": "./code/brain3/continuous.py",
+      "bytes": 57098,
+      "regular_file": true
+    },
+    {
+      "path": "./code/brain3/contrastive_binding.py",
+      "bytes": 26756,
+      "regular_file": true
+    },
+    {
+      "path": "./code/brain3/corpus_stream_batch.py",
+      "bytes": 10595,
+      "regular_file": true
+    },
+    {
+      "path": "./code/brain3/current_model.py",
+      "bytes": 1734,
+      "regular_file": true
+    },
+    {
+      "path": "./code/brain3/depth_classifier.py",
+      "bytes": 60229,
+      "regular_file": true
+    },
+    {
+      "path": "./code/brain3/depth_control.py",
+      "bytes": 8739,
+      "regular_file": true
+    },
+    {
+      "path": "./code/brain3/dialogue_memory.py",
+      "bytes": 8489,
+      "regular_file": true
+    },
+    {
+      "path": "./code/brain3/dialogue_memory_training.py",
+      "bytes": 1019,
+      "regular_file": true
+    },
+    {
+      "path": "./code/brain3/dialogue_preference.py",
+      "bytes": 16255,
+      "regular_file": true
+    },
+    {
+      "path": "./code/brain3/dialogue_training.py",
+      "bytes": 51790,
+      "regular_file": true
+    },
+    {
+      "path": "./code/brain3/dynamics_repair.py",
+      "bytes": 30343,
+      "regular_file": true
+    },
+    {
+      "path": "./code/brain3/checkpoint.py",
+      "bytes": 37987,
+      "regular_file": true
+    },
+    {
+      "path": "./code/brain3/clean_ruler.py",
+      "bytes": 4209,
+      "regular_file": true
+    },
+    {
+      "path": "./code/brain3/clock.py",
+      "bytes": 666,
+      "regular_file": true
+    },
+    {
+      "path": "./code/brain3/active_memory.py",
+      "bytes": 4983,
+      "regular_file": true
+    },
+    {
+      "path": "./code/brain3/architecture_guard.py",
+      "bytes": 7371,
+      "regular_file": true
+    },
+    {
+      "path": "./code/brain3/binding_holdout_other.py",
+      "bytes": 14603,
+      "regular_file": true
+    },
+    {
+      "path": "./code/brain3/binding_supply.py",
+      "bytes": 19484,
+      "regular_file": true
+    },
+    {
+      "path": "./code/brain3/binding_train.py",
+      "bytes": 13510,
+      "regular_file": true
+    },
+    {
+      "path": "./code/brain3/block_lm.py",
+      "bytes": 114730,
+      "regular_file": true
+    },
+    {
+      "path": "./code/brain3/ARCHITECTURE_LOCK.json",
+      "bytes": 3771,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tools",
+      "bytes": 0,
+      "regular_file": false
+    },
+    {
+      "path": "./code/tools/pack_corpus_batched.py",
+      "bytes": 4947,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tools/tok128.json",
+      "bytes": 10180175,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tools/train_watchdog.sh",
+      "bytes": 1093,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tools/tokenizer_128k.json",
+      "bytes": 10180175,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tools/build_fourdomain_corpus.py",
+      "bytes": 3461,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tools/pack_corpus.py",
+      "bytes": 4113,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tools/merge_blocks.py",
+      "bytes": 2396,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tools/assemble_merged_corpus.py",
+      "bytes": 3412,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tools/split_jsonl.py",
+      "bytes": 1134,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tools/open_brain3_dashboard.ps1",
+      "bytes": 1973,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tools/prepare_multilingual_vocabulary.py",
+      "bytes": 5460,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tools/run_clean_ruler.py",
+      "bytes": 8885,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tools/run_entity_eval.py",
+      "bytes": 6962,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tools/accept_memory_stage.py",
+      "bytes": 4976,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tools/admission_check.py",
+      "bytes": 11038,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tools/admission_hardware_probe.py",
+      "bytes": 5098,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tools/author_foundation_graduation.py",
+      "bytes": 2643,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tools/run_working_eval.py",
+      "bytes": 4760,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tools/run_short_working_eval.py",
+      "bytes": 5784,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tools/author_next_course.py",
+      "bytes": 16933,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tools/benchmark_step.py",
+      "bytes": 4960,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tools/binding_holdout.py",
+      "bytes": 17775,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tools/binding_sandbox.py",
+      "bytes": 25224,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tools/brain3_training_dashboard.py",
+      "bytes": 123741,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tools/vocab_cost_probe.py",
+      "bytes": 5837,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tools/build_chinese_clean_eval.py",
+      "bytes": 10640,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tools/build_credit_spans.py",
+      "bytes": 5435,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tools/build_foundation_competency_battery.py",
+      "bytes": 1345,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tools/calibrate_depth_control.py",
+      "bytes": 34126,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tools/chat_current.py",
+      "bytes": 3656,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tools/clean_ruler_history.py",
+      "bytes": 6599,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tools/compare_stage_metrics.py",
+      "bytes": 3250,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tools/dialogue_preflight.py",
+      "bytes": 5044,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tools/evaluate_chinese_clean.py",
+      "bytes": 11967,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tools/evaluate_memory_pretraining.py",
+      "bytes": 4554,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tools/eval_head_ppl.py",
+      "bytes": 1964,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tools/eval_structured.py",
+      "bytes": 56161,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tools/gate_ablation.py",
+      "bytes": 5393,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tools/learning_shell_floors.py",
+      "bytes": 6210,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tools/measure_content_scale.py",
+      "bytes": 3993,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tools/measure_dialogue_depth.py",
+      "bytes": 3966,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tools/measure_output_spectrum.py",
+      "bytes": 1580,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tools/memory_corpus.py",
+      "bytes": 2683,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tools/memory_path_health_check.py",
+      "bytes": 27937,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tools/migrate_factorized_output.py",
+      "bytes": 5868,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tools/migrate_vocabulary.py",
+      "bytes": 8460,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tools/supervise_binding_course.py",
+      "bytes": 9049,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tools/run_stage_language_metrics.py",
+      "bytes": 3668,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tools/run_reasoning_three_readings.py",
+      "bytes": 7892,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tools/run_foundation_competency_battery.py",
+      "bytes": 5937,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tools/run_dialogue_memory_eval.py",
+      "bytes": 9518,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tools/run_dialogue_eval.py",
+      "bytes": 14726,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests",
+      "bytes": 0,
+      "regular_file": false
+    },
+    {
+      "path": "./code/tests/test_runtime_loop.py",
+      "bytes": 27540,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_run_dialogue_eval.py",
+      "bytes": 6721,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_copy_channel.py",
+      "bytes": 2209,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_corpus_records.py",
+      "bytes": 2655,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_credit_spans.py",
+      "bytes": 2540,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_current_pretraining_dashboard.py",
+      "bytes": 23023,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_progress_log.py",
+      "bytes": 6103,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_reasoning_tasks.py",
+      "bytes": 3764,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_reasoning_training.py",
+      "bytes": 42003,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_recall_gate.py",
+      "bytes": 3137,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_dialogue_stage_contract.py",
+      "bytes": 1992,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_dialogue_training.py",
+      "bytes": 24461,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_active_memory.py",
+      "bytes": 19033,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_adaptive_think.py",
+      "bytes": 23445,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_architecture_sync.py",
+      "bytes": 199,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_author_next_course.py",
+      "bytes": 13205,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_binding_holdout_gate.py",
+      "bytes": 5417,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_binding_holdout_other.py",
+      "bytes": 8120,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_binding_sandbox.py",
+      "bytes": 5322,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_accept_memory_stage.py",
+      "bytes": 1038,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_binding_supply.py",
+      "bytes": 9269,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_binding_train.py",
+      "bytes": 15528,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_checkpoint_archive.py",
+      "bytes": 763,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_checkpoint_restamp.py",
+      "bytes": 1983,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_domain_curriculum.py",
+      "bytes": 4975,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_dynamics_repair.py",
+      "bytes": 25201,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_entity_eval.py",
+      "bytes": 18732,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_factorized_head.py",
+      "bytes": 1649,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_foundation_competency.py",
+      "bytes": 22195,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_lr_efficiency.py",
+      "bytes": 18052,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_lr_finish.py",
+      "bytes": 939,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_measure_dialogue_depth.py",
+      "bytes": 395,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_memory_eval_aligned.py",
+      "bytes": 3350,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_memory_interface.py",
+      "bytes": 22619,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_memory_mode_eval.py",
+      "bytes": 1434,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_memory_stage_handoff.py",
+      "bytes": 8009,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_memory_training.py",
+      "bytes": 6221,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_migrate_factorized_output.py",
+      "bytes": 1950,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_optimizer_offload.py",
+      "bytes": 3334,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_optimizer_restore.py",
+      "bytes": 3411,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_persistent_memory.py",
+      "bytes": 55722,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_plastic_migration.py",
+      "bytes": 4189,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_checkpoint_restore.py",
+      "bytes": 9129,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_clean_pretraining.py",
+      "bytes": 41272,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_clean_ruler_history.py",
+      "bytes": 8172,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_cognitive_actions.py",
+      "bytes": 7978,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_compare_stage_metrics.py",
+      "bytes": 1194,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_compute_curriculum.py",
+      "bytes": 1332,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_consolidation.py",
+      "bytes": 3456,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_context_growth.py",
+      "bytes": 6378,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_contrastive_binding.py",
+      "bytes": 17777,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_run_stage_language_metrics.py",
+      "bytes": 1407,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_stage_promotion_dialogue.py",
+      "bytes": 4280,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_state_homeostasis.py",
+      "bytes": 2335,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_training_dashboard.py",
+      "bytes": 3285,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_training_execution.py",
+      "bytes": 6042,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_training_telemetry.py",
+      "bytes": 2127,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_vocabulary.py",
+      "bytes": 6188,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_curriculum_lr_objective.py",
+      "bytes": 4607,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_depth_classifier.py",
+      "bytes": 13123,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_depth_control_calibration.py",
+      "bytes": 17951,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_depth_prior_value.py",
+      "bytes": 23501,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_depth_targets.py",
+      "bytes": 25080,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_dialogue_memory.py",
+      "bytes": 6520,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_dialogue_preference.py",
+      "bytes": 6629,
+      "regular_file": true
+    },
+    {
+      "path": "./code/tests/test_dialogue_preflight.py",
+      "bytes": 2721,
+      "regular_file": true
+    },
+    {
+      "path": "./code/docs",
+      "bytes": 0,
+      "regular_file": false
+    },
+    {
+      "path": "./code/docs/admission_hardware_probe_20261026.json",
+      "bytes": 961,
+      "regular_file": true
+    },
+    {
+      "path": "./code/docs/BRAIN3_ARCHITECTURE.md",
+      "bytes": 173922,
+      "regular_file": true
+    },
+    {
+      "path": "./code/docs/PROJECT_ROADMAP.md",
+      "bytes": 82484,
+      "regular_file": true
+    },
+    {
+      "path": "./code/docs/UNIFIED_TRAINING_PLAN.md",
+      "bytes": 6205,
+      "regular_file": true
+    },
+    {
+      "path": "./code/ARCHITECTURE_LOCK.json",
+      "bytes": 5986,
+      "regular_file": true
+    },
+    {
+      "path": "./checkpoint",
+      "bytes": 0,
+      "regular_file": false
+    },
+    {
+      "path": "./checkpoint/brain3.pt",
+      "bytes": 18344063827,
+      "regular_file": true
+    },
+    {
+      "path": "./corpus",
+      "bytes": 0,
+      "regular_file": false
+    },
+    {
+      "path": "./corpus/brain3_training_corpus_20261026.tar.gz",
+      "bytes": 8829558432,
+      "regular_file": true
+    },
+    {
+      "path": "./logs",
+      "bytes": 0,
+      "regular_file": false
+    },
+    {
+      "path": "./logs/160_unified.jsonl",
+      "bytes": 1243731,
+      "regular_file": true,
+      "extracted_to": "D:\\贝叶斯大脑\\observations\\unified_recovered_assets\\logs\\160_unified.jsonl",
+      "sha256": "4be1bf25efcbba9ac76d2774f00fd7239c9786f567f4d183bd732fc1bf55708c"
+    },
+    {
+      "path": "./logs/160b_unified.jsonl",
+      "bytes": 1243950,
+      "regular_file": true,
+      "extracted_to": "D:\\贝叶斯大脑\\observations\\unified_recovered_assets\\logs\\160b_unified.jsonl",
+      "sha256": "f00e83eed890a93e6ea6b820573a4ba38c6e8091c040c5ad40f397c14a763bfc"
+    },
+    {
+      "path": "./logs/160c_unified.jsonl",
+      "bytes": 248783,
+      "regular_file": true,
+      "extracted_to": "D:\\贝叶斯大脑\\observations\\unified_recovered_assets\\logs\\160c_unified.jsonl",
+      "sha256": "08bcd7e4f20107eb11261d1f9ff65463771a2e9a9485d6469207cc741e46e9c2"
+    },
+    {
+      "path": "./logs/160_train.log",
+      "bytes": 9511,
+      "regular_file": true
+    },
+    {
+      "path": "./logs/160b_train.log",
+      "bytes": 9511,
+      "regular_file": true
+    },
+    {
+      "path": "./logs/160c_train.log",
+      "bytes": 612,
+      "regular_file": true
+    },
+    {
+      "path": "./eval",
+      "bytes": 0,
+      "regular_file": false
+    },
+    {
+      "path": "./eval/entity_acceptance_160_final.json",
+      "bytes": 59450,
+      "regular_file": true,
+      "extracted_to": "D:\\贝叶斯大脑\\observations\\unified_recovered_assets\\eval\\entity_acceptance_160_final.json",
+      "sha256": "d11bc4f589d3f4f0dad85fece2c212982c5939ede4f1a91c94a27d7d2108d68f"
+    },
+    {
+      "path": "./reports",
+      "bytes": 0,
+      "regular_file": false
+    },
+    {
+      "path": "./reports/brain3_latest_failure_review.md",
+      "bytes": 18912,
+      "regular_file": true
+    },
+    {
+      "path": "./reports/brain3_failure_analysis_20261026.md",
+      "bytes": 5351,
+      "regular_file": true
+    },
+    {
+      "path": "./reports/brain3_review_brief.md",
+      "bytes": 21498,
+      "regular_file": true
+    },
+    {
+      "path": "./reports/UNIFIED_TRAINING_PLAN.md",
+      "bytes": 6205,
+      "regular_file": true
+    },
+    {
+      "path": "./reports/admission_hardware_probe_20261026.json",
+      "bytes": 961,
+      "regular_file": true,
+      "extracted_to": "D:\\贝叶斯大脑\\observations\\unified_recovered_assets\\reports\\admission_hardware_probe_20261026.json",
+      "sha256": "096e7f7b7361ad9c61ad982c217bef16dd0bffa833ff53149d122e44a5de7f27"
+    },
+    {
+      "path": "./README.md",
+      "bytes": 2647,
+      "regular_file": true
+    },
+    {
+      "path": "./MANIFEST.json",
+      "bytes": 30710,
+      "regular_file": true,
+      "extracted_to": "D:\\贝叶斯大脑\\observations\\unified_recovered_assets\\MANIFEST.json",
+      "sha256": "b2e8b83e4fe44489c993426e2e43593eb4d9f429ca93ed4af2228fbad3a71349"
+    },
+    {
+      "path": "./SHA256SUMS",
+      "bytes": 19834,
+      "regular_file": true
+    }
+  ]
+}

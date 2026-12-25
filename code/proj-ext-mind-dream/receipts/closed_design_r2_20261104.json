@@ -1,0 +1,34 @@
+{
+  "receipt": {
+    "kind": "closed_design_r2",
+    "date": "2026-11-04",
+    "source_commit_before": "9805f67",
+    "plan": "docs/THEORY_ALIGNMENT_PLAN.md section 9",
+    "real_subject_untouched": true,
+    "corrections": {
+      "effective_mass": {
+        "problem": "truncated_mass used raw weights, but prediction applies the retrieval limit and the sharpening exponent, so the omitted share in the effective mixture can exceed the raw share and the recorded TV bound fails",
+        "example": {"unknown": 0.05, "view": 0.8, "program": 0.15, "sharp": 4, "raw": 0.15, "effective": 0.2461},
+        "fix": "the omitted share is computed after the retrieval limit and sharpening, per submodel, and the worst case is recorded",
+        "uniformity": "effective mixture weights do not depend on the context, so the same m bounds every history and action; the H-step bound H*m is therefore legitimate for a frozen snapshot",
+        "scope": "truncation of a frozen snapshot only; says nothing about merge error"
+      },
+      "forgetting_paths": {
+        "problem": "_refresh_programs kept only the top half by buffer score and forgot the rest, deleting positive-mass programs outside the conservative rule",
+        "fix": "no program is deleted for scoring low; programs serve as variation parents and new ones are refused when the population is full",
+        "check": "refresh on a synthetic submodel grew 10 -> 14 programs with no deletion"
+      },
+      "owner_epsilon": "an owner authorization can adopt an approximate policy but cannot turn an unknown error into a bounded one; without proof a strict certificate stays INCOMPLETE or uses a conservative bound"
+    },
+    "checks": {
+      "effective_mass_example": {"recorded": 0.2461},
+      "refresh": "synthetic submodel grew 10 -> 14 programs with no deletion",
+      "tests": "tests/test_experience.py 6 passed in 163.92s (was ~107s before this change)"
+    },
+    "cost": "retaining positive-mass programs instead of pruning them raises per-symbol VM work; the slower test run reflects that honest trade, not a regression in criteria",
+    "open": [
+      "the truncation bound is not yet consumed by value intervals",
+      "merge hypotheses still lack a fidelity bound; a rejection policy for strict certificates is proposed but not implemented"
+    ]
+  }
+}

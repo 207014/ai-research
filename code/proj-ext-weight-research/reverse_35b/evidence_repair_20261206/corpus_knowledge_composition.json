@@ -1,0 +1,21 @@
+{
+  "question": "Does life compose two-hop answers from knowledge mined out of real corpus text?",
+  "training": "none; facts are regex-mined 'X是Y' pairs from zh_clean, written with the proven capture path",
+  "corpus_chars": 60000335,
+  "distinct_pairs": 12454,
+  "chains_tested": 1,
+  "correct": 0,
+  "accuracy": 0.0,
+  "rows": [
+    {
+      "chain": [
+        "更多的",
+        "责任",
+        "否明确"
+      ],
+      "answer": "责任是否明确",
+      "correct": false
+    }
+  ],
+  "note": "Wiring is identical to life_contextual_compose.py (65/65 on hand-written chains); only the knowledge source changed to corpus-mined facts."
+}

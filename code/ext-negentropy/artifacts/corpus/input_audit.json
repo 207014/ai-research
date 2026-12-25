@@ -1,0 +1,123 @@
+{
+  "config": {
+    "max_train_samples": 200000,
+    "max_validation_samples": 50000,
+    "context_chars": 32,
+    "input_dim": 64,
+    "vocab_size": 256
+  },
+  "corpus_audit": {
+    "files": 8,
+    "records": 5731,
+    "malformed_records": 4,
+    "train_records": 4619,
+    "validation_records": 1112,
+    "train_candidates": 1425012,
+    "validation_candidates": 325174,
+    "shared_user_contexts": 0,
+    "train_selected": 200000,
+    "validation_selected": 50000
+  },
+  "context_overlap": {
+    "unique_train_contexts": 200000.0,
+    "unique_validation_contexts": 50000.0,
+    "shared_exact_contexts": 0.0,
+    "validation_samples_with_shared_context": 0.0
+  },
+  "stream_geometry": {
+    "train": {
+      "samples": 200000.0,
+      "adjacent_ordinal_fraction": 0.13959069795348977,
+      "median_ordinal_gap": 5.0,
+      "p95_ordinal_gap": 20.0,
+      "max_ordinal_gap": 85.0
+    },
+    "validation": {
+      "samples": 50000.0,
+      "adjacent_ordinal_fraction": 0.15536310726214525,
+      "median_ordinal_gap": 5.0,
+      "p95_ordinal_gap": 19.0,
+      "max_ordinal_gap": 66.0
+    }
+  },
+  "feature_geometry": {
+    "train": {
+      "samples": 200000.0,
+      "geometry_sample": 4096.0,
+      "exact_unique_fraction": 1.0,
+      "mean_norm": 1.0000000001798066,
+      "min_norm": 0.9999999704285325,
+      "max_norm": 1.0000000296072507,
+      "effective_rank": 61.06474063312493,
+      "top_singular_value_share": 0.025474475701924754,
+      "nearest_cosine_mean": 0.45461892948138805,
+      "nearest_cosine_p95": 0.5255120654786847
+    },
+    "validation": {
+      "samples": 50000.0,
+      "geometry_sample": 4096.0,
+      "exact_unique_fraction": 1.0,
+      "mean_norm": 0.9999999999769138,
+      "min_norm": 0.9999999679617948,
+      "max_norm": 1.000000034674194,
+      "effective_rank": 61.178196467704275,
+      "top_singular_value_share": 0.024734260508591923,
+      "nearest_cosine_mean": 0.45390900122297584,
+      "nearest_cosine_p95": 0.5256059481171069
+    }
+  },
+  "marginal_reference": {
+    "train_cross_entropy": 4.072361519475067,
+    "validation_cross_entropy": 4.075493926691857,
+    "validation_top1": 0.09132
+  },
+  "conditional_suffix_references": {
+    "1": {
+      "train_cross_entropy": 2.7965340317070075,
+      "validation_cross_entropy": 2.8176668753992393,
+      "validation_top1": 0.24234,
+      "validation_key_coverage": 0.99998,
+      "unique_train_keys": 163.0
+    },
+    "2": {
+      "train_cross_entropy": 2.6757313389208064,
+      "validation_cross_entropy": 2.7666935332993146,
+      "validation_top1": 0.39872,
+      "validation_key_coverage": 0.99272,
+      "unique_train_keys": 4459.0
+    },
+    "3": {
+      "train_cross_entropy": 3.257745854370224,
+      "validation_cross_entropy": 3.441433847670605,
+      "validation_top1": 0.45492,
+      "validation_key_coverage": 0.95094,
+      "unique_train_keys": 22536.0
+    },
+    "4": {
+      "train_cross_entropy": 3.770494833703631,
+      "validation_cross_entropy": 3.883509096540685,
+      "validation_top1": 0.44072,
+      "validation_key_coverage": 0.83192,
+      "unique_train_keys": 54709.0
+    },
+    "8": {
+      "train_cross_entropy": 4.4913934764910834,
+      "validation_cross_entropy": 4.070135160475019,
+      "validation_top1": 0.23936,
+      "validation_key_coverage": 0.30228,
+      "unique_train_keys": 153711.0
+    },
+    "16": {
+      "train_cross_entropy": 4.681253355726642,
+      "validation_cross_entropy": 4.056758611646306,
+      "validation_top1": 0.15632,
+      "validation_key_coverage": 0.12968,
+      "unique_train_keys": 178327.0
+    }
+  },
+  "interpretation": {
+    "representation_geometry_is_not_learning_evidence": true,
+    "conditional_references_are_not_model_variants": true,
+    "fixed_feature_encoder": "signed blake2b byte n-gram hash, widths 1..4"
+  }
+}

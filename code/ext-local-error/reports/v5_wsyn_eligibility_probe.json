@@ -1,0 +1,19 @@
+﻿{
+  "schema": "v5-wsyn-eligibility-probe/1",
+  "date": "2026-10-30",
+  "status": "failed_loo_z",
+  "activity": {"w_syn_diff": 0.0010050806449726224, "W_diff": 0.0, "E_syn_diff": 0.003569861873984337},
+  "train_steps": 4000,
+  "samples": 300,
+  "loo_z": 0.42333333333333334,
+  "loo_o": 0.7133333333333333,
+  "threshold_loo_z": 0.80,
+  "delta_e_measured": false,
+  "diagnosis": {
+    "path_active": "w_syn changes H; W does not; E_syn changes H",
+    "z_not_carried": "eligibility update did not create a z-carrying state",
+    "cause": "local eligibility/credit rule or sign still incomplete",
+    "no_tuning": true,
+    "no_acceptance_rerun": true
+  }
+}

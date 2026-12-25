@@ -1,0 +1,17 @@
+{
+ "steps": 300,
+ "n_witness": 40,
+ "design": "按年龄log2分桶抽旧课片段，与新课交替；分桶公式同 pick_replay",
+ "B 只上层+无复习": {
+  "before": 4.6428,
+  "after": 4.8453,
+  "delta": 0.2025,
+  "seconds": 200.7
+ },
+ "C 只上层+年龄分桶复习": {
+  "before": 4.6428,
+  "after": 4.7181,
+  "delta": 0.0752,
+  "seconds": 199.4
+ }
+}

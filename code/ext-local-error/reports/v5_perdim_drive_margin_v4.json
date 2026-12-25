@@ -1,0 +1,50 @@
+{
+  "schema": "v5-perdim-drive-margin/4",
+  "T_action": 40,
+  "W_c_scale": 14,
+  "u_c_uses_beta_i": true,
+  "rows": [
+    {
+      "dim": 4,
+      "R": 2.1299,
+      "beta": 0.5504,
+      "u_c": 1.0079,
+      "T_ua_mean": 1.3469,
+      "ratio_mean": 1.336,
+      "T_ua_rms": 3.3765,
+      "ratio_rms": 3.35
+    },
+    {
+      "dim": 5,
+      "R": 2.4319,
+      "beta": 0.6228,
+      "u_c": 8.0768,
+      "T_ua_mean": -1.3313,
+      "ratio_mean": 0.165,
+      "T_ua_rms": 4.7442,
+      "ratio_rms": 0.587
+    },
+    {
+      "dim": 6,
+      "R": 2.852,
+      "beta": 0.6989,
+      "u_c": 8.4342,
+      "T_ua_mean": 1.4398,
+      "ratio_mean": 0.171,
+      "T_ua_rms": 2.5353,
+      "ratio_rms": 0.301
+    },
+    {
+      "dim": 7,
+      "R": 3.6943,
+      "beta": 0.7963,
+      "u_c": 8.9902,
+      "T_ua_mean": -0.5877,
+      "ratio_mean": 0.065,
+      "T_ua_rms": 4.0345,
+      "ratio_rms": 0.449
+    }
+  ],
+  "pass_mean_ge_1.5": 0,
+  "status": "invalid: one-step u_c formula, not 40-tick constant-drive threshold"
+}

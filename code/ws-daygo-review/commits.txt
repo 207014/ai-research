@@ -1,0 +1,274 @@
+2026-10-22T07:12:31Z	Jwz-git	docs: add future update plans to all readme translations
+
+=====
+
+2026-10-22T05:30:58Z	away	frontend: unify chatgpt subscription setup with the key form and stack service groups
+
+Give the subscription form the same card, title, grid and footer as the API key
+form, add the chatgpt mark to the two setup choices, split the AI service list
+into stacked subscription and API key groups, and list both choices in
+onboarding when no service exists. The onboarding preview now starts as a first
+run even when services already exist. New copy is added to all nine locales.
+
+Verified with 299 frontend unit tests, vue-tsc, the frontend build and the docs
+check. No browser visual check and no real Wails authorization run.
+
+=====
+
+2026-10-20T14:08:59Z	Jwz-git	frontend: authorize immediately after choosing chatgpt subscription
+
+Start new subscription authorization when the selected form mounts. Keep
+saved subscription edits status-only and offer explicit retries on failure.
+Remove the continue step, usage link and their nine-locale translation keys.
+
+Explicitly change the branch fixture from requiring a continue button to
+requiring exactly one authorization start, as requested. Cover return and
+late-start cancellation, retry, saved edits and the unchanged API key choice.
+
+Validation: full gate passes, including 296 frontend tests, typecheck/build,
+Go checks, cross-builds and docs. Installer checks pass 6 and skip 10 that
+require Windows. Browser fixtures verify settings and onboarding; no real
+Wails OAuth flow was run. No persistence or credential contract changes.
+
+=====
+
+2026-10-20T14:02:24Z	Jwz-git	go: parse subscription text before sparse completion
+
+Retain indexed streaming text and finished items when completed responses do
+not repeat their output. Accept missing Content-Type only with a validated
+successful event stream. Keep completion, refusal, schema, usage-limit and
+credential protections intact.
+
+Reproduce the failure using an anonymous text request through an existing
+configured authorization. The same request passes after the fix. Add sparse
+stream and full chat tool-turn fixtures. Complete the existing full-stream
+fixture's required event indices without changing its expected result.
+
+Validation: full gate, targeted race tests and docs checks pass. Frontend
+293 tests pass; installer checks pass 6 and skip 10 requiring Windows.
+Real Wails interaction, OAuth lifecycle and Windows execution remain untested.
+
+=====
+
+2026-10-20T13:40:46Z	Jwz-git	frontend: show only two provider setup choices initially
+
+=====
+
+2026-10-20T13:34:26Z	Jwz-git	go: add chatgpt subscription authentication and setup
+
+Add the official OSS OAuth flow and a fixed-endpoint SSE Responses provider,
+with serialized token rotation, keychain bundles, revocation and usage pause.
+Share ChatGPT subscription / API key setup between settings and onboarding.
+
+Subscription requests intentionally omit max_output_tokens because this route
+does not accept it. Existing API key protocols keep their current behavior.
+
+Validate with anonymous OAuth, identity, streaming and production-schema
+fixtures, race checks, native macOS keychain smoke, browser UI checks and the
+project gate. Record Windows skips, pre-existing ignored .tmp gofmt output,
+and the untested real-account/Wails/long-term boundary in module docs.
+
+=====
+
+2026-10-20T12:08:13Z	Jwz-git	build: synchronize main and test branches
+
+Preserve the main and test histories while reconciling the equivalent Windows
+build dependency documentation commits e0ffdc7 and 4b5896a (identical stable
+patch IDs). The resulting tree is identical to eb40373 on test, including the
+verified macOS segment writer memory fix.
+
+Validation: clean worktree before merge, conflict-free merge, empty staged
+diff, and git diff --check. Reuse the existing gate and native regression
+results for the unchanged eb40373 tree; no code or artifact changes.
+
+=====
+
+2026-10-20T12:00:53Z	Jwz-git	native: release finalized segment writer resources
+
+Bound autoreleased AVFoundation temporaries across writer creation, rollover,
+and explicit finalization, beyond the existing per-frame pixel-buffer pool.
+Keep the existing finalization callback, errors, and timeout unchanged.
+
+Add the opt-in three-process writer retention fixture before implementation.
+Its fixed expectations are <=1 retained writer after closing 16 segments and
+<=8 MiB footprint growth from 8 to 16 segments; existing expectations were not
+changed. Before: 8/16 retained writers and 298.3/600.0 MiB. After: zero retained
+writers in all runs and 0.2-0.6 MiB growth. Callback-only changes did not fix it
+and are not included.
+
+Validation: native universal rebuild; all seven TestNative cases including
+both three-process memory gates; scripts/gate.sh exits 0 (269 frontend tests,
+Go checks, three-platform core builds, docs, 6 installer tests passed and
+10 Windows-only cases skipped). Tracked Go formatting and diff checks pass;
+full-tree gofmt still lists 7 pre-existing ignored diagnostic probes.
+
+Record evidence and limits in recording, roadmap, and testing docs. The
+installed app was not replaced; live Wails and long-term regression remain
+unverified for this increment. No schema, preferences, or native ABI changes.
+
+Rebased onto origin/test 4b5896a without changing the native patch. Re-ran
+the gate (287 frontend tests passed) and all seven TestNative cases with
+both three-process memory gates; all passed after integration.
+
+=====
+
+2026-10-20T08:21:58Z	stilton	docs: document existing windows build dependencies
+
+=====
+
+2026-10-20T08:21:58Z	stilton	docs: document existing windows build dependencies
+
+=====
+
+2026-10-17T10:50:11Z	away	frontend: rework the category wizard layout and editing
+
+Give the wizard a header row (step progress and close), the side and list
+columns, and a footer, so the close button no longer overlaps the list; a
+narrow window stacks into one column. Rows open for editing on click with
+the name focused, Enter / Cmd+Enter save, Esc backs out one level, empty
+and duplicate names are flagged inline, and an untouched new row is
+dropped. Step 2 also applies a color by clicking a swatch, then a card.
+Closing with unsaved draft edits now asks first, including a backdrop
+click. New and changed copy is translated in all nine locales.
+
+=====
+
+2026-10-17T10:50:11Z	away	frontend: match the pause pill colors to dayflow
+
+Repaint PausePill from DayflowTheme.swift's refreshed style instead of the
+toned-down local hues: idle uses the glass control (controlFill #FFD2B9,
+controlBorder #EAD5CD at 0.75px, controlInnerGlow #FFECE6, #606060 text),
+paused uses the primary button (#FF9F6F, #F4C8B1 border, inner glow), with
+the dark-theme values and the chip hover gradient from the same source.
+
+=====
+
+2026-10-17T10:48:24Z	away	frontend: remove category theme palettes
+
+Drop the five matching palettes from step 2 of the category wizard at the
+user's request, together with the ApplyCategoryPalette binding,
+CategoryRepo.ApplyPalette, the frontend palette constants and the
+presets.palette strings in all nine locales. Category colors are set only
+through the color canvas again; archetypes and the first-run presets stay.
+
+=====
+
+2026-10-17T09:42:07Z	away	frontend: unify buttons, port the pause pill and keep days on switch
+
+- Every text action button is now a .dg-button with size / role
+  modifiers; local fills, dashed outlines, filter hovers and the
+  undefined --dg-accent-subtle are gone. Hover no longer scales labels,
+  which made the text shake in WebKit.
+- PausePill ports Dayflow's PausePillView: the pill springs open into
+  duration chips, shrinks into a Resume capsule with a countdown, and
+  measures its widths so every language fits. Colours toned down from
+  the reference.
+- A date switch keeps the previous day rendered and commits context and
+  day together, so the track and inspector update in place; the plan
+  list no longer blinks empty. A failed switch shows the new date's
+  failure.
+
+=====
+
+2026-10-17T08:36:25Z	away	frontend: add first-run onboarding with category presets
+
+New users get a launch animation and a guide: welcome, a profession
+preset (Dayflow's seven roles), an optional AI service, preferences,
+macOS screen-recording permission, done. Existing users can preview it
+from the test page without any category or completion write.
+
+- storage v24: categories.archetype (closed set, CHECK, name backfill);
+  v25: mark onboarding completed for databases already in use.
+- ApplyCategoryPreset (first-run only, conflict afterwards) and
+  ApplyCategoryPalette bindings; system.onboardingCompleted setting.
+- Category window: five theme palettes and an archetype picker; presets
+  are not offered there. Shared .dg-button size and danger variants.
+- Anonymous v23 / v24 fixtures with reproducible generators.
+
+=====
+
+2026-10-14T14:42:37Z	Jwz-git	frontend: use native scrolling and reuse hover content
+
+Let the browser handle scrolling, cap decorative rendering at 30Hz, remove the separate timeline easing loop, and pause looped decorations while scrolling. Reuse weekly tooltip content and coalesce transform updates; use opacity for hover highlighting and dispose rebuilt tooltip observers.
+
+Validation: 24 maintained unit tests, web build, native-scroll and hover browser checks, full desktop/mobile regressions, production preview smoke, docs and whitespace checks passed. Browser diagnostic expectations now assert that Lenis is absent, reflecting the intentional switch to native scrolling. Process CPU snapshots include renderer and GPU CPU time; they do not prove a particular CPU percentage on the user host. Temporary diagnostics remain ignored locally.
+
+=====
+
+2026-10-14T14:06:35Z	Jwz-git	frontend: isolate scroll-driven sky rendering
+
+Replace inherited per-frame sky variables with two reusable gradient layers and leaf opacity/transform updates. Keep the sun and haze warm-colored so their surfaces do not repaint every frame, and cache inputs independently of CSSOM normalization.
+
+Validation: 17 maintained unit tests, web build, desktop/mobile browser regressions, production preview smoke, docs and whitespace checks passed. Four-second scroll samples reduced main-thread task time from 4280ms to 1250-1365ms in the timeline stage and from 4261ms to 1938-2083ms over the page. Temporary profiling scripts and outputs remain ignored locally.
+
+=====
+
+2026-10-14T13:45:15Z	Jwz-git	build: keep temporary website diagnostics local
+
+Remove the one-off browser profiling script from tracked files and document the local-only diagnostic policy. Retain production performance changes, maintained unit fixtures, and the measured evidence.
+
+Validation: 12 web unit tests passed; documentation links and whitespace checks passed; git check-ignore confirms the local diagnostic is ignored.
+
+=====
+
+2026-10-14T13:40:23Z	Jwz-git	frontend: reduce idle website animation work
+
+Schedule page and timeline frames on demand, dispose rebuilt owners, and pause section demos while hidden. Render stars on resize and use opacity for generating indicators. Preserve card-detail demos with a generation-completion callback.
+
+Validation: 12 web unit tests, Vite build, Edge desktop/mobile regression, production preview smoke, docs links, and whitespace checks passed. Navigation smoke checks visible section headings rather than exact pixel alignment because asynchronous demo text changes section heights. Runtime fixtures retain their original expectations.
+
+=====
+
+2026-10-13T06:17:27Z	away	docs: add play module design draft
+
+Research and game design proposal for a card-driven puzzle mini-game
+(tile-placement island). Selection is a proposal pending user
+confirmation; no code, schema or binding changes.
+
+=====
+
+2026-10-13T04:19:16Z	Jwz-git	go: add card merging to agent write tools
+
+Behavior change: chat and MCP/CLI can merge selected contiguous or overlapping cards through their existing edit gates. Share binding, executor, ownership checks, atomic writes, source preservation, and analysis serialization; clarify both settings hints in all nine languages.
+
+Deliberate fixture change: expand the closed tool catalog from 16 to 17 entries by adding card_merge. Validate rollback, replay, preserved feedback, logical days and DST, strict schemas, DTO JSON, channel gates and forwarding. Full gate and targeted race checks pass; real Provider/Wails/MCP client checks remain unrun.
+
+=====
+
+2026-10-13T03:11:44Z	Jwz-git	frontend: simplify access copy and add project support link
+
+=====
+
+2026-10-13T03:05:09Z	Jwz-git	frontend: move chat edit permission to ai services
+
+=====
+
+2026-10-13T02:58:53Z	Jwz-git	frontend: remove dock visibility setting from preferences
+
+=====
+
+2026-10-13T02:50:25Z	Jwz-git	frontend: collapse storage diagnostics and style refresh button
+
+=====
+
+2026-10-13T01:00:16Z	Jwz-git	docs: document current gaps and review follow-ups
+
+Record eight review findings, priorities, evidence boundaries, and completion criteria across the roadmap, all module guides, contracts, testing strategy, and risk register. Preserve accepted functionality and correct stale native notification, query, and human-card protection descriptions.
+
+Validation: python3 scripts/check-docs.py (69 documents, zero issues); git diff --check and git diff --cached --check passed. Documentation only; no product, CI, data, or release changes.
+
+=====
+
+2026-10-13T00:40:13Z	Jwz-git	build: synchronize main and test branches
+
+Merge the website sync and manual Pages deployment entry from origin/main while preserving the acceptance documentation and temporary script cleanup from test. Record merged-tree verification and align both local branches to this merge before an atomic push.
+
+Validation: scripts/gate.sh passed; frontend 267 tests passed; website 7 tests and build passed; docs 69 files with 0 issues; gofmt clean; diff checks passed. Windows installer: 6 passed, 10 skipped because Windows execution is required. No deployment or release performed.
+
+=====
+
+2026-10-13T00:33:50Z	Jwz-git	docs: record local temporary script cleanup
+
+Remove five unversioned local snippets: the README locale renderer, two acceptance documentation scripts, and the Swift/HTML meter probe. Audit maintained entry points and document the temporary-snippet cleanup convention; preserve build, packaging, CI and regression scripts.
+
+Validation: bash -n for 11 scripts; in-memory compile for 4 Python scripts; node --check for 1 runner; check-docs (69 Markdown files, 0 issues); working-tree and staged diff checks. No PowerShell, full gate or runtime regression was run.

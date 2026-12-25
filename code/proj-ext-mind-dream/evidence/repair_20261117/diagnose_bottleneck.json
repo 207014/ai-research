@@ -1,0 +1,156 @@
+{
+ "subject_step": 90000,
+ "graph": {
+  "n": 18,
+  "m": 44,
+  "density": 0.1438,
+  "in_deg_mean": 2.444,
+  "in_deg_max": 7,
+  "out_deg_mean": 2.444,
+  "out_deg_max": 5,
+  "self_loops": 0,
+  "scc_count": 6,
+  "scc_sizes_top": [
+   9,
+   5,
+   1,
+   1,
+   1
+  ]
+ },
+ "dynamics": {
+  "saturation_frac": 0.5211,
+  "state_mean_abs": 0.7116,
+  "participation_ratio": 5.57,
+  "spectral_radius_zero_state": 1.3516,
+  "reff_gt1_count": 3,
+  "reff_max": 1.22
+ },
+ "memory_capacity_subject": {
+  "memory_capacity": 0.0,
+  "r2_by_delay": {
+   "1": 0.0,
+   "2": 0.0,
+   "3": 0.0,
+   "4": 0.0,
+   "5": 0.0,
+   "6": 0.0,
+   "7": 0.0,
+   "8": 0.0,
+   "9": 0.0,
+   "10": 0.0,
+   "11": 0.0,
+   "12": 0.0,
+   "13": 0.0,
+   "14": 0.0,
+   "15": 0.0,
+   "16": 0.0,
+   "17": 0.0,
+   "18": 0.0,
+   "19": 0.0,
+   "20": 0.0,
+   "21": 0.0,
+   "22": 0.0,
+   "23": 0.0,
+   "24": 0.0,
+   "25": 0.0,
+   "26": 0.0,
+   "27": 0.0,
+   "28": 0.0,
+   "29": 0.0,
+   "30": 0.0
+  }
+ },
+ "memory_capacity_fresh16": {
+  "memory_capacity": 0.219,
+  "r2_by_delay": {
+   "1": 0.1179,
+   "2": 0.0513,
+   "3": 0.0296,
+   "4": 0.0088,
+   "5": 0.0082,
+   "6": 0.0,
+   "7": 0.0,
+   "8": 0.0,
+   "9": 0.0,
+   "10": 0.0,
+   "11": 0.0,
+   "12": 0.0,
+   "13": 0.0,
+   "14": 0.0,
+   "15": 0.0,
+   "16": 0.0,
+   "17": 0.0,
+   "18": 0.0,
+   "19": 0.0,
+   "20": 0.0,
+   "21": 0.0,
+   "22": 0.0,
+   "23": 0.0,
+   "24": 0.003,
+   "25": 0.0,
+   "26": 0.0,
+   "27": 0.0,
+   "28": 0.0,
+   "29": 0.0,
+   "30": 0.0
+  }
+ },
+ "task_ceiling": {
+  "byte_order1": {
+   "byte_correct": 551,
+   "n": 2048,
+   "byte_exact": 0.26904296875,
+   "char_correct": 18,
+   "characters": 709,
+   "char_exact": 0.02538787023977433
+  },
+  "byte_order2": {
+   "byte_correct": 830,
+   "n": 2048,
+   "byte_exact": 0.4052734375,
+   "char_correct": 58,
+   "characters": 709,
+   "char_exact": 0.08180535966149506
+  },
+  "byte_order4": {
+   "byte_correct": 805,
+   "n": 2048,
+   "byte_exact": 0.39306640625,
+   "char_correct": 103,
+   "characters": 709,
+   "char_exact": 0.14527503526093088
+  },
+  "byte_order8": {
+   "byte_correct": 356,
+   "n": 2048,
+   "byte_exact": 0.173828125,
+   "char_correct": 39,
+   "characters": 709,
+   "char_exact": 0.05500705218617771
+  },
+  "byte_order16": {
+   "byte_correct": 139,
+   "n": 2048,
+   "byte_exact": 0.06787109375,
+   "char_correct": 1,
+   "characters": 709,
+   "char_exact": 0.0014104372355430183
+  },
+  "char_order1_exact": 0.1804,
+  "char_order2_exact": 0.116,
+  "char_order4_exact": 0.0438,
+  "char_order8_exact": 0.0309
+ },
+ "log_loss": {
+  "model_bits_per_bit": 0.697,
+  "ngram2_bits_per_bit": 1.5808,
+  "n": 2048
+ },
+ "params": {
+  "nodes": 18,
+  "edges": 44,
+  "approx_weights": 2669
+ },
+ "seen_bytes": 90000
+}

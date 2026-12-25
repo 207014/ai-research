@@ -1,0 +1,24 @@
+{
+  "receipt": {
+    "kind": "theory_alignment_s1_s2",
+    "date": "2026-11-04",
+    "source_commit_before": "11d7d14",
+    "plan": "docs/THEORY_ALIGNMENT_PLAN.md",
+    "real_subject_untouched": true,
+    "s1_freeze": "no new knobs or structures that the theory does not require; changes are written into the plan first",
+    "s2_removals": [
+      "experience.mode_summary (no references)",
+      "experience.target_value (no references)",
+      "policy coefficient w.weight (default 0, no evidence, not in theory)",
+      "policy coefficient w.size (default 0, no evidence, not in theory)"
+    ],
+    "behavior": "default behavior unchanged: both removed coefficients were multiplied by 0 under the default policy",
+    "smoke": {"input_bytes": 200, "views": 40, "programs": 0, "note": "tiny 4000-byte budget forces program eviction; unrelated to this change"},
+    "audit_conclusion": {
+      "compliant": ["z=(b,c,v)", "units (x,theta,E) with variable N", "single F", "Grow/Connect/Disconnect/Rewrite", "Bayes eq(1) belief update", "channels only", "persistent machine state"],
+      "deviation": "forgetting uses counts/weights instead of the theory's future-equivalence merge (eq. 9); assigned to S3",
+      "correction": "the earlier claim that graph + experience model form two competing predictors was wrong: the theory separates b (belief) from c (compute body)"
+    },
+    "next": "S3: finite future-equivalence merge plus decision-value-based eviction"
+  }
+}

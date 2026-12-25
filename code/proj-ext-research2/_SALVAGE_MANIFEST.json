@@ -1,0 +1,416 @@
+[
+  {
+    "path": "code/proj-ext-research2/docs/AUDIT_LIFE.md",
+    "source_path": "D:/研究2/AUDIT_LIFE.md",
+    "source_sha256": "d334d10aca6d59ab54ec39642883a1b72e0016bd271264f2d2e900c31c623d93",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/docs/AUDIT.md",
+    "source_path": "D:/研究2/AUDIT.md",
+    "source_sha256": "78c182d5f4817bcf552cbb5ef99a59adc2ffc10402c557cd06c6d3b117c8b43e",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/docs/CLOSURE.md",
+    "source_path": "D:/研究2/CLOSURE.md",
+    "source_sha256": "4f8c4f67ba7cfb007d4732ea4ba421302b42cf9db551bac924446bb941041e1c",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/docs/CORE_DECISION.md",
+    "source_path": "D:/研究2/CORE_DECISION.md",
+    "source_sha256": "eb3b786e24e4a57546d81791de7e7de3442ee92884e9d714af4b0fea6d3ae468",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/docs/DECISION.md",
+    "source_path": "D:/研究2/DECISION.md",
+    "source_sha256": "38701f06f29b0f7d3421fae4d9237f7c9cc9ae4e65df2a2ec9e0cbca87f28a4a",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/docs/FINAL_VERDICT.md",
+    "source_path": "D:/研究2/FINAL_VERDICT.md",
+    "source_sha256": "0221d54e42c1c081c91f4be87c3685c909b9e269b2ace62e5b697a24322e3cc4",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/docs/GOAL_AUDIT.md",
+    "source_path": "D:/研究2/GOAL_AUDIT.md",
+    "source_sha256": "5474bd909307d8bc2d31d7ea60f227b092a764646df2b1fb4a9e4231685eb3e3",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/docs/IMPLEMENT_PLAN.md",
+    "source_path": "D:/研究2/IMPLEMENT_PLAN.md",
+    "source_sha256": "a468ee224cb8bb9dea2db9aeec357c234b69de6d954be3a9bed6473705eb68a7",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/docs/NEXT_RESEARCH_TARGET.md",
+    "source_path": "D:/研究2/NEXT_RESEARCH_TARGET.md",
+    "source_sha256": "06bf6cac4c3193ae19506a796e9b352a79a6fabb1095e56cdbe0b167157285ad",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/docs/README.md",
+    "source_path": "D:/研究2/README.md",
+    "source_sha256": "f99c002fb2f5ee94022a4844a153fe44e45c0a9b049c03d8b34b778835839d12",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/docs/STATUS.md",
+    "source_path": "D:/研究2/STATUS.md",
+    "source_sha256": "e6dc05a9db45a05b46949eb557252f77ff1c21c3c6d582e7d68f0298c7e6feae",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/docs/THEORY_CLOSURE.md",
+    "source_path": "D:/研究2/THEORY_CLOSURE.md",
+    "source_sha256": "d97b05ff26d78fed591cebf73353ededfc2f53c81b1159bcf8be66fb6e025ff2",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/docs/evidence/A1_ROOT_CAUSE.md",
+    "source_path": "D:/研究2/evidence/A1_ROOT_CAUSE.md",
+    "source_sha256": "52092473229d73f409590e07c5e51cfe525d95e2479f41706fc9752556bf9077",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/docs/evidence/C2_NIAH_CORRECTED.md",
+    "source_path": "D:/研究2/evidence/C2_NIAH_CORRECTED.md",
+    "source_sha256": "0cd528fa606bd292b682312514a69c20e50c16a4878b0fd3143c32b49d934653",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/docs/evidence/composition_error_analysis_review.md",
+    "source_path": "D:/研究2/evidence/composition_error_analysis_review.md",
+    "source_sha256": "55f6ae52fd4cbdc88a6ed9211f3bff84e4c1265c08ae1591222147a3cb4da96b",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/docs/evidence/composition_statistics_review.md",
+    "source_path": "D:/研究2/evidence/composition_statistics_review.md",
+    "source_sha256": "4d351477c159513d1bf962465c642aed3e519225451cdb8b6c27043b254a3af0",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/docs/evidence/CONTINUITY_PROTOCOL.md",
+    "source_path": "D:/研究2/evidence/CONTINUITY_PROTOCOL.md",
+    "source_sha256": "5a4dbd1f014bddc857fda62cbed98ff7f6cad8ad421d278b5781323a565b27ed",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/docs/evidence/diag_bilinear_breakthrough.md",
+    "source_path": "D:/研究2/evidence/diag_bilinear_breakthrough.md",
+    "source_sha256": "f594f9cdf725f445ab4115b26015fe617ff8984592a291c49e9a38b13597e247",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/docs/evidence/diag_bilinear_v1_failure.md",
+    "source_path": "D:/研究2/evidence/diag_bilinear_v1_failure.md",
+    "source_sha256": "34021b56898effa8594e6e87dcf498d44027aecf04f4ef9d3b2967a3066dd48e",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/docs/evidence/diag_binding_escape.md",
+    "source_path": "D:/研究2/evidence/diag_binding_escape.md",
+    "source_sha256": "f9964465e11157bae448de191deba95f559aaa3cc5ec40e5274b1498a83cbd46",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/docs/evidence/diag_codebook.md",
+    "source_path": "D:/研究2/evidence/diag_codebook.md",
+    "source_sha256": "156233e43c1048d0f71fbb2db134fdf28dffb3ae3601b02bc96a12c89e3bb8e3",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/docs/evidence/diag_combination_root.md",
+    "source_path": "D:/研究2/evidence/diag_combination_root.md",
+    "source_sha256": "95f2b90eab64bd62fb71f896d2d0d3e1b74001f4b31a05bcfde0759671442c7c",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/docs/evidence/diag_continuity_falsification.md",
+    "source_path": "D:/研究2/evidence/diag_continuity_falsification.md",
+    "source_sha256": "ed7ee523430d4aeb70aadcb321c9cc13fda0e5dead0f9e1fc7555c50f6c66695",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/docs/evidence/diag_gapspread_invalid.md",
+    "source_path": "D:/研究2/evidence/diag_gapspread_invalid.md",
+    "source_sha256": "f3a9cc035a6929ccc52db1c7b4e05c5d0621f9b4cbe228a84378237a317d8d68",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/docs/evidence/diag_learner_real_corpus_failure.md",
+    "source_path": "D:/研究2/evidence/diag_learner_real_corpus_failure.md",
+    "source_sha256": "b7b5b700d15caf2d711f9cec1fa2b52801c056378a662d8a6f18bd4b66d4b845",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/docs/evidence/diag_niah_fair_gap.md",
+    "source_path": "D:/研究2/evidence/diag_niah_fair_gap.md",
+    "source_sha256": "c947aed60942ec38e3a23fe31e99d0f5dac69771c38113a77773f7a30404426f",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/docs/evidence/diag_prerequisite_unclosed.md",
+    "source_path": "D:/研究2/evidence/diag_prerequisite_unclosed.md",
+    "source_sha256": "9b52a5461ebbda4419b13e1d44d04c60be140412454e71d1964b7b65e522004e",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/docs/evidence/diag_readout_theory_error.md",
+    "source_path": "D:/研究2/evidence/diag_readout_theory_error.md",
+    "source_sha256": "c9b4ec7c5f95ef5b3adbdb98ef3fe045e766dd1b018c88705bc9ca28a466d37e",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/docs/evidence/diag_recall_implementation_failure.md",
+    "source_path": "D:/研究2/evidence/diag_recall_implementation_failure.md",
+    "source_sha256": "bf7de9d8203c5a4948e1c9ddf6249a7ef97244b45d137d218472500ab07e1c03",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/docs/evidence/diag_research_final_convergence.md",
+    "source_path": "D:/研究2/evidence/diag_research_final_convergence.md",
+    "source_sha256": "6f6cec30c2fd4f1c0f3650f844b201078c746360795b52a3fcb522c41a3b87f0",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/docs/evidence/diag_sparsity.md",
+    "source_path": "D:/研究2/evidence/diag_sparsity.md",
+    "source_sha256": "d9b42b97059ad0b92dec3e815cccc39733280cbd168283dfa1cc34f865885858",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/docs/evidence/EXTERNAL_AUDIT_G1_G10.md",
+    "source_path": "D:/研究2/evidence/EXTERNAL_AUDIT_G1_G10.md",
+    "source_sha256": "077d74c555d0edba4e41b28e48821040aec9a3e05322139dd35dbde9f0713292",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/docs/evidence/grammar_growth_gate_review.md",
+    "source_path": "D:/研究2/evidence/grammar_growth_gate_review.md",
+    "source_sha256": "9b3f1dc66da22b316055d6a0570a71346d942d6bd3c6406cd2d25f1ee75f057d",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/docs/evidence/grammar_identifiability_review.md",
+    "source_path": "D:/研究2/evidence/grammar_identifiability_review.md",
+    "source_sha256": "fa0813d1337b700ba7d24e2441aa6f757f1667b42fc4b991c2707b1b29882463",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/docs/evidence/IMPL_REVIEW_CHECKLIST.md",
+    "source_path": "D:/研究2/evidence/IMPL_REVIEW_CHECKLIST.md",
+    "source_sha256": "c2fbf441e8ec93ec21bc81354ef809cd36fcb20d8da19e94b6453fe1d9aa8f3a",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/docs/evidence/latent_program_induction_review.md",
+    "source_path": "D:/研究2/evidence/latent_program_induction_review.md",
+    "source_sha256": "3d61844cb02ec93a9cdf212c75b94ea2f1c3d47c8e184147705f202ec7fcb454",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/docs/evidence/program_composition_review.md",
+    "source_path": "D:/研究2/evidence/program_composition_review.md",
+    "source_sha256": "9578a0d5304d8137226f8464a90a5d6ebdf1a99844cfc77952f652b4dcdb5f39",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/docs/evidence/R1_REMOTE_REVIEW_CHECKLIST.md",
+    "source_path": "D:/研究2/evidence/R1_REMOTE_REVIEW_CHECKLIST.md",
+    "source_sha256": "3cd47be61607628f8fa22fefe1682d714f6b2bf183c2dde00b4f7067e803bfa7",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/docs/evidence/REVIEW_CHECKLIST.md",
+    "source_path": "D:/研究2/evidence/REVIEW_CHECKLIST.md",
+    "source_sha256": "4c784317bf602f8e736d695936eca34a49c089aa83a902770838e4640a3d113f",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/docs/evidence/schema_macro_induction_review.md",
+    "source_path": "D:/研究2/evidence/schema_macro_induction_review.md",
+    "source_sha256": "bb689706c5f06d02d08eb21011818e2f003a1b05bc308b29a5af0eb37f6874de",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/docs/evidence/spec14_integrated_review.md",
+    "source_path": "D:/研究2/evidence/spec14_integrated_review.md",
+    "source_sha256": "2800e7bef3a13880382f7f3fd6e481d6ce9abd775a376d2063c82f1a4bb6ab4e",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/docs/evidence/SPM_REVIEW_CHECKLIST.md",
+    "source_path": "D:/研究2/evidence/SPM_REVIEW_CHECKLIST.md",
+    "source_sha256": "50c979b38f8ddaaeca0a2ffe01f57a5c959da8cd256412d89cde41b7d8f89f18",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/docs/evidence/SPM_VERDICT.md",
+    "source_path": "D:/研究2/evidence/SPM_VERDICT.md",
+    "source_sha256": "3357040d5c288d3e6d77ac01eaae2913b907456769f1687cafd91318101b9c42",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/docs/evidence/V2_REVIEW_CHECKLIST.md",
+    "source_path": "D:/研究2/evidence/V2_REVIEW_CHECKLIST.md",
+    "source_sha256": "c572829aec88de3f44b5ebfd3c20764f7f6567eaf53f39e80cae1aadde7fdf0e",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/docs/spec/01-高维交互表示.md",
+    "source_path": "D:/研究2/spec/01-高维交互表示.md",
+    "source_sha256": "86c35c8e0c364a66b9069a08906c32eccca75524068409d1ac1740dd41e8ea2b",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/docs/spec/02-绑定自组织.md",
+    "source_path": "D:/研究2/spec/02-绑定自组织.md",
+    "source_sha256": "7592e7a970172f3290c2912be2e6d1ae832a0954ac6afbb4e140391fa0828e89",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/docs/spec/03-因果方向判据.md",
+    "source_path": "D:/研究2/spec/03-因果方向判据.md",
+    "source_sha256": "b0ee925cad3c2cf4f405b40035b2c1a35c4947dc1654ea2de5021c7f9f074709",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/docs/spec/04-MDL可算性与稀疏路由.md",
+    "source_path": "D:/研究2/spec/04-MDL可算性与稀疏路由.md",
+    "source_sha256": "a560054ae4e8a28f8868d62357628e3d072ad2ee145b263d23d17ef22af7a9e9",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/docs/spec/05-对齐研究规格.md",
+    "source_path": "D:/研究2/spec/05-对齐研究规格.md",
+    "source_sha256": "ae5a60a5ace7bac0ffe640f533c4ef38b28e45e15198d6a931376ce04ca7c96d",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/docs/spec/06-资源合同维度.md",
+    "source_path": "D:/研究2/spec/06-资源合同维度.md",
+    "source_sha256": "58d76736188a3338e9aeca0908af7f7fc16ee7b0ef6cfcd70836a88f984a4b42",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/docs/spec/07-结构选择协议对齐.md",
+    "source_path": "D:/研究2/spec/07-结构选择协议对齐.md",
+    "source_sha256": "2ba3fd5ea87464b50b91de1865665cf6c85c6d2a82b9a86f7c73cd531b83f1eb",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/docs/spec/08-内容寻址回忆闭合.md",
+    "source_path": "D:/研究2/spec/08-内容寻址回忆闭合.md",
+    "source_sha256": "15d5f4e08894c59f436b1c276122760faf2f71d88c8147174f619e2e5f84146d",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/docs/spec/09-可学习绑定理论闭合.md",
+    "source_path": "D:/研究2/spec/09-可学习绑定理论闭合.md",
+    "source_sha256": "14aa19ac86197420e0f12a810bd8ef6c5cc6c76e7ea4f5254f04c0d86453f6a3",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/docs/spec/10-P1检验更正.md",
+    "source_path": "D:/研究2/spec/10-P1检验更正.md",
+    "source_sha256": "afc8565bcc5f8e73b4ad99c5a7ed9dabc2ae4d0f3d929bafb26b85f126c61958",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/docs/spec/10-P1真实target检验.md",
+    "source_path": "D:/研究2/spec/10-P1真实target检验.md",
+    "source_sha256": "a668c7d3442c56d3079fbb7d48e4182476823d1f05e8ea33fe178a50d88a1766",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/docs/spec/11-P1锚秩检验成立.md",
+    "source_path": "D:/研究2/spec/11-P1锚秩检验成立.md",
+    "source_sha256": "b7085c28eae72096daec3151bc7025421ccb14ea2414ef49832e04a38f3e1edb",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/docs/spec/12-可变阶上下文读出升级.md",
+    "source_path": "D:/研究2/spec/12-可变阶上下文读出升级.md",
+    "source_sha256": "b255040289ce774b285ee0df25562829f9dc738dc31861de75e41c07a3f234af",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/docs/spec/13-递归连续状态闭合.md",
+    "source_path": "D:/研究2/spec/13-递归连续状态闭合.md",
+    "source_sha256": "8f0fda7464d2f085f41da1a026a13e1963f0c328e061f66149a571362878ae00",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/docs/spec/14-语义候选生成最小任务.md",
+    "source_path": "D:/研究2/spec/14-语义候选生成最小任务.md",
+    "source_sha256": "e42fb810d9dd102a72c1deb0ac56766700fde3b9f4fe372243dbed4211c77561",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/impl2/spm_core.js",
+    "source_path": "D:/研究2/impl2/spm_core.js",
+    "source_sha256": "c078ca9beb2cb67c705c950ea0a5c1c0c96ba11769263246e44cc6bd987f129f",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/impl2/acceptance.js",
+    "source_path": "D:/研究2/impl2/acceptance.js",
+    "source_sha256": "032705212e1c46135fe1c4f6d71a9db2fbfb894053dafaf3a6e606bc5b4ba2ba",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/impl/cpc1_core.js",
+    "source_path": "D:/研究2/impl/cpc1_core.js",
+    "source_sha256": "260df93f1cd983beaddd45e38117813f3de52a3161209d7254dbe33225c28a55",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/impl/life_core.js",
+    "source_path": "D:/研究2/impl/life_core.js",
+    "source_sha256": "3520ef745cb0074736ffffc942533df4589bf5c97fc279e0f1c0afc297e436a1",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/impl/life_acceptance.js",
+    "source_path": "D:/研究2/impl/life_acceptance.js",
+    "source_sha256": "07562070040d6583520440f46b49d10aa268a84da5d8280430a723fb6beebd6a",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/evidence/verify_nary_interaction.js",
+    "source_path": "D:/研究2/evidence/verify_nary_interaction.js",
+    "source_sha256": "5108ab112049e42d92f04e9fcc23f0dded72dc6af155f272b0e86c3b097d3812",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/evidence/verify_binding_emergence.js",
+    "source_path": "D:/研究2/evidence/verify_binding_emergence.js",
+    "source_sha256": "80ea95506c9cf329ead37349d06a64de49ca9f122cca4b0b78830a5a3f5fff4a",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/evidence/verify_causal_direction.js",
+    "source_path": "D:/研究2/evidence/verify_causal_direction.js",
+    "source_sha256": "f87522a5c4d580873ee8508d0162bdfd32be5230aa04d152a598c8e4ee8ed2b0",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/evidence/verify_mdl_and_routing.js",
+    "source_path": "D:/研究2/evidence/verify_mdl_and_routing.js",
+    "source_sha256": "6eef0d5626401f3e13a1271a2dda3504e6d54af0ab3ea99784f841731fcbe336",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research2/evidence/verify_unseen_combination.js",
+    "source_path": "D:/研究2/evidence/verify_unseen_combination.js",
+    "source_sha256": "5cf428b01793b71ca6352d189b0864cf2293454e685569333abbbc578b9674fd",
+    "copied_at": "2026-12-18"
+  }
+]

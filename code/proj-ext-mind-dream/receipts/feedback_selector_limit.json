@@ -1,0 +1,38 @@
+{
+  "scope": "counterexample to adding only a scalar teacher.value goal to the current default numerical selector; mutable programs and other selectors are not covered",
+  "core_sha256": "de6902477931c88326f8d4ce73a8d38fb7a0656e604d3b92b08567ac66b12fe6",
+  "rows": [
+    {
+      "value_action_weight": -1.0,
+      "input": -1.0,
+      "required_output": -1.0,
+      "chosen_output": -1.0,
+      "correct": true
+    },
+    {
+      "value_action_weight": -1.0,
+      "input": 1.0,
+      "required_output": 1.0,
+      "chosen_output": -1.0,
+      "correct": false
+    },
+    {
+      "value_action_weight": 1.0,
+      "input": -1.0,
+      "required_output": -1.0,
+      "chosen_output": 1.0,
+      "correct": false
+    },
+    {
+      "value_action_weight": 1.0,
+      "input": 1.0,
+      "required_output": 1.0,
+      "chosen_output": 1.0,
+      "correct": true
+    }
+  ],
+  "correct_fraction": 0.5,
+  "reason": "tanh(b(context)+w*action) is monotone in action with the same sign w for both contexts",
+  "producer": "Direct calls to the current SeedCore numerical selector; not a learning experiment",
+  "reproduction_python": "from mind_seed import CoreConfig, SeedCore\nrows=[]\nfor effect in (-1.0,1.0):\n    base=SeedCore(CoreConfig(initial_nodes=1,initial_edges=0,exploration=0.0),prediction_channels=('input.symbol','teacher.value'),action_channels=('write.symbol',))\n    base.action_effects['teacher.value']['write.symbol']=effect\n    for symbol in (-1.0,1.0):\n        core=base.clone()\n        _,actions=core.tick({'input.symbol':symbol,'teacher.value':0.0},goals={'teacher.value':1.0})\n        rows.append((effect,symbol,actions[0].value))\nprint(rows)\n"
+}

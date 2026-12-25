@@ -1,0 +1,96 @@
+# 精确组合:捕获GDN4输入残差(含SWA3均值)→写律wq映射残差→正交码→S召回首都
+# 保证运行时精确匹配,无干涉. life真实前向流式生成零训练
+import sys, numpy as np, torch
+sys.path.insert(0, r"D:\研究\life")
+from life.model.vocab import BPEVocab
+from life.model.config import Config
+from life.model.lib import TorchLibrary
+from life.model.model import LifeModel
+torch.manual_seed(0)
+lv=BPEVocab.from_file(r"D:\研究\life\vocab\bpe_32k\vocab.json")
+emb=np.load(r"C:\权重研究\transfer_35b_9b\life_emb_out.npy").astype(np.float64)
+d=512
+cfg=Config(vocab_size=lv.size,d=d,heads=8,dk=64,dv=64,ffn=512,chunk=8,window_max=128,
+           card_dim=512,k_ret=4,ret_rounds=2,cand_m=16,unit_cap=24,min_gap=3,fan=4,
+           hl_base=2.0,pkm_layers=(),pkm_sub=64,pkm_heads=2,pkm_k=4,pkm_dq=128)
+m=LifeModel(cfg,lv.end_ids).eval().double()
+m.emb.weight.data=torch.tensor(emb[:lv.size],dtype=torch.float64)
+m.fnorm.weight.data=torch.ones(d,dtype=torch.float64)
+H=cfg.heads; dk=cfg.dk; dv=cfg.dv
+def tid(w):
+    ids=lv.encode(w); return ids[0] if ids else None
+facts=[("中国","北京"),("法国","巴黎"),("日本","东京"),("德国","柏林"),("英国","伦敦"),
+       ("美国","华盛顿"),("俄罗斯","莫斯科"),("韩国","首尔"),("意大利","罗马"),("西班牙","马德里")]
+prompts=[f"{ka}的首都是" for ka,vb in facts]
+# 先布线SWA3均值+GDN4小(wo=0)捕获残差
+def setup_g(g,wo_scale):
+    g.wq.weight.data=torch.eye(H*dk,d,dtype=torch.float64)
+    g.wk.weight.data=torch.eye(H*dk,d,dtype=torch.float64)
+    g.wv.weight.data=torch.eye(H*dv,d,dtype=torch.float64)
+    g.wb.weight.data.zero_(); g.wb.bias=torch.nn.Parameter(torch.full((H,),-10.0,dtype=torch.float64))
+    g.wg.weight.data.zero_()
+    g.wo.weight.data=torch.eye(d,H*dv,dtype=torch.float64)*wo_scale
+    g.A_log.data=torch.full((H,),-10.0,dtype=torch.float64)
+    g.conv.weight.data.zero_(); g.conv.weight.data[:,0,-1]=1.0
+    g.onorm.weight.data=torch.ones(dv,dtype=torch.float64)
+for li in [0,1,2,4,5,6]: setup_g(m.blocks[li].mix,0.0)
+swa=m.blocks[3].mix
+swa.wq.weight.data.zero_(); swa.wk.weight.data.zero_()
+swa.wv.weight.data=torch.eye(H*dv,d,dtype=torch.float64)
+swa.wo.weight.data=torch.eye(d,H*dv,dtype=torch.float64)*0.5
+swa.sink_k.data.zero_(); swa.sink_v.data.zero_()
+swa7=m.blocks[7].mix
+swa7.wq.weight.data.zero_(); swa7.wk.weight.data.zero_(); swa7.wv.weight.data.zero_(); swa7.wo.weight.data.zero_()
+for blk in m.blocks:
+    if hasattr(blk.ffn,'w3'): blk.ffn.w3.weight.data.zero_()
+# 捕获GDN4输入残差x(末位)
+g4=m.blocks[4].mix; cap={}
+_o4=g4.forward
+def cap4(x,st=None,impl="auto"):
+    cap['x']=x.detach().clone()
+    return _o4(x,st,impl)
+g4.forward=cap4
+resids=[]
+with torch.no_grad():
+    for p in prompts:
+        ids=lv.encode(p)
+        lib=TorchLibrary(card_dim=cfg.card_dim,dtype=torch.float64)
+        ctx=m.new_ctx(1,[lib],identity=[[]])
+        m(torch.tensor([ids]),ctx,window=128)
+        resids.append(cap['x'][0,-1].numpy())
+R=np.stack(resids)  # [N,d]
+g4.forward=_o4
+# 正交码+wq写律映射残差→码
+N=len(facts)
+codes=np.random.randn(N,H,dk)
+for h in range(H):
+    Q,_=np.linalg.qr(codes[:,h,:].T); codes[:,h,:]=Q[:,:N].T
+Wq=np.zeros((H*dk,d))
+for h in range(H): Wq[h*dk:(h+1)*dk]=codes[:,h,:].T@np.linalg.pinv(R.T)
+g4.wq.weight.data=torch.tensor(Wq,dtype=torch.float64)
+g4.wk.weight.data=torch.tensor(Wq,dtype=torch.float64)
+g4.wo.weight.data=torch.eye(d,H*dv,dtype=torch.float64)
+S=torch.zeros(1,H,dk,dv,dtype=torch.float64)
+for i,(ka,vb) in enumerate(facts):
+    val=emb[tid(vb)][:H*dv].reshape(H,dv)
+    for h in range(H): S[0,h]+=torch.outer(torch.tensor(codes[i,h],dtype=torch.float64),torch.tensor(val[h],dtype=torch.float64))*5.0
+def patch4(x,st=None,impl="auto"):
+    return _o4(x,{"S":S.clone(),"conv":torch.zeros(x.shape[0],cfg.conv_k-1,g4.C,dtype=x.dtype)},impl)
+g4.forward=patch4
+print("精确组合(捕获残差写律→正交码召回)",flush=True)
+def gen(prompt,n=6):
+    ids=lv.encode(prompt)
+    lib=TorchLibrary(card_dim=cfg.card_dim,dtype=torch.float64)
+    ctx=m.new_ctx(1,[lib],identity=[[]])
+    seq=torch.tensor([ids]); out=[]
+    with torch.no_grad():
+        o=m(seq,ctx,window=128); t=int(o["logits"][0,-1].argmax()); out.append(t)
+        for _ in range(n-1):
+            if t in lv.end_ids: break
+            o=m(torch.tensor([[t]]),ctx,window=128); t=int(o["logits"][0,-1].argmax()); out.append(t)
+    return lv.decode(out)
+ok=0
+for (ka,vb),p in zip(facts,prompts):
+    r=gen(p); good=r.startswith(vb[:1]); ok+=good
+    print(f"  [{p}]→{r} {'✓' if good else '✗(应'+vb+')'}")
+print(f"首token正确{ok}/{N}",flush=True)

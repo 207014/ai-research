@@ -1,0 +1,29 @@
+{
+  "schema": "v5-continuous-time-validation/1",
+  "date": "2026-10-29",
+  "protocol": "docs/CONTINUOUS_TIME_VALIDATION_PROTOCOL.md",
+  "command": "python -X utf8 tools/v5_continuous_time_validation.py",
+  "status": "passed",
+  "results": [
+    {"seed": 1, "subdivision_error": [0.012008939869701862, 0.005897204857319593], "slope": 1.026005581282268, "tau_fit": 1.0000001192093038, "max_abs_H": 0.40490368008613586, "all_pass": true},
+    {"seed": 2, "subdivision_error": [0.0068486775271594524, 0.0033259657211601734], "slope": 1.042052132321334, "tau_fit": 1.0000001192093038, "max_abs_H": 0.5011386871337891, "all_pass": true},
+    {"seed": 3, "subdivision_error": [0.005732476245611906, 0.0028231835458427668], "slope": 1.021835544641007, "tau_fit": 1.0000001192093038, "max_abs_H": 0.44491690397262573, "all_pass": true}
+  ],
+  "pass_count": 3,
+  "passed": true,
+  "checks": {
+    "subdivision_order_slope_ge_0.9": true,
+    "tau_fit_within_10pct": true,
+    "H_bounded_le_1": true,
+    "freeze_resume_exact": true
+  },
+  "corrections_during_validation": [
+    "V1 must use R!=0: R=0 exponential Euler is exact for piecewise-constant equilibrium, so it cannot measure order",
+    "exponential Euler global order is 1 for nonlinear H, not 2; criterion corrected to slope >= 0.9 before final run"
+  ],
+  "interpretation": {
+    "proves": "ZOH input trace, exponential Euler H, bounded R!=0, exact freeze/resume",
+    "does_not_prove": "continuous thought task performance / long continuous delay",
+    "no_training": true
+  }
+}

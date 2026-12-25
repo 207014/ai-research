@@ -1,0 +1,23 @@
+[project]
+name = "general-intelligence-seed"
+version = "0.1.0"
+description = "A minimal growing computational organism seed"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "numba>=0.58"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project.optional-dependencies]
+test = ["pytest>=8", "pytest-xdist>=3"]
+
+[tool.setuptools]
+packages = ["seed", "mind_seed"]
+
+[tool.setuptools.package-data]
+seed = ["cell.eq"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests", "seed/tests"]

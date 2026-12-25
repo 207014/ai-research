@@ -1,0 +1,402 @@
+[
+ {
+  "L": 0,
+  "beijing_rank": 138276,
+  "beijing_logit": 0.0,
+  "top3": [
+   "hyper",
+   "Hyper",
+   "cions"
+  ]
+ },
+ {
+  "L": 1,
+  "beijing_rank": 105349,
+  "beijing_logit": 0.01,
+  "top3": [
+   "是全",
+   "actionDate",
+   "Hyper"
+  ]
+ },
+ {
+  "L": 2,
+  "beijing_rank": 55381,
+  "beijing_logit": 0.02,
+  "top3": [
+   "actionDate",
+   ":I",
+   "un"
+  ]
+ },
+ {
+  "L": 3,
+  "beijing_rank": 51811,
+  "beijing_logit": 0.01,
+  "top3": [
+   "un",
+   ":I",
+   "st"
+  ]
+ },
+ {
+  "L": 4,
+  "beijing_rank": 2442,
+  "beijing_logit": 0.08,
+  "top3": [
+   " Hyp",
+   " Gl",
+   "GE"
+  ]
+ },
+ {
+  "L": 5,
+  "beijing_rank": 1628,
+  "beijing_logit": 0.08,
+  "top3": [
+   "2",
+   " ",
+   " Sy"
+  ]
+ },
+ {
+  "L": 6,
+  "beijing_rank": 388,
+  "beijing_logit": 0.11,
+  "top3": [
+   "2",
+   " ",
+   " s"
+  ]
+ },
+ {
+  "L": 7,
+  "beijing_rank": 431,
+  "beijing_logit": 0.11,
+  "top3": [
+   "2",
+   " Inter",
+   " Sy"
+  ]
+ },
+ {
+  "L": 8,
+  "beijing_rank": 869,
+  "beijing_logit": 0.11,
+  "top3": [
+   "2",
+   " detailed",
+   " Inter"
+  ]
+ },
+ {
+  "L": 9,
+  "beijing_rank": 1659,
+  "beijing_logit": 0.09,
+  "top3": [
+   "2",
+   " g",
+   " "
+  ]
+ },
+ {
+  "L": 10,
+  "beijing_rank": 2027,
+  "beijing_logit": 0.09,
+  "top3": [
+   "2",
+   " g",
+   " proper"
+  ]
+ },
+ {
+  "L": 11,
+  "beijing_rank": 3326,
+  "beijing_logit": 0.08,
+  "top3": [
+   "2",
+   " g",
+   " unique"
+  ]
+ },
+ {
+  "L": 12,
+  "beijing_rank": 7737,
+  "beijing_logit": 0.07,
+  "top3": [
+   "2",
+   "G",
+   " g"
+  ]
+ },
+ {
+  "L": 13,
+  "beijing_rank": 20056,
+  "beijing_logit": 0.03,
+  "top3": [
+   "2",
+   " Sc",
+   " Hyp"
+  ]
+ },
+ {
+  "L": 14,
+  "beijing_rank": 20048,
+  "beijing_logit": 0.05,
+  "top3": [
+   "2",
+   " Sc",
+   " detailed"
+  ]
+ },
+ {
+  "L": 15,
+  "beijing_rank": 5211,
+  "beijing_logit": 0.11,
+  "top3": [
+   "2",
+   " tense",
+   " T"
+  ]
+ },
+ {
+  "L": 16,
+  "beijing_rank": 4323,
+  "beijing_logit": 0.13,
+  "top3": [
+   "2",
+   " tense",
+   "国"
+  ]
+ },
+ {
+  "L": 17,
+  "beijing_rank": 11504,
+  "beijing_logit": 0.1,
+  "top3": [
+   "2",
+   "国",
+   " Sc"
+  ]
+ },
+ {
+  "L": 18,
+  "beijing_rank": 56502,
+  "beijing_logit": 0.0,
+  "top3": [
+   "2",
+   "1",
+   " Fund"
+  ]
+ },
+ {
+  "L": 19,
+  "beijing_rank": 24885,
+  "beijing_logit": 0.05,
+  "top3": [
+   "2",
+   " Fund",
+   " Gli"
+  ]
+ },
+ {
+  "L": 20,
+  "beijing_rank": 17020,
+  "beijing_logit": 0.08,
+  "top3": [
+   "2",
+   " Fund",
+   " Expl"
+  ]
+ },
+ {
+  "L": 21,
+  "beijing_rank": 4604,
+  "beijing_logit": 0.16,
+  "top3": [
+   "2",
+   "有",
+   " Expl"
+  ]
+ },
+ {
+  "L": 22,
+  "beijing_rank": 28849,
+  "beijing_logit": 0.12,
+  "top3": [
+   " Expl",
+   "2",
+   "经过"
+  ]
+ },
+ {
+  "L": 23,
+  "beijing_rank": 90790,
+  "beijing_logit": 0.05,
+  "top3": [
+   "anky",
+   "经过",
+   "的事"
+  ]
+ },
+ {
+  "L": 24,
+  "beijing_rank": 51637,
+  "beijing_logit": 0.14,
+  "top3": [
+   "anky",
+   "经过",
+   "的事"
+  ]
+ },
+ {
+  "L": 25,
+  "beijing_rank": 87967,
+  "beijing_logit": 0.07,
+  "top3": [
+   "永远",
+   "represented",
+   " organisations"
+  ]
+ },
+ {
+  "L": 26,
+  "beijing_rank": 124951,
+  "beijing_logit": -0.05,
+  "top3": [
+   "represented",
+   " Hol",
+   "()\""
+  ]
+ },
+ {
+  "L": 27,
+  "beijing_rank": 70866,
+  "beijing_logit": 0.09,
+  "top3": [
+   "represented",
+   "2",
+   " Hol"
+  ]
+ },
+ {
+  "L": 28,
+  "beijing_rank": 41975,
+  "beijing_logit": 0.18,
+  "top3": [
+   "2",
+   "与其他",
+   " capital"
+  ]
+ },
+ {
+  "L": 29,
+  "beijing_rank": 29326,
+  "beijing_logit": 0.31,
+  "top3": [
+   "2",
+   "吗",
+   "为什么"
+  ]
+ },
+ {
+  "L": 30,
+  "beijing_rank": 15844,
+  "beijing_logit": 0.42,
+  "top3": [
+   "2",
+   "吗",
+   "为什么"
+  ]
+ },
+ {
+  "L": 31,
+  "beijing_rank": 1365,
+  "beijing_logit": 0.91,
+  "top3": [
+   "为什么",
+   "吗",
+   "2"
+  ]
+ },
+ {
+  "L": 32,
+  "beijing_rank": 148,
+  "beijing_logit": 1.31,
+  "top3": [
+   "为什么",
+   "2",
+   "吗"
+  ]
+ },
+ {
+  "L": 33,
+  "beijing_rank": 39,
+  "beijing_logit": 2.18,
+  "top3": [
+   "（",
+   "：",
+   "、"
+  ]
+ },
+ {
+  "L": 34,
+  "beijing_rank": 4,
+  "beijing_logit": 2.86,
+  "top3": [
+   "（",
+   "、",
+   "："
+  ]
+ },
+ {
+  "L": 35,
+  "beijing_rank": 16,
+  "beijing_logit": 2.6,
+  "top3": [
+   "（",
+   "、",
+   "："
+  ]
+ },
+ {
+  "L": 36,
+  "beijing_rank": 4,
+  "beijing_logit": 3.88,
+  "top3": [
+   "（",
+   "、",
+   "\n\n"
+  ]
+ },
+ {
+  "L": 37,
+  "beijing_rank": 17,
+  "beijing_logit": 3.94,
+  "top3": [
+   "（",
+   "\n\n",
+   "("
+  ]
+ },
+ {
+  "L": 38,
+  "beijing_rank": 13,
+  "beijing_logit": 4.31,
+  "top3": [
+   "（",
+   "(",
+   "\n\n"
+  ]
+ },
+ {
+  "L": 39,
+  "beijing_rank": 10,
+  "beijing_logit": 5.65,
+  "top3": [
+   "（",
+   "____",
+   "________"
+  ]
+ }
+]

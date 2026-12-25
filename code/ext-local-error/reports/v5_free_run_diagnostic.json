@@ -1,0 +1,32 @@
+{
+  "schema": "v5-free-run-diagnostic/1",
+  "date": "2026-10-29",
+  "protocol": "docs/FREE_RUN_DIAGNOSTIC_PROTOCOL.md",
+  "command": "python -X utf8 tools/v5_free_run_diagnostic.py",
+  "status": "classified",
+  "seed": 1,
+  "results": [
+    {"T_over_tau": 5, "amplitude": 0.07246530055999756, "max_abs_H": 0.4299561083316803},
+    {"T_over_tau": 10, "amplitude": 0.008163601160049438, "max_abs_H": 0.4471043646335602},
+    {"T_over_tau": 15, "amplitude": 0.001834586262702942, "max_abs_H": 0.44744813442230225},
+    {"T_over_tau": 20, "amplitude": 0.0004019439220428467, "max_abs_H": 0.4474549889564514},
+    {"T_over_tau": 30, "amplitude": 1.9058585166931152e-05, "max_abs_H": 0.4474550485610962},
+    {"T_over_tau": 50, "amplitude": 4.470348358154297e-08, "max_abs_H": 0.4474550485610962}
+  ],
+  "monotone": true,
+  "log_amplitude_slope_per_s": -1.5159696340560913,
+  "tau_eff": 0.659643819727724,
+  "tau_eff_over_tau_H": 3.29821909863862,
+  "classification": "slow_convergence",
+  "jacobian": {
+    "fixed_point_norm": 1.4356058835983276,
+    "min_real_eigenvalue": -1.7952511310577393,
+    "theory_tau": 0.5570251329744673
+  },
+  "interpretation": {
+    "not_limit_cycle": "amplitude keeps decaying to 4.5e-8 at 50 tau",
+    "not_instability": "monotone decay, max|H| stable at 0.447",
+    "conclusion": "10 tau was too short; effective convergence time is 3.3 tau_H, consistent with Jacobian theory"
+  },
+  "decision": "old 10-tau pass criterion was too short; no tuning; record as slow convergence, not failure"
+}

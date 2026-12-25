@@ -1,0 +1,331 @@
+{
+  "schema": "brain3-chinese-clean-eval",
+  "role": "frozen_heldout_diagnostic_never_train",
+  "block_tokens": 4096,
+  "blocks_per_source": 8,
+  "blocks": 32,
+  "tokens": 131072,
+  "selection": "one frozen whole-novel source per author; exact non-overlapping source-local block indices; cjk>=0.80,digit<=0.02,latin<=0.02",
+  "selected_by_author": {
+    "张君宝": "《住进你心房》 作者：张君宝.txt",
+    "八面妖狐": "《萌神恋爱学院》 作者：八面妖狐.txt",
+    "刘阿八": "《香风不止》 作者：刘阿八.txt",
+    "我本疯狂": "《极品狂少 》作者：我本疯狂.txt"
+  },
+  "block_sources": [
+    "《住进你心房》 作者：张君宝.txt",
+    "《住进你心房》 作者：张君宝.txt",
+    "《住进你心房》 作者：张君宝.txt",
+    "《住进你心房》 作者：张君宝.txt",
+    "《住进你心房》 作者：张君宝.txt",
+    "《住进你心房》 作者：张君宝.txt",
+    "《住进你心房》 作者：张君宝.txt",
+    "《住进你心房》 作者：张君宝.txt",
+    "《萌神恋爱学院》 作者：八面妖狐.txt",
+    "《萌神恋爱学院》 作者：八面妖狐.txt",
+    "《萌神恋爱学院》 作者：八面妖狐.txt",
+    "《萌神恋爱学院》 作者：八面妖狐.txt",
+    "《萌神恋爱学院》 作者：八面妖狐.txt",
+    "《萌神恋爱学院》 作者：八面妖狐.txt",
+    "《萌神恋爱学院》 作者：八面妖狐.txt",
+    "《萌神恋爱学院》 作者：八面妖狐.txt",
+    "《香风不止》 作者：刘阿八.txt",
+    "《香风不止》 作者：刘阿八.txt",
+    "《香风不止》 作者：刘阿八.txt",
+    "《香风不止》 作者：刘阿八.txt",
+    "《香风不止》 作者：刘阿八.txt",
+    "《香风不止》 作者：刘阿八.txt",
+    "《香风不止》 作者：刘阿八.txt",
+    "《香风不止》 作者：刘阿八.txt",
+    "《极品狂少 》作者：我本疯狂.txt",
+    "《极品狂少 》作者：我本疯狂.txt",
+    "《极品狂少 》作者：我本疯狂.txt",
+    "《极品狂少 》作者：我本疯狂.txt",
+    "《极品狂少 》作者：我本疯狂.txt",
+    "《极品狂少 》作者：我本疯狂.txt",
+    "《极品狂少 》作者：我本疯狂.txt",
+    "《极品狂少 》作者：我本疯狂.txt"
+  ],
+  "source_receipts": {
+    "《住进你心房》 作者：张君宝.txt": {
+      "author": "张君宝",
+      "sentence_count": 18026,
+      "token_count": 481428,
+      "candidate_blocks": 117,
+      "selected_block_indices": [
+        0,
+        2,
+        59,
+        81,
+        82,
+        90,
+        103,
+        106
+      ],
+      "selected_quality": [
+        {
+          "cjk_fraction": 0.8862112701576372,
+          "digit_fraction": 0.0003623844899438304,
+          "latin_fraction": 0.018300416742163435,
+          "characters": 5519
+        },
+        {
+          "cjk_fraction": 0.8950505780346821,
+          "digit_fraction": 0.000361271676300578,
+          "latin_fraction": 0.001445086705202312,
+          "characters": 5536
+        },
+        {
+          "cjk_fraction": 0.9044962812711291,
+          "digit_fraction": 0.0003380662609871535,
+          "latin_fraction": 0.0003380662609871535,
+          "characters": 5916
+        },
+        {
+          "cjk_fraction": 0.9162356082095778,
+          "digit_fraction": 0.0015017520440513933,
+          "latin_fraction": 0.0,
+          "characters": 5993
+        },
+        {
+          "cjk_fraction": 0.9183603757472246,
+          "digit_fraction": 0.0005123825789923143,
+          "latin_fraction": 0.0,
+          "characters": 5855
+        },
+        {
+          "cjk_fraction": 0.9127888057273024,
+          "digit_fraction": 0.001464367068011715,
+          "latin_fraction": 0.0,
+          "characters": 6146
+        },
+        {
+          "cjk_fraction": 0.9089225589225589,
+          "digit_fraction": 0.00101010101010101,
+          "latin_fraction": 0.0,
+          "characters": 5940
+        },
+        {
+          "cjk_fraction": 0.9045840407470289,
+          "digit_fraction": 0.003395585738539898,
+          "latin_fraction": 0.0010186757215619694,
+          "characters": 5890
+        }
+      ]
+    },
+    "《萌神恋爱学院》 作者：八面妖狐.txt": {
+      "author": "八面妖狐",
+      "sentence_count": 82855,
+      "token_count": 1806789,
+      "candidate_blocks": 441,
+      "selected_block_indices": [
+        23,
+        30,
+        46,
+        165,
+        186,
+        252,
+        254,
+        331
+      ],
+      "selected_quality": [
+        {
+          "cjk_fraction": 0.8645296699103224,
+          "digit_fraction": 0.0007632131272657889,
+          "latin_fraction": 0.0007632131272657889,
+          "characters": 5241
+        },
+        {
+          "cjk_fraction": 0.8716058262902355,
+          "digit_fraction": 0.0007192950908110052,
+          "latin_fraction": 0.004315770544866032,
+          "characters": 5561
+        },
+        {
+          "cjk_fraction": 0.8740157480314961,
+          "digit_fraction": 0.0008075913587724611,
+          "latin_fraction": 0.0008075913587724611,
+          "characters": 4953
+        },
+        {
+          "cjk_fraction": 0.8826455416359617,
+          "digit_fraction": 0.001105379513633014,
+          "latin_fraction": 0.0012896094325718496,
+          "characters": 5428
+        },
+        {
+          "cjk_fraction": 0.8757385524372231,
+          "digit_fraction": 0.0011078286558345643,
+          "latin_fraction": 0.0007385524372230429,
+          "characters": 5416
+        },
+        {
+          "cjk_fraction": 0.8838289962825279,
+          "digit_fraction": 0.0011152416356877324,
+          "latin_fraction": 0.0,
+          "characters": 5380
+        },
+        {
+          "cjk_fraction": 0.8662983425414365,
+          "digit_fraction": 0.0011049723756906078,
+          "latin_fraction": 0.0023941068139963165,
+          "characters": 5430
+        },
+        {
+          "cjk_fraction": 0.8779654583412412,
+          "digit_fraction": 0.0011387360030366293,
+          "latin_fraction": 0.0007591573353577528,
+          "characters": 5269
+        }
+      ]
+    },
+    "《香风不止》 作者：刘阿八.txt": {
+      "author": "刘阿八",
+      "sentence_count": 77659,
+      "token_count": 1416226,
+      "candidate_blocks": 345,
+      "selected_block_indices": [
+        1,
+        51,
+        81,
+        93,
+        177,
+        304,
+        306,
+        311
+      ],
+      "selected_quality": [
+        {
+          "cjk_fraction": 0.8648534682690281,
+          "digit_fraction": 0.0027408812987560617,
+          "latin_fraction": 0.015180265654648957,
+          "characters": 4743
+        },
+        {
+          "cjk_fraction": 0.8645855304788019,
+          "digit_fraction": 0.003374815439780637,
+          "latin_fraction": 0.013710187724108838,
+          "characters": 4741
+        },
+        {
+          "cjk_fraction": 0.8616954801083108,
+          "digit_fraction": 0.002082899395959175,
+          "latin_fraction": 0.014996875650906061,
+          "characters": 4801
+        },
+        {
+          "cjk_fraction": 0.8650511802799248,
+          "digit_fraction": 0.003133486526007938,
+          "latin_fraction": 0.012951744307499478,
+          "characters": 4787
+        },
+        {
+          "cjk_fraction": 0.8623700623700624,
+          "digit_fraction": 0.0029106029106029108,
+          "latin_fraction": 0.015384615384615385,
+          "characters": 4810
+        },
+        {
+          "cjk_fraction": 0.8622916666666667,
+          "digit_fraction": 0.0033333333333333335,
+          "latin_fraction": 0.015416666666666667,
+          "characters": 4800
+        },
+        {
+          "cjk_fraction": 0.8658227848101265,
+          "digit_fraction": 0.0033755274261603376,
+          "latin_fraction": 0.014345991561181435,
+          "characters": 4740
+        },
+        {
+          "cjk_fraction": 0.8636552872606161,
+          "digit_fraction": 0.0031223980016652788,
+          "latin_fraction": 0.01144879267277269,
+          "characters": 4804
+        }
+      ]
+    },
+    "《极品狂少 》作者：我本疯狂.txt": {
+      "author": "我本疯狂",
+      "sentence_count": 117756,
+      "token_count": 2061152,
+      "candidate_blocks": 503,
+      "selected_block_indices": [
+        7,
+        72,
+        277,
+        280,
+        348,
+        397,
+        481,
+        484
+      ],
+      "selected_quality": [
+        {
+          "cjk_fraction": 0.8600038513383401,
+          "digit_fraction": 0.01579048719430002,
+          "latin_fraction": 0.00789524359715001,
+          "characters": 5193
+        },
+        {
+          "cjk_fraction": 0.8784640463684115,
+          "digit_fraction": 0.019199420394856004,
+          "latin_fraction": 0.00235464589748234,
+          "characters": 5521
+        },
+        {
+          "cjk_fraction": 0.8996434937611408,
+          "digit_fraction": 0.0106951871657754,
+          "latin_fraction": 0.0010695187165775401,
+          "characters": 5610
+        },
+        {
+          "cjk_fraction": 0.8975284142161285,
+          "digit_fraction": 0.011546094172830597,
+          "latin_fraction": 0.0007216308858019123,
+          "characters": 5543
+        },
+        {
+          "cjk_fraction": 0.9098010042774781,
+          "digit_fraction": 0.004835410079970244,
+          "latin_fraction": 0.0005579319323042589,
+          "characters": 5377
+        },
+        {
+          "cjk_fraction": 0.9196056124383769,
+          "digit_fraction": 0.005498672734167614,
+          "latin_fraction": 0.0,
+          "characters": 5274
+        },
+        {
+          "cjk_fraction": 0.8979281505417221,
+          "digit_fraction": 0.016346702147880632,
+          "latin_fraction": 0.001520623455616803,
+          "characters": 5261
+        },
+        {
+          "cjk_fraction": 0.8864168618266979,
+          "digit_fraction": 0.019320843091334895,
+          "latin_fraction": 0.000195160031225605,
+          "characters": 5124
+        }
+      ]
+    }
+  },
+  "source_file": "D:\\语料\\中文\\complete_knowledge.json",
+  "source_file_bytes": 1934815165,
+  "source_file_sha256": "ce350906f5088cd81a8e6f2f7c8c2508fd061213f54c1d5b9128cc15274907ba",
+  "block_tokenizer": "D:\\贝叶斯大脑\\corpus_out\\tokens\\bpe32k.json",
+  "tokenizer": "D:\\贝叶斯大脑\\corpus_out\\tokens\\bpe32k.json",
+  "tokenizer_sha256": "22707eecb39977d117452ab20710fe6d17cb4c2fdf13066d4b69f569ef25ee6c",
+  "model_tokenizer": "D:\\贝叶斯大脑\\corpus_out\\tokens\\tokenizer_128k.json",
+  "model_tokenizer_sha256": "e2a9ac67158c020a30e07fd889f37255f1238366a7acd88aa4c34cf04aa3da7d",
+  "model_vocabulary_superset_proof": {
+    "block_vocab_size": 32000,
+    "model_vocab_size": 128000,
+    "pieces_checked": 32000,
+    "pieces_with_changed_id": 0
+  },
+  "blocks_sha256": "32c73c46eaeb7150dd2a3c12d864781d4289b51b0b62e575c56659cb761e439a",
+  "training_source_audit": "Current/historical Foundation corpus metadata uses UltraFineWeb/11-way sources; selected novel titles were absent from corpus metadata search."
+}

@@ -1,0 +1,25 @@
+[package]
+name = "life_rs"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+burn = { version = "0.17", features = ["wgpu", "autodiff", "train", "fusion"] }
+burn-cubecl = "0.17"
+burn-autodiff = "0.17"
+burn-tensor = "0.17"
+cubecl = "0.5"
+cubecl-runtime = "0.5"
+wgpu = "25"
+rand = "0.8"
+
+[profile.release]
+opt-level = 3
+
+# Visibility-only patch: burn-autodiff 0.17.1 keeps `graph`/`tensor` modules
+# pub(crate), which blocks the official custom-op + Backward extension pattern.
+# This local copy changes ONLY those two module visibilities to `pub`
+# (no behavior/math change), enabling fused kernels with autodiff backward.
+[patch.crates-io]
+burn-autodiff = { path = "vendor/burn-autodiff" }
+cubecl-wgpu = { path = "vendor/cubecl-wgpu" }

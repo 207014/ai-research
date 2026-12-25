@@ -1,0 +1,2 @@
+course: 697 bytes, 54 lines
+step=500 1214.6ms/step nodes=105 rewrites=386 forgotten=4 probation=0 seats=15292 err=0.2194 err_ema=0.3771

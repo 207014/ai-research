@@ -1,0 +1,99 @@
+{
+  "kind": "default_learning_saturation_root_fix",
+  "created_at": "2026-11-08T17:16:28.615980+00:00",
+  "base_commit": "43d823d1056d0e572b494ca1b519f3313b6b114d",
+  "root_cause": "Squared prediction error through tanh multiplies feedback by 1-prediction^2; real wrong predictions rounded to 1 and received zero output gradient.",
+  "default_update": {
+    "prediction": "tanh(z)",
+    "loss": "log(2*cosh(z))-target*z",
+    "delta": "target-prediction",
+    "joint_feature_squared_norm": "(1+sum(state^2))*(1+sum(action^2))+sum(observation^2)",
+    "effective_rate": "configured_learning_rate/joint_feature_squared_norm",
+    "fixed_saved_context_identity_without_clipping_or_learner_writes": "z_new=z+eta*(target-tanh(z))",
+    "proof_scope": "Readout update for the saved features; tanh is increasing and 1-Lipschitz with 0<=eta<=1. Not a guarantee about later changing states or course success."
+  },
+  "preserved": [
+    "Prediction function, action enumeration, exploration, node growth and same-input trial scoring",
+    "Existing state schema and parameter addresses",
+    "Learning program inputs, full replacement via learn.default, and final ownership of set.i",
+    "Returned prediction MAE used in existing records and growth comparisons",
+    "All formal subject files, scores, steps and budget"
+  ],
+  "actual_feedback_calculation": "work/learning_saturation/20261109/actual_update.json",
+  "actual_feedback_summary": {
+    "record_step": 7792,
+    "target": 0.75,
+    "pre_prediction": 1.0,
+    "old_delta": -0.0,
+    "new_delta": -0.25,
+    "pre_logit": 22.726211795871063,
+    "post_logit_same_saved_context": 22.48741197530209,
+    "same_saved_context_logit_change": -0.2387998205689712,
+    "joint_feature_squared_norm": 169.61475525602123,
+    "effective_rate": 0.005836756351212879
+  },
+  "verification": {
+    "initial_command": "python -X utf8 -m pytest -q tests/test_core_learning_paths.py tests/test_open_core.py tests/test_seed.py tests/test_life.py tests/test_open_growth_runtime.py tests/test_future.py::test_rule_call_contract_fuel_change_invalidates_old_certificates",
+    "initial_result": {
+      "passed": 153,
+      "failed": 1,
+      "seconds": 63.55,
+      "log": "work/learning_saturation/20261109/pytest.txt"
+    },
+    "pre_existing_fixture": {
+      "test": "tests/test_life.py::test_a_looping_learned_proposer_cannot_freeze_or_replace_fair_enumeration",
+      "unmodified_head_statuses": [
+        "ACCEPTED",
+        "NO_CERT"
+      ],
+      "unmodified_head_cursors": [
+        1,
+        2
+      ],
+      "first_source": "short_code_enumeration",
+      "first_strict_improvement": true,
+      "first_node_program": [
+        [
+          "input",
+          0,
+          "x"
+        ],
+        [
+          "emit",
+          "y",
+          0
+        ],
+        [
+          "halt"
+        ]
+      ],
+      "finding": "The original fixture incorrectly required NO_CERT even though fair enumeration already solves y=x. Confirmed against the unmodified HEAD source in memory.",
+      "correction": "Assert the exact successful candidate, strict certificate and advancing cursor; preserve the second NO_CERT assertion.",
+      "recheck": {
+        "passed": 1,
+        "seconds": 0.11,
+        "log": "work/learning_saturation/20261109/pytest_fixture.txt"
+      }
+    },
+    "unique_related_tests_covered_passing": 154,
+    "exact_joint_preactivation_partials_checked": 8,
+    "full_suite_run": false,
+    "passing_tests_repeated": false
+  },
+  "rule_call_contract_version": 4,
+  "state_schema_changed": false,
+  "formal_subject": {
+    "step": 7792,
+    "nodes": 18,
+    "core_digest": "73162bb238711152f71ed773d71639b480fbf4e5f0c02dfe89c240b876a15e34",
+    "files_written": [],
+    "new_training_interactions": 0,
+    "grant": 0
+  },
+  "source_sha256": {
+    "mind_seed/core.py": "471cddc3b8832cdce5d717e951c7b960d73cc83202619f8d556bccf0741c7dc1",
+    "tests/test_core_learning_paths.py": "5dd1ae0849100d8976a43eb9cfee3777a14fe58829faf988367569f5344ac79e",
+    "tests/test_life.py": "417ef24f0783e28ce326378aeb33a060ca776ba769753932341a0ac58966311e",
+    "scripts/verify_seed_rules.py": "aa5172461ecc7ac4678068865069be428cbfbc02898dfacecd9ef16468d69d6a"
+  }
+}

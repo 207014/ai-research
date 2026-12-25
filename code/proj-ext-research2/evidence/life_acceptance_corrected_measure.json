@@ -1,0 +1,18 @@
+{
+  "source": "life_core.js",
+  "trainSha256": "68286ebeca95f0b5f86e51fd593bb21078e4a6caefad99477d6c1f206904662f",
+  "holdSha256": "80c121551ee7ca45e8e65ee3bb653c029395f0cdd14d0e58352697e60a294b24",
+  "modelCE": 5.594467232520532,
+  "bigramCE": 4.965921671552683,
+  "gate": 4.465921671552683,
+  "A1": false,
+  "commits": 1,
+  "layers": [
+    0,
+    1
+  ],
+  "retentionBefore": 5.513298620251882,
+  "retentionAfter": 5.5910338149503565,
+  "retentionDelta": 0.07773519469847479,
+  "A3": true
+}

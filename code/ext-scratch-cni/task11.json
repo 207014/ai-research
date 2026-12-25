@@ -1,0 +1,19 @@
+{
+  "task_id": "task-7e5671b271c2",
+  "verdict": "VERIFIED",
+  "rounds": 1,
+  "hint_used": 1,
+  "evidence": "[verify=VERIFIED] VERIFIED: payload check correct\n",
+  "code": "from ref_canonical import canonical\nimport hashlib\n\ndef check_payload(record):\n    \"\"\"\n    Verifies that the payload_hash of the record matches the SHA-256 hash of the canonicalized payload.\n    Returns True if the hash matches, False otherwise.\n\n    Args:\n        record (dict): A dictionary containing at least 'payload' and 'payload_hash' keys.\n\n    Returns:\n        bool: True if the payload_hash matches the SHA-256 hash of canonical(payload), False otherwise.\n    \"\"\"\n    # Check for required keys\n    if 'payload' not in record or 'payload_hash' not in record:\n        return False\n\n    # Check if payload is a dict (or any object that can be canonicalized)\n    if not isinstance(record['payload'], dict):\n        return False\n\n    # Canonicalize the payload\n    try:\n        canonical_payload = canonical(record['payload'])\n    except Exception:\n        # Any encoding or canonicalization error means False\n        return False\n\n    # Recompute the SHA-256 hash of the canonical payload\n    try:\n        computed_hash = hashlib.sha256(canonical_payload).hexdigest()\n    except Exception:\n        # Any hash computation error means False\n        return False\n\n    # Compare with the provided payload_hash\n    return computed_hash == record['payload_hash']",
+  "records": [
+    "c37ff3d2d6ab43fc918176258e7d6b83"
+  ],
+  "persisted": [
+    13
+  ],
+  "fell_back": false,
+  "schema_ids": [
+    1
+  ],
+  "trial_ids": []
+}

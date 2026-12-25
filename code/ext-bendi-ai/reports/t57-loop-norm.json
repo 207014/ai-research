@@ -1,0 +1,75 @@
+{
+  "rows": [
+    {
+      "id": "gap-metrics",
+      "pass": true,
+      "verdict": "VERIFIED",
+      "rounds": 2,
+      "hint_used": 2,
+      "persisted": [
+        31
+      ],
+      "fell_back": false,
+      "msg": ""
+    },
+    {
+      "id": "gap-kvstore",
+      "pass": true,
+      "verdict": "VERIFIED",
+      "rounds": 1,
+      "hint_used": 1,
+      "persisted": [
+        32
+      ],
+      "fell_back": false,
+      "msg": ""
+    },
+    {
+      "id": "gap-pager",
+      "pass": false,
+      "verdict": "FAILED",
+      "rounds": 3,
+      "hint_used": 3,
+      "persisted": [],
+      "fell_back": false,
+      "msg": "ModuleNotFoundError: No module named 'internal'"
+    },
+    {
+      "id": "gap-duration",
+      "pass": false,
+      "verdict": "FAILED",
+      "rounds": 3,
+      "hint_used": 3,
+      "persisted": [],
+      "fell_back": false,
+      "msg": "assert: AssertionError"
+    },
+    {
+      "id": "gap-sign",
+      "pass": true,
+      "verdict": "VERIFIED",
+      "rounds": 1,
+      "hint_used": 1,
+      "persisted": [
+        33
+      ],
+      "fell_back": false,
+      "msg": ""
+    },
+    {
+      "id": "gap-retry-policy",
+      "pass": true,
+      "verdict": "VERIFIED",
+      "rounds": 1,
+      "hint_used": 1,
+      "persisted": [
+        34
+      ],
+      "fell_back": false,
+      "msg": ""
+    }
+  ],
+  "pass_rate": 0.6666666666666666,
+  "gate": "长度归一后重gate：4/6（metrics/kvstore/sign/retry），三题全保；pager/duration仍跪（FAILED非沉默）",
+  "verdict": "GATE-PASS"
+}

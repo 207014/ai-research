@@ -1,0 +1,46 @@
+{
+  "trainSha256": "68286ebeca95f0b5f86e51fd593bb21078e4a6caefad99477d6c1f206904662f",
+  "bytes": 200000,
+  "rows": [
+    {
+      "k": 1,
+      "totalContexts": 200000,
+      "distinctContexts": 174,
+      "singletonContexts": 1,
+      "repeatedContexts": 173,
+      "repeatedTokenCoverage": 0.999995,
+      "parameterCountByContract": 26,
+      "parameterCodeBits": 832
+    },
+    {
+      "k": 2,
+      "totalContexts": 199999,
+      "distinctContexts": 4802,
+      "singletonContexts": 1090,
+      "repeatedContexts": 3712,
+      "repeatedTokenCoverage": 0.9945499727498638,
+      "parameterCountByContract": 28,
+      "parameterCodeBits": 896
+    },
+    {
+      "k": 3,
+      "totalContexts": 199998,
+      "distinctContexts": 20719,
+      "singletonContexts": 8370,
+      "repeatedContexts": 12349,
+      "repeatedTokenCoverage": 0.958149581495815,
+      "parameterCountByContract": 32,
+      "parameterCodeBits": 1024
+    },
+    {
+      "k": 4,
+      "totalContexts": 199997,
+      "distinctContexts": 44306,
+      "singletonContexts": 22250,
+      "repeatedContexts": 22056,
+      "repeatedTokenCoverage": 0.8887483312249683,
+      "parameterCountByContract": 40,
+      "parameterCodeBits": 1280
+    }
+  ]
+}

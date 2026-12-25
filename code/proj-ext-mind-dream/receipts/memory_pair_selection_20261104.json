@@ -1,0 +1,34 @@
+{
+  "receipt": {
+    "kind": "unified_memory_pair_selection_v1",
+    "date": "2026-11-04",
+    "source_commit_before": "0fc7e9b",
+    "scope": "feature-pair formation is decided per pair by the same Core memory rule, instead of all-or-none for the class",
+    "design": "docs/MEMORY_ORGANIZATION_DESIGN.md",
+    "real_subject_untouched": true,
+    "mechanism": {
+      "call_site": "view formation, once per candidate pair",
+      "inputs": ["pair.left", "pair.right", "pair.left.support", "pair.right.support",
+                 "pair.left.weight", "pair.right.weight"],
+      "outputs": {"pair.keep": ">0 keeps the pair; <=0 rejects; missing keeps", "pair.weight": "initial formation weight multiplier, 0..8, default 1"},
+      "no_rule": "no per-pair call; every pair is formed exactly as before",
+      "name_codes": "stable small integer per feature name for VM inputs"
+    },
+    "impact_check": {
+      "method": "one targeted check on 300 bytes, fresh Core per case",
+      "no_rule": {"singles": 14, "pairs": 26},
+      "rule_keep_all_identical_bytes": true,
+      "rule_reject_all": {"singles": 14, "pairs": 0},
+      "rule_pair_weight_quarter": {"singles": 14, "pairs": 26,
+                                   "pair_mass_default": 0.5, "pair_mass_quarter": 0.2,
+                                   "models_differ": true},
+      "note": "an earlier comparison reused an already-learned Core and was discarded; the table above is from fresh Cores"
+    },
+    "not_done": [
+      "expression grammar of program seeds",
+      "memory record object model still fixed",
+      "no certificate-accepted organization rewrite yet",
+      "per-pair decisions use a fixed input vocabulary (left/right support and weight)"
+    ]
+  }
+}

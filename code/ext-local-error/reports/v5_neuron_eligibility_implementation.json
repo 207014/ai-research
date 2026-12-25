@@ -1,0 +1,46 @@
+{
+  "schema": "v5-neuron-eligibility-implementation/1",
+  "date": "2026-10-29",
+  "status": "implemented; eligibility readout functionally validated 3/3",
+  "theory": {
+    "doc": "docs/NEURON_LOCAL_CREDIT_THEORY.md",
+    "proof": "docs/NEURON_CREDIT_PROOF.md",
+    "gate": "eligibility readout pass; hidden modulation credit not proven"
+  },
+  "code": {
+    "file": "brain3/local_error_division.py",
+    "default": false,
+    "config": {
+      "synaptic_eligibility": false,
+      "eligibility_lambda": 0.9,
+      "eligibility_readout": false,
+      "eligibility_trace_dim": 64,
+      "sparse_W_max_norm": 0.0,
+      "sparse_E_center": false
+    },
+    "state": [
+      "elig_W: [n_cells, state_dim, input_dim]",
+      "elig_R: [n_cells, state_dim, state_dim]",
+      "elig_P: [trace_dim, n_cells*state_dim*(input_dim+state_dim)]"
+    ],
+    "readout": "z = [sparse_code(h), P @ vec(elig_W, elig_R)]",
+    "bounds": "Frobenius clip of sparse_W to sparse_W_max_norm; E columns centered",
+    "checkpoint": "elig_W, elig_R, elig_P conditionally saved"
+  },
+  "tests": {
+    "tests/test_local_error_neuron_credit.py": "9 passed",
+    "tests/test_local_error.py + continuous + division": "27 passed"
+  },
+  "functional_validation": {
+    "protocol": "docs/NEURON_TRACE_READOUT_VALIDATION_PROTOCOL.md",
+    "report": "reports/v5_neuron_trace_validation.json",
+    "pass_count": 3,
+    "on_top1": [0.875, 1.0, 0.875],
+    "off_top1": [0.125, 0.125, 0.125],
+    "isolation": "R=0, W/R frozen; only readout learns"
+  },
+  "not_proven": [
+    "hidden-layer synaptic modulation delayed credit",
+    "any Brain3 integration"
+  ]
+}

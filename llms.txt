@@ -1,0 +1,18 @@
+# ai-research
+
+> 自研智能研究合集：权重逆向与编写（Ψ-lang）、最小系统对照实验、连续思维数字生命、脑启发运行时、局部学习、agent 工具、语料工具。按「可还原知识库」组织：卡片（YAML frontmatter Markdown）+ 带类型的边 + code/ 证据。负结果与已证伪结论原样保留。本仓不含任何第三方模型权重。
+
+接入顺序：本文件 → `AGENTS.md` → `SCHEMA.md`（契约）→ `INDEX.md`（目录）。知识库框架与方法论完整版在姊妹仓 kb-framework。
+
+- [README.md](README.md): 研究主线地图与发布口径。
+- [AGENTS.md](AGENTS.md): agent 入口与核心纪律。
+- [SCHEMA.md](SCHEMA.md): 字段、10 种边类型、校验硬规则。
+- [INDEX.md](INDEX.md): 全库目录（可重建投影）。
+- [index.json](index.json) / [graph.json](graph.json): 机器可读目录与图谱。
+
+```bash
+python tools/kb.py search --query "<关键词>" --json
+python tools/kb.py show --id <id> --json
+python tools/kb.py trace --id <id> --json
+python tools/kb.py validate
+```

@@ -1,0 +1,142 @@
+{
+  "kind": "learning_growth_chain_repair",
+  "date_local": "2026-11-09",
+  "generated_utc": "2026-11-08T20:39:41.304612+00:00",
+  "base_commit": "60ddff5dea311f9978f32784075990e6ecb942d0",
+  "rule_call_contract_version": 5,
+  "proposal_generation_version": 4,
+  "production_sha256": {
+    "mind_seed/cli.py": "4a2590038d918a085f6666e104c15143ad39c37935b990c064345c5900715637",
+    "mind_seed/core.py": "11e632d2989de959e2f91e56cec6042f16d967b8572b861967a37e7a6ffd6f4a",
+    "mind_seed/future.py": "654b879db43defff4ca243bba26318a1b3106979864185b297005b2b9fac140d",
+    "mind_seed/machine.py": "c0156df68a23a6fdb90602b8af2df70d52cb6149b6a41b057e0e0ec1e99d7ed2",
+    "mind_seed/runtime.py": "d57286b8ac444808246f29de7a660a200bac75a0a920fdbc5ca8ceb2fb3e1521",
+    "scripts/teach.py": "e876a89fb8691cff8ad80bf3a3cdc0ea386d2feda80ac9902a1214074cbbf3b1"
+  },
+  "test_sha256": {
+    "tests/test_learning_growth_repair.py": "a4ec4cdc16f4989930820d6298a8ecb49c822ba935322dc4a9231fa70ed02a04",
+    "tests/test_core_learning_paths.py": "8efeb91071c5f10bc8197337a75dc4c594c0ab09aa3ab46c5f4501be5ebfded6",
+    "tests/test_open_growth_runtime.py": "f42ed168761217281a5fbdb2bc2f4e63cb4917bf0e8852ee89e2491c5337c983",
+    "tests/test_teaching.py": "fa6e35ca41b3cee60db71eb8898e41d1bdb6d4cd68402b38d39d91488136c4be",
+    "tests/test_presence_payloads.py": "fc5045dc7a20a9a04895828fe0bda2fcacf9ae414c5355a1396ae1f813beaf65",
+    "tests/test_presence_closure.py": "ff7f0faee5c96f5a900f636cc67419ee1df88fdec9b2bf94e64c23fa1447f066"
+  },
+  "changes": [
+    "Partial node programs compose with birth activation; explicit state remains authoritative.",
+    "Actual activation provenance persists across recovery and graph/experience migrations.",
+    "trace=decay*old+current_gradient; finite accumulated traces restore without unit clipping.",
+    "Default feedback action ordering compares unsquashed logits; custom prediction and selection remain replaceable.",
+    "New runtime, teacher model, actual teacher and CLI trial defaults are two feedbacks; explicit and existing windows persist.",
+    "An active trial receives feedback without creating a second pending rewrite request.",
+    "Live growth charges actual changed-state encoding instead of unchanged lifetime data.",
+    "Only programs that read context materialize complete retained history; pinned context resumes and is released on completion.",
+    "Invalid byte slots use the existing grammar; implicit program outputs use their actual written register.",
+    "Presence probes match the actual cross-entropy/feature-norm gradient; no probe check was disabled.",
+    "Strict and live rewrites share saved-context graph migration."
+  ],
+  "validation_runs": [
+    {
+      "report": "work/learning_growth_repair/20261109/core_checks.xml",
+      "passed": 132,
+      "failed": 1,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "report": "work/learning_growth_repair/20261109/integration_checks.xml",
+      "passed": 131,
+      "failed": 34,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "report": "work/learning_growth_repair/20261109/rechecked.xml",
+      "passed": 30,
+      "failed": 5,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "report": "work/learning_growth_repair/20261109/final_checks.xml",
+      "passed": 7,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "report": "work/learning_growth_repair/20261109/cli_check.xml",
+      "passed": 1,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  ],
+  "effective_unique_checks": 297,
+  "effective_failures": [],
+  "scope": "affected learning, growth, VM proofs, teacher, persistence and CLI paths; not full project",
+  "excluded": "withdrawn sequence curriculum and sequence exhaustive strategy runs",
+  "interrupted_pre_handoff_run": "Stopped at withdrawn sequence strategy; no final verdict; not counted.",
+  "fixture_changes": [
+    "contract version assertions",
+    "enumerate 512 real candidates rather than count score calls",
+    "explicit one-feedback fixtures retain that intent",
+    "two-feedback default comparison and continuation fixtures",
+    "manual teacher invocation matches modeled trial_feedbacks",
+    "clipping fixture starts at the actual clipping boundary",
+    "correct new test helper method name"
+  ],
+  "native_subject_readback": {
+    "kind": "read_only_native_restore_and_single_component",
+    "step": 7856,
+    "sequence": 22853,
+    "nodes": 18,
+    "edges": 28,
+    "core_digest": "3e9074e27b12b9c7c4659274b660b9d0e3361a9ae59ce3496564f9fc4e6b1d9c",
+    "remaining_budget": "139624013/655360",
+    "restore_seconds": 14.635042100002465,
+    "pending_effect": null,
+    "trial": {
+      "start_step": 7856,
+      "feedbacks": 0,
+      "expected_feedbacks": 1
+    },
+    "subject_files_unchanged": true,
+    "subject_file_count": 17697,
+    "prediction_component": {
+      "calls_per_path": 1,
+      "legacy_context_bytes_before_truncation": 17293838,
+      "legacy_context_bytes_passed": 73812,
+      "current_context_bytes_passed": 0,
+      "legacy_seconds": 0.32317009999678703,
+      "current_seconds": 0.004093499999726191,
+      "outputs_equal": true,
+      "scope": "one actual non-reading prediction VM invocation, not a training throughput measurement"
+    },
+    "migration_component": {
+      "change": "one memory entry",
+      "legacy_whole_core_bytes": 4281122,
+      "current_delta_bytes": 111,
+      "generation_tick_cost": 0.25,
+      "current_total_cost": "0.5004234313964844"
+    },
+    "training_calls": 0,
+    "grant": 0,
+    "production_subject_writes": 0
+  },
+  "derived_migration_costs": {
+    "legacy_total_logical_cost": "2206097/131072",
+    "current_total_logical_cost": "131183/262144"
+  },
+  "formal_training_calls": 0,
+  "resource_grants": 0,
+  "formal_subject_writes": 0,
+  "original_theory_changes": 0,
+  "preexisting_document_edits_preserved": [
+    "docs/FILE_INDEX.md",
+    "docs/LEARNING_CURRICULUM.md",
+    "docs/STATUS.md"
+  ],
+  "ability_status": "Last actual A/B batch remains 0/64 exact; engineering repair does not change historical scores.",
+  "performance_scope": "One measured prediction component per implementation; no new end-to-end training speed claim.",
+  "next_execution": "Continue the same subject and existing one-feedback active trial; use two-feedback defaults only for new trials; no automatic training or recharge."
+}

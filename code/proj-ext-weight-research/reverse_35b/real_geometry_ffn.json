@@ -1,0 +1,51 @@
+{
+ "design": "结构同构搬几何：w1=gate@P.T, w2=up@P.T, w3=P@down，silu 逐通道保留",
+ "layer": 39,
+ "basis_experts": 27,
+ "fit_inputs": [
+  210,
+  208,
+  157,
+  127
+ ],
+ "held_inputs": [
+  67,
+  10,
+  4,
+  77,
+  44,
+  19
+ ],
+ "single_expert_fit": [
+  1.0,
+  1.0,
+  1.0,
+  1.0
+ ],
+ "single_expert_fit_mean": 1.0,
+ "single_expert_held": [
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0
+ ],
+ "single_expert_held_mean": 1.0,
+ "three_expert_fit": [
+  1.0,
+  1.0,
+  1.0,
+  1.0
+ ],
+ "three_expert_fit_mean": 1.0,
+ "three_expert_held": [
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0
+ ],
+ "three_expert_held_mean": 1.0
+}

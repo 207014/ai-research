@@ -1,0 +1,53 @@
+{
+  "schema": "psi-token-contract/v1",
+  "artifact_kind": "paired_source_io_coordinates_not_model_checkpoint",
+  "runnable_model": false,
+  "native_tied_head_verified": false,
+  "target_vocab": "D:\\研究\\life\\vocab\\bpe_32k\\vocab.json",
+  "target_vocab_sha256": "c5b1d3ad6a139a2b9bbf781ddfe5d12600a915bcee54762cb3240a025a0dd939",
+  "target_bpe_sha256": "4824e3b081ee26fbbd480e766adea204220e99818baa41a0e2a3bd83c7794229",
+  "target_width": 1536,
+  "source_width": 2048,
+  "vocab_size": 32284,
+  "basis_source": {
+    "path": "C:\\权重研究\\transfer_35b_9b\\d1536_real_geometry.pt",
+    "size": 1123112324,
+    "mtime_ns": 1796619712189379900
+  },
+  "basis_orthogonality_max_abs": 2.086162567138672e-06,
+  "source_input": {
+    "path": "C:\\权重研究\\psi_compiler_real\\qwen4_35b_tensors\\token_embd_weight.npy",
+    "size": 2034237568,
+    "mtime_ns": 1796419588036013800
+  },
+  "source_output": {
+    "path": "C:\\权重研究\\psi_compiler_real\\qwen4_35b_tensors\\output_weight.npy",
+    "size": 2034237568,
+    "mtime_ns": 1796419572149085000
+  },
+  "source_token_list_sha256": "49d2b7a591524ed8445681d348f965ed46110e5717924418e866a378bd0b8ed0",
+  "selected_input_rows_sha256": "0ebb58c24b83a28a2a37ab8bcb866f8ced09a8c0fdc710b58e3ca4583d5c063b",
+  "selected_output_rows_sha256": "8a03a8203b20af4ace5ce23192ea6553e36cf632e9fe2a3093d7101d69b7851c",
+  "input_formula": "token_embd_weight[source_ids] @ P.T",
+  "output_formula": "output_weight[source_ids] @ P.T",
+  "normalization": "none; source row amplitudes retained before projection",
+  "unmatched_policy": "not exported; no fabricated/random/averaged replacement",
+  "rows_indexed_by": "life_ids.npy; row position is not a life token ID",
+  "controls_policy": "explicitly unmapped; life control semantics are not source text tokens",
+  "scope": "Token identity and shared projection only; source context computation and native output compatibility remain uncompiled",
+  "device": "privateuseone:0",
+  "counts": {
+    "matched_content": 20430,
+    "content_count": 31998,
+    "matched_bytes": 256,
+    "unmapped_controls": 30
+  },
+  "files_sha256": {
+    "life_ids.npy": "e7390bd72709120f12ce5ea6bcd27259a5ddbe301448b0057c73ce814f8134e3",
+    "source_ids.npy": "0551cb71e76d042aa4d90ae56aa0821af5a934292d9f25e69abf7e75de13df98",
+    "basis.npy": "ecd6e62e585927d8af65587dadd8e4d84c87336481d58d85238676a03fceafee",
+    "input_directions.npy": "ff52341c70196d2e8f47441c68b6ef0077600f86473e5c869252f4d2c6a52d94",
+    "output_directions.npy": "5331d6f70203ca72fa3314dc5c4b1081f02b9b78e91de1797277ddd42d8d3571",
+    "mapping.json": "04d1e69be89aeee62781eb4e3ea3982f21432c2df170517f78a926cba90ea31e"
+  }
+}

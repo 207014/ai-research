@@ -1,0 +1,16 @@
+﻿{
+  "schema": "v5-wr-eligibility-probe/1",
+  "date": "2026-10-30",
+  "status": "failed",
+  "train_steps": 4000,
+  "seed": 1,
+  "loo_z": 0.33666666666666667,
+  "loo_o": 0.7233333333333333,
+  "threshold_loo_z": 0.80,
+  "delta_e_measured": false,
+  "diagnosis": {
+    "z_not_carried": "LOO(z) below chance, eligibility update did not shape a z-carrying state",
+    "no_tuning": true,
+    "no_acceptance_rerun": true
+  }
+}

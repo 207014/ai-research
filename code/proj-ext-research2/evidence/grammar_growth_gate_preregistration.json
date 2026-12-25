@@ -1,0 +1,43 @@
+{
+  "id": "GRAMMAR-GROWTH-GATE-V1",
+  "frozenBeforeImplementation": true,
+  "date": "2026-11-27",
+  "purpose": "Test a single admission gate for grammar/schema growth under a fixed visible prefix encoding; not grammar/stack emergence.",
+  "candidate": {
+    "pattern": "(X o c)",
+    "trainSubstitutions": ["a", "b"],
+    "testSubstitution": "d",
+    "tokenBits": 3,
+    "schemaIdBits": 4,
+    "argumentTokenBits": 3,
+    "searchCandidateCount": 2,
+    "selectionBits": 1,
+    "computeCostBits": 2,
+    "headerBits": 16,
+    "callBits": 7
+  },
+  "assumptions": {
+    "semantics": "deterministic pure functions; no exceptions or side effects",
+    "contextClass": "fixed outer CALL chain plus parent nonterminal path; duplicate/renamed/copied fragments in one class do not add evidence",
+    "minimumOccurrencesPerContext": 1,
+    "leaveOneContextOut": true,
+    "functionalTolerance": "exact equality in this deterministic task; noisy tasks would require pre-registered confidence intervals"
+  },
+  "gates": {
+    "G1BoundaryAndRewrite": "Every stream has exactly one parse and macro rewriting preserves the full function on all bindings.",
+    "G2IndependentRepetition": "At least two context classes and two argument substitutions; every class meets the minimum support and leave-one-class-out still leaves two classes with both substitutions.",
+    "G3LocalConsistency": "Observed subtree functions exactly match the candidate schema function in every independent context.",
+    "G4ValidationNetCodeGain": "N*ΔNLL_nats/ln2 − ΔΩ − log2(M) − amortized compute bits > 0; for lossless macros ΔNLL=0 and total code must still decrease.",
+    "G5FutureNondegradation": "Future total code remains lower than inline and future prediction NLL is no worse than the no-macro baseline."
+  },
+  "cases": {
+    "positive": "All five gates pass.",
+    "singleOccurrence": "Only one training occurrence; G2 and G4 fail.",
+    "sameContext": "Repeated identical root occurrence with one substitution; G2 fails.",
+    "functionalConflict": "Independent contexts but one observed function differs; G3 fails.",
+    "noTotalCodeGain": "Repetition and consistency hold but header is too expensive; G4 and G5 fail.",
+    "futureDegradation": "Training gates pass but future code/NLL degrades; G5 fails."
+  },
+  "decision": "Accept only when G1 and G2 and G3 and G4 and G5 are all true; report each gate separately.",
+  "boundary": "Fixed prefix encoding, deterministic pure semantics, and visible parser; total-code admission for lossless schema growth. Does not prove grammar/stack emergence, open program induction, real semantics, G2/G7, digital life, or 通用智能."
+}

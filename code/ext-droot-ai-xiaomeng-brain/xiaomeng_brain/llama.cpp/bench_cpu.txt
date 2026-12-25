@@ -1,0 +1,6 @@
+load_backend: loaded RPC backend from D:\ai\xiaomeng_brain\llama.cpp\ggml-rpc.dll
+ggml_vulkan: Found 2 Vulkan devices:
+ggml_vulkan: 0 = AMD Radeon RX 6800 XT (AMD proprietary driver) | uma: 0 | fp16: 1 | bf16: 0 | fp4: 0 | warp size: 32 | shared memory: 32768 | int dot: 1 | matrix cores: none
+ggml_vulkan: 1 = Intel(R) UHD Graphics 770 (Intel Corporation) | uma: 1 | fp16: 1 | bf16: 0 | fp4: 0 | warp size: 32 | shared memory: 32768 | int dot: 1 | matrix cores: none
+load_backend: loaded Vulkan backend from D:\ai\xiaomeng_brain\llama.cpp\ggml-vulkan.dll
+load_backend: loaded CPU backend from D:\ai\xiaomeng_brain\llama.cpp\ggml-cpu-alderlake.dll

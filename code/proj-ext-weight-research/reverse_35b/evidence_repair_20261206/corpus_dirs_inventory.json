@@ -1,0 +1,1809 @@
+{
+  "roots": {
+    "D:\\语料": {
+      "total_bytes": 198818867116,
+      "entries": [
+        {
+          "name": "_coig_and_zh_audit.py",
+          "kind": "file",
+          "bytes": 2470
+        },
+        {
+          "name": "_distill.log",
+          "kind": "file",
+          "bytes": 1945
+        },
+        {
+          "name": "_distill_audit.json",
+          "kind": "file",
+          "bytes": 4753
+        },
+        {
+          "name": "_distill_verify.json",
+          "kind": "file",
+          "bytes": 4222
+        },
+        {
+          "name": "_final_stats.json",
+          "kind": "file",
+          "bytes": 2271
+        },
+        {
+          "name": "_finalize_zh_new.py",
+          "kind": "file",
+          "bytes": 2405
+        },
+        {
+          "name": "_list_more_zh.py",
+          "kind": "file",
+          "bytes": 826
+        },
+        {
+          "name": "_qa_15_handwritten.py",
+          "kind": "file",
+          "bytes": 1453
+        },
+        {
+          "name": "_qa_overlap_15.py",
+          "kind": "file",
+          "bytes": 789
+        },
+        {
+          "name": "_zh_final_stats.py",
+          "kind": "file",
+          "bytes": 1795
+        },
+        {
+          "name": "_已清理清单_20261026.txt",
+          "kind": "file",
+          "bytes": 402
+        },
+        {
+          "name": "assemble35.log",
+          "kind": "file",
+          "bytes": 397
+        },
+        {
+          "name": "assemble35b.log",
+          "kind": "file",
+          "bytes": 397
+        },
+        {
+          "name": "course35_corpus",
+          "kind": "dir",
+          "bytes": 20239813484,
+          "files": 4,
+          "top_suffixes": {
+            ".npy": 3,
+            ".json": 1
+          },
+          "samples": [
+            "confirmation_blocks.npy",
+            "tok_meta.json",
+            "train_blocks.npy",
+            "val_blocks.npy"
+          ],
+          "model_generated": false
+        },
+        {
+          "name": "dialogue_knowledge_v1",
+          "kind": "dir",
+          "bytes": 996588728,
+          "files": 37,
+          "top_suffixes": {
+            ".jsonl": 9,
+            ".py": 9,
+            ".json": 6,
+            ".log": 6,
+            ".pyc": 3
+          },
+          "samples": [
+            "knowledge_00.jsonl",
+            "knowledge_01.jsonl",
+            "knowledge_02.jsonl",
+            "knowledge_03.jsonl"
+          ],
+          "model_generated": false
+        },
+        {
+          "name": "memory_corpus_v1",
+          "kind": "dir",
+          "bytes": 398740730,
+          "files": 4,
+          "top_suffixes": {
+            ".jsonl": 3,
+            ".json": 1
+          },
+          "samples": [
+            "confirmation_evidence.jsonl",
+            "development_evidence.jsonl",
+            "manifest.json",
+            "train_evidence.jsonl"
+          ],
+          "model_generated": false
+        },
+        {
+          "name": "memory_corpus_v2",
+          "kind": "dir",
+          "bytes": 1849650116,
+          "files": 4,
+          "top_suffixes": {
+            ".jsonl": 3,
+            ".json": 1
+          },
+          "samples": [
+            "confirmation_evidence.jsonl",
+            "development_evidence.jsonl",
+            "manifest.json",
+            "train_evidence.jsonl"
+          ],
+          "model_generated": false
+        },
+        {
+          "name": "memory_store_v0",
+          "kind": "file",
+          "bytes": 483319808
+        },
+        {
+          "name": "memory_store_v2",
+          "kind": "file",
+          "bytes": 2247708672
+        },
+        {
+          "name": "memory_store_v2-shm",
+          "kind": "file",
+          "bytes": 32768
+        },
+        {
+          "name": "memory_store_v2-wal",
+          "kind": "file",
+          "bytes": 0
+        },
+        {
+          "name": "README_来源说明.md",
+          "kind": "file",
+          "bytes": 5130
+        },
+        {
+          "name": "salvage_code0.log",
+          "kind": "file",
+          "bytes": 0
+        },
+        {
+          "name": "salvage_code1.log",
+          "kind": "file",
+          "bytes": 0
+        },
+        {
+          "name": "salvage_en0.log",
+          "kind": "file",
+          "bytes": 0
+        },
+        {
+          "name": "zh2_p0.manifest.json",
+          "kind": "file",
+          "bytes": 4889
+        },
+        {
+          "name": "zh2_p1.manifest.json",
+          "kind": "file",
+          "bytes": 5639
+        },
+        {
+          "name": "zh2_p2.manifest.json",
+          "kind": "file",
+          "bytes": 2782
+        },
+        {
+          "name": "zh2_p3.manifest.json",
+          "kind": "file",
+          "bytes": 1043
+        },
+        {
+          "name": "zh_clean",
+          "kind": "dir",
+          "bytes": 82926364357,
+          "files": 2,
+          "top_suffixes": {
+            ".jsonl": 2
+          },
+          "samples": [
+            "clean_b.jsonl",
+            "clean_c.jsonl"
+          ],
+          "model_generated": false
+        },
+        {
+          "name": "下载_IWonderWhy_候选_20261016.py",
+          "kind": "file",
+          "bytes": 1979
+        },
+        {
+          "name": "下载_中文推理候选_20261016.py",
+          "kind": "file",
+          "bytes": 4019
+        },
+        {
+          "name": "下载_中英代码高质量大料_20261016.py",
+          "kind": "file",
+          "bytes": 5743
+        },
+        {
+          "name": "下载_前沿教师精选.py",
+          "kind": "file",
+          "bytes": 1681
+        },
+        {
+          "name": "下载_教师纯净语料.py",
+          "kind": "file",
+          "bytes": 2345
+        },
+        {
+          "name": "下载_新增中文语言候选.py",
+          "kind": "file",
+          "bytes": 2149
+        },
+        {
+          "name": "中文",
+          "kind": "dir",
+          "bytes": 2238816697,
+          "files": 9,
+          "top_suffixes": {
+            ".json": 6,
+            ".db": 1,
+            ".txt": 1,
+            ".gz": 1
+          },
+          "samples": [
+            "complete_knowledge.json",
+            "corpus.json",
+            "knowledge_base.db",
+            "local_textbook_knowledge.json"
+          ],
+          "model_generated": false
+        },
+        {
+          "name": "中文新增候选_20261016",
+          "kind": "dir",
+          "bytes": 449921879,
+          "files": 3,
+          "top_suffixes": {
+            ".parquet": 2,
+            ".json": 1
+          },
+          "samples": [
+            "train-00000-of-00002.parquet",
+            "train-00001-of-00002.parquet",
+            "dialog_release.json"
+          ],
+          "model_generated": false
+        },
+        {
+          "name": "二次精炼_Firefly强教师中文_20261015.log",
+          "kind": "file",
+          "bytes": 553
+        },
+        {
+          "name": "二次精炼_Firefly强教师中文_20261015.pid",
+          "kind": "file",
+          "bytes": 7
+        },
+        {
+          "name": "二次精炼_Firefly强教师中文_20261015.py",
+          "kind": "file",
+          "bytes": 6211
+        },
+        {
+          "name": "二次精炼_Firefly强教师中文_20261015.stdout.log",
+          "kind": "file",
+          "bytes": 553
+        },
+        {
+          "name": "二次精炼_KimiK2.5_SmolTalkCN_20261015.log",
+          "kind": "file",
+          "bytes": 278
+        },
+        {
+          "name": "二次精炼_KimiK2.5_SmolTalkCN_20261015.out.log",
+          "kind": "file",
+          "bytes": 278
+        },
+        {
+          "name": "二次精炼_KimiK2.5_SmolTalkCN_20261015.pid",
+          "kind": "file",
+          "bytes": 7
+        },
+        {
+          "name": "二次精炼_KimiK2.5_SmolTalkCN_20261015.py",
+          "kind": "file",
+          "bytes": 5745
+        },
+        {
+          "name": "二次精选_ChineseWebText2_HQ_20261016.py",
+          "kind": "file",
+          "bytes": 3871
+        },
+        {
+          "name": "后台下载并纯化_Firefly强教师中文_20261015.log",
+          "kind": "file",
+          "bytes": 1691
+        },
+        {
+          "name": "后台下载并纯化_Firefly强教师中文_20261015.pid",
+          "kind": "file",
+          "bytes": 7
+        },
+        {
+          "name": "后台下载并纯化_Firefly强教师中文_20261015.py",
+          "kind": "file",
+          "bytes": 10323
+        },
+        {
+          "name": "后台下载并纯化_Firefly强教师中文_20261015.stdout.log",
+          "kind": "file",
+          "bytes": 1654
+        },
+        {
+          "name": "后台下载并纯化_GX中文_20261015.log",
+          "kind": "file",
+          "bytes": 2918
+        },
+        {
+          "name": "后台下载并纯化_GX中文_20261015.pid",
+          "kind": "file",
+          "bytes": 7
+        },
+        {
+          "name": "后台下载并纯化_GX中文_20261015.py",
+          "kind": "file",
+          "bytes": 10418
+        },
+        {
+          "name": "后台下载并纯化_GX中文_20261015.stderr.log",
+          "kind": "file",
+          "bytes": 0
+        },
+        {
+          "name": "后台下载并纯化_GX中文_20261015.stdout.log",
+          "kind": "file",
+          "bytes": 2838
+        },
+        {
+          "name": "后台抽取_KimiK2.5_SmolTalkCN_20261015.log",
+          "kind": "file",
+          "bytes": 1771
+        },
+        {
+          "name": "后台抽取_KimiK2.5_SmolTalkCN_20261015.pid",
+          "kind": "file",
+          "bytes": 7
+        },
+        {
+          "name": "后台抽取_KimiK2.5_SmolTalkCN_20261015.py",
+          "kind": "file",
+          "bytes": 8507
+        },
+        {
+          "name": "后台抽取_KimiK2.5_SmolTalkCN_20261015.stdout.log",
+          "kind": "file",
+          "bytes": 1586
+        },
+        {
+          "name": "后台抽样_KimiK2.5中文_20261015.log",
+          "kind": "file",
+          "bytes": 874
+        },
+        {
+          "name": "后台抽样_KimiK2.5中文_20261015.pid",
+          "kind": "file",
+          "bytes": 7
+        },
+        {
+          "name": "后台抽样_KimiK2.5中文_20261015.py",
+          "kind": "file",
+          "bytes": 6194
+        },
+        {
+          "name": "后台抽样_KimiK2.5中文_20261015.stdout.log",
+          "kind": "file",
+          "bytes": 874
+        },
+        {
+          "name": "后台整理_HER文学中文多轮_20261015.log",
+          "kind": "file",
+          "bytes": 1081
+        },
+        {
+          "name": "后台整理_HER文学中文多轮_20261015.pid",
+          "kind": "file",
+          "bytes": 7
+        },
+        {
+          "name": "后台整理_HER文学中文多轮_20261015.py",
+          "kind": "file",
+          "bytes": 6490
+        },
+        {
+          "name": "后台整理_HER文学中文多轮_20261015.stdout.log",
+          "kind": "file",
+          "bytes": 1067
+        },
+        {
+          "name": "后台整理_顶级模型中文长对话_20261015.log",
+          "kind": "file",
+          "bytes": 728
+        },
+        {
+          "name": "后台整理_顶级模型中文长对话_20261015.pid",
+          "kind": "file",
+          "bytes": 7
+        },
+        {
+          "name": "后台整理_顶级模型中文长对话_20261015.py",
+          "kind": "file",
+          "bytes": 5070
+        },
+        {
+          "name": "后台整理_顶级模型中文长对话_20261015.stdout.log",
+          "kind": "file",
+          "bytes": 677
+        },
+        {
+          "name": "后台补中文长文本_20261015.log",
+          "kind": "file",
+          "bytes": 2029
+        },
+        {
+          "name": "后台补中文长文本_20261015.out.log",
+          "kind": "file",
+          "bytes": 1999
+        },
+        {
+          "name": "后台补中文长文本_20261015.pid",
+          "kind": "file",
+          "bytes": 7
+        },
+        {
+          "name": "后台补中文长文本_20261015.py",
+          "kind": "file",
+          "bytes": 10349
+        },
+        {
+          "name": "后台补代码数学_前沿教师_20261016.log",
+          "kind": "file",
+          "bytes": 1516
+        },
+        {
+          "name": "后台补代码数学_前沿教师_20261016.out.log",
+          "kind": "file",
+          "bytes": 1014
+        },
+        {
+          "name": "后台补代码数学_前沿教师_20261016.pid",
+          "kind": "file",
+          "bytes": 7
+        },
+        {
+          "name": "后台补代码数学_前沿教师_20261016.py",
+          "kind": "file",
+          "bytes": 3852
+        },
+        {
+          "name": "后台补原生中文_CNewSum_NaturalConv_20261016.log",
+          "kind": "file",
+          "bytes": 1285
+        },
+        {
+          "name": "后台补原生中文_CNewSum_NaturalConv_20261016.out.log",
+          "kind": "file",
+          "bytes": 1261
+        },
+        {
+          "name": "后台补原生中文_CNewSum_NaturalConv_20261016.pid",
+          "kind": "file",
+          "bytes": 7
+        },
+        {
+          "name": "后台补原生中文_CNewSum_NaturalConv_20261016.py",
+          "kind": "file",
+          "bytes": 7387
+        },
+        {
+          "name": "后台补原生中文_LCCC长多轮_20261016.py",
+          "kind": "file",
+          "bytes": 6319
+        },
+        {
+          "name": "后台补英文_CET6快速筛_20261016.log",
+          "kind": "file",
+          "bytes": 1701
+        },
+        {
+          "name": "后台补英文_CET6快速筛_20261016.out.log",
+          "kind": "file",
+          "bytes": 1549
+        },
+        {
+          "name": "后台补英文_CET6快速筛_20261016.pid",
+          "kind": "file",
+          "bytes": 7
+        },
+        {
+          "name": "后台补英文_CET6快速筛_20261016.py",
+          "kind": "file",
+          "bytes": 5753
+        },
+        {
+          "name": "后台补英文代码数学_20261016.log",
+          "kind": "file",
+          "bytes": 149
+        },
+        {
+          "name": "后台补英文代码数学_20261016.out.log",
+          "kind": "file",
+          "bytes": 149
+        },
+        {
+          "name": "后台补英文代码数学_20261016.pid",
+          "kind": "file",
+          "bytes": 7
+        },
+        {
+          "name": "后台补英文代码数学_20261016.py",
+          "kind": "file",
+          "bytes": 11164
+        },
+        {
+          "name": "四类预训练语料_最终整理",
+          "kind": "dir",
+          "bytes": 84264396257,
+          "files": 482,
+          "top_suffixes": {
+            ".jsonl": 217,
+            ".parquet": 184,
+            ".json": 73,
+            ".gz": 5,
+            ".txt": 3
+          },
+          "samples": [
+            "00_四阶段课程训练总表.json",
+            "ChineseWebText2.0-HQ_20261016_二次精选.json",
+            "ChineseWebText2.0-HQ_20261016_审计.json",
+            "CodeParrot全量52_20261016_扩展报告.json"
+          ],
+          "model_generated": false
+        },
+        {
+          "name": "审计_IWonderWhy_general_20261016.py",
+          "kind": "file",
+          "bytes": 2878
+        },
+        {
+          "name": "审计_PersonalDialog_KdConv_20261016.py",
+          "kind": "file",
+          "bytes": 4171
+        },
+        {
+          "name": "审计_PersonalDialog_v2_重合与质量_20261016.py",
+          "kind": "file",
+          "bytes": 5966
+        },
+        {
+          "name": "审计_中文推理下载候选_20261016.py",
+          "kind": "file",
+          "bytes": 5693
+        },
+        {
+          "name": "审计筛选_ChineseWebText2_HQ_20261016.py",
+          "kind": "file",
+          "bytes": 6150
+        },
+        {
+          "name": "审计筛选_中英代码高质量大料_20261016.py",
+          "kind": "file",
+          "bytes": 11083
+        },
+        {
+          "name": "快速审计并筛选_中英代码大料_20261016.py",
+          "kind": "file",
+          "bytes": 13315
+        },
+        {
+          "name": "手写语料",
+          "kind": "dir",
+          "bytes": 10312608,
+          "files": 405,
+          "top_suffixes": {
+            ".jsonl": 325,
+            ".py": 40,
+            ".pyc": 21,
+            ".json": 12,
+            ".md": 4
+          },
+          "samples": [
+            "01_口语对话.jsonl",
+            "02_职场场景.jsonl",
+            "03_生活场景.jsonl",
+            "04_叙事文学.jsonl"
+          ],
+          "model_generated": false
+        },
+        {
+          "name": "手写语料_纯净",
+          "kind": "dir",
+          "bytes": 10782067,
+          "files": 137,
+          "top_suffixes": {
+            ".jsonl": 133,
+            ".py": 4
+          },
+          "samples": [
+            "01_口语对话.jsonl",
+            "02_职场场景.jsonl",
+            "03_生活场景.jsonl",
+            "04_叙事文学.jsonl"
+          ],
+          "model_generated": false
+        },
+        {
+          "name": "扩展_CodeParrot全量52_过滤提级_20261016.py",
+          "kind": "file",
+          "bytes": 5247
+        },
+        {
+          "name": "提级_ChineseWebText2与合并CodeParrot全量_20261016.py",
+          "kind": "file",
+          "bytes": 5197
+        },
+        {
+          "name": "提级_LCCC_KdConv_中文主料_20261016.py",
+          "kind": "file",
+          "bytes": 5311
+        },
+        {
+          "name": "提级_中英代码高质量大料_20261016.py",
+          "kind": "file",
+          "bytes": 10138
+        },
+        {
+          "name": "收口_中文与CodeParrot二次扩容_20261016.py",
+          "kind": "file",
+          "bytes": 4923
+        },
+        {
+          "name": "收口_中文自然对话新增_20261016.py",
+          "kind": "file",
+          "bytes": 6779
+        },
+        {
+          "name": "收口_中英代码高质量大料_20261016.py",
+          "kind": "file",
+          "bytes": 8807
+        },
+        {
+          "name": "整理_TinyStoriesAdv_中文长文辅助_20261015.log",
+          "kind": "file",
+          "bytes": 463
+        },
+        {
+          "name": "整理_TinyStoriesAdv_中文长文辅助_20261015.out.log",
+          "kind": "file",
+          "bytes": 440
+        },
+        {
+          "name": "整理_TinyStoriesAdv_中文长文辅助_20261015.pid",
+          "kind": "file",
+          "bytes": 7
+        },
+        {
+          "name": "整理_TinyStoriesAdv_中文长文辅助_20261015.py",
+          "kind": "file",
+          "bytes": 3341
+        },
+        {
+          "name": "整理_四类预训练语料_全量.py",
+          "kind": "file",
+          "bytes": 15868
+        },
+        {
+          "name": "最终审计_新增中文候选_20261016.py",
+          "kind": "file",
+          "bytes": 10380
+        },
+        {
+          "name": "最终纯化_大模型中文.log",
+          "kind": "file",
+          "bytes": 332
+        },
+        {
+          "name": "最终纯化_大模型中文.pid",
+          "kind": "file",
+          "bytes": 7
+        },
+        {
+          "name": "最终纯化_大模型中文.py",
+          "kind": "file",
+          "bytes": 9587
+        },
+        {
+          "name": "汇总_中英代码审计_20261016.py",
+          "kind": "file",
+          "bytes": 1033
+        },
+        {
+          "name": "清洗_KdConv_联系方式网址_20261016.py",
+          "kind": "file",
+          "bytes": 1957
+        },
+        {
+          "name": "筛选_gpt4o_magpie中文语言.py",
+          "kind": "file",
+          "bytes": 2795
+        },
+        {
+          "name": "筛选_LCCC自然多轮_20261016.py",
+          "kind": "file",
+          "bytes": 3938
+        },
+        {
+          "name": "筛选_PersonalDialog自然多轮_强过滤_20261016.py",
+          "kind": "file",
+          "bytes": 6702
+        },
+        {
+          "name": "筛选_qwen3中文语言.py",
+          "kind": "file",
+          "bytes": 3170
+        },
+        {
+          "name": "精炼_中文语言主料_Qwen3_GPT4o.py",
+          "kind": "file",
+          "bytes": 5249
+        },
+        {
+          "name": "继续下载_ChineseFineWebEdu_CodeParrot全量_20261016.py",
+          "kind": "file",
+          "bytes": 3319
+        },
+        {
+          "name": "继续下载_高质量中文与CodeParrot_20261016.py",
+          "kind": "file",
+          "bytes": 3803
+        },
+        {
+          "name": "继续筛_LCCC强过滤_20261016.py",
+          "kind": "file",
+          "bytes": 5214
+        },
+        {
+          "name": "继续补自然中文_下载_PersonalDialog_KdConv_20261016.py",
+          "kind": "file",
+          "bytes": 3613
+        },
+        {
+          "name": "蒸馏_前沿教师_2026精选",
+          "kind": "dir",
+          "bytes": 2702023130,
+          "files": 23,
+          "top_suffixes": {
+            ".parquet": 8,
+            ".jsonl": 7,
+            "": 5,
+            ".md": 1,
+            ".未完成_0字节": 1
+          },
+          "samples": [
+            "README_前沿教师选择说明.md",
+            "中文语言纯净_最终回答.jsonl",
+            "数学推理_含独立思考字段.jsonl",
+            "fable5.1_5k_train.jsonl"
+          ],
+          "model_generated": false
+        },
+        {
+          "name": "质检_中文与CodeParrot二次扩容_20261016.py",
+          "kind": "file",
+          "bytes": 3137
+        },
+        {
+          "name": "质检_中文新增自然对话提级_20261016.py",
+          "kind": "file",
+          "bytes": 4036
+        },
+        {
+          "name": "质检_中英代码高质量提级_20261016.py",
+          "kind": "file",
+          "bytes": 4197
+        },
+        {
+          "name": "质检_人工中文核心增强_20261016.py",
+          "kind": "file",
+          "bytes": 6228
+        }
+      ]
+    },
+    "D:\\语言能力语料": {
+      "total_bytes": 26512987,
+      "entries": [
+        {
+          "name": ".patch_probe.tmp",
+          "kind": "file",
+          "bytes": 11
+        },
+        {
+          "name": ".pending_sft_1131_1135.jsonl",
+          "kind": "file",
+          "bytes": 12051
+        },
+        {
+          "name": ".pending_sft_1136_1140.jsonl",
+          "kind": "file",
+          "bytes": 13445
+        },
+        {
+          "name": ".pending_sft_1141_1150.jsonl",
+          "kind": "file",
+          "bytes": 30115
+        },
+        {
+          "name": ".pending_sft_1151_1160.jsonl",
+          "kind": "file",
+          "bytes": 25874
+        },
+        {
+          "name": ".pending_sft_1161_1170.jsonl",
+          "kind": "file",
+          "bytes": 27813
+        },
+        {
+          "name": ".pending_sft_1171_1180.jsonl",
+          "kind": "file",
+          "bytes": 26757
+        },
+        {
+          "name": ".pending_sft_1181_1190.jsonl",
+          "kind": "file",
+          "bytes": 27338
+        },
+        {
+          "name": ".pending_sft_1191_1200.jsonl",
+          "kind": "file",
+          "bytes": 25994
+        },
+        {
+          "name": ".tmp_acoustics_club_room_20261017.meta.json",
+          "kind": "file",
+          "bytes": 3222
+        },
+        {
+          "name": ".tmp_acoustics_club_room_20261017.tsv",
+          "kind": "file",
+          "bytes": 9193
+        },
+        {
+          "name": ".tmp_append_dorm_move_weekend_20261017.py",
+          "kind": "file",
+          "bytes": 5430
+        },
+        {
+          "name": ".tmp_append_sourdough_six_weeks_20261017.py",
+          "kind": "file",
+          "bytes": 5628
+        },
+        {
+          "name": ".tmp_astronomy_night_timeline_20261017.meta.json",
+          "kind": "file",
+          "bytes": 4013
+        },
+        {
+          "name": ".tmp_astronomy_night_timeline_20261017.tsv",
+          "kind": "file",
+          "bytes": 6045
+        },
+        {
+          "name": ".tmp_badminton_tournament_timeline_20261018.meta.json",
+          "kind": "file",
+          "bytes": 5781
+        },
+        {
+          "name": ".tmp_badminton_tournament_timeline_20261018.tsv",
+          "kind": "file",
+          "bytes": 7855
+        },
+        {
+          "name": ".tmp_basil_experience_reuse_20261017.meta.json",
+          "kind": "file",
+          "bytes": 3144
+        },
+        {
+          "name": ".tmp_basil_experience_reuse_20261017.tsv",
+          "kind": "file",
+          "bytes": 6663
+        },
+        {
+          "name": ".tmp_boardgame_night_20261018.meta.json",
+          "kind": "file",
+          "bytes": 3192
+        },
+        {
+          "name": ".tmp_boardgame_night_20261018.tsv",
+          "kind": "file",
+          "bytes": 10205
+        },
+        {
+          "name": ".tmp_bread_eight_weeks_20261018.meta.json",
+          "kind": "file",
+          "bytes": 4157
+        },
+        {
+          "name": ".tmp_bread_eight_weeks_20261018.tsv",
+          "kind": "file",
+          "bytes": 10065
+        },
+        {
+          "name": ".tmp_calligraphy_ten_weeks_20261018.meta.json",
+          "kind": "file",
+          "bytes": 3156
+        },
+        {
+          "name": ".tmp_calligraphy_ten_weeks_20261018.tsv",
+          "kind": "file",
+          "bytes": 9494
+        },
+        {
+          "name": ".tmp_ceiling_stain_fact_update_20261018.meta.json",
+          "kind": "file",
+          "bytes": 3689
+        },
+        {
+          "name": ".tmp_ceiling_stain_fact_update_20261018.tsv",
+          "kind": "file",
+          "bytes": 7907
+        },
+        {
+          "name": ".tmp_chess_eight_weeks_20261017.meta.json",
+          "kind": "file",
+          "bytes": 3594
+        },
+        {
+          "name": ".tmp_chess_eight_weeks_20261017.tsv",
+          "kind": "file",
+          "bytes": 11424
+        },
+        {
+          "name": ".tmp_community_choir_two_months_20261018.meta.json",
+          "kind": "file",
+          "bytes": 4026
+        },
+        {
+          "name": ".tmp_community_choir_two_months_20261018.tsv",
+          "kind": "file",
+          "bytes": 11278
+        },
+        {
+          "name": ".tmp_community_football_schedule_20261017.meta.json",
+          "kind": "file",
+          "bytes": 4280
+        },
+        {
+          "name": ".tmp_community_football_schedule_20261017.tsv",
+          "kind": "file",
+          "bytes": 8220
+        },
+        {
+          "name": ".tmp_community_garden_workday_20261018.meta.json",
+          "kind": "file",
+          "bytes": 4095
+        },
+        {
+          "name": ".tmp_community_garden_workday_20261018.tsv",
+          "kind": "file",
+          "bytes": 12428
+        },
+        {
+          "name": ".tmp_course_research_semester_20261017.meta.json",
+          "kind": "file",
+          "bytes": 3936
+        },
+        {
+          "name": ".tmp_course_research_semester_20261017.tsv",
+          "kind": "file",
+          "bytes": 14945
+        },
+        {
+          "name": ".tmp_cup_insulation_experiment_20261018.meta.json",
+          "kind": "file",
+          "bytes": 4637
+        },
+        {
+          "name": ".tmp_cup_insulation_experiment_20261018.tsv",
+          "kind": "file",
+          "bytes": 8864
+        },
+        {
+          "name": ".tmp_custom_desk_delivery_timeline_20261018.meta.json",
+          "kind": "file",
+          "bytes": 6590
+        },
+        {
+          "name": ".tmp_custom_desk_delivery_timeline_20261018.tsv",
+          "kind": "file",
+          "bytes": 7613
+        },
+        {
+          "name": ".tmp_documentary_week_timeline_20261018.meta.json",
+          "kind": "file",
+          "bytes": 5395
+        },
+        {
+          "name": ".tmp_documentary_week_timeline_20261018.tsv",
+          "kind": "file",
+          "bytes": 8758
+        },
+        {
+          "name": ".tmp_dorm_move_weekend_20261017.tsv",
+          "kind": "file",
+          "bytes": 16725
+        },
+        {
+          "name": ".tmp_elevator_outage_neighbors_20261018.meta.json",
+          "kind": "file",
+          "bytes": 2882
+        },
+        {
+          "name": ".tmp_elevator_outage_neighbors_20261018.tsv",
+          "kind": "file",
+          "bytes": 10803
+        },
+        {
+          "name": ".tmp_event_audio_experience_reuse_20261018.meta.json",
+          "kind": "file",
+          "bytes": 3754
+        },
+        {
+          "name": ".tmp_event_audio_experience_reuse_20261018.tsv",
+          "kind": "file",
+          "bytes": 7810
+        },
+        {
+          "name": ".tmp_exam_week_timeline_20261018.meta.json",
+          "kind": "file",
+          "bytes": 5033
+        },
+        {
+          "name": ".tmp_exam_week_timeline_20261018.tsv",
+          "kind": "file",
+          "bytes": 6825
+        },
+        {
+          "name": ".tmp_family_flea_market_20261017.meta.json",
+          "kind": "file",
+          "bytes": 2747
+        },
+        {
+          "name": ".tmp_family_flea_market_20261017.tsv",
+          "kind": "file",
+          "bytes": 12421
+        },
+        {
+          "name": ".tmp_family_recipe_provenance_20261018.meta.json",
+          "kind": "file",
+          "bytes": 4114
+        },
+        {
+          "name": ".tmp_family_recipe_provenance_20261018.tsv",
+          "kind": "file",
+          "bytes": 9847
+        },
+        {
+          "name": ".tmp_fridge_cooling_fact_update_20261018.meta.json",
+          "kind": "file",
+          "bytes": 3682
+        },
+        {
+          "name": ".tmp_fridge_cooling_fact_update_20261018.tsv",
+          "kind": "file",
+          "bytes": 8530
+        },
+        {
+          "name": ".tmp_friends_cook_dinner_20261017.meta.json",
+          "kind": "file",
+          "bytes": 2891
+        },
+        {
+          "name": ".tmp_friends_cook_dinner_20261017.tsv",
+          "kind": "file",
+          "bytes": 12270
+        },
+        {
+          "name": ".tmp_grandma_new_phone_20261017.meta.json",
+          "kind": "file",
+          "bytes": 3992
+        },
+        {
+          "name": ".tmp_grandma_new_phone_20261017.tsv",
+          "kind": "file",
+          "bytes": 12205
+        },
+        {
+          "name": ".tmp_group_presentation_rehearsal_20261018.meta.json",
+          "kind": "file",
+          "bytes": 3761
+        },
+        {
+          "name": ".tmp_group_presentation_rehearsal_20261018.tsv",
+          "kind": "file",
+          "bytes": 11443
+        },
+        {
+          "name": ".tmp_home_energy_audit_20261018.meta.json",
+          "kind": "file",
+          "bytes": 4281
+        },
+        {
+          "name": ".tmp_home_energy_audit_20261018.tsv",
+          "kind": "file",
+          "bytes": 10299
+        },
+        {
+          "name": ".tmp_kitchen_renovation_timeline_20261018.meta.json",
+          "kind": "file",
+          "bytes": 6446
+        },
+        {
+          "name": ".tmp_kitchen_renovation_timeline_20261018.tsv",
+          "kind": "file",
+          "bytes": 8287
+        },
+        {
+          "name": ".tmp_library_fines_debate_20261017.meta.json",
+          "kind": "file",
+          "bytes": 3981
+        },
+        {
+          "name": ".tmp_library_fines_debate_20261017.tsv",
+          "kind": "file",
+          "bytes": 15306
+        },
+        {
+          "name": ".tmp_library_fines_debate_20261018.meta.json",
+          "kind": "file",
+          "bytes": 5018
+        },
+        {
+          "name": ".tmp_library_fines_debate_20261018.tsv",
+          "kind": "file",
+          "bytes": 11266
+        },
+        {
+          "name": ".tmp_lost_noodle_shop_memory_20261018.meta.json",
+          "kind": "file",
+          "bytes": 4529
+        },
+        {
+          "name": ".tmp_lost_noodle_shop_memory_20261018.tsv",
+          "kind": "file",
+          "bytes": 9846
+        },
+        {
+          "name": ".tmp_lost_scifi_book_memory_20261018.meta.json",
+          "kind": "file",
+          "bytes": 4708
+        },
+        {
+          "name": ".tmp_lost_scifi_book_memory_20261018.tsv",
+          "kind": "file",
+          "bytes": 9005
+        },
+        {
+          "name": ".tmp_manual_staging_20261017.tsv",
+          "kind": "file",
+          "bytes": 33711
+        },
+        {
+          "name": ".tmp_map_projection_workshop_20261017.meta.json",
+          "kind": "file",
+          "bytes": 3653
+        },
+        {
+          "name": ".tmp_map_projection_workshop_20261017.tsv",
+          "kind": "file",
+          "bytes": 9472
+        },
+        {
+          "name": ".tmp_moving_day_20261018.meta.json",
+          "kind": "file",
+          "bytes": 3458
+        },
+        {
+          "name": ".tmp_moving_day_20261018.tsv",
+          "kind": "file",
+          "bytes": 9600
+        },
+        {
+          "name": ".tmp_museum_bilingual_signage_20261018.meta.json",
+          "kind": "file",
+          "bytes": 4621
+        },
+        {
+          "name": ".tmp_museum_bilingual_signage_20261018.tsv",
+          "kind": "file",
+          "bytes": 11992
+        },
+        {
+          "name": ".tmp_office_fridge_cleanup_20261018.meta.json",
+          "kind": "file",
+          "bytes": 4374
+        },
+        {
+          "name": ".tmp_office_fridge_cleanup_20261018.tsv",
+          "kind": "file",
+          "bytes": 11278
+        },
+        {
+          "name": ".tmp_old_bridge_photo_fact_update_20261017.meta.json",
+          "kind": "file",
+          "bytes": 3289
+        },
+        {
+          "name": ".tmp_old_bridge_photo_fact_update_20261017.tsv",
+          "kind": "file",
+          "bytes": 9069
+        },
+        {
+          "name": ".tmp_old_laptop_handover_20261018.meta.json",
+          "kind": "file",
+          "bytes": 3788
+        },
+        {
+          "name": ".tmp_old_laptop_handover_20261018.tsv",
+          "kind": "file",
+          "bytes": 11921
+        },
+        {
+          "name": ".tmp_pack_manual.py",
+          "kind": "file",
+          "bytes": 3269
+        },
+        {
+          "name": ".tmp_photography_blur_experience_20261018.meta.json",
+          "kind": "file",
+          "bytes": 3825
+        },
+        {
+          "name": ".tmp_photography_blur_experience_20261018.tsv",
+          "kind": "file",
+          "bytes": 6950
+        },
+        {
+          "name": ".tmp_piano_twelve_weeks_20261018.meta.json",
+          "kind": "file",
+          "bytes": 4019
+        },
+        {
+          "name": ".tmp_piano_twelve_weeks_20261018.tsv",
+          "kind": "file",
+          "bytes": 9359
+        },
+        {
+          "name": ".tmp_pottery_six_weeks_20261018.meta.json",
+          "kind": "file",
+          "bytes": 3856
+        },
+        {
+          "name": ".tmp_pottery_six_weeks_20261018.tsv",
+          "kind": "file",
+          "bytes": 11190
+        },
+        {
+          "name": ".tmp_pourover_experience_reuse_20261018.meta.json",
+          "kind": "file",
+          "bytes": 3637
+        },
+        {
+          "name": ".tmp_pourover_experience_reuse_20261018.tsv",
+          "kind": "file",
+          "bytes": 6852
+        },
+        {
+          "name": ".tmp_river_water_quality_project_20261018.meta.json",
+          "kind": "file",
+          "bytes": 4442
+        },
+        {
+          "name": ".tmp_river_water_quality_project_20261018.tsv",
+          "kind": "file",
+          "bytes": 8422
+        },
+        {
+          "name": ".tmp_sales_reconciliation_fact_update_20261018.meta.json",
+          "kind": "file",
+          "bytes": 4725
+        },
+        {
+          "name": ".tmp_sales_reconciliation_fact_update_20261018.tsv",
+          "kind": "file",
+          "bytes": 9211
+        },
+        {
+          "name": ".tmp_scanner_experience_reuse_20261017.meta.json",
+          "kind": "file",
+          "bytes": 3151
+        },
+        {
+          "name": ".tmp_scanner_experience_reuse_20261017.tsv",
+          "kind": "file",
+          "bytes": 5864
+        },
+        {
+          "name": ".tmp_school_trophy_memory_missing_20261017.meta.json",
+          "kind": "file",
+          "bytes": 4199
+        },
+        {
+          "name": ".tmp_school_trophy_memory_missing_20261017.tsv",
+          "kind": "file",
+          "bytes": 11193
+        },
+        {
+          "name": ".tmp_service_graduation_debate_20261018.meta.json",
+          "kind": "file",
+          "bytes": 4414
+        },
+        {
+          "name": ".tmp_service_graduation_debate_20261018.tsv",
+          "kind": "file",
+          "bytes": 12351
+        },
+        {
+          "name": ".tmp_sewing_eight_weeks_20261018.meta.json",
+          "kind": "file",
+          "bytes": 3846
+        },
+        {
+          "name": ".tmp_sewing_eight_weeks_20261018.tsv",
+          "kind": "file",
+          "bytes": 11148
+        },
+        {
+          "name": ".tmp_shared_flat_inspection_20261018.meta.json",
+          "kind": "file",
+          "bytes": 3583
+        },
+        {
+          "name": ".tmp_shared_flat_inspection_20261018.tsv",
+          "kind": "file",
+          "bytes": 10404
+        },
+        {
+          "name": ".tmp_sourdough_six_weeks_20261017.tsv",
+          "kind": "file",
+          "bytes": 16866
+        },
+        {
+          "name": ".tmp_tent_condensation_experience_20261018.meta.json",
+          "kind": "file",
+          "bytes": 4071
+        },
+        {
+          "name": ".tmp_tent_condensation_experience_20261018.tsv",
+          "kind": "file",
+          "bytes": 7811
+        },
+        {
+          "name": ".tmp_theater_week_schedule_20261017.meta.json",
+          "kind": "file",
+          "bytes": 4005
+        },
+        {
+          "name": ".tmp_theater_week_schedule_20261017.tsv",
+          "kind": "file",
+          "bytes": 6890
+        },
+        {
+          "name": ".tmp_train_connection_timeline_20261018.meta.json",
+          "kind": "file",
+          "bytes": 5061
+        },
+        {
+          "name": ".tmp_train_connection_timeline_20261018.tsv",
+          "kind": "file",
+          "bytes": 8064
+        },
+        {
+          "name": ".tmp_urban_astronomy_ten_weeks_20261018.meta.json",
+          "kind": "file",
+          "bytes": 4163
+        },
+        {
+          "name": ".tmp_urban_astronomy_ten_weeks_20261018.tsv",
+          "kind": "file",
+          "bytes": 10056
+        },
+        {
+          "name": ".tmp_urban_birdwatching_ten_weeks_20261018.meta.json",
+          "kind": "file",
+          "bytes": 3974
+        },
+        {
+          "name": ".tmp_urban_birdwatching_ten_weeks_20261018.tsv",
+          "kind": "file",
+          "bytes": 11170
+        },
+        {
+          "name": ".tmp_used_car_starting_fact_update_20261018.meta.json",
+          "kind": "file",
+          "bytes": 4341
+        },
+        {
+          "name": ".tmp_used_car_starting_fact_update_20261018.tsv",
+          "kind": "file",
+          "bytes": 9075
+        },
+        {
+          "name": ".tmp_used_lens_fact_update_20261017.meta.json",
+          "kind": "file",
+          "bytes": 3138
+        },
+        {
+          "name": ".tmp_used_lens_fact_update_20261017.tsv",
+          "kind": "file",
+          "bytes": 6908
+        },
+        {
+          "name": ".tmp_washer_leak_fact_update_20261017.meta.json",
+          "kind": "file",
+          "bytes": 2955
+        },
+        {
+          "name": ".tmp_washer_leak_fact_update_20261017.tsv",
+          "kind": "file",
+          "bytes": 6862
+        },
+        {
+          "name": ".tmp_watercolor_eight_weeks_20261017.meta.json",
+          "kind": "file",
+          "bytes": 3325
+        },
+        {
+          "name": ".tmp_watercolor_eight_weeks_20261017.tsv",
+          "kind": "file",
+          "bytes": 10937
+        },
+        {
+          "name": ".tmp_weekend_bike_ride_20261018.meta.json",
+          "kind": "file",
+          "bytes": 3371
+        },
+        {
+          "name": ".tmp_weekend_bike_ride_20261018.tsv",
+          "kind": "file",
+          "bytes": 10045
+        },
+        {
+          "name": ".tmp_wifi_evening_slow_fact_update_20261018.meta.json",
+          "kind": "file",
+          "bytes": 4556
+        },
+        {
+          "name": ".tmp_wifi_evening_slow_fact_update_20261018.tsv",
+          "kind": "file",
+          "bytes": 7620
+        },
+        {
+          "name": ".xm2_p0",
+          "kind": "file",
+          "bytes": 10001
+        },
+        {
+          "name": ".xm2_p1",
+          "kind": "file",
+          "bytes": 8617
+        },
+        {
+          "name": ".xm_append.py",
+          "kind": "file",
+          "bytes": 1331
+        },
+        {
+          "name": ".xm_p0",
+          "kind": "file",
+          "bytes": 8001
+        },
+        {
+          "name": ".xm_p1",
+          "kind": "file",
+          "bytes": 8001
+        },
+        {
+          "name": ".xm_p1a",
+          "kind": "file",
+          "bytes": 4001
+        },
+        {
+          "name": ".xm_p1b",
+          "kind": "file",
+          "bytes": 4001
+        },
+        {
+          "name": ".xm_p2",
+          "kind": "file",
+          "bytes": 8001
+        },
+        {
+          "name": ".xm_p3",
+          "kind": "file",
+          "bytes": 3237
+        },
+        {
+          "name": ".xm_patch_probe.tmp",
+          "kind": "file",
+          "bytes": 4
+        },
+        {
+          "name": ".xm_transfer_000001.b64",
+          "kind": "file",
+          "bytes": 20000
+        },
+        {
+          "name": ".xmb_append_906_908.py",
+          "kind": "file",
+          "bytes": 835
+        },
+        {
+          "name": ".xmb_append_906_908.tmp",
+          "kind": "file",
+          "bytes": 22572
+        },
+        {
+          "name": ".xmb_append_909_914.tmp",
+          "kind": "file",
+          "bytes": 19660
+        },
+        {
+          "name": ".xmb_append_915.tmp",
+          "kind": "file",
+          "bytes": 45647
+        },
+        {
+          "name": ".xmb_append_916_920.tmp",
+          "kind": "file",
+          "bytes": 240290
+        },
+        {
+          "name": ".xmb_flush_staged.py",
+          "kind": "file",
+          "bytes": 1429
+        },
+        {
+          "name": "__pycache__",
+          "kind": "dir",
+          "bytes": 288475,
+          "files": 6,
+          "top_suffixes": {
+            ".pyc": 6
+          },
+          "samples": [
+            "_append_880007_008.cpython-310.pyc",
+            "_append_880009.cpython-310.pyc",
+            "_append_880010_012.cpython-310.pyc",
+            "_append_880013_015.cpython-310.pyc"
+          ],
+          "model_generated": false
+        },
+        {
+          "name": "_append_880007_008.py",
+          "kind": "file",
+          "bytes": 52844
+        },
+        {
+          "name": "_append_880009.py",
+          "kind": "file",
+          "bytes": 33415
+        },
+        {
+          "name": "_append_880010_012.py",
+          "kind": "file",
+          "bytes": 57487
+        },
+        {
+          "name": "_append_880013_015.py",
+          "kind": "file",
+          "bytes": 47202
+        },
+        {
+          "name": "_append_880016_018.py",
+          "kind": "file",
+          "bytes": 50043
+        },
+        {
+          "name": "_append_880019_021.py",
+          "kind": "file",
+          "bytes": 43899
+        },
+        {
+          "name": "_append_880030.py",
+          "kind": "file",
+          "bytes": 22113
+        },
+        {
+          "name": "_append_880031.py",
+          "kind": "file",
+          "bytes": 22061
+        },
+        {
+          "name": "_append_880032.py",
+          "kind": "file",
+          "bytes": 22581
+        },
+        {
+          "name": "_append_880033.py",
+          "kind": "file",
+          "bytes": 21788
+        },
+        {
+          "name": "_append_880034.py",
+          "kind": "file",
+          "bytes": 21372
+        },
+        {
+          "name": "_append_880035.py",
+          "kind": "file",
+          "bytes": 25085
+        },
+        {
+          "name": "_append_880036.py",
+          "kind": "file",
+          "bytes": 21240
+        },
+        {
+          "name": "_append_880037.py",
+          "kind": "file",
+          "bytes": 22176
+        },
+        {
+          "name": "_append_880038.py",
+          "kind": "file",
+          "bytes": 20148
+        },
+        {
+          "name": "_append_880039.py",
+          "kind": "file",
+          "bytes": 22000
+        },
+        {
+          "name": "_append_880040.py",
+          "kind": "file",
+          "bytes": 22862
+        },
+        {
+          "name": "_fix_880010_feedback.py",
+          "kind": "file",
+          "bytes": 821
+        },
+        {
+          "name": "_fix_880013_check.py",
+          "kind": "file",
+          "bytes": 854
+        },
+        {
+          "name": "_fix_880019_021.py",
+          "kind": "file",
+          "bytes": 349
+        },
+        {
+          "name": "_fix_batch_016_018.py",
+          "kind": "file",
+          "bytes": 1874
+        },
+        {
+          "name": "_inspect_event_ranges.py",
+          "kind": "file",
+          "bytes": 540
+        },
+        {
+          "name": "_locate_jsonl_break.py",
+          "kind": "file",
+          "bytes": 923
+        },
+        {
+          "name": "_qc_880007_008.py",
+          "kind": "file",
+          "bytes": 2207
+        },
+        {
+          "name": "_qc_full.py",
+          "kind": "file",
+          "bytes": 3018
+        },
+        {
+          "name": "_qc_full_main.py",
+          "kind": "file",
+          "bytes": 2864
+        },
+        {
+          "name": "_repair_880009_causality.py",
+          "kind": "file",
+          "bytes": 891
+        },
+        {
+          "name": "_repair_jsonl_boundary.py",
+          "kind": "file",
+          "bytes": 445
+        },
+        {
+          "name": "_repair_refs_880007_008.py",
+          "kind": "file",
+          "bytes": 4500
+        },
+        {
+          "name": "_run_pending_880037_040.py",
+          "kind": "file",
+          "bytes": 888
+        },
+        {
+          "name": "_xm_batch_stats.py",
+          "kind": "file",
+          "bytes": 394
+        },
+        {
+          "name": "小梦中文自然对话SFT.jsonl",
+          "kind": "file",
+          "bytes": 3028681
+        },
+        {
+          "name": "小梦中文自然对话SFT_主语料.jsonl",
+          "kind": "file",
+          "bytes": 5067148
+        },
+        {
+          "name": "小梦中文自然对话SFT_独立手写_A.jsonl",
+          "kind": "file",
+          "bytes": 1795378
+        },
+        {
+          "name": "小梦中文自然对话SFT_独立手写_B.jsonl",
+          "kind": "file",
+          "bytes": 2369978
+        },
+        {
+          "name": "小梦中文自然对话SFT_独立手写_C_1000批.jsonl",
+          "kind": "file",
+          "bytes": 93632
+        },
+        {
+          "name": "小梦中文自然对话SFT_超长事件_连续手写_C.jsonl",
+          "kind": "file",
+          "bytes": 277660
+        },
+        {
+          "name": "小梦中文语言能力超长主语料.jsonl",
+          "kind": "file",
+          "bytes": 8539344
+        },
+        {
+          "name": "小梦中文语言能力高质量语料.jsonl",
+          "kind": "file",
+          "bytes": 3019752
+        }
+      ]
+    }
+  },
+  "model_generated_folders_flagged": [
+    "bespoke_stratos",
+    "chinese_r1_110k",
+    "coig_cqia",
+    "cosmopedia_v2",
+    "magpie_qwen2_zh",
+    "medical_o1",
+    "mixture_of_thoughts",
+    "numina_math",
+    "opencode_reasoning",
+    "openo1_sft",
+    "openthoughts_114k",
+    "sharegpt_zh",
+    "supenor_reasoning",
+    "tulu3_sft"
+  ],
+  "note": "Folders listed in _distill_audit.json are model-distilled SFT data and cosmopedia_v2 is synthetic; under the zero-training rule they must not be used to write weights. Only real text corpora are usable."
+}

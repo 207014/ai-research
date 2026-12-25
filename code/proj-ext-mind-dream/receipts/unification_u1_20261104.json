@@ -1,0 +1,31 @@
+{
+  "receipt": {
+    "kind": "unification_u1",
+    "date": "2026-11-04",
+    "source_commit_before": "34afc3f",
+    "plan": "docs/THEORY_ALIGNMENT_PLAN.md sections 6 and 8",
+    "goal": "one executable interface for memory organization: the same rules['memory'] program decides per candidate record, instead of ad hoc aggregates only",
+    "u1": {
+      "inputs": ["mem.n", "mem.<i>.count", "mem.<i>.deviation", "mem.<i>.value"],
+      "outputs": ["mem.<i>.keep"],
+      "semantics": "keep < 0 vetoes forgetting of that candidate; missing output keeps it",
+      "bound": "at most 16 candidates per compaction, one VM call",
+      "safety": "the program can only veto inside the set the substrate already judged forgettable; it cannot force forgetting of protected memory",
+      "default": "without the rule no per-record call happens and behavior is unchanged"
+    },
+    "checks": {
+      "constructed_view": {"x": "{1:5}", "y": "{2:5}", "z": "{1:5,2:5}"},
+      "rule_veto_index0": {"view_keys": 0, "refused": 1, "kept": ["x", "y", "z"]},
+      "rule_allow_index0": {"view_keys": 1, "refused": 1, "kept": ["x", "y"]},
+      "no_rule": {"view_keys": 1, "refused": 1, "kept": ["x", "y"]},
+      "tests": "tests/test_experience.py 6 passed"
+    },
+    "real_subject_untouched": true,
+    "next": ["U2 record-level retrieval", "U3 keys and links as rewriteable data", "U4 prediction/update as a replaceable program"],
+    "not_claimed": [
+      "full eq. (9) equivalence",
+      "merge_bound consumed by value certificates",
+      "record structure self-formation"
+    ]
+  }
+}

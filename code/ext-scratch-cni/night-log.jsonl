@@ -1,0 +1,8 @@
+{"event": "night-start"}
+{"event": "server-pid", "pid": 45532}
+{"task": "night-causal", "verdict": "VERIFIED", "rounds": 1, "hints": 1, "persisted": [16]}
+{"task": "night-ranges", "verdict": "VERIFIED", "rounds": 1, "hints": 1, "persisted": [17]}
+{"task": "night-seqgap", "verdict": "VERIFIED", "rounds": 4, "hints": 4, "persisted": [18]}
+{"task": "night-leases", "verdict": "FAILED", "rounds": 4, "hints": 4, "persisted": []}
+{"event": "server-stopped"}
+{"event": "night-done"}

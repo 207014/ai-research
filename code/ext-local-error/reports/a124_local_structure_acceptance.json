@@ -1,0 +1,58 @@
+{
+  "gate": "A124_local_structure_formula_acceptance",
+  "scope": "formula identities only; no morphology, division, or training",
+  "dtype": "torch.float64",
+  "tolerance": 2e-12,
+  "zero_state": {
+    "active_and_maintenance_error": 0.0,
+    "mechanical_ledger_residual": 0.0
+  },
+  "active_mechanics": {
+    "net_internal_active_force": 0.0,
+    "active_power_plus_resource_work": 0.0,
+    "full_ledger_residual": 1.7763568394002505e-15,
+    "rotation_error": 8.326672684688674e-17
+  },
+  "probe_transaction": {
+    "birth_hazard_formula_error": 0.0,
+    "zero_resource_birth_hazard": 0.0,
+    "death_hazard_formula_error": 0.0,
+    "active_unit_birth_hazard_error": 0.0,
+    "unit0_inventory_error_during_probe": 1.1102230246251565e-16,
+    "unit0_nonlocal_debit_error": 0.0,
+    "min_resource": 0.0,
+    "independent_second_probe": true,
+    "second_probe_noninterference": 0.0,
+    "inactive_probe_tensor_error": 0.0,
+    "zero_resource_guard": true,
+    "unit1_survives_unit0_finish": true,
+    "unit0_refund_locality_error": 0.0,
+    "unit0_resource_refund_error": 1.1102230246251565e-16,
+    "unit0_probe_zero_after_finish": 0.0,
+    "unit1_still_active_tensor_nonzero": true,
+    "unit0_credit_update_error": 0.0,
+    "unit1_untouched_before_own_finish": 0.0,
+    "unit2_untouched_credit_error": 0.0,
+    "final_active_count": 0,
+    "all_probe_zero_after_finish": 0.0,
+    "full_resource_refund_error": 1.1102230246251565e-16,
+    "independent_credit_samples_nonzero": true,
+    "zero_resource_credit_error": 0.0,
+    "birth_hazard_locality_error": 0.0,
+    "credit_gain": 0.17,
+    "fixed_event_gain_contraction_error": 5.551115123125783e-17
+  },
+  "estimator": {
+    "analytic_C0_inverse_error": 1.1102230246251565e-16
+  },
+  "psd_flow": {
+    "zero_birth_min_eigen": 0.010113971485373121,
+    "zero_birth_norm": 0.02713544139922541,
+    "negative_credit_at_zero_error": 0.0,
+    "resource_edge_trace_Sdot": -0.12,
+    "resource_edge_edot": 0.36,
+    "structure_transaction_residual": 0.0,
+    "rotation_error": 5.204170427930421e-18
+  },
+  "passed": true
+}

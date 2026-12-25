@@ -1,0 +1,109 @@
+{
+  "gate": "A124_validated_response_formula_acceptance",
+  "scope": "proof-engine formula/enclosure identities only; no morphology, division, learning, training, or tau scan",
+  "frozen_fixture": "THEORY.md §28.9 D4 cross, default probe_mean_lifetime=1",
+  "analytic_vs_runtime_autograd_diagnostic": {
+    "A_max_abs_error": 1.1102230246251565e-16,
+    "B_max_abs_error": 4.163336342344337e-17,
+    "C_max_abs_error": 1.1102230246251565e-16,
+    "D_max_abs_error": 0.0,
+    "Q_max_abs_error": 0.0
+  },
+  "strict_mechanical_base": {
+    "cohesive_force_norm": 0.0,
+    "mechanical_fast_rate_norm": 0.0
+  },
+  "resource_generator": {
+    "max_column_sum_exact": "0",
+    "min_offdiagonal_exact": "0",
+    "E0_exact": "8",
+    "M_l1_norm_exact": "31029/5000"
+  },
+  "kernel_identity": {
+    "environment_expected": "289/625",
+    "environment_runtime_error": 5.551115123125783e-17,
+    "material_expected": "81/625",
+    "material_runtime_error": 0.0
+  },
+  "rational_enclosures": {
+    "exp_neg": {
+      "0": {
+        "lo": 1.0,
+        "reference": 1.0,
+        "hi": 1.0,
+        "contains": true
+      },
+      "1/8": {
+        "lo": 0.8824969025845955,
+        "reference": 0.8824969025845955,
+        "hi": 0.8824969025845955,
+        "contains": true
+      },
+      "1": {
+        "lo": 0.36787944117144233,
+        "reference": 0.36787944117144233,
+        "hi": 0.36787944117144233,
+        "contains": true
+      },
+      "5": {
+        "lo": 0.006737946999085467,
+        "reference": 0.006737946999085467,
+        "hi": 0.006737946999085467,
+        "contains": true
+      },
+      "20": {
+        "lo": 2.061153622438558e-09,
+        "reference": 2.061153622438558e-09,
+        "hi": 2.061153622438558e-09,
+        "contains": true
+      }
+    },
+    "sqrt": {
+      "0": {
+        "lo": 0.0,
+        "reference": 0.0,
+        "hi": 0.0,
+        "contains": true
+      },
+      "1/2": {
+        "lo": 0.7071067811865476,
+        "reference": 0.7071067811865476,
+        "hi": 0.7071067811865476,
+        "contains": true
+      },
+      "2": {
+        "lo": 1.4142135623730951,
+        "reference": 1.4142135623730951,
+        "hi": 1.4142135623730951,
+        "contains": true
+      },
+      "17/13": {
+        "lo": 1.1435437497937313,
+        "reference": 1.1435437497937313,
+        "hi": 1.1435437497937313,
+        "contains": true
+      }
+    },
+    "nilpotent_center_error_exact": "0",
+    "nilpotent_generic_tail_bound_exact": "3/28",
+    "nilpotent_enclosed": true
+  },
+  "actual_sym_basis_gram": {
+    "g_off_exact": "40564819207303346393761349247529/40564819207303340847894502572032",
+    "float_delta_from_one": 2.220446049250313e-16,
+    "positive": true
+  },
+  "section_28_10_dyadic_proof_centres": {
+    "step": "1/100",
+    "step_error_budget_exact": "1/167772160000",
+    "baseline_radius_exact": "18575616962119111499659857643434171273358828919906071/422655578736920610471936000000000000000000000000000000000000000000",
+    "baseline_budget_ok": true,
+    "weight_interval_enclosed": true,
+    "A_actual_round_error_exact": "2138390778710228952125555009685746047585507873934761/18092513943330655534932966407607485602073435104006338131165247501236426506240000",
+    "A_declared_radius_exact": "2138390778710228952125555009685746047585507873934761/18092513943330655534932966407607485602073435104006338131165247501236426506240000",
+    "A_enclosed_and_budgeted": true,
+    "all_b_enclosed_and_budgeted": true,
+    "max_b_actual_to_declared_ratio": 1.0
+  },
+  "passed": true
+}

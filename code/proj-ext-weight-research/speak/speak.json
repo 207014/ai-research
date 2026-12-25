@@ -1,0 +1,111 @@
+{
+ "coverage": {
+  "city": 292,
+  "animal": 160,
+  "number": 51,
+  "color": 122,
+  "food": 26880,
+  "code": 52,
+  "country": 1768,
+  "greeting": 59
+ },
+ "total_covered": 29384,
+ "novel_results": [
+  {
+   "token": "莫斯科",
+   "cat": "city",
+   "sim": 0.407,
+   "response": "莫斯科是一个城市"
+  },
+  {
+   "token": "老虎",
+   "cat": "animal",
+   "sim": 0.25,
+   "response": "(不认识 老虎)"
+  },
+  {
+   "token": "7",
+   "cat": "number",
+   "sim": 0.793,
+   "response": "7是数字"
+  },
+  {
+   "token": "yellow",
+   "cat": "color",
+   "sim": 0.516,
+   "response": "yellow是一种颜色"
+  },
+  {
+   "token": "面条",
+   "cat": "food",
+   "sim": 0.375,
+   "response": "面条是食物"
+  },
+  {
+   "token": "const",
+   "cat": "code",
+   "sim": 0.278,
+   "response": "(不认识 const)"
+  },
+  {
+   "token": "Canada",
+   "cat": "country",
+   "sim": 0.508,
+   "response": "Canada是一个国家"
+  },
+  {
+   "token": "嗨",
+   "cat": "greeting",
+   "sim": 0.341,
+   "response": "你好！很高兴见到你"
+  },
+  {
+   "token": "纽约",
+   "cat": "city",
+   "sim": 0.425,
+   "response": "纽约是一个城市"
+  },
+  {
+   "token": "狮子",
+   "cat": "animal",
+   "sim": 0.239,
+   "response": "(不认识 狮子)"
+  },
+  {
+   "token": "9",
+   "cat": "number",
+   "sim": 0.768,
+   "response": "9是数字"
+  },
+  {
+   "token": "紫色",
+   "cat": "color",
+   "sim": 0.315,
+   "response": "紫色是一种颜色"
+  },
+  {
+   "token": "牛奶",
+   "cat": "food",
+   "sim": 0.353,
+   "response": "牛奶是食物"
+  },
+  {
+   "token": "var",
+   "cat": "code",
+   "sim": 0.24,
+   "response": "(不认识 var)"
+  },
+  {
+   "token": "Brazil",
+   "cat": "country",
+   "sim": 0.437,
+   "response": "Brazil是一个国家"
+  },
+  {
+   "token": "您好",
+   "cat": "greeting",
+   "sim": 0.736,
+   "response": "你好！很高兴见到你"
+  }
+ ]
+}

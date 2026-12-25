@@ -1,0 +1,56 @@
+[
+  {
+    "arm": "off",
+    "task": "canonical",
+    "verdict": "FAILED",
+    "rounds": 4,
+    "hint_used": 0,
+    "schema_ids": []
+  },
+  {
+    "arm": "off",
+    "task": "fencing",
+    "verdict": "FAILED",
+    "rounds": 4,
+    "hint_used": 0,
+    "schema_ids": []
+  },
+  {
+    "arm": "off",
+    "task": "append_event",
+    "verdict": "VERIFIED",
+    "rounds": 2,
+    "hint_used": 0,
+    "schema_ids": []
+  },
+  {
+    "arm": "on",
+    "task": "canonical",
+    "verdict": "FAILED",
+    "rounds": 4,
+    "hint_used": 0,
+    "schema_ids": [
+      1
+    ]
+  },
+  {
+    "arm": "on",
+    "task": "fencing",
+    "verdict": "FAILED",
+    "rounds": 4,
+    "hint_used": 0,
+    "schema_ids": [
+      1
+    ]
+  },
+  {
+    "arm": "on",
+    "task": "append_event",
+    "verdict": "VERIFIED",
+    "rounds": 2,
+    "hint_used": 0,
+    "schema_ids": [
+      1
+    ]
+  }
+]

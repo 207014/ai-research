@@ -1,0 +1,6 @@
+{
+ "pattern_continuation": 1.0,
+ "fewshot": true,
+ "semantic_gen": 1.0,
+ "dialogue": 1.0
+}

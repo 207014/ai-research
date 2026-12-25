@@ -1,0 +1,10 @@
+{
+ "results": {
+  "coreference": "30/30",
+  "induction": "30/30",
+  "transitive_1": "30/30",
+  "transitive_3": "30/30",
+  "transitive_5": "30/30",
+  "knowledge": "17/17"
+ }
+}

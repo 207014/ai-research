@@ -1,0 +1,107 @@
+{
+  "battery_sha256": "8d79ef92c3c1448f619733a5e65cc280285aa26faa5c3d538080a1807235707d",
+  "contract": {
+    "candidate_token_length_uniform": true,
+    "context_ends_with_fullwidth_punctuation": true,
+    "every_prompt_scored_twice": "forward and reversed candidate order",
+    "evidence_in_context": "every item lists the literal substrings it needs"
+  },
+  "counts": {
+    "minimal_pairs_per_ability": {
+      "causal_derivation": 12,
+      "composition": 24,
+      "coreference": 36,
+      "quantity_arithmetic": 30,
+      "variable_scope": 24,
+      "word_sense": 16
+    },
+    "per_ability": {
+      "causal_derivation": 64,
+      "composition": 96,
+      "coreference": 144,
+      "quantity_arithmetic": 120,
+      "variable_scope": 96,
+      "word_sense": 64
+    },
+    "per_item_type": {
+      "causal_chain_root": 8,
+      "causal_contrastive_pair": 48,
+      "causal_necessary_prevent": 8,
+      "composition_give_construction": 48,
+      "composition_passive_construction": 48,
+      "coref_long": 48,
+      "coref_recency_flip": 48,
+      "coref_short": 48,
+      "quantity_compare": 24,
+      "quantity_compute_diff": 12,
+      "quantity_compute_sum": 12,
+      "quantity_read_chinese_numeral": 24,
+      "quantity_read_digit": 48,
+      "scope_exit_restores": 24,
+      "scope_new_block": 24,
+      "scope_rebind_latest": 48,
+      "sense_literal_cue": 32,
+      "sense_minimal_pair": 32
+    },
+    "prompts": 292,
+    "provenance": {
+      "constructed": 188,
+      "frozen_text": 104
+    },
+    "scored_items": 584
+  },
+  "frozen_expected_sha256": "8d79ef92c3c1448f619733a5e65cc280285aa26faa5c3d538080a1807235707d",
+  "graduation_principle": "docs/BRAIN3_ARCHITECTURE.md 7.0: evidence-given controlled abilities, NOT natural-text PPL",
+  "inputs": {
+    "block_tokenizer_sha256": "22707eecb39977d117452ab20710fe6d17cb4c2fdf13066d4b69f569ef25ee6c",
+    "chinese_clean_blocks_file_sha256": "32c73c46eaeb7150dd2a3c12d864781d4289b51b0b62e575c56659cb761e439a",
+    "chinese_clean_blocks_sha256": "32c73c46eaeb7150dd2a3c12d864781d4289b51b0b62e575c56659cb761e439a",
+    "chinese_clean_manifest_sha256": "38a1135e10d240c3f9bed5a7f94e1af5c3797808358534418f051f67cd12245c",
+    "model_tokenizer_sha256": "e2a9ac67158c020a30e07fd889f37255f1238366a7acd88aa4c34cf04aa3da7d",
+    "model_vocabulary_superset_proof": {
+      "block_vocab_size": 32000,
+      "model_vocab_size": 128000,
+      "pieces_checked": 32000,
+      "pieces_with_changed_id": 0
+    }
+  },
+  "provenance": {
+    "generator_source_path": "brain3/foundation_competency.py",
+    "generator_source_sha256": "a4c0f442014d8471fde0d38568f964765b0d8a236421fb494fcffb13c4b1c985"
+  },
+  "role": "frozen_heldout_instrument_never_train",
+  "schema": "brain3-foundation-competency-battery",
+  "scoring": {
+    "judges": "none: no model-as-judge, no fuzzy similarity, no thresholds",
+    "mode": "dense_language_path",
+    "rule": "argmax over candidates of sum log P(candidate tokens | context)",
+    "secondary_rule": "length-normalised log-prob is reported alongside",
+    "tie_break": "lowest candidate index; ties are counted and reported"
+  },
+  "tokenization": {
+    "candidate_tokens": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "max_context_tokens": 118,
+    "mean_context_tokens": 42.43
+  },
+  "training_safety": {
+    "forbidden_in_training_paths": [
+      "corpus_batches",
+      "corpus_out",
+      "experiments/pretraining"
+    ],
+    "never_train": true,
+    "reference_does_not_touch_training": "brain3/pretraining.py, brain3/train_block.py and brain3/foundation_corpus.py must not name this module"
+  }
+}

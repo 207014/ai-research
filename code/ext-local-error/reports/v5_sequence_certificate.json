@@ -1,0 +1,36 @@
+{
+  "schema": "v5-sequence-certificate/2",
+  "date": "2026-10-30",
+  "protocol": "docs/CANONICAL_SEQUENCE_PROTOCOL.md",
+  "command": "python -X utf8 tools/v5_sequence_certificate.py",
+  "status": "passed",
+  "config": {
+    "tau_hidden": 0.1,
+    "W_c_scale": 14,
+    "Q_init_scale": 160,
+    "max_weight": 200,
+    "input_trace": false,
+    "binding_trace": false,
+    "R": 0
+  },
+  "checks": {
+    "v_min_pairwise": 0.03647332265973091,
+    "h_min_pairwise": 0.36824676394462585,
+    "v_max": 0.1144382432103157,
+    "max_wc_v": 1.4842491149902344,
+    "h_norm2_max": 4.168271541595459,
+    "eta_h_norm2": 0.04168271541595459,
+    "rank_v_aug": 12,
+    "qmin": 252.90528869628906,
+    "wmin": 0.8923852443695068,
+    "dvmin": 0.03647332265973091,
+    "beta": 0.36787944117144233,
+    "m0": 4.595119850134591,
+    "margin": 5.203379910796403
+  },
+  "representation_pass": true,
+  "saturation_pass": true,
+  "q_stability_pass": true,
+  "margin_pass": true,
+  "passed": true
+}

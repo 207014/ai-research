@@ -1,0 +1,27 @@
+﻿{
+  "schema": "v5-disjoint-precheck/2",
+  "date": "2026-10-30",
+  "protocol": "docs/CANONICAL_DISJOINT_RETENTION_PROTOCOL.md",
+  "command": "python -X utf8 tools/v5_disjoint_precheck.py",
+  "status": "passed_representation_only",
+  "sets_disjoint": true,
+  "a_train": 4,
+  "b_train": 4,
+  "a_held": 2,
+  "b_held": 2,
+  "h_shape": [12, 64],
+  "h_min_pairwise": 0.1858436018228531,
+  "h_rank_aug": 12,
+  "representation_pass": true,
+  "a_learnability_tested": false,
+  "overlap": {
+    "feature_cos_mean": 0.3590472820214927,
+    "dQ_cos": -0.01818932592868805,
+    "dQ_rel_norm": 1.3748992681503296
+  },
+  "prediction": {
+    "a_after_b_interval": [0.80, 1.00],
+    "note": "medium feature overlap, dQ near orthogonal; predicted little interference"
+  },
+  "training_run": false
+}

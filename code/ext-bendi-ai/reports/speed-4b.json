@@ -1,0 +1,86 @@
+{
+  "model": "Qwen3-4B-Q6_K",
+  "server": "llama-server -ngl 99 -t 4 -c 8192 --parallel 1",
+  "date": "2026-10-03",
+  "decode_tps_p50": 46.9,
+  "prefill_tps_p50": 43.73,
+  "detail": {
+    "code128": {
+      "n": 3,
+      "decode_tps_p50": 47.29,
+      "decode_tps_p95": 47.59,
+      "prefill_tps_p50": 46.81,
+      "finish_reasons": [
+        "length"
+      ],
+      "samples": [
+        {
+          "prompt_n": 1,
+          "prompt_ms": 21.364,
+          "predicted_n": 128,
+          "predicted_ms": 2709.915,
+          "finish_reason": "length",
+          "decode_tps": 47.23395383250028,
+          "prefill_tps": 46.80771391125257
+        },
+        {
+          "prompt_n": 1,
+          "prompt_ms": 20.93,
+          "predicted_n": 128,
+          "predicted_ms": 2706.834,
+          "finish_reason": "length",
+          "decode_tps": 47.287716941637356,
+          "prefill_tps": 47.778308647873864
+        },
+        {
+          "prompt_n": 1,
+          "prompt_ms": 21.909,
+          "predicted_n": 128,
+          "predicted_ms": 2689.547,
+          "finish_reason": "length",
+          "decode_tps": 47.591657628589495,
+          "prefill_tps": 45.64334291843535
+        }
+      ]
+    },
+    "code512": {
+      "n": 3,
+      "decode_tps_p50": 46.9,
+      "decode_tps_p95": 47.04,
+      "prefill_tps_p50": 43.73,
+      "finish_reasons": [
+        "length"
+      ],
+      "samples": [
+        {
+          "prompt_n": 1,
+          "prompt_ms": 22.868,
+          "predicted_n": 512,
+          "predicted_ms": 10917.514,
+          "finish_reason": "length",
+          "decode_tps": 46.89712328282794,
+          "prefill_tps": 43.72922861640721
+        },
+        {
+          "prompt_n": 1,
+          "prompt_ms": 23.107,
+          "predicted_n": 512,
+          "predicted_ms": 10885.041,
+          "finish_reason": "length",
+          "decode_tps": 47.03702999373177,
+          "prefill_tps": 43.27692906911326
+        },
+        {
+          "prompt_n": 1,
+          "prompt_ms": 22.651,
+          "predicted_n": 512,
+          "predicted_ms": 10926.231,
+          "finish_reason": "length",
+          "decode_tps": 46.859708530782484,
+          "prefill_tps": 44.148161229084806
+        }
+      ]
+    }
+  },
+  "note": "D8 measure_speed 口径（server timings，非墙钟估算）；3 repeats＋1 warmup；p95 基于 n=3 仅供参考，主读数看 p50。"
+}

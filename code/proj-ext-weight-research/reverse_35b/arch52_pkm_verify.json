@@ -1,0 +1,255 @@
+{
+ "scope": "52号架构改施工验收 + 专家PKM化先验保真（主线缺口施工，00号目的为准绳）",
+ "date": "2026-12-09",
+ "bodies": {
+  "block1_mechanism": "s2_d256（真训过，中文见证3.82）",
+  "block2_chain": "compiled_35b_self 等价 resident 引擎（int8 同源，基线 top1 0.4961 vs 参照 0.5039 量化地板内）"
+ },
+ "block1_arch52": {
+  "changes": [
+   "life/model/memory.py: σ(usage)=1/(1+(usage/u0)^p) 成熟调制（maturity_sigma）；新经历句级 match q25<τ ⇒ _grow_pending（模型自判新旧，学习态标记）",
+   "life/train/train.py: learn_step 值行 lr_i=lr·σ_i —— step 后按行回缩 V_i←V_old+σ_i·ΔV（精确等效 per-row lr；乘 loss/缩放梯度被 Adam 归一抵消，已验）",
+   "life/model/gdn.py: β_eff=β·σ(‖S_h‖) 键方向成熟调制（默认关：T1_gdn ρ=-0.14 不支持）",
+   "life/run/sleep.py: 逆熵门降观测仪表（entropy_gate 只算判据记账，consolidate 去回滚/快照；gate/gate_why/pr/d_old 仍写 sleep_log）；睡前 settle_grow",
+   "life/run/life.py: settle_grow（保功能扩格，grow_step/grow_max 约束防格爆炸）",
+   "life/model/config.py: pkm_maturity_u0/p、pkm_grow_tau/step/max、gdn_maturity 默认 None/False=旧行为逐位不变"
+  ],
+  "constants_measured_once": {
+   "u0": 8607.0,
+   "p": 1.0,
+   "tau_sentence_q25": 6.584685325622559,
+   "note": "u0=usage中位数8607；τ=句级q25新旧分离点6.585（100新vs100旧，分离准确率0.92）；p=1；非扫参"
+  },
+  "T1": {
+   "criterion": "成熟度与删格掉分正相关 ρ>0.5",
+   "cell_all_rho_max": 0.2745017156357227,
+   "cell_measurable_n": 37,
+   "cell_measurable_rho_max": 0.42603129445234705,
+   "cell_decile_rho": 0.927,
+   "gdn_Snorm_rho": -0.13652173913043478,
+   "verdict": "组级（usage十分位均值）ρ=0.927>0.5 过；逐格 ρ=0.426<0.5 未达（400格仅37掉分可测，其余在测量地板下）；GDN ρ=-0.14 不支持⇒gdn_maturity 默认关",
+   "honest": "T1 判据按组级过、逐格未达，如实两报"
+  },
+  "T2": {
+   "criterion": "新键学习保留比≈1",
+   "hit_off": 8,
+   "hit_on": 8,
+   "hit_ratio": 1.0,
+   "nll_ratio_on_off": 1.0035278892963537,
+   "verdict": "过（8/8=8/8，σ不压新）"
+  },
+  "T3": {
+   "criterion": "新旧match可分",
+   "auc": 0.955,
+   "tau": 6.584685325622559,
+   "sep_acc": 0.92,
+   "metric": "句级q25 of token top1 raw match（头均值，两PKM层）",
+   "verdict": "过（AUC 0.955）",
+   "note": "token级AUC仅0.607不可分；句级q25聚合后0.955可分——判新旧须在经历（句）级"
+  },
+  "T4": {
+   "criterion": "grow保功能",
+   "old_values_bitexact": true,
+   "old_halfkeys_bitexact": true,
+   "gen_preservation_30probes": "27/30",
+   "logits_max_diff": 0.11232483386993408,
+   "verdict": "值/半键逐位不变；生成90%保持；3/30变=新随机半键进top-k读随机新值（F7检索稀释，grow_memory原设计如此），如实报"
+  },
+  "regression": "143 passed（135原+8新test_arch52），3 deselected；含默认关=旧行为逐位、σ单调、回缩精确、grow保功能、门只记账、GDN调制",
+  "learn_retain_44recipe": {
+   "off": {
+    "hit": 9,
+    "disc": 9,
+    "daily_learned": 10,
+    "drift": 0,
+    "d_old_mean": 0.9060218364000321
+   },
+   "on": {
+    "hit": 9,
+    "disc": 9,
+    "daily_learned": 10,
+    "drift": 0,
+    "d_old_mean": 0.8764150694012642
+   },
+   "verdict": "调制开/关均 9/9事实+10/10日常+0/10漂移，能力不变；d_old 0.876/0.906>0"
+  },
+  "feedback_three_arm": {
+   "on": {
+    "good": {
+     "我去商店": 1.6291269780847246,
+     "我饿了": 0.005137075758041084,
+     "天冷了": 3.2354301765899858
+    },
+    "bad": {
+     "我去商店": 0.145795405638464,
+     "我饿了": 0.06599826733168593,
+     "天冷了": 0.18766521599179775
+    },
+    "none": {
+     "我去商店": 1.0,
+     "我饿了": 1.0,
+     "天冷了": 1.0
+    }
+   },
+   "off": {
+    "good": {
+     "我去商店": 1.7524722699129138,
+     "我饿了": 0.01673141822408672,
+     "天冷了": 2.4421377950546272
+    },
+    "bad": {
+     "我去商店": 0.1507230720228708,
+     "我饿了": 0.03238395094998848,
+     "天冷了": 0.04240602981218158
+    },
+    "none": {
+     "我去商店": 1.0,
+     "我饿了": 1.0,
+     "天冷了": 1.0
+    }
+   },
+   "criterion": "坏→全降∧顺→不全降∧无→恒1",
+   "verdict_on": true,
+   "verdict_off": true
+  },
+  "integration": "grow 在生活循环真发生（tick→perceive标记→sleep settle_grow 8→12）；编译身体默认全关不影响已验0.5039"
+ },
+ "block2_expert_pkm": {
+  "data": {
+   "expert_assoc": "40层×(x,e,y,w) 1,115,832对，源native转储54prompt 3575token（不跑35B引擎）",
+   "fp16_storage_rel": 0.015
+  },
+  "engine": "resident_engine OpenCL 整步驻留（速度令）；新增 kernels_pkm.cl（pkm_norm/scores/topk_w/read）；decode step 183ms",
+  "baseline_top1": 0.4961,
+  "fidelity_chain": {
+   "single_L0_k32": 0.4629,
+   "all40_ksweep": [
+    {
+     "k": 32,
+     "top1": 0.093
+    },
+    {
+     "k": 64,
+     "top1": 0.093
+    },
+    {
+     "k": 128,
+     "top1": 0.093
+    },
+    {
+     "k": 256,
+     "top1": 0.093
+    }
+   ],
+   "all40_sharp_sweep_k32": [
+    {
+     "sharp": 4.0,
+     "top1": 0.0975
+    },
+    {
+     "sharp": 16.0,
+     "top1": 0.093
+    },
+    {
+     "sharp": 64.0,
+     "top1": 0.093
+    },
+    {
+     "sharp": 256.0,
+     "top1": 0.0919
+    }
+   ],
+   "hybrid_last_n_fine": [
+    {
+     "n_last": 1,
+     "top1": 0.4961
+    },
+    {
+     "n_last": 2,
+     "top1": 0.4784
+    },
+    {
+     "n_last": 3,
+     "top1": 0.4762
+    }
+   ],
+   "hybrid_last_n": [
+    {
+     "n_last": 4,
+     "top1": 0.4496
+    },
+    {
+     "n_last": 8,
+     "top1": 0.3278
+    },
+    {
+     "n_last": 16,
+     "top1": 0.2536
+    },
+    {
+     "n_last": 24,
+     "top1": 0.2193
+    }
+   ],
+   "last1_ksweep": [
+    {
+     "k": 8,
+     "top1": 0.4961
+    },
+    {
+     "k": 16,
+     "top1": 0.4961
+    },
+    {
+     "k": 32,
+     "top1": 0.4961
+    },
+    {
+     "k": 64,
+     "top1": 0.4961
+    }
+   ],
+   "last1_generation_5samples": "通顺切题（猫就医条件/英语IPA/现货分析/原壤孔子/水池设单位1），与源行为同风格"
+  },
+  "capability_boundary": "能力不变（top1=基线0.4961）最大PKM层数=1（仅L39）；L38+L39两层即掉0.018；4层0.4496<0.45；全40层0.093塌（k=32..256与sharp=4..256均无关⇒softmax读值平均化/铺平主导，非格数不足）",
+  "retrieval_fidelity": {
+   "noisy_key_cos_k1": 0.131,
+   "noisy_key_cos_k32": 0.278,
+   "criterion": "≥0.99",
+   "verdict": "远未达（专家函数连续高秩，输入有效秩300-650/专家，3575token覆盖不了2048维流形）"
+  },
+  "compute_honest": {
+   "naive_fullkey": "L39 PKM step 202ms > 基线183ms——匹配3575键×2048=7.3M fp32 MAC比8专家25.2M int8 MAC（4x吞吐）更贵，不省反慢",
+   "product_key": "半键分解匹配7680 MAC几乎免费，但60中心kmeans仅95格承载3575键⇒同格不同值平均=铺平（量化rel 0.925/cos 0.017）",
+   "384x_upper_bound": "假设匹配免费的理论上界；实测两条路都不成立",
+   "verdict": "『同等能力更小算力』经专家PKM化路线本轮未兑现：能力不变仅1/40层，且该层不省算力。如实报，不冒充"
+  },
+  "math_root": "PKM读值=softmax凸组合（记忆检索），专家函数=连续高秩映射（函数计算）。离散事实键值已验noisy 0.988+（real_key_capacity），但专家函数非离散事实。格数vs匹配算力是根本权衡（52号F3铺平预言应验）"
+ },
+ "discipline": {
+  "engine_switch": "DML混合慢测量→resident（负责人速度令）；验收/生成全resident；教学CE仍DML批量",
+  "memory": "负责人更正放开内存换速度（LRU2600/权重常驻/不drain）；峰值私有13.4GiB，系统保底2.5GiB守卫；期间两次超6GB旧线被纠正后按新令执行",
+  "retention": "未中断（其进程自然结束后才用RAM）",
+  "non_copy": "专家关联采集(x,y)对+PKM kernels读值，非load state_dict；52改在life源码（允许编辑自研模型）"
+ },
+ "artifacts": {
+  "verify_json": "C:\\权重研究\\reverse_35b\\arch52_pkm_verify.json",
+  "resident_verify": "C:\\权重研究\\reverse_35b\\arch52_pkm_resident_verify.json",
+  "acceptance_doc": "D:\\研究\\54-施工52与PKM化-验收-v0.1.md",
+  "measurements": "D:\\研究\\tmp\\arch52_work\\（t1_t4/t1_decisive/t3_tau/t2_feedback/learn_retain/expert_assoc）",
+  "code": [
+   "life/model/memory.py",
+   "life/model/gdn.py",
+   "life/model/config.py",
+   "life/train/train.py",
+   "life/run/sleep.py",
+   "life/run/life.py",
+   "life/gpu/kernels_pkm.cl",
+   "tests/test_arch52.py"
+  ],
+  "scripts": [
+   "D:\\研究\\tmp\\arch52_work\\pkm_resident_verify.py",
+   "D:\\研究\\tmp\\arch52_work\\collect_expert_assoc.py"
+  ]
+ }
+}

@@ -1,0 +1,477 @@
+{
+  "device": "privateuseone:0",
+  "positions": 352,
+  "source_manifest_sha256": "5cbf8de22694716772fe22dae5240afe78d478623f03f0296343f9499719a58a",
+  "relative_l2_by_stage": {
+    "captured_down_to_moe": {
+      "median": 7.553699532536484e-08,
+      "max": 7.806037416457912e-08
+    },
+    "captured_moe_and_shared_to_total": {
+      "median": 0.0,
+      "max": 0.0
+    },
+    "gpu_swiglu_from_captured_mixed": {
+      "median": 0.006481579039245844,
+      "max": 0.00834562350064516
+    },
+    "gpu_down_from_captured_swiglu": {
+      "median": 0.009467709809541702,
+      "max": 0.01028257142752409
+    },
+    "gpu_moe_from_captured_mixed": {
+      "median": 0.010685330722481012,
+      "max": 0.01294772606343031
+    },
+    "gpu_shared_from_captured_mixed": {
+      "median": 0.010232519824057817,
+      "max": 0.011801943182945251
+    },
+    "gpu_total_from_captured_mixed": {
+      "median": 0.010451539885252714,
+      "max": 0.012300515547394753
+    }
+  },
+  "layers": [
+    {
+      "layer": 0,
+      "positions": 9,
+      "captured_down_to_moe": 7.309446203862535e-08,
+      "captured_moe_and_shared_to_total": 0.0,
+      "gpu_swiglu_from_captured_mixed": 0.004715146962553263,
+      "gpu_down_from_captured_swiglu": 0.01022204291075468,
+      "gpu_moe_from_captured_mixed": 0.008847412653267384,
+      "gpu_shared_from_captured_mixed": 0.003950172569602728,
+      "gpu_total_from_captured_mixed": 0.00570541201159358
+    },
+    {
+      "layer": 1,
+      "positions": 9,
+      "captured_down_to_moe": 7.40460848192015e-08,
+      "captured_moe_and_shared_to_total": 0.0,
+      "gpu_swiglu_from_captured_mixed": 0.005990089848637581,
+      "gpu_down_from_captured_swiglu": 0.00920122116804123,
+      "gpu_moe_from_captured_mixed": 0.008966074325144291,
+      "gpu_shared_from_captured_mixed": 0.009795604273676872,
+      "gpu_total_from_captured_mixed": 0.008461137302219868
+    },
+    {
+      "layer": 2,
+      "positions": 9,
+      "captured_down_to_moe": 7.377706623401536e-08,
+      "captured_moe_and_shared_to_total": 0.0,
+      "gpu_swiglu_from_captured_mixed": 0.005857094656676054,
+      "gpu_down_from_captured_swiglu": 0.009177282452583313,
+      "gpu_moe_from_captured_mixed": 0.0096366535872221,
+      "gpu_shared_from_captured_mixed": 0.009140354581177235,
+      "gpu_total_from_captured_mixed": 0.00948752649128437
+    },
+    {
+      "layer": 3,
+      "positions": 9,
+      "captured_down_to_moe": 7.501171239709947e-08,
+      "captured_moe_and_shared_to_total": 0.0,
+      "gpu_swiglu_from_captured_mixed": 0.006516616325825453,
+      "gpu_down_from_captured_swiglu": 0.009047583676874638,
+      "gpu_moe_from_captured_mixed": 0.01006514672189951,
+      "gpu_shared_from_captured_mixed": 0.0090842479839921,
+      "gpu_total_from_captured_mixed": 0.009513008408248425
+    },
+    {
+      "layer": 4,
+      "positions": 9,
+      "captured_down_to_moe": 7.716724326201074e-08,
+      "captured_moe_and_shared_to_total": 0.0,
+      "gpu_swiglu_from_captured_mixed": 0.005446013994514942,
+      "gpu_down_from_captured_swiglu": 0.01015524286776781,
+      "gpu_moe_from_captured_mixed": 0.009310627356171608,
+      "gpu_shared_from_captured_mixed": 0.009809055365622044,
+      "gpu_total_from_captured_mixed": 0.008968494832515717
+    },
+    {
+      "layer": 5,
+      "positions": 9,
+      "captured_down_to_moe": 7.382049460602502e-08,
+      "captured_moe_and_shared_to_total": 0.0,
+      "gpu_swiglu_from_captured_mixed": 0.005809606984257698,
+      "gpu_down_from_captured_swiglu": 0.009252889081835747,
+      "gpu_moe_from_captured_mixed": 0.009745800867676735,
+      "gpu_shared_from_captured_mixed": 0.008305060677230358,
+      "gpu_total_from_captured_mixed": 0.008829435333609581
+    },
+    {
+      "layer": 6,
+      "positions": 9,
+      "captured_down_to_moe": 7.49681703382521e-08,
+      "captured_moe_and_shared_to_total": 0.0,
+      "gpu_swiglu_from_captured_mixed": 0.006159782875329256,
+      "gpu_down_from_captured_swiglu": 0.009895069524645805,
+      "gpu_moe_from_captured_mixed": 0.010875273495912552,
+      "gpu_shared_from_captured_mixed": 0.00922207348048687,
+      "gpu_total_from_captured_mixed": 0.010616196319460869
+    },
+    {
+      "layer": 7,
+      "positions": 9,
+      "captured_down_to_moe": 7.628041487350856e-08,
+      "captured_moe_and_shared_to_total": 0.0,
+      "gpu_swiglu_from_captured_mixed": 0.005861504469066858,
+      "gpu_down_from_captured_swiglu": 0.009704561904072762,
+      "gpu_moe_from_captured_mixed": 0.01093464158475399,
+      "gpu_shared_from_captured_mixed": 0.009430073201656342,
+      "gpu_total_from_captured_mixed": 0.010811842046678066
+    },
+    {
+      "layer": 8,
+      "positions": 9,
+      "captured_down_to_moe": 7.574394089715497e-08,
+      "captured_moe_and_shared_to_total": 0.0,
+      "gpu_swiglu_from_captured_mixed": 0.006544955540448427,
+      "gpu_down_from_captured_swiglu": 0.008684266358613968,
+      "gpu_moe_from_captured_mixed": 0.009698992595076561,
+      "gpu_shared_from_captured_mixed": 0.008578445762395859,
+      "gpu_total_from_captured_mixed": 0.009340237826108932
+    },
+    {
+      "layer": 9,
+      "positions": 9,
+      "captured_down_to_moe": 7.237530752490784e-08,
+      "captured_moe_and_shared_to_total": 0.0,
+      "gpu_swiglu_from_captured_mixed": 0.005876685958355665,
+      "gpu_down_from_captured_swiglu": 0.009472306817770004,
+      "gpu_moe_from_captured_mixed": 0.010182180441915989,
+      "gpu_shared_from_captured_mixed": 0.008930488489568233,
+      "gpu_total_from_captured_mixed": 0.009958985261619091
+    },
+    {
+      "layer": 10,
+      "positions": 9,
+      "captured_down_to_moe": 7.778049138096321e-08,
+      "captured_moe_and_shared_to_total": 0.0,
+      "gpu_swiglu_from_captured_mixed": 0.006699729710817337,
+      "gpu_down_from_captured_swiglu": 0.008958915248513222,
+      "gpu_moe_from_captured_mixed": 0.010379652492702007,
+      "gpu_shared_from_captured_mixed": 0.008677411824464798,
+      "gpu_total_from_captured_mixed": 0.009811441414058208
+    },
+    {
+      "layer": 11,
+      "positions": 9,
+      "captured_down_to_moe": 7.765200393805571e-08,
+      "captured_moe_and_shared_to_total": 0.0,
+      "gpu_swiglu_from_captured_mixed": 0.003252567257732153,
+      "gpu_down_from_captured_swiglu": 0.009917022660374641,
+      "gpu_moe_from_captured_mixed": 0.00718430383130908,
+      "gpu_shared_from_captured_mixed": 0.009122933261096478,
+      "gpu_total_from_captured_mixed": 0.0071899970062077045
+    },
+    {
+      "layer": 12,
+      "positions": 9,
+      "captured_down_to_moe": 7.405612478805779e-08,
+      "captured_moe_and_shared_to_total": 0.0,
+      "gpu_swiglu_from_captured_mixed": 0.004599433857947588,
+      "gpu_down_from_captured_swiglu": 0.009822295978665352,
+      "gpu_moe_from_captured_mixed": 0.01032592635601759,
+      "gpu_shared_from_captured_mixed": 0.009689546190202236,
+      "gpu_total_from_captured_mixed": 0.010234219953417778
+    },
+    {
+      "layer": 13,
+      "positions": 9,
+      "captured_down_to_moe": 7.52167821360672e-08,
+      "captured_moe_and_shared_to_total": 0.0,
+      "gpu_swiglu_from_captured_mixed": 0.005817357450723648,
+      "gpu_down_from_captured_swiglu": 0.009116087108850479,
+      "gpu_moe_from_captured_mixed": 0.010357334278523922,
+      "gpu_shared_from_captured_mixed": 0.009891755878925323,
+      "gpu_total_from_captured_mixed": 0.010265680029988289
+    },
+    {
+      "layer": 14,
+      "positions": 9,
+      "captured_down_to_moe": 7.718404759771147e-08,
+      "captured_moe_and_shared_to_total": 0.0,
+      "gpu_swiglu_from_captured_mixed": 0.005465648602694273,
+      "gpu_down_from_captured_swiglu": 0.010072024539113045,
+      "gpu_moe_from_captured_mixed": 0.009948664344847202,
+      "gpu_shared_from_captured_mixed": 0.00752834090963006,
+      "gpu_total_from_captured_mixed": 0.00822077039629221
+    },
+    {
+      "layer": 15,
+      "positions": 9,
+      "captured_down_to_moe": 7.533652279789749e-08,
+      "captured_moe_and_shared_to_total": 0.0,
+      "gpu_swiglu_from_captured_mixed": 0.005839422345161438,
+      "gpu_down_from_captured_swiglu": 0.010090063326060772,
+      "gpu_moe_from_captured_mixed": 0.010990677401423454,
+      "gpu_shared_from_captured_mixed": 0.010400551371276379,
+      "gpu_total_from_captured_mixed": 0.010587782599031925
+    },
+    {
+      "layer": 16,
+      "positions": 9,
+      "captured_down_to_moe": 7.481381913976293e-08,
+      "captured_moe_and_shared_to_total": 0.0,
+      "gpu_swiglu_from_captured_mixed": 0.0064957938157022,
+      "gpu_down_from_captured_swiglu": 0.008951601572334766,
+      "gpu_moe_from_captured_mixed": 0.010573392733931541,
+      "gpu_shared_from_captured_mixed": 0.010265310294926167,
+      "gpu_total_from_captured_mixed": 0.010412029922008514
+    },
+    {
+      "layer": 17,
+      "positions": 9,
+      "captured_down_to_moe": 7.344293351252418e-08,
+      "captured_moe_and_shared_to_total": 0.0,
+      "gpu_swiglu_from_captured_mixed": 0.005972194951027632,
+      "gpu_down_from_captured_swiglu": 0.00943729281425476,
+      "gpu_moe_from_captured_mixed": 0.010298876091837883,
+      "gpu_shared_from_captured_mixed": 0.010852459818124771,
+      "gpu_total_from_captured_mixed": 0.010307587683200836
+    },
+    {
+      "layer": 18,
+      "positions": 9,
+      "captured_down_to_moe": 7.415859215598175e-08,
+      "captured_moe_and_shared_to_total": 0.0,
+      "gpu_swiglu_from_captured_mixed": 0.006551225669682026,
+      "gpu_down_from_captured_swiglu": 0.008734695613384247,
+      "gpu_moe_from_captured_mixed": 0.00967659056186676,
+      "gpu_shared_from_captured_mixed": 0.010790827684104443,
+      "gpu_total_from_captured_mixed": 0.009444819763302803
+    },
+    {
+      "layer": 19,
+      "positions": 9,
+      "captured_down_to_moe": 7.562243808934e-08,
+      "captured_moe_and_shared_to_total": 0.0,
+      "gpu_swiglu_from_captured_mixed": 0.006333364639431238,
+      "gpu_down_from_captured_swiglu": 0.009380885399878025,
+      "gpu_moe_from_captured_mixed": 0.01115347258746624,
+      "gpu_shared_from_captured_mixed": 0.011042721569538116,
+      "gpu_total_from_captured_mixed": 0.011102105490863323
+    },
+    {
+      "layer": 20,
+      "positions": 9,
+      "captured_down_to_moe": 7.498069010125619e-08,
+      "captured_moe_and_shared_to_total": 0.0,
+      "gpu_swiglu_from_captured_mixed": 0.006600023712962866,
+      "gpu_down_from_captured_swiglu": 0.0094631128013134,
+      "gpu_moe_from_captured_mixed": 0.010768886655569077,
+      "gpu_shared_from_captured_mixed": 0.009958132170140743,
+      "gpu_total_from_captured_mixed": 0.010491049848496914
+    },
+    {
+      "layer": 21,
+      "positions": 9,
+      "captured_down_to_moe": 7.734249152235861e-08,
+      "captured_moe_and_shared_to_total": 0.0,
+      "gpu_swiglu_from_captured_mixed": 0.006603524554520845,
+      "gpu_down_from_captured_swiglu": 0.00921701081097126,
+      "gpu_moe_from_captured_mixed": 0.010804696939885616,
+      "gpu_shared_from_captured_mixed": 0.010301880538463593,
+      "gpu_total_from_captured_mixed": 0.01067110151052475
+    },
+    {
+      "layer": 22,
+      "positions": 9,
+      "captured_down_to_moe": 7.36624485853099e-08,
+      "captured_moe_and_shared_to_total": 0.0,
+      "gpu_swiglu_from_captured_mixed": 0.005646714009344578,
+      "gpu_down_from_captured_swiglu": 0.009617025032639503,
+      "gpu_moe_from_captured_mixed": 0.010224997065961361,
+      "gpu_shared_from_captured_mixed": 0.011185087263584137,
+      "gpu_total_from_captured_mixed": 0.01019055675715208
+    },
+    {
+      "layer": 23,
+      "positions": 9,
+      "captured_down_to_moe": 7.506942978352527e-08,
+      "captured_moe_and_shared_to_total": 0.0,
+      "gpu_swiglu_from_captured_mixed": 0.006274966523051262,
+      "gpu_down_from_captured_swiglu": 0.009292308241128922,
+      "gpu_moe_from_captured_mixed": 0.010595498606562614,
+      "gpu_shared_from_captured_mixed": 0.01133740320801735,
+      "gpu_total_from_captured_mixed": 0.010603060945868492
+    },
+    {
+      "layer": 24,
+      "positions": 9,
+      "captured_down_to_moe": 7.676955959823317e-08,
+      "captured_moe_and_shared_to_total": 0.0,
+      "gpu_swiglu_from_captured_mixed": 0.006428837310522795,
+      "gpu_down_from_captured_swiglu": 0.009430868551135063,
+      "gpu_moe_from_captured_mixed": 0.01067405380308628,
+      "gpu_shared_from_captured_mixed": 0.010199729353189468,
+      "gpu_total_from_captured_mixed": 0.010158066637814045
+    },
+    {
+      "layer": 25,
+      "positions": 9,
+      "captured_down_to_moe": 7.782126232314113e-08,
+      "captured_moe_and_shared_to_total": 0.0,
+      "gpu_swiglu_from_captured_mixed": 0.007099105045199394,
+      "gpu_down_from_captured_swiglu": 0.009129540994763374,
+      "gpu_moe_from_captured_mixed": 0.011455094441771507,
+      "gpu_shared_from_captured_mixed": 0.010484506376087666,
+      "gpu_total_from_captured_mixed": 0.011338074691593647
+    },
+    {
+      "layer": 26,
+      "positions": 9,
+      "captured_down_to_moe": 7.545155256138969e-08,
+      "captured_moe_and_shared_to_total": 0.0,
+      "gpu_swiglu_from_captured_mixed": 0.006339825224131346,
+      "gpu_down_from_captured_swiglu": 0.009976458735764027,
+      "gpu_moe_from_captured_mixed": 0.011151276528835297,
+      "gpu_shared_from_captured_mixed": 0.010303954593837261,
+      "gpu_total_from_captured_mixed": 0.011016502045094967
+    },
+    {
+      "layer": 27,
+      "positions": 9,
+      "captured_down_to_moe": 7.72089450151725e-08,
+      "captured_moe_and_shared_to_total": 0.0,
+      "gpu_swiglu_from_captured_mixed": 0.006817466113716364,
+      "gpu_down_from_captured_swiglu": 0.009144025854766369,
+      "gpu_moe_from_captured_mixed": 0.010696607641875744,
+      "gpu_shared_from_captured_mixed": 0.011552929878234863,
+      "gpu_total_from_captured_mixed": 0.010773236863315105
+    },
+    {
+      "layer": 28,
+      "positions": 9,
+      "captured_down_to_moe": 7.806037416457912e-08,
+      "captured_moe_and_shared_to_total": 0.0,
+      "gpu_swiglu_from_captured_mixed": 0.006467364262789488,
+      "gpu_down_from_captured_swiglu": 0.010085929185152054,
+      "gpu_moe_from_captured_mixed": 0.011790301650762558,
+      "gpu_shared_from_captured_mixed": 0.010949249379336834,
+      "gpu_total_from_captured_mixed": 0.01169545017182827
+    },
+    {
+      "layer": 29,
+      "positions": 9,
+      "captured_down_to_moe": 7.415686553713385e-08,
+      "captured_moe_and_shared_to_total": 0.0,
+      "gpu_swiglu_from_captured_mixed": 0.0065503246150910854,
+      "gpu_down_from_captured_swiglu": 0.009539064951241016,
+      "gpu_moe_from_captured_mixed": 0.010991904884576797,
+      "gpu_shared_from_captured_mixed": 0.010570371523499489,
+      "gpu_total_from_captured_mixed": 0.010844079777598381
+    },
+    {
+      "layer": 30,
+      "positions": 9,
+      "captured_down_to_moe": 7.570766058506706e-08,
+      "captured_moe_and_shared_to_total": 0.0,
+      "gpu_swiglu_from_captured_mixed": 0.007374978624284267,
+      "gpu_down_from_captured_swiglu": 0.009335475973784924,
+      "gpu_moe_from_captured_mixed": 0.011570461094379425,
+      "gpu_shared_from_captured_mixed": 0.011235751211643219,
+      "gpu_total_from_captured_mixed": 0.0115387924015522
+    },
+    {
+      "layer": 31,
+      "positions": 9,
+      "captured_down_to_moe": 7.631532383811646e-08,
+      "captured_moe_and_shared_to_total": 0.0,
+      "gpu_swiglu_from_captured_mixed": 0.0074548074044287205,
+      "gpu_down_from_captured_swiglu": 0.00921524129807949,
+      "gpu_moe_from_captured_mixed": 0.011401921510696411,
+      "gpu_shared_from_captured_mixed": 0.01017808448523283,
+      "gpu_total_from_captured_mixed": 0.011341244913637638
+    },
+    {
+      "layer": 32,
+      "positions": 9,
+      "captured_down_to_moe": 7.647978605973549e-08,
+      "captured_moe_and_shared_to_total": 0.0,
+      "gpu_swiglu_from_captured_mixed": 0.007378468289971352,
+      "gpu_down_from_captured_swiglu": 0.009750578552484512,
+      "gpu_moe_from_captured_mixed": 0.011948385275900364,
+      "gpu_shared_from_captured_mixed": 0.010710273869335651,
+      "gpu_total_from_captured_mixed": 0.011754761449992657
+    },
+    {
+      "layer": 33,
+      "positions": 9,
+      "captured_down_to_moe": 7.774278998340378e-08,
+      "captured_moe_and_shared_to_total": 0.0,
+      "gpu_swiglu_from_captured_mixed": 0.007774155121296644,
+      "gpu_down_from_captured_swiglu": 0.009476874954998493,
+      "gpu_moe_from_captured_mixed": 0.012083728797733784,
+      "gpu_shared_from_captured_mixed": 0.010005930438637733,
+      "gpu_total_from_captured_mixed": 0.011766210198402405
+    },
+    {
+      "layer": 34,
+      "positions": 9,
+      "captured_down_to_moe": 7.670931267966807e-08,
+      "captured_moe_and_shared_to_total": 0.0,
+      "gpu_swiglu_from_captured_mixed": 0.007907191291451454,
+      "gpu_down_from_captured_swiglu": 0.009619276970624924,
+      "gpu_moe_from_captured_mixed": 0.012261619791388512,
+      "gpu_shared_from_captured_mixed": 0.010963205248117447,
+      "gpu_total_from_captured_mixed": 0.012173771858215332
+    },
+    {
+      "layer": 35,
+      "positions": 9,
+      "captured_down_to_moe": 7.729619966312384e-08,
+      "captured_moe_and_shared_to_total": 0.0,
+      "gpu_swiglu_from_captured_mixed": 0.006717037409543991,
+      "gpu_down_from_captured_swiglu": 0.010034075938165188,
+      "gpu_moe_from_captured_mixed": 0.011446971446275711,
+      "gpu_shared_from_captured_mixed": 0.01079043373465538,
+      "gpu_total_from_captured_mixed": 0.011256561614573002
+    },
+    {
+      "layer": 36,
+      "positions": 9,
+      "captured_down_to_moe": 7.56927889256076e-08,
+      "captured_moe_and_shared_to_total": 0.0,
+      "gpu_swiglu_from_captured_mixed": 0.00696728378534317,
+      "gpu_down_from_captured_swiglu": 0.01028257142752409,
+      "gpu_moe_from_captured_mixed": 0.011697853915393353,
+      "gpu_shared_from_captured_mixed": 0.011252508498728275,
+      "gpu_total_from_captured_mixed": 0.011448796838521957
+    },
+    {
+      "layer": 37,
+      "positions": 9,
+      "captured_down_to_moe": 7.679908975433136e-08,
+      "captured_moe_and_shared_to_total": 0.0,
+      "gpu_swiglu_from_captured_mixed": 0.008121142163872719,
+      "gpu_down_from_captured_swiglu": 0.009886009618639946,
+      "gpu_moe_from_captured_mixed": 0.01294772606343031,
+      "gpu_shared_from_captured_mixed": 0.01158045418560505,
+      "gpu_total_from_captured_mixed": 0.012300515547394753
+    },
+    {
+      "layer": 38,
+      "positions": 9,
+      "captured_down_to_moe": 7.311088978667613e-08,
+      "captured_moe_and_shared_to_total": 0.0,
+      "gpu_swiglu_from_captured_mixed": 0.006955442484468222,
+      "gpu_down_from_captured_swiglu": 0.009637333452701569,
+      "gpu_moe_from_captured_mixed": 0.011304717510938644,
+      "gpu_shared_from_captured_mixed": 0.011801943182945251,
+      "gpu_total_from_captured_mixed": 0.01028616726398468
+    },
+    {
+      "layer": 39,
+      "positions": 1,
+      "captured_down_to_moe": 7.163605886262303e-08,
+      "captured_moe_and_shared_to_total": 0.0,
+      "gpu_swiglu_from_captured_mixed": 0.00834562350064516,
+      "gpu_down_from_captured_swiglu": 4.882768394054438e-07,
+      "gpu_moe_from_captured_mixed": 0.008022683672606945,
+      "gpu_shared_from_captured_mixed": 4.076038919720304e-07,
+      "gpu_total_from_captured_mixed": 0.004045428708195686
+    }
+  ]
+}

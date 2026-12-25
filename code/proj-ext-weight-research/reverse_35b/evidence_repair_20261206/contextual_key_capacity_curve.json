@@ -1,0 +1,203 @@
+{
+  "question": "Do contextual keys cluster more tightly than static embeddings, and does that break the write law?",
+  "keys": "source residual states at layer 38 on real text, every 1th position, PCA to d",
+  "write_law": "one neuron per fact, gate/up row = alpha*key, down column = alpha*value, forward = down @ (silu(gate@x) * (up@x))",
+  "alpha": 5.0,
+  "noise_for_noisy_keys": 0.15,
+  "records": [
+    {
+      "d": 256,
+      "N": 128,
+      "exact_key_accuracy": 0.96875,
+      "noisy_key_accuracy": 0.828125,
+      "key_overlap": {
+        "mean_cosine": 0.22923715026512437,
+        "p99_cosine": 0.7628360019565421,
+        "max_cosine": 0.9444794797823215,
+        "mean_nearest_neighbour_cosine": 0.8039276034092087
+      }
+    },
+    {
+      "d": 256,
+      "N": 256,
+      "exact_key_accuracy": 0.98828125,
+      "noisy_key_accuracy": 0.88671875,
+      "key_overlap": {
+        "mean_cosine": 0.12969891929936833,
+        "p99_cosine": 0.6995327574624066,
+        "max_cosine": 0.9493324409119023,
+        "mean_nearest_neighbour_cosine": 0.7965460887838767
+      }
+    },
+    {
+      "d": 256,
+      "N": 512,
+      "exact_key_accuracy": 0.91796875,
+      "noisy_key_accuracy": 0.81640625,
+      "key_overlap": {
+        "mean_cosine": 0.06627665125721462,
+        "p99_cosine": 0.6425444718590321,
+        "max_cosine": 0.9779986558045957,
+        "mean_nearest_neighbour_cosine": 0.8010411206987836
+      }
+    },
+    {
+      "d": 256,
+      "N": 768,
+      "exact_key_accuracy": 0.94921875,
+      "noisy_key_accuracy": 0.78515625,
+      "key_overlap": {
+        "mean_cosine": 0.06627665125721462,
+        "p99_cosine": 0.6425444718590321,
+        "max_cosine": 0.9779986558045957,
+        "mean_nearest_neighbour_cosine": 0.8010411206987836
+      }
+    },
+    {
+      "d": 512,
+      "N": 256,
+      "exact_key_accuracy": 0.99609375,
+      "noisy_key_accuracy": 0.92578125,
+      "key_overlap": {
+        "mean_cosine": 0.11340991208671299,
+        "p99_cosine": 0.6421893031630902,
+        "max_cosine": 0.9277230555337409,
+        "mean_nearest_neighbour_cosine": 0.7600219578822536
+      }
+    },
+    {
+      "d": 512,
+      "N": 512,
+      "exact_key_accuracy": 0.98828125,
+      "noisy_key_accuracy": 0.953125,
+      "key_overlap": {
+        "mean_cosine": 0.057990378711786264,
+        "p99_cosine": 0.5845010819891081,
+        "max_cosine": 0.9701435155181556,
+        "mean_nearest_neighbour_cosine": 0.7631475954487037
+      }
+    },
+    {
+      "d": 512,
+      "N": 1024,
+      "exact_key_accuracy": 0.984375,
+      "noisy_key_accuracy": 0.92578125,
+      "key_overlap": {
+        "mean_cosine": 0.057990378711786264,
+        "p99_cosine": 0.5845010819891081,
+        "max_cosine": 0.9701435155181556,
+        "mean_nearest_neighbour_cosine": 0.7631475954487037
+      }
+    },
+    {
+      "d": 512,
+      "N": 1536,
+      "exact_key_accuracy": 0.9765625,
+      "noisy_key_accuracy": 0.87890625,
+      "key_overlap": {
+        "mean_cosine": 0.057990378711786264,
+        "p99_cosine": 0.5845010819891081,
+        "max_cosine": 0.9701435155181556,
+        "mean_nearest_neighbour_cosine": 0.7631475954487037
+      }
+    },
+    {
+      "d": 1024,
+      "N": 512,
+      "exact_key_accuracy": 1.0,
+      "noisy_key_accuracy": 0.97265625,
+      "key_overlap": {
+        "mean_cosine": 0.05234580265816043,
+        "p99_cosine": 0.5308032990833313,
+        "max_cosine": 0.9600427358698126,
+        "mean_nearest_neighbour_cosine": 0.7186835640655231
+      }
+    },
+    {
+      "d": 1024,
+      "N": 1024,
+      "exact_key_accuracy": 1.0,
+      "noisy_key_accuracy": 0.98046875,
+      "key_overlap": {
+        "mean_cosine": 0.05234580265816043,
+        "p99_cosine": 0.5308032990833313,
+        "max_cosine": 0.9600427358698126,
+        "mean_nearest_neighbour_cosine": 0.7186835640655231
+      }
+    },
+    {
+      "d": 1024,
+      "N": 2048,
+      "exact_key_accuracy": 0.9921875,
+      "noisy_key_accuracy": 0.93359375,
+      "key_overlap": {
+        "mean_cosine": 0.05234580265816043,
+        "p99_cosine": 0.5308032990833313,
+        "max_cosine": 0.9600427358698126,
+        "mean_nearest_neighbour_cosine": 0.7186835640655231
+      }
+    },
+    {
+      "d": 1024,
+      "N": 2691,
+      "exact_key_accuracy": 1.0,
+      "noisy_key_accuracy": 0.9375,
+      "key_overlap": {
+        "mean_cosine": 0.05234580265816043,
+        "p99_cosine": 0.5308032990833313,
+        "max_cosine": 0.9600427358698126,
+        "mean_nearest_neighbour_cosine": 0.7186835640655231
+      }
+    },
+    {
+      "d": 2048,
+      "N": 1024,
+      "exact_key_accuracy": 1.0,
+      "noisy_key_accuracy": 0.9609375,
+      "key_overlap": {
+        "mean_cosine": 0.04933428048555624,
+        "p99_cosine": 0.49865971799689957,
+        "max_cosine": 0.9464605746540362,
+        "mean_nearest_neighbour_cosine": 0.6776225293706559
+      }
+    },
+    {
+      "d": 2048,
+      "N": 2048,
+      "exact_key_accuracy": 1.0,
+      "noisy_key_accuracy": 0.96875,
+      "key_overlap": {
+        "mean_cosine": 0.04933428048555624,
+        "p99_cosine": 0.49865971799689957,
+        "max_cosine": 0.9464605746540362,
+        "mean_nearest_neighbour_cosine": 0.6776225293706559
+      }
+    },
+    {
+      "d": 2048,
+      "N": 2691,
+      "exact_key_accuracy": 1.0,
+      "noisy_key_accuracy": 0.96484375,
+      "key_overlap": {
+        "mean_cosine": 0.04933428048555624,
+        "p99_cosine": 0.49865971799689957,
+        "max_cosine": 0.9464605746540362,
+        "mean_nearest_neighbour_cosine": 0.6776225293706559
+      }
+    },
+    {
+      "d": 2048,
+      "N": 2691,
+      "exact_key_accuracy": 1.0,
+      "noisy_key_accuracy": 0.97265625,
+      "key_overlap": {
+        "mean_cosine": 0.04933428048555624,
+        "p99_cosine": 0.49865971799689957,
+        "max_cosine": 0.9464605746540362,
+        "mean_nearest_neighbour_cosine": 0.6776225293706559
+      }
+    }
+  ],
+  "comparison": "static token embeddings gave p99 cosine 0.07-0.18 and 1.000 exact accuracy up to N=3d",
+  "note": "Noisy-key accuracy above chance is the evidence that this is a continuous function, not a lookup table."
+}

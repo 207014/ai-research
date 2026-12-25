@@ -1,0 +1,11 @@
+C12 接线修复短程冒烟（tmp 隔离数据，非正式训练，不声称能力）
+数据: tmp/smoke_world_run/train.txt = b"hello world 1+1=2\n"*40; selection=val.txt legacy
+命令: PYTHONPATH= python tmp/smoke_world.py  (world_train.main birth 30 + resume 30, world_eval.main role=selection n=64)
+
+第一次（0->60 步，pairs 默认调整前）:
+SMOOK {'first': 'completed', 'second': 'completed', 'processed': 60, 'wall_seconds': 5.074123000027612, 'ms_per_processed': 79.26597999952112, 'eval_status': 'evaluated'}
+
+第二次（60->120 步，pairs=0 后）:
+SMOOK {'first': 'completed', 'second': 'completed', 'processed': 60, 'wall_seconds': 8.061869100027252, 'ms_per_processed': 156.94913666811772, 'eval_status': 'evaluated'}
+
+判定: 续训/评测链路 completed/evaluated；速度后段 ~157ms/步（16 节点），全局串行前向+每通道经验 VM 仍主导，局部异步稀疏前向未实施，不声称速度根治。

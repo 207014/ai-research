@@ -1,0 +1,17 @@
+{
+  "task_id": "task-b495bb201926",
+  "verdict": "FAILED",
+  "rounds": 4,
+  "hint_used": 0,
+  "evidence": "[verify=FAILED] Traceback (most recent call last):\n  File \"C:\\Users\\Yangx\\AppData\\Local\\Temp\\bendid8dzd8wp.py\", line 28, in canonical\n    return json.dumps(_process_value(obj), default=_default, ensure_ascii=False).encode('utf-8')\n  File \"C:\\Users\\Yangx\\AppData\\Local\\Temp\\bendid8dzd8wp.py\", line 22, in _process_value\n    return _sort_dict(_process_value(v))\n  File \"C:\\Users\\Yangx\\AppData\\Local\\Temp\\bendid8dzd8wp.py\", line 22, in _process_value\n    return _sort_dict(_process_value(v))\n  File \"C:\\Users\\Yangx\\AppData\\Local\\Temp\\bendid8dzd8wp.py\", line 22, in _process_value\n    return _sort_dict(_process_value(v))\n  [Previous line repeated 994 more times]\n  File \"C:\\Users\\Yangx\\AppData\\Local\\Temp\\bendid8dzd8wp.py\", line 21, in _process_value\n    if isinstance(v, dict):\nRecursionError: maximum recursion depth exceeded while calling a Python object\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"C:\\scratch\\cni-x-proto\\tests\\test_canonical.py\", line 10, in <module>\n    assert canon({\"b\": 1, \"a\": 2}) == b'{\"a\":2,\"b\":1}', \"keys sorted\"\n  File \"C:\\Users\\Yangx\\AppData\\Local\\Temp\\bendid8dzd8wp.py\", line 30, in canonical\n    raise ValueError(f\"Serialization failed: {e}\") from e\nValueError: Serialization failed: maximum recursion depth exceeded while calling a Python object\n",
+  "code": "import datetime\nimport json\nimport re\nimport sys\nimport unicodedata\n\ndef canonical(obj):\n    def _default(o):\n        if isinstance(o, datetime.datetime):\n            return o.strftime('%Y-%m-%dT%H:%M:%SZ')\n        if isinstance(o, float):\n            if o.is_integer():\n                return int(o)\n            return o\n        raise TypeError(f\"Object of type {type(o).__name__} is not JSON serializable\")\n\n    def _sort_dict(d):\n        return dict(sorted(d.items()))\n\n    def _process_value(v):\n        if isinstance(v, dict):\n            return _sort_dict(_process_value(v))\n        if isinstance(v, list):\n            return [(_process_value(i) if isinstance(i, dict) else i) for i in v]\n        return v\n\n    try:\n        return json.dumps(_process_value(obj), default=_default, ensure_ascii=False).encode('utf-8')\n    except Exception as e:\n        raise ValueError(f\"Serialization failed: {e}\") from e",
+  "records": [
+    "aab27168f3214989a49627cd21740f93",
+    "3abe77e393814c13ad7cdab455616eed",
+    "8d3ac9465c05412c8f6c2d8de37f5427",
+    "3c217e3d0d3d4faab01516ccc1dc9061"
+  ],
+  "persisted": [],
+  "fell_back": false,
+  "schema_ids": []
+}

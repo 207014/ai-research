@@ -1,0 +1,31 @@
+{
+  "schema": "v5-neuron-functional-validation-v2/1",
+  "date": "2026-10-29",
+  "protocol": "docs/NEURON_FUNCTIONAL_VALIDATION_PROTOCOL_V2.md",
+  "command": "python -X utf8 tools/v5_neuron_functional_validation_v2.py",
+  "status": "failed",
+  "results": [
+    {"seed": 1,
+     "on": {"warmup_top1": 1.0, "warmup_episodes": 100, "m_nonzero_fraction": 1.0, "top1": 0.25, "coverage": 1.0, "readout_norm_p99": 0.13747794926166534},
+     "off": {"warmup_top1": 1.0, "warmup_episodes": 100, "m_nonzero_fraction": 0.0, "top1": 0.125, "coverage": 1.0, "readout_norm_p99": 0.13747794926166534},
+     "all_pass": false},
+    {"seed": 2,
+     "on": {"warmup_top1": 1.0, "warmup_episodes": 200, "m_nonzero_fraction": 1.0, "top1": 0.0, "coverage": 1.0, "readout_norm_p99": 0.1819906383752823},
+     "off": {"warmup_top1": 1.0, "warmup_episodes": 200, "m_nonzero_fraction": 0.0, "top1": 0.0, "coverage": 1.0, "readout_norm_p99": 0.1819906383752823},
+     "all_pass": false},
+    {"seed": 3,
+     "on": {"warmup_top1": 1.0, "warmup_episodes": 100, "m_nonzero_fraction": 1.0, "top1": 0.625, "coverage": 1.0, "readout_norm_p99": 0.10421644151210785},
+     "off": {"warmup_top1": 1.0, "warmup_episodes": 100, "m_nonzero_fraction": 0.0, "top1": 0.375, "coverage": 1.0, "readout_norm_p99": 0.10421644151210785},
+     "all_pass": true}
+  ],
+  "pass_count": 1,
+  "passed": false,
+  "observations": {
+    "warmup_gate": "3/3 pass (1.0)",
+    "m_nonzero": "on 3/3 = 1.0",
+    "coverage": "3/3 = 1.0",
+    "on_mean_top1": 0.2917,
+    "off_mean_top1": 0.1667
+  },
+  "decision": "fail; no tuning of lambda/lr/threshold; no rerun of V2"
+}

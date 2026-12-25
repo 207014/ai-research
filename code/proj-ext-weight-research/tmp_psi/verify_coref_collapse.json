@@ -1,0 +1,50 @@
+{
+ "seq": [
+  "小明",
+  "说",
+  "他"
+ ],
+ "per_token": [
+  {
+   "word": "小明",
+   "k_unit_nonzero_dims": 1,
+   "k_unit_argmax_dim": 511,
+   "k_unit_value_at_ri": 1.0,
+   "q_unit_value_at_ri": -0.044194,
+   "beta": 1.0
+  },
+  {
+   "word": "说",
+   "k_unit_nonzero_dims": 1,
+   "k_unit_argmax_dim": 511,
+   "k_unit_value_at_ri": -1.0,
+   "q_unit_value_at_ri": 0.044194,
+   "beta": 1.0
+  },
+  {
+   "word": "他",
+   "k_unit_nonzero_dims": 1,
+   "k_unit_argmax_dim": 511,
+   "k_unit_value_at_ri": 1.0,
+   "q_unit_value_at_ri": 0.044194,
+   "beta": 1.0
+  }
+ ],
+ "key_pair_abs_cos_min": 1.0,
+ "S_ri_row_nearest": [
+  [
+   "他",
+   0.0064
+  ],
+  [
+   "浣",
+   0.0025
+  ],
+  [
+   "重大事件",
+   0.0023
+  ]
+ ],
+ "S_ri_row_norm": 444.9460787803944,
+ "read_O_at_pronoun": "说"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": "v5-continuous-composition/1",
+  "date": "2026-10-29",
+  "protocol": "docs/CONTINUOUS_COMPOSITION_PROTOCOL.md",
+  "command": "python -X utf8 tools/v5_continuous_composition_validation.py",
+  "status": "failed",
+  "task": "two cues at different times; target=(c1+c2) mod 8",
+  "results": [
+    {"seed": 1, "top1": 0.25, "pass": false},
+    {"seed": 2, "top1": 0.265625, "pass": false},
+    {"seed": 3, "top1": 0.234375, "pass": false}
+  ],
+  "chance": 0.125,
+  "pass_count": 0,
+  "passed": false,
+  "interpretation": {
+    "not_at_chance": "trace does carry both cues",
+    "failure": "8-dim additive trace + linear readout does not separate 64 cue pairs into 8 sum classes",
+    "not_tuned": true,
+    "no_rerun": true
+  },
+  "decision": "freeze; composition needs a representational change (separate slots or nonlinear binding), not parameter tuning"
+}

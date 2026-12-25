@@ -1,0 +1,3 @@
+- insert:
+    - id: team-room
+      name: '@local/dsh-team-room'

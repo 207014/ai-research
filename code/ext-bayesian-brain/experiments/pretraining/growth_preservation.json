@@ -1,0 +1,35 @@
+{
+  "schema": "brain3-structural-growth-v1",
+  "generation": 4,
+  "event_id": "growth-1791897460-1024-to-4096",
+  "status": "candidate",
+  "operator": "latent-widen-v1",
+  "parent_checkpoint": "D:\\贝叶斯大脑\\checkpoints\\brain3_latest.pt",
+  "parent_sha256": "010c38ba414dc7f42995838ed98bc430db43e22bfe7545ec6a592335d46ab582",
+  "from_dim": 1024,
+  "to_dim": 4096,
+  "conv_channels": 128,
+  "parent_params": 76830721,
+  "child_params": 432316417,
+  "growth_seed": 20261013,
+  "preservation": {
+    "language_max_abs": 1.52587890625e-05,
+    "reasoning_max_abs": 3.814697265625e-06,
+    "final_max_abs": 3.814697265625e-06
+  },
+  "sensory_preservation": {
+    "rgb_max_abs": 7.62939453125e-06,
+    "audio_max_abs": 1.52587890625e-05,
+    "policy_write_max_abs": 0.0,
+    "policy_claim_max_abs": 0.0,
+    "policy_read_max_abs": 0.0,
+    "policy_strength_max_abs": 0.0,
+    "policy_value_max_abs": 0.0,
+    "policy_age_max_abs": 0.0
+  },
+  "retained_trained_sensory_dim": 160,
+  "episodic_policy_parameters_migrated": true,
+  "preservation_tolerance": 2e-05,
+  "inherited_global_step": 282618,
+  "inherited_seen_tokens": 1300756480
+}

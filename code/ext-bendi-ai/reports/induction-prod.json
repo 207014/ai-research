@@ -1,0 +1,24 @@
+{
+  "date": "2026-10-03",
+  "what": "自动归纳首次在生产教训上跑（用户追问\"为什么不跑\"之后）",
+  "input": {
+    "db": "prod-l3.db",
+    "episodes": "4 条 VERIFIED lesson（2 人工陷阱教训＋2 自动沉淀任务解法）",
+    "min_episodes": 3,
+    "brain": "Qwen3-4B（关思考，16K）"
+  },
+  "output": {
+    "schema_id": 1,
+    "created": true,
+    "status": "candidate",
+    "task_kind": "code",
+    "confidence": 0.5,
+    "trials": 0,
+    "title": "避免类型检查陷阱与自引用结构错误",
+    "body": "在类型检查时优先检测bool类型，避免直接使用int检查；处理自引用结构时先构建对象再赋值，防止作用域错误。"
+  },
+  "verdict": "机制全通＋质量超预期：模型自动区分了\"可泛化的陷阱\"（综合进图式）和\"一次性实例\"（fencing/chain 解法代码，未被收录）。跨语言综合（英文 lesson→中文规则）第二次出现。",
+  "isolation": "candidate，默认查询不可见，检索行为零改动。",
+  "honest_answer_to_why_not_before": "此前生产 lesson 只有 2 条（不够门槛 3），且我一直在排别的活；语料库那次是机制验证，本次才是生产首跑。门槛本身没动过（没为跑通而调参）。",
+  "next": "该图式要晋升需被试用（trial）3 次成功；试用需显式 --l2 接入生产任务。目前躺着是对的（按设计）。"
+}

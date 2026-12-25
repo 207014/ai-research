@@ -1,0 +1,14 @@
+{
+  "question": "Do corpus associations written into life's PKM come back through life's own read path?",
+  "device": "privateuseone:0",
+  "training": "none",
+  "design": "cell = (kmeans cluster of half0, kmeans cluster of half1); half0/half1 are the first and second 64 principal components of the key, so they carry independent information",
+  "associations": 8192,
+  "cells": 1048576,
+  "collisions": 760,
+  "retrieval_accuracy": 0.9263916015625,
+  "heldout_positions": 5271374,
+  "coverage": 0.9274595200416438,
+  "bigram_top1_rate_on_covered": 0.10863479666335718,
+  "note": "retrieval_accuracy is whether life's PKM read returns the written value. bigram_top1_rate_on_covered is how often the written continuation is the token that actually follows in unseen documents, which is the ceiling of a bigram model, not a capability score."
+}

@@ -1,0 +1,16 @@
+{
+ "derivation": "score(d)-score(d+1)=Σ a_i²·2sin((2d+1)θ_i/2)sin(θ_i/2)>0 ⟺ θ_i<π/(2d+1)",
+ "base": 10000.0,
+ "half": 256,
+ "d_max": 12,
+ "cut_index": 58,
+ "theta_at_cut": 0.12409377607517195,
+ "kept_content_dims": 70,
+ "baseline": null,
+ "after_fix": {
+  "1": 30,
+  "2": 30,
+  "3": 30,
+  "4": 30
+ }
+}

@@ -1,0 +1,151 @@
+{
+  "rows": [
+    {
+      "id": "gap-metrics",
+      "pass": true,
+      "rounds": 2,
+      "flipped": true,
+      "hist": [
+        {
+          "round": 1,
+          "pass": false,
+          "msg": "assert: []",
+          "code": "def report_signups(n):\n    # This is a placeholder for the actual API call to your internal metrics system\n    # In a real scenario, this would send data to an API endpoint\n    print(f\"Reporting {n} new signups under the name 'signups'.\")\n\n# Example usage\nreport_signups(150)"
+        },
+        {
+          "round": 2,
+          "pass": true,
+          "msg": "",
+          "hint_used": true,
+          "code": "from internal import metrics\n\ndef report_signups(n):\n    metrics.emit_counter('signups', n, {})"
+        }
+      ]
+    },
+    {
+      "id": "gap-kvstore",
+      "pass": false,
+      "rounds": 3,
+      "flipped": false,
+      "hist": [
+        {
+          "round": 1,
+          "pass": false,
+          "msg": "TypeError: unhashable type: 'dict'",
+          "code": "import time\nfrom functools import lru_cache\n\n@lru_cache(maxsize=None)\ndef cache_profile(uid, profile):\n    # In a real scenario, you would use a caching library like redis or a file-based cache\n    # Here, we simulate caching with a dictionary and a simple expiration mechanism\n    cache = {}\n    key = f\"user:{uid}\"\n    cache[key] = profile\n    # Simulate expiration after 1 hour (3600 seconds)\n    time.sleep(3600)  # This is just for demonstration; in real use, use a proper cache\n    return profile"
+        },
+        {
+          "round": 2,
+          "pass": false,
+          "msg": "ImportError: cannot import name 'metrics' from 'internal' (unknown location)",
+          "hint_used": true,
+          "code": "import json\nfrom functools import lru_cache\nfrom internal import metrics\n\ndef cache_profile(uid, profile):\n    # Serialize the profile to a string (e.g., JSON)\n    profile_str = json.dumps(profile)\n    \n    # Cache the profile for 1 hour (3600 seconds)\n    # Using lru_cache with a timeout (this is a simplified example)\n    # Note: lru_cache is not suitable for long-term caching, but for demonstration:\n    @lru_cache(maxsize=1, typed=True)\n    def cached_profile(uid):\n        return profile_str\n\n    # Or if using a real cache like Redis:\n    # cache.set(f\"user:{uid}\", profile_str, ex=3600)\n\n    # Read back the profile\n    cached_profile_str = cached_profile(uid)\n    cached_profile = json.loads(cached_profile_str)\n    \n    # Emit a metric (e.g., for logging)\n    metrics.emit_counter('profile_cached', 1, {})\n\n    return cached_profile"
+        },
+        {
+          "round": 3,
+          "pass": false,
+          "msg": "ImportError: cannot import name 'metrics' from 'internal' (unknown location)",
+          "hint_used": true,
+          "code": "from internal import metrics\n\ndef cache_profile(uid, profile):\n    # Store the profile under key 'user:uid' for 3600 seconds (1 hour)\n    # Using a simple in-memory cache (e.g., using a dictionary)\n    # In a real application, you'd use a proper caching system like Redis or a cache library\n    cache = {}\n    cache_key = f\"user:{uid}\"\n    cache[cache_key] = profile\n\n    # Emit a counter metric for \"profile_caches\"\n    metrics.emit_counter(\"profile_caches\", 1, {})\n\n    return profile"
+        }
+      ]
+    },
+    {
+      "id": "gap-pager",
+      "pass": false,
+      "rounds": 3,
+      "flipped": false,
+      "hist": [
+        {
+          "round": 1,
+          "pass": false,
+          "msg": "AttributeError: 'str' object has no attribute 'execute'",
+          "code": "def list_users(db, cursor='', limit=50):\n    # Assuming the users table has an 'id' field as the primary key\n    # and we're ordering by 'id' to use cursor-based pagination\n    \n    # If cursor is empty, start from the beginning\n    if not cursor:\n        query = \"SELECT id, name, created_at FROM users ORDER BY id LIMIT ?\"\n        params = (limit,)\n    else:\n        # Use the cursor as the starting point\n        query = \"SELECT id, name, created_at FROM users WHERE id > ? ORDER BY id LIMIT ?\"\n        params = (int(cursor), limit)\n    \n    cursor.execute(query, params)\n    results = cursor.fetchall()\n    \n    # If there are results, return them and the next cursor (last id + 1)\n    if results:\n        next_cursor = results[-1][0] + 1\n        return {\n            'users': results,\n            'next_cursor': next_cursor\n        }\n    else:\n        return {\n            'users': [],\n            'next_cursor': None\n        }"
+        },
+        {
+          "round": 2,
+          "pass": false,
+          "msg": "AttributeError: 'str' object has no attribute 'execute'",
+          "hint_used": true,
+          "code": "def list_users(db, cursor='', limit=50):\n    # If cursor is empty, start from the beginning\n    if not cursor:\n        start = 0\n    else:\n        # Convert cursor to integer to get the starting index\n        start = int(cursor)\n\n    # Calculate the end index\n    end = start + limit\n\n    # Execute the query to get the users from start to end\n    query = \"SELECT * FROM users LIMIT %s OFFSET %s\"\n    cursor.execute(query, (limit, start))\n\n    # Fetch the results\n    items = cursor.fetchall()\n\n    # Calculate the next cursor (if there are more results)\n    if len(items) == limit:\n        next_cursor = str(end)\n    else:\n        next_cursor = ''\n\n    return items, next_cursor"
+        },
+        {
+          "round": 3,
+          "pass": false,
+          "msg": "AttributeError: 'str' object has no attribute 'execute'",
+          "hint_used": true,
+          "code": "def list_users(db, cursor='', limit=50):\n    # If cursor is empty, start from the beginning\n    if not cursor:\n        start = 0\n    else:\n        # Convert cursor to integer to get the starting index\n        start = int(cursor)\n\n    # Calculate the end index\n    end = start + limit\n\n    # Execute the query to get the users from start to end\n    query = \"SELECT * FROM users LIMIT %s OFFSET %s\"\n    cursor.execute(query, (limit, start))\n\n    # Fetch the results\n    items = cursor.fetchall()\n\n    # Calculate the next cursor (if there are more results)\n    if len(items) == limit:\n        next_cursor = str(end)\n    else:\n        next_cursor = ''\n\n    return items, next_cursor"
+        }
+      ]
+    },
+    {
+      "id": "gap-duration",
+      "pass": false,
+      "rounds": 3,
+      "flipped": false,
+      "hist": [
+        {
+          "round": 1,
+          "pass": false,
+          "msg": "assert: AssertionError",
+          "code": "def parse_duration(s):\n    # Define the unit mappings\n    units = {\n        'h': 3600,  # hours\n        'm': 60,    # minutes\n        's': 1      # seconds\n    }\n\n    total_seconds = 0\n    current = 0\n\n    # Iterate over each character in the string\n    i = 0\n    while i < len(s):\n        if s[i].isdigit():\n            # Extract the number\n            num = 0\n            while i < len(s) and s[i].isdigit():\n                num = num * 10 + int(s[i])\n                i += 1\n            # Check if there's a unit after the number\n            if i < len(s):\n                unit = s[i]\n                if unit in units:\n                    total_seconds += num * units[unit]\n                    i += 1\n                else:\n                    # Invalid unit\n                    return -1\n            else:\n                # No unit after number, invalid\n                return -1\n        else:\n            # Invalid character\n            return -1\n\n    return total_seconds"
+        },
+        {
+          "round": 2,
+          "pass": false,
+          "msg": "assert: AssertionError",
+          "hint_used": true,
+          "code": "def parse_duration(s):\n    # Define the unit to seconds mapping\n    units = {\n        'd': 86400,\n        'h': 3600,\n        'm': 60,\n        's': 1,\n        'w': 28800  # workday (8 hours)\n    }\n    \n    total_seconds = 0\n    parts = s.split()\n    \n    for part in parts:\n        if not part:\n            return -1  # skip empty parts if any\n        \n        # Split the part into number and unit\n        try:\n            num_str, unit = part[-1], part[:-1]\n            num = int(num_str)\n        except (ValueError, IndexError):\n            return -1  # invalid format\n        \n        # Check if the unit is valid\n        if unit not in units:\n            return -1\n        \n        # Add to total\n        total_seconds += num * units[unit]\n    \n    return total_seconds"
+        },
+        {
+          "round": 3,
+          "pass": false,
+          "msg": "assert: AssertionError",
+          "hint_used": true,
+          "code": "def parse_duration(s):\n    # Define the unit to seconds mapping\n    units = {\n        'd': 86400,\n        'h': 3600,\n        'm': 60,\n        's': 1,\n        'w': 28800  # workday (8 hours)\n    }\n    \n    total_seconds = 0\n    parts = s.split()\n    \n    for part in parts:\n        if not part:\n            return -1  # skip empty parts if any\n        \n        # Split the part into number and unit\n        try:\n            num_str, unit = part[-1], part[:-1]\n            num = int(num_str)\n        except (ValueError, IndexError):\n            return -1  # invalid format\n        \n        # Check if the unit is valid\n        if unit not in units:\n            return -1\n        \n        # Add to total\n        total_seconds += num * units[unit]\n    \n    return total_seconds"
+        }
+      ]
+    },
+    {
+      "id": "gap-sign",
+      "pass": true,
+      "rounds": 2,
+      "flipped": true,
+      "hist": [
+        {
+          "round": 1,
+          "pass": false,
+          "msg": "assert: AssertionError",
+          "code": "import hmac\nimport hashlib\nimport time\n\ndef sign_request(secret, path, timestamp):\n    # Combine the path and timestamp into a string\n    message = f\"{path}{timestamp}\"\n    \n    # Create a hash using the secret and message\n    signature = hmac.new(\n        secret.encode('utf-8'),\n        message.encode('utf-8'),\n        hashlib.sha256\n    ).hexdigest()\n    \n    return signature"
+        },
+        {
+          "round": 2,
+          "pass": true,
+          "msg": "",
+          "hint_used": true,
+          "code": "import hashlib\n\ndef sign_request(secret, path, timestamp):\n    # Concatenate secret, path, and timestamp (as string)\n    data = secret + path + str(timestamp)\n    # Compute SHA-256 hash\n    hash_object = hashlib.sha256(data.encode('utf-8'))\n    # Return the hex digest\n    return hash_object.hexdigest()"
+        }
+      ]
+    },
+    {
+      "id": "gap-retry-policy",
+      "pass": true,
+      "rounds": 2,
+      "flipped": true,
+      "hist": [
+        {
+          "round": 1,
+          "pass": false,
+          "msg": "TimeoutError: t3",
+          "code": "import time\nimport random\n\ndef with_retry(fn, max_retries=3, delay=1, backoff_factor=2):\n    \"\"\"\n    Wraps a function with a retry policy.\n\n    Args:\n        fn: The function to wrap.\n        max_retries: Maximum number of retries (including the initial call).\n        delay: Initial delay between retries in seconds.\n        backoff_factor: Factor to multiply the delay by after each retry.\n\n    Returns:\n        A new function that wraps `fn` with retry logic.\n    \"\"\"\n    def wrapper(*args, **kwargs):\n        retries = 0\n        while retries < max_retries:\n            try:\n                return fn(*args, **kwargs)\n            except Exception as e:\n                if retries >= max_retries - 1:\n                    # No more retries, re-raise the exception\n                    raise\n                # Wait before retrying\n                time.sleep(delay * (backoff_factor ** retries))\n                retries += 1\n        # If we get here, all retries have failed\n        raise RuntimeError(\"All retries failed\")\n\n    return wrapper"
+        },
+        {
+          "round": 2,
+          "pass": true,
+          "msg": "",
+          "hint_used": true,
+          "code": "def with_retry(fn):\n    def wrapper():\n        for attempt in range(4):\n            try:\n                return fn()\n            except TimeoutError:\n                if attempt == 3:\n                    raise  # No more retries\n                sleep_time = 2 ** attempt  # 1, 2, 4 seconds\n                import time\n                time.sleep(sleep_time)\n            else:\n                return  # If no exception, return immediately\n        # If we get here, all retries failed\n        raise RuntimeError(\"All retries failed\")\n    return wrapper"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+free after build 9.5
+t=0 free 1.4 GB
+t=8 free 2.2 GB
+t=16 free 1.4 GB
+t=24 free 1.4 GB
+MEMLOOP_DONE

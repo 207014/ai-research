@@ -1,0 +1,22 @@
+{
+  "task_id": "task-99578f30e179",
+  "verdict": "VERIFIED",
+  "rounds": 2,
+  "hint_used": 2,
+  "evidence": "[verify=VERIFIED] VERIFIED: seq check correct\n",
+  "code": "def check_seq(events):\n    if not events:\n        return True\n    for i, event in enumerate(events):\n        if not isinstance(event, dict):\n            raise ValueError(\"All elements in events must be dicts\")\n        if 'seq' not in event:\n            raise ValueError(\"Missing 'seq' in event\")\n        if event['seq'] != i + 1:\n            raise ValueError(\"Sequence number does not match position\")\n    return True",
+  "records": [
+    "87e24dba0d0749598106ab6205ab115f",
+    "d95b5e1d58d9420abd93e72b55959766"
+  ],
+  "persisted": [
+    11
+  ],
+  "fell_back": false,
+  "schema_ids": [
+    1
+  ],
+  "trial_ids": [
+    2
+  ]
+}

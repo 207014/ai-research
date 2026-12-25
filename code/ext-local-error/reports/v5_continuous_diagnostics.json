@@ -1,0 +1,20 @@
+{
+  "schema": "v5-continuous-diagnostics/1",
+  "date": "2026-10-29",
+  "command": "python -X utf8 tools/v5_continuous_diagnostics.py",
+  "results": {
+    "delay40_on_top1": 1.0,
+    "delay40_off_top1": 0.125,
+    "delay40_chance": 0.125,
+    "binding_delay10": [
+      {"seed": 1, "failed_classes": [], "failed_pairs": []},
+      {"seed": 2, "failed_classes": [16], "failed_pairs": [[0, 2]]},
+      {"seed": 3, "failed_classes": [], "failed_pairs": []}
+    ]
+  },
+  "interpretation": {
+    "position_explanation_excluded": "same zero-input query position, off control is exactly chance; no position/leak path",
+    "unseen_cue_test": "not meaningful with all 8 one-hot cues seen; off control / cue swap is the valid diagnostic",
+    "binding_failure": "no class fails on all seeds; seed2 class16 only; random fluctuation, not systematic mixing"
+  }
+}

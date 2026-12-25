@@ -1,0 +1,35 @@
+{
+  "schema": "v5-canonical-thinkstate/2",
+  "date": "2026-10-30",
+  "command": "python -X utf8 tools/v5_canonical_thinkstate.py",
+  "status": "passed",
+  "config": {
+    "continuous_time": true,
+    "conductance_synapse": true,
+    "tau_hidden": 0.1,
+    "tau_input": 1.0,
+    "W_c_scale": 14,
+    "Q_scale": 160,
+    "max_weight": 200,
+    "sparse_readout": false,
+    "sparse_history": 8
+  },
+  "checks": {
+    "C_timeline": true,
+    "A_ticks": true,
+    "A_weights_frozen": true,
+    "A_h_changed": true,
+    "A_history_changed": true,
+    "A_finite": true,
+    "A_not_reset": true,
+    "B_state_equal": true,
+    "B_output_equal": true,
+    "B_next_state_equal": true,
+    "D_ticks_monotone": true,
+    "D_h_changed_each": true,
+    "D_no_reset": true,
+    "E_freeze_equal": true
+  },
+  "passed": true,
+  "note": "re-run under canonical tau_H=0.1; prior tau_H=1.0 acceptance does not carry over"
+}

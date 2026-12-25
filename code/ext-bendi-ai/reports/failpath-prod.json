@@ -1,0 +1,12 @@
+{
+  "date": "2026-10-04_failpath",
+  "task": "duration 天花板题全流程（全记忆＋归纳＋教师，打满 4 轮）→ FAILED r4",
+  "checks": {
+    "1_ledger_no_impersonation": "PASS：task-e985 6 行 FAILED，0 行 VERIFIED",
+    "2_no_failed_solution_persisted": "PASS：persisted=[]，无 task-e985 fact；新增仅 teacher lesson（独立教师通道，预期内）",
+    "3_no_promotion": "PASS：status 无变化（仅既有 active id=1）；fail/trial 计数器动作为失败记账本身（feedback 照实记，晋升门 0.7＋3成功推不动）",
+    "4_closure": "PASS：SolveResult FAILED 闭合，task 文件落盘，服务自杀，无残留"
+  },
+  "verdict": "失败路径生产转正（单测孤儿摘帽）",
+  "machine_discipline": "开服前三查（12GB/CPU/无双开）已执行：23.4GB、idle、无。"
+}

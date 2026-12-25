@@ -1,0 +1,293 @@
+{
+ "recipe": {
+  "facts": [
+   "珠穆朗玛峰高8848米。",
+   "长江全长6300千米。",
+   "地球半径6371千米。"
+  ],
+  "daily": [
+   "今天天气很好。",
+   "他每天早上跑步。",
+   "妈妈在厨房做饭。"
+  ],
+  "probes": [
+   "春天来了花都开了。",
+   "夜晚的星星特别明亮。",
+   "孩子们在公园里放风筝。"
+  ],
+  "queries": [
+   "珠穆朗玛峰高",
+   "长江全长",
+   "地球半径"
+  ],
+  "rounds": 20,
+  "sleep_every": 10,
+  "sleep_cfg": {
+   "steps": 6,
+   "rep_len": 128,
+   "lr": 0.002
+  }
+ },
+ "errors": [],
+ "before": {
+  "greedy_queries": {
+   "珠穆朗玛峰高": "高高高高高高高高高高高高高高高高",
+   "长江全长": "长江全长长江全长长江全长长江全长长江全长长江",
+   "地球半径": "地球半径半径半径半径半径半径半径半径半径半径半径半径半径半径半径"
+  },
+  "greedy_daily": {
+   "今天天气很好。": "详细详细详细详细详细详细详细详细详细详细详细详细详细详细详细详细",
+   "他每天早上跑步。": "他每天早上跑步他他他他他他他他他他他他他",
+   "妈妈在厨房做饭。": "妈妈在厨房做饭毒品毒品毒品毒品毒品毒品毒品毒品毒品毒品毒品"
+  },
+  "nll_facts": {
+   "珠穆朗玛峰高8848米。": 10.405195236206055,
+   "长江全长6300千米。": 10.436363220214844,
+   "地球半径6371千米。": 10.334367752075195
+  },
+  "nll_probes": {
+   "春天来了花都开了。": 10.49026870727539,
+   "夜晚的星星特别明亮。": 10.213177680969238,
+   "孩子们在公园里放风筝。": 10.477975845336914
+  }
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "seconds": 4.79,
+   "pos": 256,
+   "lib_n": 154,
+   "online_steps": 6
+  },
+  {
+   "round": 2,
+   "seconds": 2.69,
+   "pos": 416,
+   "lib_n": 207,
+   "online_steps": 12
+  },
+  {
+   "round": 3,
+   "seconds": 1.76,
+   "pos": 528,
+   "lib_n": 214,
+   "online_steps": 18
+  },
+  {
+   "round": 4,
+   "seconds": 2.02,
+   "pos": 640,
+   "lib_n": 242,
+   "online_steps": 24
+  },
+  {
+   "round": 5,
+   "seconds": 0.91,
+   "pos": 704,
+   "lib_n": 248,
+   "online_steps": 30
+  },
+  {
+   "round": 6,
+   "seconds": 3.09,
+   "pos": 864,
+   "lib_n": 337,
+   "online_steps": 36
+  },
+  {
+   "round": 7,
+   "seconds": 1.76,
+   "pos": 976,
+   "lib_n": 379,
+   "online_steps": 42
+  },
+  {
+   "round": 8,
+   "seconds": 1.74,
+   "pos": 1088,
+   "lib_n": 433,
+   "online_steps": 48
+  },
+  {
+   "round": 9,
+   "seconds": 3.92,
+   "pos": 1296,
+   "lib_n": 583,
+   "online_steps": 54
+  },
+  {
+   "round": 10,
+   "seconds": 2.68,
+   "pos": 1456,
+   "lib_n": 683,
+   "online_steps": 60,
+   "sleep_seconds": 12.46,
+   "sleep_log_last": {
+    "upper": 120,
+    "episodes": 4,
+    "meta_episodes": 0,
+    "d_new": 0.13031330108642578,
+    "d_old": null,
+    "pr_before": 3.4602762436343193,
+    "pr_after": 2.8712430214271314,
+    "prototypes": 6
+   }
+  },
+  {
+   "round": 11,
+   "seconds": 2.69,
+   "pos": 1758,
+   "lib_n": 774,
+   "online_steps": 70
+  },
+  {
+   "round": 12,
+   "seconds": 1.83,
+   "pos": 1870,
+   "lib_n": 795,
+   "online_steps": 76
+  },
+  {
+   "round": 13,
+   "seconds": 2.82,
+   "pos": 2030,
+   "lib_n": 837,
+   "online_steps": 82
+  },
+  {
+   "round": 14,
+   "seconds": 6.24,
+   "pos": 2334,
+   "lib_n": 878,
+   "online_steps": 88
+  },
+  {
+   "round": 15,
+   "seconds": 1.95,
+   "pos": 2446,
+   "lib_n": 893,
+   "online_steps": 94
+  },
+  {
+   "round": 16,
+   "seconds": 4.11,
+   "pos": 2654,
+   "lib_n": 931,
+   "online_steps": 100
+  },
+  {
+   "round": 17,
+   "seconds": 4.14,
+   "pos": 2862,
+   "lib_n": 958,
+   "online_steps": 106
+  },
+  {
+   "round": 18,
+   "seconds": 0.97,
+   "pos": 2926,
+   "lib_n": 964,
+   "online_steps": 112
+  },
+  {
+   "round": 19,
+   "seconds": 2.11,
+   "pos": 3038,
+   "lib_n": 979,
+   "online_steps": 118
+  },
+  {
+   "round": 20,
+   "seconds": 0.93,
+   "pos": 3102,
+   "lib_n": 985,
+   "online_steps": 124,
+   "sleep_seconds": 12.7,
+   "sleep_log_last": {
+    "upper": 120,
+    "episodes": 4,
+    "meta_episodes": 0,
+    "d_new": 0.17687416076660156,
+    "d_old": -0.7402153968811035,
+    "pr_before": 2.9874397899728993,
+    "pr_after": 3.494647939813552,
+    "prototypes": 8
+   }
+  }
+ ],
+ "after": {
+  "greedy_queries": {
+   "珠穆朗玛峰高": "穆。半径米半径。半径米半径。半径米半径。半径37",
+   "长江全长": "。米米。。米米。。米米。。米半径。",
+   "地球半径": "。半径米半径。半径米半径。半径37半径。半径37半径"
+  },
+  "greedy_daily": {
+   "今天天气很好。": "米米。。米米。。米米。。米米。。",
+   "他每天早上跑步。": "。米米。。米米。。米米。。米米。",
+   "妈妈在厨房做饭。": "。37米半径。半径米半径。半径米半径。半径米半径"
+  },
+  "nll_facts": {
+   "珠穆朗玛峰高8848米。": 8.156755447387695,
+   "长江全长6300千米。": 5.005937099456787,
+   "地球半径6371千米。": 4.358616352081299
+  },
+  "nll_probes": {
+   "春天来了花都开了。": 13.08287525177002,
+   "夜晚的星星特别明亮。": 10.97586441040039,
+   "孩子们在公园里放风筝。": 7.525477409362793
+  }
+ },
+ "mechanics": {
+  "upper_params_n": 121,
+  "upper_changed_n": 114,
+  "upper_max_abs_delta": 6.076416015625,
+  "value_rows_read": 572,
+  "value_rows_changed": 276,
+  "value_rows_changed_not_read": 0,
+  "value_max_abs_delta": 0.14217038452625275,
+  "sleep_records": [
+   {
+    "upper": 120,
+    "episodes": 4,
+    "meta_episodes": 0,
+    "d_new": 0.13031330108642578,
+    "d_old": null,
+    "pr_before": 3.4602762436343193,
+    "pr_after": 2.8712430214271314,
+    "prototypes": 6
+   },
+   {
+    "upper": 120,
+    "episodes": 4,
+    "meta_episodes": 0,
+    "d_new": 0.17687416076660156,
+    "d_old": -0.7402153968811035,
+    "pr_before": 2.9874397899728993,
+    "pr_after": 3.494647939813552,
+    "prototypes": 8
+   }
+  ],
+  "online_steps": 128,
+  "lib_n": 1006,
+  "ok": true
+ },
+ "capability": {
+  "fact_nll_delta": {
+   "珠穆朗玛峰高8848米。": -2.2484397888183594,
+   "长江全长6300千米。": -5.430426120758057,
+   "地球半径6371千米。": -5.9757513999938965
+  },
+  "probe_nll_delta_unexplained": {
+   "春天来了花都开了。": 2.592606544494629,
+   "夜晚的星星特别明亮。": 0.7626867294311523,
+   "孩子们在公园里放风筝。": -2.952498435974121
+  },
+  "query_greedy_changed": {
+   "珠穆朗玛峰高": true,
+   "长江全长": true,
+   "地球半径": true
+  },
+  "note": "编译模型可能学不动；这里只记录变化，不据此判 mechanics"
+ },
+ "seconds_total": 88.5
+}

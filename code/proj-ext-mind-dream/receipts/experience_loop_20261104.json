@@ -1,0 +1,1001 @@
+{
+  "kind": "experience_loop_acceptance",
+  "date": "2026-11-04",
+  "subject": "fresh SeedCore(4 nodes, 8 edges, exploration=0) + ChoiceOrgan",
+  "teacher_supplied": "only the hidden sign and the two-step score; no action list, no world laws",
+  "before": {
+    "step": 0,
+    "sequence": 0,
+    "core_digest": "eecd0c5c37f3e0b8098000719477f16a607a42cac4b8136e0445903c16c24a9c",
+    "budget": "20000"
+  },
+  "phase1": [
+    {
+      "status": "COMPLETED",
+      "m": -1,
+      "s1": -1,
+      "a1": -1.0,
+      "r1": -1.0,
+      "s2": 1,
+      "a2": -1.0,
+      "r2": 1.0,
+      "g": 0.5,
+      "d1": {
+        "status": "CERTIFIED",
+        "lower": "2/3",
+        "rival_upper": "2/3",
+        "epsilon": "0",
+        "checked_class": "core-generated-finite-candidates",
+        "work_spent": 471,
+        "work_limit": 4096,
+        "candidates": [
+          {
+            "choice": 0.0
+          },
+          {
+            "choice": -1.0
+          },
+          {
+            "choice": 1.0
+          }
+        ],
+        "bounds": [
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "support": "VALID",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "2/3",
+            "upper": "2/3",
+            "support": "VALID",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "2/3",
+            "upper": "2/3",
+            "support": "VALID",
+            "frontiers": {}
+          }
+        ]
+      },
+      "d2": {
+        "status": "CERTIFIED",
+        "lower": "1/2",
+        "rival_upper": "1/4",
+        "epsilon": "0",
+        "checked_class": "core-generated-finite-candidates",
+        "work_spent": 24,
+        "work_limit": 3625,
+        "candidates": [
+          {
+            "choice": -1.0
+          },
+          {
+            "choice": 0.0
+          },
+          {
+            "choice": 1.0
+          }
+        ],
+        "bounds": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "support": "VALID",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "1/4",
+            "upper": "1/4",
+            "support": "VALID",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "0",
+            "upper": "0",
+            "support": "VALID",
+            "frontiers": {}
+          }
+        ]
+      },
+      "belief": {
+        "terms": [
+          [
+            "obs*act",
+            "context",
+            "choice"
+          ]
+        ],
+        "coefficients": [
+          "-1"
+        ],
+        "weight": "5000/5001",
+        "laws": 3,
+        "updates": 2,
+        "status": "VALID"
+      },
+      "auth": {
+        "formed": {
+          "status": "FORMED",
+          "digest": "1fdc38cfe4f593d29f644f3637f47bd48253990c58314c49d72611101b22d9f0",
+          "laws": 3
+        },
+        "models": 3,
+        "weights": [
+          "1/3",
+          "1/3",
+          "1/3"
+        ],
+        "belief_updates": 0
+      }
+    },
+    {
+      "status": "COMPLETED",
+      "m": -1,
+      "s1": -1,
+      "a1": 1.0,
+      "r1": 1.0,
+      "s2": 1,
+      "a2": -1.0,
+      "r2": 1.0,
+      "g": 1.0,
+      "d1": {
+        "status": "CERTIFIED",
+        "lower": "10001/10002",
+        "rival_upper": "10001/13336",
+        "epsilon": "0",
+        "checked_class": "core-generated-finite-candidates",
+        "work_spent": 471,
+        "work_limit": 4096,
+        "candidates": [
+          {
+            "choice": -1.0
+          },
+          {
+            "choice": 0.0
+          },
+          {
+            "choice": 1.0
+          }
+        ],
+        "bounds": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "10003/20004",
+            "upper": "10003/20004",
+            "support": "VALID",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "10001/13336",
+            "upper": "10001/13336",
+            "support": "VALID",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "10001/10002",
+            "upper": "10001/10002",
+            "support": "VALID",
+            "frontiers": {}
+          }
+        ]
+      },
+      "d2": {
+        "status": "CERTIFIED",
+        "lower": "1",
+        "rival_upper": "3/4",
+        "epsilon": "0",
+        "checked_class": "core-generated-finite-candidates",
+        "work_spent": 24,
+        "work_limit": 3625,
+        "candidates": [
+          {
+            "choice": 1.0
+          },
+          {
+            "choice": 0.0
+          },
+          {
+            "choice": -1.0
+          }
+        ],
+        "bounds": [
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "support": "VALID",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "support": "VALID",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "1",
+            "upper": "1",
+            "support": "VALID",
+            "frontiers": {}
+          }
+        ]
+      },
+      "belief": {
+        "terms": [
+          [
+            "obs*act",
+            "context",
+            "choice"
+          ]
+        ],
+        "coefficients": [
+          "-1"
+        ],
+        "weight": "50000000/50000001",
+        "laws": 3,
+        "updates": 4,
+        "status": "VALID"
+      },
+      "auth": {
+        "formed": {
+          "status": "EXISTING",
+          "digest": "f90b050f1a393a7e46773b3ae9fe64be63c7cb071da157b5f62b60d4bfc84106",
+          "laws": 3
+        },
+        "models": 3,
+        "weights": [
+          "5000/5001",
+          "1/10002",
+          "1/10002"
+        ],
+        "belief_updates": 2
+      }
+    }
+  ],
+  "restore": {
+    "restored": true,
+    "core_digest_equal": true,
+    "state_digest_equal": true,
+    "decision_equal": true,
+    "prior_equal": true,
+    "belief_equal": true,
+    "step": 4,
+    "sequence": 19,
+    "decision_work": 3601,
+    "goal_epoch": 2,
+    "prior_digest": "52654fe37f917fa07d2fb997b3d32ab2193cd9bd70bda12a55c261494b4b63c6",
+    "belief_top": {
+      "terms": [
+        [
+          "obs*act",
+          "context",
+          "choice"
+        ]
+      ],
+      "coefficients": [
+        "-1"
+      ],
+      "weight": "50000000/50000001",
+      "laws": 3,
+      "updates": 4,
+      "status": "VALID"
+    }
+  },
+  "phase2": [
+    {
+      "status": "COMPLETED",
+      "m": 1,
+      "s1": -1,
+      "a1": 1.0,
+      "r1": -1.0,
+      "s2": 1,
+      "a2": 1.0,
+      "r2": 1.0,
+      "g": 0.5,
+      "d1": {
+        "status": "CERTIFIED",
+        "lower": "100000001/100000002",
+        "rival_upper": "100000001/133333336",
+        "epsilon": "0",
+        "checked_class": "core-generated-finite-candidates",
+        "work_spent": 471,
+        "work_limit": 4096,
+        "candidates": [
+          {
+            "choice": -1.0
+          },
+          {
+            "choice": 0.0
+          },
+          {
+            "choice": 1.0
+          }
+        ],
+        "bounds": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "100000003/200000004",
+            "upper": "100000003/200000004",
+            "support": "VALID",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "100000001/133333336",
+            "upper": "100000001/133333336",
+            "support": "VALID",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "100000001/100000002",
+            "upper": "100000001/100000002",
+            "support": "VALID",
+            "frontiers": {}
+          }
+        ]
+      },
+      "d2": {
+        "status": "CERTIFIED",
+        "lower": "1/2",
+        "rival_upper": "1/4",
+        "epsilon": "0",
+        "checked_class": "core-generated-finite-candidates",
+        "work_spent": 24,
+        "work_limit": 3625,
+        "candidates": [
+          {
+            "choice": 1.0
+          },
+          {
+            "choice": 0.0
+          },
+          {
+            "choice": -1.0
+          }
+        ],
+        "bounds": [
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "support": "VALID",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "1/4",
+            "upper": "1/4",
+            "support": "VALID",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "0",
+            "upper": "0",
+            "support": "VALID",
+            "frontiers": {}
+          }
+        ]
+      },
+      "belief": {
+        "terms": [
+          [
+            "obs*act",
+            "context",
+            "choice"
+          ]
+        ],
+        "coefficients": [
+          "-1"
+        ],
+        "weight": "100000000/100010001",
+        "laws": 3,
+        "updates": 6,
+        "status": "VALID"
+      },
+      "auth": {
+        "formed": {
+          "status": "EXISTING",
+          "digest": "c1d14d5dbf3518a1379cfa54a8b19fddca7dbe5d428020fdcdd9d1dd69060d27",
+          "laws": 3
+        },
+        "models": 3,
+        "weights": [
+          "50000000/50000001",
+          "1/100000002",
+          "1/100000002"
+        ],
+        "belief_updates": 4
+      }
+    },
+    {
+      "status": "COMPLETED",
+      "m": 1,
+      "s1": -1,
+      "a1": 1.0,
+      "r1": -1.0,
+      "s2": 1,
+      "a2": 1.0,
+      "r2": 1.0,
+      "g": 0.5,
+      "d1": {
+        "status": "CERTIFIED",
+        "lower": "200010001/200020002",
+        "rival_upper": "50001667/66673334",
+        "epsilon": "0",
+        "checked_class": "core-generated-finite-candidates",
+        "work_spent": 471,
+        "work_limit": 4096,
+        "candidates": [
+          {
+            "choice": 1.0
+          },
+          {
+            "choice": 0.0
+          },
+          {
+            "choice": -1.0
+          }
+        ],
+        "bounds": [
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "200010001/200020002",
+            "upper": "200010001/200020002",
+            "support": "VALID",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "50001667/66673334",
+            "upper": "50001667/66673334",
+            "support": "VALID",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "100020001/200020002",
+            "upper": "100020001/200020002",
+            "support": "VALID",
+            "frontiers": {}
+          }
+        ]
+      },
+      "d2": {
+        "status": "CERTIFIED",
+        "lower": "1/2",
+        "rival_upper": "1/4",
+        "epsilon": "0",
+        "checked_class": "core-generated-finite-candidates",
+        "work_spent": 24,
+        "work_limit": 3625,
+        "candidates": [
+          {
+            "choice": 1.0
+          },
+          {
+            "choice": 0.0
+          },
+          {
+            "choice": -1.0
+          }
+        ],
+        "bounds": [
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "support": "VALID",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "1/4",
+            "upper": "1/4",
+            "support": "VALID",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "0",
+            "upper": "0",
+            "support": "VALID",
+            "frontiers": {}
+          }
+        ]
+      },
+      "belief": {
+        "terms": [
+          [
+            "obs*act",
+            "context",
+            "choice"
+          ]
+        ],
+        "coefficients": [
+          "-1"
+        ],
+        "weight": "100000000/200000001",
+        "laws": 3,
+        "updates": 8,
+        "status": "VALID"
+      },
+      "auth": {
+        "formed": {
+          "status": "EXISTING",
+          "digest": "5b6593bb8ec173d126ab68acbde46340cd1cec413db9df303dca3406f5977ae2",
+          "laws": 3
+        },
+        "models": 3,
+        "weights": [
+          "100000000/100010001",
+          "10000/100010001",
+          "1/100010001"
+        ],
+        "belief_updates": 6
+      }
+    },
+    {
+      "status": "COMPLETED",
+      "m": 1,
+      "s1": -1,
+      "a1": 1.0,
+      "r1": -1.0,
+      "s2": 1,
+      "a2": 1.0,
+      "r2": 1.0,
+      "g": 0.5,
+      "d1": {
+        "status": "CERTIFIED",
+        "lower": "300000001/400000002",
+        "rival_upper": "300000001/400000002",
+        "epsilon": "0",
+        "checked_class": "core-generated-finite-candidates",
+        "work_spent": 471,
+        "work_limit": 4096,
+        "candidates": [
+          {
+            "choice": 1.0
+          },
+          {
+            "choice": 0.0
+          },
+          {
+            "choice": -1.0
+          }
+        ],
+        "bounds": [
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "300000001/400000002",
+            "upper": "300000001/400000002",
+            "support": "VALID",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "support": "VALID",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "300000001/400000002",
+            "upper": "300000001/400000002",
+            "support": "VALID",
+            "frontiers": {}
+          }
+        ]
+      },
+      "d2": {
+        "status": "CERTIFIED",
+        "lower": "1/2",
+        "rival_upper": "1/4",
+        "epsilon": "0",
+        "checked_class": "core-generated-finite-candidates",
+        "work_spent": 24,
+        "work_limit": 3625,
+        "candidates": [
+          {
+            "choice": 1.0
+          },
+          {
+            "choice": 0.0
+          },
+          {
+            "choice": -1.0
+          }
+        ],
+        "bounds": [
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "support": "VALID",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "1/4",
+            "upper": "1/4",
+            "support": "VALID",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "0",
+            "upper": "0",
+            "support": "VALID",
+            "frontiers": {}
+          }
+        ]
+      },
+      "belief": {
+        "terms": [
+          [
+            "obs*act",
+            "context",
+            "choice"
+          ]
+        ],
+        "coefficients": [
+          "1"
+        ],
+        "weight": "1000000000000/1000100000001",
+        "laws": 3,
+        "updates": 10,
+        "status": "VALID"
+      },
+      "auth": {
+        "formed": {
+          "status": "EXISTING",
+          "digest": "31633afcb57f471579bb7a75724d3be6df4c73b6561ffd81e2a33bc19e0cc214",
+          "laws": 3
+        },
+        "models": 3,
+        "weights": [
+          "100000000/200000001",
+          "100000000/200000001",
+          "1/200000001"
+        ],
+        "belief_updates": 8
+      }
+    },
+    {
+      "status": "COMPLETED",
+      "m": 1,
+      "s1": -1,
+      "a1": -1.0,
+      "r1": 1.0,
+      "s2": 1,
+      "a2": 1.0,
+      "r2": 1.0,
+      "g": 1.0,
+      "d1": {
+        "status": "CERTIFIED",
+        "lower": "2000100000001/2000200000002",
+        "rival_upper": "500016666667/666733333334",
+        "epsilon": "0",
+        "checked_class": "core-generated-finite-candidates",
+        "work_spent": 471,
+        "work_limit": 4096,
+        "candidates": [
+          {
+            "choice": 1.0
+          },
+          {
+            "choice": 0.0
+          },
+          {
+            "choice": -1.0
+          }
+        ],
+        "bounds": [
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "1000200000001/2000200000002",
+            "upper": "1000200000001/2000200000002",
+            "support": "VALID",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "500016666667/666733333334",
+            "upper": "500016666667/666733333334",
+            "support": "VALID",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "2000100000001/2000200000002",
+            "upper": "2000100000001/2000200000002",
+            "support": "VALID",
+            "frontiers": {}
+          }
+        ]
+      },
+      "d2": {
+        "status": "CERTIFIED",
+        "lower": "1",
+        "rival_upper": "3/4",
+        "epsilon": "0",
+        "checked_class": "core-generated-finite-candidates",
+        "work_spent": 24,
+        "work_limit": 3625,
+        "candidates": [
+          {
+            "choice": -1.0
+          },
+          {
+            "choice": 0.0
+          },
+          {
+            "choice": 1.0
+          }
+        ],
+        "bounds": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "support": "VALID",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "support": "VALID",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "1",
+            "upper": "1",
+            "support": "VALID",
+            "frontiers": {}
+          }
+        ]
+      },
+      "belief": {
+        "terms": [
+          [
+            "obs*act",
+            "context",
+            "choice"
+          ]
+        ],
+        "coefficients": [
+          "1"
+        ],
+        "weight": "10000000000000000/10000000100000001",
+        "laws": 3,
+        "updates": 12,
+        "status": "VALID"
+      },
+      "auth": {
+        "formed": {
+          "status": "EXISTING",
+          "digest": "f7ac024c455a1db1f08de78bd30545ba7eb240ab9a77dcf3cfede2ae18608838",
+          "laws": 3
+        },
+        "models": 3,
+        "weights": [
+          "1000000000000/1000100000001",
+          "100000000/1000100000001",
+          "1/1000100000001"
+        ],
+        "belief_updates": 10
+      }
+    }
+  ],
+  "final": {
+    "step": 12,
+    "sequence": 55,
+    "core_digest": "3c4fd9d9004c45c90a4ff8308ad1b80284d9b6af9990fd2893771cc640c7d21e",
+    "budget": "12788351/640",
+    "decision_work": 3601,
+    "belief_top": {
+      "terms": [
+        [
+          "obs*act",
+          "context",
+          "choice"
+        ]
+      ],
+      "coefficients": [
+        "1"
+      ],
+      "weight": "10000000000000000/10000000100000001",
+      "laws": 3,
+      "updates": 12,
+      "status": "VALID"
+    },
+    "posterior": {
+      "lower": "1000000000000/1000100000001",
+      "upper": "1000000000000/1000100000001",
+      "model_tail": "0",
+      "status": "VALID"
+    }
+  },
+  "tests": "126 passed",
+  "real_subject": "untouched at step 4975, sequence 13256",
+  "receipt": {
+    "kind": "experience_loop_acceptance",
+    "date": "2026-11-04",
+    "source_commit_before": "09d3103",
+    "test_suite": "126 passed",
+    "real_subject_untouched": true,
+    "real_subject_state": {
+      "step": 4975,
+      "sequence": 13256,
+      "rewrite_count": 2
+    },
+    "checks": {
+      "core_formed_world_class": "3 conditional-action-effect laws (zero and both signs)",
+      "teacher_supplied_action_list": false,
+      "first_action_checked_class": "core-generated-finite-candidates",
+      "first_action_certified": "CERTIFIED",
+      "first_action_lower_vs_wait_upper": {
+        "chosen_lower": "2/3",
+        "wait_upper": "1/2"
+      },
+      "phase1_g": [
+        0.5,
+        1.0
+      ],
+      "phase1_learned_top_law": {
+        "terms": [
+          [
+            "obs*act",
+            "context",
+            "choice"
+          ]
+        ],
+        "coefficients": [
+          "-1"
+        ],
+        "weight": "50000000/50000001",
+        "laws": 3,
+        "updates": 4,
+        "status": "VALID"
+      },
+      "restore_identity": {
+        "restored": true,
+        "core_digest_equal": true,
+        "state_digest_equal": true,
+        "decision_equal": true,
+        "prior_equal": true,
+        "belief_equal": true
+      },
+      "restore_decision_work": 3601,
+      "phase2_g": [
+        0.5,
+        0.5,
+        0.5,
+        1.0
+      ],
+      "phase2_revised_top_law": {
+        "terms": [
+          [
+            "obs*act",
+            "context",
+            "choice"
+          ]
+        ],
+        "coefficients": [
+          "1"
+        ],
+        "weight": "10000000000000000/10000000100000001",
+        "laws": 3,
+        "updates": 12,
+        "status": "VALID"
+      },
+      "phase2_final_posterior": {
+        "lower": "1000000000000/1000100000001",
+        "upper": "1000000000000/1000100000001",
+        "model_tail": "0",
+        "status": "VALID"
+      },
+      "safe_stop_test": "tests/test_experience.py::test_unproven_decision_waits_without_an_action",
+      "safe_stop_observed": [
+        "WORK_EXHAUSTED",
+        "INSUFFICIENT_BUDGET"
+      ]
+    },
+    "limitations": [
+      "finite interaction-law class (conditional action effect); a wider class needs a horizon/rule that rewards distinguishing it",
+      "fixed two-step choice protocol; the world laws are generated from the port interface, not from a teacher formula",
+      "likelihood floor 1/100 keeps alternative laws revisable after an environment change",
+      "the acceptance subject is fresh and small; real 4975 is untouched and untrained",
+      "decision work is charged as declared work units; nested certification shares one finite ledger"
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "question": "How many general blocks cover most of the actual computation, across all captured inputs?",
+  "routing_events": 280,
+  "total_selections": 12224,
+  "distinct_experts_used": 3232,
+  "experts_available": 10240,
+  "coverage_by_K": {
+    "8": 0.022578534031413612,
+    "16": 0.04155759162303665,
+    "32": 0.07460732984293193,
+    "64": 0.12851767015706805,
+    "128": 0.21793193717277487,
+    "256": 0.3424410994764398,
+    "512": 0.5114528795811518,
+    "1024": 0.7057428010471204,
+    "2048": 0.8990510471204188
+  },
+  "note": "Each routing event selects 8 of 256 experts in one layer. Coverage is the share of all selections accounted for by the K most frequently selected experts globally."
+}

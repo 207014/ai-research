@@ -1,0 +1,128 @@
+{
+  "gate": "A124_actual_m3_schur_formula_identity",
+  "proof_status": "PASSED",
+  "scope": "THEORY \u00a7\u00a740.18-40.19 algebra/implementation identity only; not the finite-lifetime Schur sign certificate",
+  "canonical_exact_layer": {
+    "semantics": "exact Q(sqrt(3)) canonical HEX7 with rational intended constants",
+    "checks": {
+      "A_invertible": true,
+      "minus_AinvB_exact": true,
+      "sum_direction_exact": true,
+      "diff_direction_exact": true,
+      "actual_probe_amplitude_exact": true,
+      "actual_probe_amplitude_derivative_exact": true,
+      "delta_a_sum_exact": true,
+      "delta_a_diff_exact_zero": true,
+      "covariance_inverse_sum_readout_exact": true,
+      "covariance_inverse_diff_readout_exact": true,
+      "sample_sum_formula_exact": true,
+      "sample_diff_formula_exact": true,
+      "sample_sum_tangent_exact": true,
+      "sample_diff_tangent_exact": true,
+      "diff_special_integrand_factor_486_exact": true,
+      "compensated_c_exact_minus_250_over_26487": true,
+      "compensated_k_raw_exact_1750_over_109": true,
+      "compensated_A00_identity_exact": true,
+      "compensated_A01_identity_exact": true,
+      "compensated_A10_identity_exact": true,
+      "compensated_A11_identity_exact": true
+    },
+    "A": [
+      [
+        "-2943/5000",
+        "0"
+      ],
+      [
+        "0",
+        "-96"
+      ]
+    ],
+    "B": [
+      [
+        "-1/20",
+        "-1/20"
+      ],
+      [
+        "-81/1250",
+        "0"
+      ]
+    ],
+    "minus_AinvB": [
+      [
+        "-250/2943",
+        "-250/2943"
+      ],
+      [
+        "-27/40000",
+        "0"
+      ]
+    ],
+    "sum_fast_direction": [
+      "-500/2943",
+      "-27/40000"
+    ],
+    "diff_fast_direction": [
+      "0",
+      "-27/40000"
+    ],
+    "probe_amplitude_at_e1": "1/9",
+    "probe_amplitude_derivative_at_e1": "4/81",
+    "delta_a_sum": "-2000/238383",
+    "delta_a_diff": "0",
+    "diff_sample_tangent_at_a_1_over_9": "486*D*dQ + 486*Q*dD",
+    "compensated_c": "-250/26487",
+    "compensated_k_raw": "1750/109"
+  },
+  "runtime_implementation_receipt": {
+    "status": "IMPLEMENTATION_IDENTITY_RECEIPT_NOT_USED_FOR_STRICT_SIGN",
+    "runtime_A": [
+      [
+        -0.5886000000000002,
+        0.0
+      ],
+      [
+        0.0,
+        -96.00000000000001
+      ]
+    ],
+    "runtime_B": [
+      [
+        -0.049999999999998636,
+        -0.04999999999999865
+      ],
+      [
+        -0.06480000000000007,
+        8.673617379884035e-19
+      ]
+    ],
+    "runtime_minus_AinvB": [
+      [
+        -0.08494733265375232,
+        -0.08494733265375234
+      ],
+      [
+        -0.0006750000000000006,
+        9.035018104045868e-21
+      ]
+    ],
+    "max_abs_A_minus_canonical_float": 1.4210854715202004e-14,
+    "max_abs_B_minus_canonical_float": 1.366962099069724e-15,
+    "max_abs_fast_minus_canonical_float": 2.3592239273284576e-15,
+    "roundoff_budget_not_a_proof_tolerance": 8.731149137020111e-11,
+    "scalar_roundoff_budget_not_a_proof_tolerance": 9.094947017729282e-13,
+    "A_B_within_receipt_budget": true,
+    "runtime_probe_amplitude": 0.11111111111111112,
+    "runtime_probe_amplitude_formula": 0.11111111111111112,
+    "runtime_probe_amplitude_formula_exact_float_equality": true,
+    "runtime_probe_amplitude_minus_canonical_1_over_9": 1.3877787807814457e-17,
+    "runtime_probe_birth_debit_plus_kappa_traceP": -2.7755575615628914e-17,
+    "runtime_live_owner_e_dot_minus_operating_surplus_max_abs": 1.3877787807814457e-17,
+    "transaction_receipts_within_roundoff_budget": true
+  },
+  "strict_sign_dependency": {
+    "uses_runtime_roundoff_receipt": false,
+    "uses_any_finite_lifetime_response_result": false,
+    "next_gate": "strict actual m3+ DC finite-probe Schur response + infinite-lifetime tail"
+  },
+  "passed": true
+}

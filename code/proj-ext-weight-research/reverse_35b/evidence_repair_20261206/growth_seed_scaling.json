@@ -1,0 +1,32 @@
+{
+  "d": 512,
+  "h": 1536,
+  "interpretation": "泛化随N衰减曲线=生长容量;高N仍高泛化=生长种子可扩展;骤降=容量墙",
+  "records": [
+    {
+      "N": 64,
+      "heldout_syn_acc": 1.0,
+      "neurons_used": 64
+    },
+    {
+      "N": 256,
+      "heldout_syn_acc": 1.0,
+      "neurons_used": 256
+    },
+    {
+      "N": 512,
+      "heldout_syn_acc": 1.0,
+      "neurons_used": 512
+    },
+    {
+      "N": 1024,
+      "heldout_syn_acc": 0.9990234375,
+      "neurons_used": 1024
+    },
+    {
+      "N": 1536,
+      "heldout_syn_acc": 0.9993489583333334,
+      "neurons_used": 1536
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "task-10de6a16c41c",
+  "verdict": "FAILED",
+  "rounds": 4,
+  "hint_used": 4,
+  "evidence": "[verify=FAILED] Traceback (most recent call last):\n  File \"C:\\scratch\\cni-x-proto\\tests\\test_dtparse.py\", line 6, in <module>\n    assert callable(fn), \"must define parse_time\"\nAssertionError: must define parse_time\n",
+  "code": "import datetime\nimport json\nimport math\n\ndef _norm(o):\n    if isinstance(o, dict):\n        return {k: _norm(v) for k, v in o.items()}\n    elif isinstance(o, (list, tuple)):\n        return [_norm(item) for item in o]\n    elif isinstance(o, datetime.datetime):\n        utc_dt = o.astimezone(datetime.timezone.utc)\n        return utc_dt.strftime(\"%Y-%m-%dT%H:%M:%SZ\")\n    elif isinstance(o, float):\n        if not math.isfinite(o):\n            raise ValueError(\"Float is not finite\")\n        return o\n    elif isinstance(o, (int, str, bool, type(None))):\n        return o\n    else:\n        raise ValueError(f\"Unsupported type: {type(o)}\")\n\ndef canonical(obj):\n    return json.dumps(_norm(obj), sort_keys=True, separators=( ',', ':' ), ensure_ascii=False).encode('utf-8')",
+  "records": [
+    "1281e0ee99bc47208e65b4c873a347c3",
+    "953f12758aa9468e9494f1f870250976",
+    "dff8888ad17b490eaf0f4e09113a6128",
+    "9d5ef5f54353454690370047e8c2e60c"
+  ],
+  "persisted": [],
+  "fell_back": false,
+  "schema_ids": [
+    1
+  ],
+  "trial_ids": [
+    7
+  ],
+  "fallback_note": ""
+}

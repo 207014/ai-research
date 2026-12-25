@@ -1,0 +1,218 @@
+{
+  "question": "With real semantic keys, how many associations fit as a function of dimension?",
+  "keys": "source token embeddings, PCA to d, unit normalised",
+  "write_law": "one neuron per fact, gate/up row = alpha*key, down column = alpha*value, forward = down @ (silu(gate@x) * (up@x))",
+  "alpha": 5.0,
+  "noise_for_noisy_keys": 0.15,
+  "records": [
+    {
+      "d": 256,
+      "N": 128,
+      "neurons": 768,
+      "exact_key_accuracy": 1.0,
+      "noisy_key_accuracy": 1.0,
+      "key_overlap": {
+        "mean_cosine": 0.00021011709550975877,
+        "p99_cosine": 0.17953589679964768,
+        "max_cosine": 0.8397456961718487,
+        "mean_nearest_neighbour_cosine": 0.22651706596613402
+      }
+    },
+    {
+      "d": 256,
+      "N": 256,
+      "neurons": 768,
+      "exact_key_accuracy": 1.0,
+      "noisy_key_accuracy": 1.0,
+      "key_overlap": {
+        "mean_cosine": -3.691380674762618e-05,
+        "p99_cosine": 0.18456463497917786,
+        "max_cosine": 0.8397456961718487,
+        "mean_nearest_neighbour_cosine": 0.24033788283665097
+      }
+    },
+    {
+      "d": 256,
+      "N": 512,
+      "neurons": 768,
+      "exact_key_accuracy": 1.0,
+      "noisy_key_accuracy": 1.0,
+      "key_overlap": {
+        "mean_cosine": -0.00032934743992690693,
+        "p99_cosine": 0.18331794665609508,
+        "max_cosine": 0.8397456961718487,
+        "mean_nearest_neighbour_cosine": 0.2742848636575984
+      }
+    },
+    {
+      "d": 256,
+      "N": 768,
+      "neurons": 768,
+      "exact_key_accuracy": 1.0,
+      "noisy_key_accuracy": 1.0,
+      "key_overlap": {
+        "mean_cosine": -0.000329347439926907,
+        "p99_cosine": 0.18331794665609508,
+        "max_cosine": 0.8397456961718487,
+        "mean_nearest_neighbour_cosine": 0.2742848636575984
+      }
+    },
+    {
+      "d": 512,
+      "N": 256,
+      "neurons": 1536,
+      "exact_key_accuracy": 1.0,
+      "noisy_key_accuracy": 0.99609375,
+      "key_overlap": {
+        "mean_cosine": 0.0001341404450369548,
+        "p99_cosine": 0.13516746828428264,
+        "max_cosine": 0.8003811719999162,
+        "mean_nearest_neighbour_cosine": 0.18273190126321856
+      }
+    },
+    {
+      "d": 512,
+      "N": 512,
+      "neurons": 1536,
+      "exact_key_accuracy": 1.0,
+      "noisy_key_accuracy": 1.0,
+      "key_overlap": {
+        "mean_cosine": -0.00013809023016463762,
+        "p99_cosine": 0.13362043039472624,
+        "max_cosine": 0.8003811719999162,
+        "mean_nearest_neighbour_cosine": 0.20989961128150775
+      }
+    },
+    {
+      "d": 512,
+      "N": 1024,
+      "neurons": 1536,
+      "exact_key_accuracy": 1.0,
+      "noisy_key_accuracy": 1.0,
+      "key_overlap": {
+        "mean_cosine": -0.00013809023016463754,
+        "p99_cosine": 0.1336204303947262,
+        "max_cosine": 0.8003811719999162,
+        "mean_nearest_neighbour_cosine": 0.20989961128150775
+      }
+    },
+    {
+      "d": 512,
+      "N": 1536,
+      "neurons": 1536,
+      "exact_key_accuracy": 1.0,
+      "noisy_key_accuracy": 0.99609375,
+      "key_overlap": {
+        "mean_cosine": -0.00013809023016463754,
+        "p99_cosine": 0.1336204303947262,
+        "max_cosine": 0.8003811719999162,
+        "mean_nearest_neighbour_cosine": 0.20989961128150775
+      }
+    },
+    {
+      "d": 1024,
+      "N": 512,
+      "neurons": 3072,
+      "exact_key_accuracy": 1.0,
+      "noisy_key_accuracy": 1.0,
+      "key_overlap": {
+        "mean_cosine": -0.00011833469559622723,
+        "p99_cosine": 0.09698825441020584,
+        "max_cosine": 0.7749222812202244,
+        "mean_nearest_neighbour_cosine": 0.15779353956045383
+      }
+    },
+    {
+      "d": 1024,
+      "N": 1024,
+      "neurons": 3072,
+      "exact_key_accuracy": 1.0,
+      "noisy_key_accuracy": 1.0,
+      "key_overlap": {
+        "mean_cosine": -0.00011833469559622727,
+        "p99_cosine": 0.09698825441020584,
+        "max_cosine": 0.7749222812202244,
+        "mean_nearest_neighbour_cosine": 0.15779353956045383
+      }
+    },
+    {
+      "d": 1024,
+      "N": 2048,
+      "neurons": 3072,
+      "exact_key_accuracy": 1.0,
+      "noisy_key_accuracy": 0.99609375,
+      "key_overlap": {
+        "mean_cosine": -0.00011833469559622723,
+        "p99_cosine": 0.09698825441020584,
+        "max_cosine": 0.7749222812202244,
+        "mean_nearest_neighbour_cosine": 0.15779353956045383
+      }
+    },
+    {
+      "d": 1024,
+      "N": 3072,
+      "neurons": 3072,
+      "exact_key_accuracy": 1.0,
+      "noisy_key_accuracy": 0.9921875,
+      "key_overlap": {
+        "mean_cosine": -0.00011833469559622723,
+        "p99_cosine": 0.09698825441020584,
+        "max_cosine": 0.7749222812202244,
+        "mean_nearest_neighbour_cosine": 0.15779353956045383
+      }
+    },
+    {
+      "d": 2048,
+      "N": 1024,
+      "neurons": 6144,
+      "exact_key_accuracy": 1.0,
+      "noisy_key_accuracy": 0.99609375,
+      "key_overlap": {
+        "mean_cosine": -0.00010861106107287567,
+        "p99_cosine": 0.0735247836405119,
+        "max_cosine": 0.7802769195400066,
+        "mean_nearest_neighbour_cosine": 0.12195998742155795
+      }
+    },
+    {
+      "d": 2048,
+      "N": 2048,
+      "neurons": 6144,
+      "exact_key_accuracy": 1.0,
+      "noisy_key_accuracy": 0.99609375,
+      "key_overlap": {
+        "mean_cosine": -0.00010861106107287566,
+        "p99_cosine": 0.0735247836405119,
+        "max_cosine": 0.7802769195400066,
+        "mean_nearest_neighbour_cosine": 0.12195998742155795
+      }
+    },
+    {
+      "d": 2048,
+      "N": 4096,
+      "neurons": 6144,
+      "exact_key_accuracy": 1.0,
+      "noisy_key_accuracy": 0.9921875,
+      "key_overlap": {
+        "mean_cosine": -0.00010861106107287566,
+        "p99_cosine": 0.0735247836405119,
+        "max_cosine": 0.7802769195400066,
+        "mean_nearest_neighbour_cosine": 0.12195998742155795
+      }
+    },
+    {
+      "d": 2048,
+      "N": 6144,
+      "neurons": 6144,
+      "exact_key_accuracy": 1.0,
+      "noisy_key_accuracy": 0.98828125,
+      "key_overlap": {
+        "mean_cosine": -0.00010861106107287569,
+        "p99_cosine": 0.0735247836405119,
+        "max_cosine": 0.7802769195400066,
+        "mean_nearest_neighbour_cosine": 0.12195998742155795
+      }
+    }
+  ],
+  "note": "Real embeddings replace the artificial clusters used earlier (cosine 0.7-0.9 within a cluster). The overlap numbers here show how severe real semantic overlap actually is."
+}

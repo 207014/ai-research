@@ -1,0 +1,245 @@
+{
+  "schema": "brain3-pretraining-lr-calibration/v1",
+  "plan_identity": "0d1c5f7df2ba87d1bd57a9045dfefb626e1faefc8c56fbd1e2eaf04dce6fc029",
+  "corpus_id": "30c3f1837008cea343d1ee13acc049a11737bb99611f8f741c04cfb6cd500101",
+  "results": [
+    {
+      "peak_lr": 1.8e-06,
+      "baseline": {
+        "identity": "ea8196a297793f5a4b8f11eb3dc7b3ce4ed042230808f8ca38be0e559bf41d71:44:512:0,1,2",
+        "language_ce": 4.05245231678638,
+        "ppl": {
+          "language": 57.53838652408988,
+          "1": 42.026964812597406,
+          "2": 42.7393200160815
+        },
+        "language_domain_ce": {
+          "ultrafineweb_zh": 6.334090440007339,
+          "ultrafineweb_en_l1hq": 3.3326893188715445,
+          "github_code_codeparrot": 3.7569578286486363,
+          "wikipedia": 4.2511607429519325,
+          "pes2o_academic": 4.040579958204654,
+          "arxiv": 3.58267856903972,
+          "cosmopedia_v2": 3.3718971804863322,
+          "finemath_4plus": 3.622906649415974,
+          "algebraic_stack": 4.280627226409614,
+          "open_web_math": 3.5227548259578336,
+          "gutenberg_en": 4.480632744656617
+        },
+        "mean_ce": {
+          "language": 4.05245231678638,
+          "1": 3.738311431624673,
+          "2": 3.755119339986281
+        },
+        "blocks": 44,
+        "tokens_per_block": 512,
+        "seconds": 1.9514808999956585
+      },
+      "final": {
+        "identity": "ea8196a297793f5a4b8f11eb3dc7b3ce4ed042230808f8ca38be0e559bf41d71:44:512:0,1,2",
+        "language_ce": 4.052090183184084,
+        "ppl": {
+          "language": 57.51755371326568,
+          "1": 42.04013931789731,
+          "2": 42.74304850511727
+        },
+        "language_domain_ce": {
+          "ultrafineweb_zh": 6.332383366713552,
+          "ultrafineweb_en_l1hq": 3.334840957432577,
+          "github_code_codeparrot": 3.755407344571765,
+          "wikipedia": 4.250063005958751,
+          "pes2o_academic": 4.041008518166738,
+          "arxiv": 3.57827370600691,
+          "cosmopedia_v2": 3.377080689670988,
+          "finemath_4plus": 3.6256929461036878,
+          "algebraic_stack": 4.279582103871086,
+          "open_web_math": 3.521180751972236,
+          "gutenberg_en": 4.477478624556629
+        },
+        "mean_ce": {
+          "language": 4.052090183184084,
+          "1": 3.738624859939922,
+          "2": 3.755206574093212
+        },
+        "blocks": 44,
+        "tokens_per_block": 512,
+        "seconds": 2.04200519999722
+      },
+      "training_seconds": 40.77030130001367,
+      "optimized_updates": 30,
+      "cursor": 30,
+      "language_blocks": 24,
+      "global_step": 282648,
+      "finite_updates": true,
+      "full_optimizer_states": true,
+      "status": "bounded_pause",
+      "checkpoint": "D:\\贝叶斯大脑\\experiments\\pretraining\\calibration_step.pt",
+      "clocks": {
+        "training": 40.77030130001367,
+        "validation": 3.9934860999928787,
+        "persistence": 12.374000399984652
+      },
+      "confirmation": null
+    },
+    {
+      "peak_lr": 1e-05,
+      "baseline": {
+        "identity": "ea8196a297793f5a4b8f11eb3dc7b3ce4ed042230808f8ca38be0e559bf41d71:44:512:0,1,2",
+        "language_ce": 4.05245231678638,
+        "ppl": {
+          "language": 57.53838652408988,
+          "1": 42.026964812597406,
+          "2": 42.7393200160815
+        },
+        "language_domain_ce": {
+          "ultrafineweb_zh": 6.334090440007339,
+          "ultrafineweb_en_l1hq": 3.3326893188715445,
+          "github_code_codeparrot": 3.7569578286486363,
+          "wikipedia": 4.2511607429519325,
+          "pes2o_academic": 4.040579958204654,
+          "arxiv": 3.58267856903972,
+          "cosmopedia_v2": 3.3718971804863322,
+          "finemath_4plus": 3.622906649415974,
+          "algebraic_stack": 4.280627226409614,
+          "open_web_math": 3.5227548259578336,
+          "gutenberg_en": 4.480632744656617
+        },
+        "mean_ce": {
+          "language": 4.05245231678638,
+          "1": 3.738311431624673,
+          "2": 3.755119339986281
+        },
+        "blocks": 44,
+        "tokens_per_block": 512,
+        "seconds": 1.8959436000150163
+      },
+      "final": {
+        "identity": "ea8196a297793f5a4b8f11eb3dc7b3ce4ed042230808f8ca38be0e559bf41d71:44:512:0,1,2",
+        "language_ce": 4.074002048592194,
+        "ppl": {
+          "language": 58.79177996345154,
+          "1": 43.15229142752599,
+          "2": 43.8234196972302
+        },
+        "language_domain_ce": {
+          "ultrafineweb_zh": 6.330972511007828,
+          "ultrafineweb_en_l1hq": 3.382195877702269,
+          "github_code_codeparrot": 3.782188997809901,
+          "wikipedia": 4.272334447812194,
+          "pes2o_academic": 4.051584680486332,
+          "arxiv": 3.589754884723581,
+          "cosmopedia_v2": 3.418020408914047,
+          "finemath_4plus": 3.654895819796508,
+          "algebraic_stack": 4.300683068202666,
+          "open_web_math": 3.5384350084278684,
+          "gutenberg_en": 4.4929568296309315
+        },
+        "mean_ce": {
+          "language": 4.074002048592194,
+          "1": 3.764735519886017,
+          "2": 3.7801683707670732
+        },
+        "blocks": 44,
+        "tokens_per_block": 512,
+        "seconds": 1.992378800001461
+      },
+      "training_seconds": 40.69811169998138,
+      "optimized_updates": 30,
+      "cursor": 30,
+      "language_blocks": 24,
+      "global_step": 282648,
+      "finite_updates": true,
+      "full_optimizer_states": true,
+      "status": "bounded_pause",
+      "checkpoint": "D:\\贝叶斯大脑\\experiments\\pretraining\\calibration_step.pt",
+      "clocks": {
+        "training": 40.69811169998138,
+        "validation": 3.8883224000164773,
+        "persistence": 14.028594500006875
+      },
+      "confirmation": null
+    },
+    {
+      "peak_lr": 3e-05,
+      "baseline": {
+        "identity": "ea8196a297793f5a4b8f11eb3dc7b3ce4ed042230808f8ca38be0e559bf41d71:44:512:0,1,2",
+        "language_ce": 4.05245231678638,
+        "ppl": {
+          "language": 57.53838652408988,
+          "1": 42.026964812597406,
+          "2": 42.7393200160815
+        },
+        "language_domain_ce": {
+          "ultrafineweb_zh": 6.334090440007339,
+          "ultrafineweb_en_l1hq": 3.3326893188715445,
+          "github_code_codeparrot": 3.7569578286486363,
+          "wikipedia": 4.2511607429519325,
+          "pes2o_academic": 4.040579958204654,
+          "arxiv": 3.58267856903972,
+          "cosmopedia_v2": 3.3718971804863322,
+          "finemath_4plus": 3.622906649415974,
+          "algebraic_stack": 4.280627226409614,
+          "open_web_math": 3.5227548259578336,
+          "gutenberg_en": 4.480632744656617
+        },
+        "mean_ce": {
+          "language": 4.05245231678638,
+          "1": 3.738311431624673,
+          "2": 3.755119339986281
+        },
+        "blocks": 44,
+        "tokens_per_block": 512,
+        "seconds": 1.9287447000097018
+      },
+      "final": {
+        "identity": "ea8196a297793f5a4b8f11eb3dc7b3ce4ed042230808f8ca38be0e559bf41d71:44:512:0,1,2",
+        "language_ce": 4.176814819183919,
+        "ppl": {
+          "language": 65.15798238116436,
+          "1": 47.79993220560125,
+          "2": 48.375135755723655
+        },
+        "language_domain_ce": {
+          "ultrafineweb_zh": 6.356346891817514,
+          "ultrafineweb_en_l1hq": 3.540014158722939,
+          "github_code_codeparrot": 3.9088096544000734,
+          "wikipedia": 4.3735306174321185,
+          "pes2o_academic": 4.127283383722174,
+          "arxiv": 3.700959565821459,
+          "cosmopedia_v2": 3.5738528973902275,
+          "finemath_4plus": 3.765303818913589,
+          "algebraic_stack": 4.395109053460586,
+          "open_web_math": 3.613665914815466,
+          "gutenberg_en": 4.59008705452697
+        },
+        "mean_ce": {
+          "language": 4.176814819183919,
+          "1": 3.8670242212035437,
+          "2": 3.878985957665877
+        },
+        "blocks": 44,
+        "tokens_per_block": 512,
+        "seconds": 1.898660300008487
+      },
+      "training_seconds": 44.18287149994285,
+      "optimized_updates": 30,
+      "cursor": 30,
+      "language_blocks": 24,
+      "global_step": 282648,
+      "finite_updates": true,
+      "full_optimizer_states": true,
+      "status": "bounded_pause",
+      "checkpoint": "D:\\贝叶斯大脑\\experiments\\pretraining\\calibration_step.pt",
+      "clocks": {
+        "training": 44.18287149994285,
+        "validation": 3.8274050000181887,
+        "persistence": 17.799851399991894
+      },
+      "confirmation": null
+    }
+  ],
+  "selected_lr": 1.8e-06,
+  "selected_checkpoint_sha256": "01b95d6998efc587a1ac1e58df164a15509afc76ba65e6b185c78b80e6043088",
+  "calibration_total_wall_seconds": 243.87298559999908,
+  "scope": "inherited 4096 model, identical new text and optimizer origin"
+}

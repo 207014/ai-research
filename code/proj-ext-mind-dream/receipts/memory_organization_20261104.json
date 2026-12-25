@@ -1,0 +1,46 @@
+{
+  "receipt": {
+    "kind": "unified_memory_organization_v1",
+    "date": "2026-11-04",
+    "source_commit_before": "7e6987a",
+    "scope": "first rewriteable memory-organization program: eviction choice moves from fixed host heuristic into rules['memory']",
+    "design": "docs/MEMORY_ORGANIZATION_DESIGN.md",
+    "real_subject_untouched": true,
+    "mechanism": {
+      "rule_name": "memory",
+      "executor": "existing machine.execute, same fuel/capacity as other rules",
+      "inputs": ["state.updates", "state.bytes", "state.budget", "state.forgetting",
+                 "state.context_dropped", "state.views", "state.programs", "state.modes"],
+      "outputs": ["w.count", "w.weight", "w.size", "w.program"],
+      "output_bounds": [-8, 8],
+      "view_key_score": "w.count*log2(1+count) + w.weight*view_weight + w.size*size_kb",
+      "program_score": "w.program*program_weight",
+      "tie_break": "candidate key or expression string, ascending",
+      "default_coefficients": {"count": 1.0, "weight": 0.0, "size": 0.0, "program": 1.0},
+      "rewrite_path": "same rule rewrite and certificate; grammar can also reset it",
+      "accounting_unchanged": "forgetting still settled by _forget_view_key/_forget_program: weight falls, freed mass returns to unknown, renormalize, counters advance"
+    },
+    "impact_check": {
+      "method": "one targeted check, not a test-suite run",
+      "default_equals_explicit_default_bytes": true,
+      "inverted_policy_changes_eviction_set": true,
+      "evictions_default_vs_inverted": [3760, 2208],
+      "no_rule_policy": {"count": 1.0, "weight": 0.0, "size": 0.0, "program": 1.0},
+      "rewritten_policy": {"count": -1.0, "weight": 0.0, "size": 0.0, "program": 1.0},
+      "persists_through_state_dict": true
+    },
+    "not_done": [
+      "memory formation: which feature pairs become views, program seeding grammar",
+      "memory retrieval: aggregation order and smoothing",
+      "memory record object model (keys, links, indexes) still fixed",
+      "no real certificate-accepted organization rewrite yet"
+    ],
+    "five_checks": {
+      "one_core": "rule lives in c.rules, no new module",
+      "organ": "no new organ, same experience stream",
+      "learnable": "same rule rewrite and certificate; default is a birth value and can be reset",
+      "not_frozen": "organization objects still fixed; listed as unfinished",
+      "delete_it": "removing the rule returns to default coefficients, same core"
+    }
+  }
+}

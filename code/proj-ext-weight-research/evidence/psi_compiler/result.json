@@ -1,0 +1,18 @@
+{
+ "ModAdd(p=23,K=11)": {
+  "acc": 1.0,
+  "params": 1012
+ },
+ "ModAdd(p=17,K=8)": {
+  "acc": 1.0,
+  "params": 544
+ },
+ "ModAdd(p=13,K=6)": {
+  "acc": 1.0,
+  "params": 312
+ },
+ "ModAdd(p=7,K=3)": {
+  "acc": 1.0,
+  "params": 84
+ }
+}

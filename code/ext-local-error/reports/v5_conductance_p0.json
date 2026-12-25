@@ -1,0 +1,34 @@
+{
+  "schema": "v5-conductance-p0/1",
+  "date": "2026-10-29",
+  "protocol": "docs/CONDUCTANCE_NEURON_THEORY.md",
+  "command": "python -X utf8 tools/v5_conductance_p0.py",
+  "status": "representation_passed_not_specific",
+  "config": {
+    "n_cells": 64,
+    "input_dim": 8,
+    "dt": 0.1,
+    "tau_g": 0.5,
+    "delays": [5, 5],
+    "w": "per-synapse uniform random 0.5-1.5",
+    "E": "fixed random +/-1",
+    "V_features": "64-dim membrane potential",
+    "readout": "linear, full fit 3000 SGD steps"
+  },
+  "results": [
+    {"seed": 1, "conductance": {"rank": 64, "affine_rank": 64, "condition": 6035.8, "top1": 1.0},
+     "additive_control": {"rank": 64, "affine_rank": 64, "condition": 31131.3, "top1": 1.0}},
+    {"seed": 2, "conductance": {"rank": 64, "affine_rank": 64, "condition": 4339.1, "top1": 1.0},
+     "additive_control": {"rank": 64, "affine_rank": 64, "condition": 34976.0, "top1": 1.0}},
+    {"seed": 3, "conductance": {"rank": 64, "affine_rank": 64, "condition": 8634.2, "top1": 1.0},
+     "additive_control": {"rank": 64, "affine_rank": 64, "condition": 5883.5, "top1": 1.0}}
+  ],
+  "root_fix": "w=1 made all cues have identical conductance amplitude, collapsing V to rank 8; per-synapse heterogeneous w restored rank 64",
+  "conclusions": {
+    "conductance_representation": "passes 3/3: rank 64, affine rank 64, top1 1.0",
+    "conductance_necessary": false,
+    "reason": "additive 64-dim control also passes 3/3; this task does not require conductance nonlinearity",
+    "no_tuning": true
+  },
+  "next": "build a same-sum/different-ratio task where additive input is mathematically unable to separate, then compare conductance vs additive"
+}

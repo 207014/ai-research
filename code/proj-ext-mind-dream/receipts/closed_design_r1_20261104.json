@@ -1,0 +1,24 @@
+{
+  "receipt": {
+    "kind": "closed_design_r1",
+    "date": "2026-11-04",
+    "source_commit_before": "6b03186",
+    "plan": "docs/THEORY_ALIGNMENT_PLAN.md section 9",
+    "real_subject_untouched": true,
+    "corrections": {
+      "record_vs_unit": "withdrawn: a record (K,Theta,L) is an encoding of the belief b, not isomorphic to a unit (x,theta,E); the operations on b are programs in c",
+      "truncation_bound": "proved: TV(p,q) <= m for omitted mass m, and |E_pG - E_qG| <= H*m over a frozen H-step horizon for G in [0,1]; production snapshots are untruncated (m=0); not yet consumed by certificates",
+      "merge_bound": "no static bound exists because the representative keeps being updated; epsilon is a detector. merge_bound renamed to merge_threshold + merge_count in the model and snapshot",
+      "migration": "table of what is enforced (identity, event position, authorization, in-flight action, recoverable computation, risk) and what is not (read semantics of b under structural change)",
+      "task_free": "requires a declared future-task set, resources and safety constraints before any regret criterion is defined",
+      "record_shape": "the interface must not assume (K,Theta,L); it is one instance, not the final memory form"
+    },
+    "code_change": "naming and recording only; learning, merge and forgetting criteria unchanged",
+    "checks": {"tests": "tests/test_experience.py 6 passed"},
+    "open": [
+      "truncation bound not yet wired into value certificates",
+      "merge fidelity to the unmerged model is unproven",
+      "general structure growth and task-free learning remain unimplemented"
+    ]
+  }
+}

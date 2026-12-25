@@ -1,0 +1,94 @@
+{
+ "design": "行为级验收：残差→已验证输出头→词表top1/top5，对照原版真词；留一dump交叉，覆盖全部位置",
+ "n_total": 7,
+ "orig_top1": "7/7",
+ "proj_top1": "2/7",
+ "proj_top5": "2/7",
+ "note": "拟合位置数远小于512，基秩受样本封顶(basis_rank)，结论须按此限定",
+ "rows": [
+  {
+   "dump": "activations",
+   "pos": 0,
+   "truth": 96732,
+   "orig_top1": 96732,
+   "proj_top1": 96732,
+   "orig_ok": true,
+   "proj_ok": true,
+   "proj_top5_ok": true,
+   "basis_rank": 6,
+   "n_fit": 6
+  },
+  {
+   "dump": "code",
+   "pos": 0,
+   "truth": 33932,
+   "orig_top1": 33932,
+   "proj_top1": 9616,
+   "orig_ok": true,
+   "proj_ok": false,
+   "proj_top5_ok": false,
+   "basis_rank": 6,
+   "n_fit": 6
+  },
+  {
+   "dump": "dialogue",
+   "pos": 0,
+   "truth": 98692,
+   "orig_top1": 98692,
+   "proj_top1": 2062,
+   "orig_ok": true,
+   "proj_ok": false,
+   "proj_top5_ok": false,
+   "basis_rank": 6,
+   "n_fit": 6
+  },
+  {
+   "dump": "fact",
+   "pos": 0,
+   "truth": 98116,
+   "orig_top1": 98116,
+   "proj_top1": 10992,
+   "orig_ok": true,
+   "proj_ok": false,
+   "proj_top5_ok": false,
+   "basis_rank": 6,
+   "n_fit": 6
+  },
+  {
+   "dump": "math",
+   "pos": 0,
+   "truth": 22,
+   "orig_top1": 22,
+   "proj_top1": 2062,
+   "orig_ok": true,
+   "proj_ok": false,
+   "proj_top5_ok": false,
+   "basis_rank": 6,
+   "n_fit": 6
+  },
+  {
+   "dump": "reason",
+   "pos": 0,
+   "truth": 96732,
+   "orig_top1": 96732,
+   "proj_top1": 96732,
+   "orig_ok": true,
+   "proj_ok": true,
+   "proj_top5_ok": true,
+   "basis_rank": 6,
+   "n_fit": 6
+  },
+  {
+   "dump": "translate",
+   "pos": 0,
+   "truth": 99203,
+   "orig_top1": 99203,
+   "proj_top1": 10992,
+   "orig_ok": true,
+   "proj_ok": false,
+   "proj_top5_ok": false,
+   "basis_rank": 6,
+   "n_fit": 6
+  }
+ ]
+}

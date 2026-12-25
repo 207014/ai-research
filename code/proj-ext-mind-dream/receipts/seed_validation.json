@@ -1,0 +1,1797 @@
+{
+  "project_charter": "docs/PROJECT_CHARTER.md",
+  "schema": 1,
+  "scope": "bounded numeric and raw-character seed verification",
+  "generated_at_utc": "2026-11-02T18:46:44.135226+00:00",
+  "python": "3.10.11",
+  "platform": "Windows-10-10.0.22631-SP0",
+  "git_head_at_verification": "1e96d4eeafce415b6b1b7b60b7fdd9eda768a02c",
+  "source_sha256": {
+    "AGENTS.md": "9445d300c2277d8e48104f661f052dea88795a0cc80c5cf39123020727056854",
+    "mind_seed/__init__.py": "43eab26ab82052619c88bcba24d6f215b39d5a8f02d6ae43e0a7705f8c4e33e5",
+    "mind_seed/checkpoint.py": "53011226a4497d419ce96427253354ba4d85b0c4ebba985fafe80ec0fc2ff939",
+    "mind_seed/cli.py": "5b468621f185d28985ce457b0da95e523611497b1a274708de51cf5f42238ab1",
+    "mind_seed/core.py": "4131f3042509cd763f7f6cfc28a6d36433dda044987de8f1f0bf4dc3a3e8efd5",
+    "mind_seed/gate.py": "581de6c9ff25fd7052580b4c17aac709f1ae0389c08a9b5080c138cccb787073",
+    "mind_seed/machine.py": "488f00718d7d7f0c5c260299da1ab3182be3871463a99327654da737bbf03190",
+    "mind_seed/organ.py": "a8b5623d23ac5ae781ab8ce001a7602aa6986bbf920183bf27c39b58d7e2b4fa",
+    "mind_seed/runtime.py": "b58d301f42ec9c7767363e24babba720850977389449e6d92a1a1ae5a17bb71c",
+    "mind_seed/schema.py": "ffbe2b18426d73a8c24fc8553ad6e448b532743983e6892e76ca47123bd94cc7",
+    "docs/PROJECT_CHARTER.md": "09c6b8c2250cfd369ea7bd881ea5ba99af22cef597f87431c73403e810aff9f5",
+    "docs/SEED_CORE_SPEC.md": "94b42f3a64dd343ff759ba5dfd52638f7efa5f5f5e55d8b165f88a12d7af3c1f",
+    "pyproject.toml": "0f54488876a5ff0634ccd599e12bcb5c039522f1b961b39d57e144f5d67b6d5c",
+    "scripts/verify_seed.py": "1fa7d3c0595fef7aeda4baac73edb251aff018e921945d0c62ece60a33a4b96a",
+    "tests/test_character.py": "5e70e40c3a650367bed6eaba50bface816cfb8a2f139e59fe5324fdf7c61b246",
+    "tests/test_life.py": "bd4030e6847abe26d505a5ea8b4dc67a273868a622903c47e952d2532f922d2d",
+    "tests/test_organism.py": "9025412472a72829bc69326c3f19061fd4f428611bd5c144dae68a2cd82a63ff",
+    "tests/test_seed.py": "0d49d0b739fe963c3c339e03e9c3bcc8fd7900f6ccd42bae66d1af7bbb868f09"
+  },
+  "tests": {
+    "arguments": [
+      "-m",
+      "pytest",
+      "-q",
+      "--basetemp=D:\\幻梦\\work\\verification\\pytest"
+    ],
+    "exit_code": 0,
+    "output": "........................................................................ [ 87%]\n..........                                                               [100%]\n82 passed in 18.39s"
+  },
+  "learning_metrics": [
+    {
+      "seed": 0,
+      "gain": -0.4,
+      "training_steps": 1400,
+      "prediction_samples": 240,
+      "goal_samples": 240,
+      "trained_prediction_mae": 0.009066098269399688,
+      "zero_lr_prediction_mae": 0.2082299729397829,
+      "trained_goal_mae": 0.015751674881454316,
+      "zero_lr_goal_mae": 0.4680265839248354,
+      "prediction_improvement_fraction": 0.956461127370835,
+      "goal_improvement_fraction": 0.9663444867824346,
+      "learned_action_effect": -0.41572474237517054,
+      "initial_digest": "9aad5890b114cf9bef5c6cdad97be9f824507fc96f7a91feb4fa4bb9050fa638",
+      "trained_digest": "00cdbd16b4aad50427e031b676d4108576b2042595a303b5f6e651dde80b2564"
+    },
+    {
+      "seed": 0,
+      "gain": 0.4,
+      "training_steps": 1400,
+      "prediction_samples": 240,
+      "goal_samples": 240,
+      "trained_prediction_mae": 0.010158024328348302,
+      "zero_lr_prediction_mae": 0.20433491651912436,
+      "trained_goal_mae": 0.016109588136146498,
+      "zero_lr_goal_mae": 0.3319734160751648,
+      "prediction_improvement_fraction": 0.9502873786752075,
+      "goal_improvement_fraction": 0.9514732585319452,
+      "learned_action_effect": 0.4237854234518546,
+      "initial_digest": "9aad5890b114cf9bef5c6cdad97be9f824507fc96f7a91feb4fa4bb9050fa638",
+      "trained_digest": "01d7016d2eecd60290e78e0dd3cda8f4bc6f229347339c913ccc8688b251bf01"
+    },
+    {
+      "seed": 7,
+      "gain": -0.4,
+      "training_steps": 1400,
+      "prediction_samples": 240,
+      "goal_samples": 240,
+      "trained_prediction_mae": 0.008110289163479185,
+      "zero_lr_prediction_mae": 0.21238876662381356,
+      "trained_goal_mae": 0.013802300034649198,
+      "zero_lr_goal_mae": 0.4680265839248354,
+      "prediction_improvement_fraction": 0.9618139448126074,
+      "goal_improvement_fraction": 0.9705095810607506,
+      "learned_action_effect": -0.4135650110335722,
+      "initial_digest": "05549ed38e0df5e68b76675182438cec622c6a96987bc5a651f2e86ecf221afa",
+      "trained_digest": "ee7e4e7729e86e541e105f515a99ea49eb5404fca0a654bc82ce17704b4e8a8e"
+    },
+    {
+      "seed": 7,
+      "gain": 0.4,
+      "training_steps": 1400,
+      "prediction_samples": 240,
+      "goal_samples": 240,
+      "trained_prediction_mae": 0.008035623294710826,
+      "zero_lr_prediction_mae": 0.20716411671195015,
+      "trained_goal_mae": 0.013737229731844635,
+      "zero_lr_goal_mae": 0.3319734160751648,
+      "prediction_improvement_fraction": 0.9612113167943853,
+      "goal_improvement_fraction": 0.9586194885896095,
+      "learned_action_effect": 0.41685610452754895,
+      "initial_digest": "05549ed38e0df5e68b76675182438cec622c6a96987bc5a651f2e86ecf221afa",
+      "trained_digest": "d5169047f62b569b0640cdc5657f1f11251324112bb88745f9255b5d53a39e46"
+    },
+    {
+      "seed": 19,
+      "gain": -0.4,
+      "training_steps": 1400,
+      "prediction_samples": 240,
+      "goal_samples": 240,
+      "trained_prediction_mae": 0.008296516997902851,
+      "zero_lr_prediction_mae": 0.20994179917969163,
+      "trained_goal_mae": 0.014730175426966828,
+      "zero_lr_goal_mae": 0.4680265839248354,
+      "prediction_improvement_fraction": 0.9604818238658526,
+      "goal_improvement_fraction": 0.9685270539475755,
+      "learned_action_effect": -0.4162553886401461,
+      "initial_digest": "1cc585e128040132915a7af417206509243bfee06bd41df15196dd5d264cabe9",
+      "trained_digest": "d9a09b40cdfc403e20e64e506a957a4bb01cf080ee5705f6c194d3ad147ddedf"
+    },
+    {
+      "seed": 19,
+      "gain": 0.4,
+      "training_steps": 1400,
+      "prediction_samples": 240,
+      "goal_samples": 240,
+      "trained_prediction_mae": 0.009251810257186391,
+      "zero_lr_prediction_mae": 0.20564871252761802,
+      "trained_goal_mae": 0.015214101173858399,
+      "zero_lr_goal_mae": 0.3319734160751648,
+      "prediction_improvement_fraction": 0.9550115819181513,
+      "goal_improvement_fraction": 0.9541707244100123,
+      "learned_action_effect": 0.42128970723228537,
+      "initial_digest": "1cc585e128040132915a7af417206509243bfee06bd41df15196dd5d264cabe9",
+      "trained_digest": "1c826aa364c237335447e37235ef2f9788e42f55a1c7c4613e28b386ba3ccd80"
+    }
+  ],
+  "process_resume": {
+    "split_steps": [
+      23,
+      41
+    ],
+    "continuous_steps": 64,
+    "split_runtime_digest": "d4324924f52e164b8601c2437753176b70c9dce3ec9d21c4ee47195e21983d33",
+    "continuous_runtime_digest": "d4324924f52e164b8601c2437753176b70c9dce3ec9d21c4ee47195e21983d33",
+    "identical": true,
+    "exit_codes": [
+      0,
+      0,
+      0
+    ],
+    "certified_rewrites": 0
+  },
+  "character_prediction": [
+    {
+      "trained": {
+        "seed": 0,
+        "learning_rate": 0.04,
+        "training_steps": 192,
+        "holdout_steps": 48,
+        "heldout_bit_mae": 0.04714198610192882,
+        "weights_changed": true,
+        "bytes_read": 240,
+        "scope": "new positions of repeated AB bytes; learning disabled during measurement"
+      },
+      "zero_learning_rate": {
+        "seed": 0,
+        "learning_rate": 0.0,
+        "training_steps": 192,
+        "holdout_steps": 48,
+        "heldout_bit_mae": 0.9723914057941826,
+        "weights_changed": false,
+        "bytes_read": 240,
+        "scope": "new positions of repeated AB bytes; learning disabled during measurement"
+      },
+      "prediction_improvement_fraction": 0.9515195364530947
+    },
+    {
+      "trained": {
+        "seed": 7,
+        "learning_rate": 0.04,
+        "training_steps": 192,
+        "holdout_steps": 48,
+        "heldout_bit_mae": 0.047200259566680315,
+        "weights_changed": true,
+        "bytes_read": 240,
+        "scope": "new positions of repeated AB bytes; learning disabled during measurement"
+      },
+      "zero_learning_rate": {
+        "seed": 7,
+        "learning_rate": 0.0,
+        "training_steps": 192,
+        "holdout_steps": 48,
+        "heldout_bit_mae": 0.917791600179661,
+        "weights_changed": false,
+        "bytes_read": 240,
+        "scope": "new positions of repeated AB bytes; learning disabled during measurement"
+      },
+      "prediction_improvement_fraction": 0.9485719202949333
+    },
+    {
+      "trained": {
+        "seed": 19,
+        "learning_rate": 0.04,
+        "training_steps": 192,
+        "holdout_steps": 48,
+        "heldout_bit_mae": 0.04772711341093972,
+        "weights_changed": true,
+        "bytes_read": 240,
+        "scope": "new positions of repeated AB bytes; learning disabled during measurement"
+      },
+      "zero_learning_rate": {
+        "seed": 19,
+        "learning_rate": 0.0,
+        "training_steps": 192,
+        "holdout_steps": 48,
+        "heldout_bit_mae": 0.9864827720389103,
+        "weights_changed": false,
+        "bytes_read": 240,
+        "scope": "new positions of repeated AB bytes; learning disabled during measurement"
+      },
+      "prediction_improvement_fraction": 0.9516189083441416
+    }
+  ],
+  "character_process_resume": {
+    "split_steps": [
+      11,
+      21
+    ],
+    "continuous_steps": 32,
+    "split_runtime_digest": "73fc43a5bac5a104ee24dbe9aa1f4bdedecf322482af907d6e1fcd1fb95abcc2",
+    "continuous_runtime_digest": "73fc43a5bac5a104ee24dbe9aa1f4bdedecf322482af907d6e1fcd1fb95abcc2",
+    "identical": true,
+    "bytes_read": 32,
+    "parameters_changed_after_resume": true,
+    "exit_codes": [
+      0,
+      0,
+      0
+    ]
+  },
+  "trusted_feedback_learning": [
+    {
+      "trained": {
+        "seed": 7,
+        "relation": -1,
+        "learning_rate": 0.04,
+        "actual_scored_actions": 800,
+        "evaluations": 800,
+        "final_policy_checks": [
+          {
+            "state": -1.0,
+            "action": 1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": 1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": -1.0,
+            "action": 1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": 1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": -1.0,
+            "action": 1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": 1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": -1.0,
+            "action": 1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": 1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": -1.0,
+            "action": 1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": 1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": -1.0,
+            "action": 1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": 1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": -1.0,
+            "action": 1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": 1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": -1.0,
+            "action": 1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": 1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          }
+        ],
+        "correct_fraction": 1.0,
+        "scope": "two finite numerical states; core-selected continuous actions and scores bound to captured pre-action contexts; runtime authority/recovery checked separately; no language task"
+      },
+      "zero_learning_rate": {
+        "seed": 7,
+        "relation": -1,
+        "learning_rate": 0,
+        "actual_scored_actions": 800,
+        "evaluations": 800,
+        "final_policy_checks": [
+          {
+            "state": -1.0,
+            "action": -1.0,
+            "teacher_value": -1.0
+          },
+          {
+            "state": 1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": -1.0,
+            "action": -1.0,
+            "teacher_value": -1.0
+          },
+          {
+            "state": 1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": -1.0,
+            "action": -1.0,
+            "teacher_value": -1.0
+          },
+          {
+            "state": 1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": -1.0,
+            "action": -1.0,
+            "teacher_value": -1.0
+          },
+          {
+            "state": 1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": -1.0,
+            "action": -1.0,
+            "teacher_value": -1.0
+          },
+          {
+            "state": 1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": -1.0,
+            "action": -1.0,
+            "teacher_value": -1.0
+          },
+          {
+            "state": 1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": -1.0,
+            "action": -1.0,
+            "teacher_value": -1.0
+          },
+          {
+            "state": 1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": -1.0,
+            "action": -1.0,
+            "teacher_value": -1.0
+          },
+          {
+            "state": 1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          }
+        ],
+        "correct_fraction": 0.5,
+        "scope": "two finite numerical states; core-selected continuous actions and scores bound to captured pre-action contexts; runtime authority/recovery checked separately; no language task"
+      }
+    },
+    {
+      "trained": {
+        "seed": 7,
+        "relation": 1,
+        "learning_rate": 0.04,
+        "actual_scored_actions": 800,
+        "evaluations": 800,
+        "final_policy_checks": [
+          {
+            "state": -1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": 1.0,
+            "action": 1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": -1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": 1.0,
+            "action": 1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": -1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": 1.0,
+            "action": 1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": -1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": 1.0,
+            "action": 1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": -1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": 1.0,
+            "action": 1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": -1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": 1.0,
+            "action": 1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": -1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": 1.0,
+            "action": 1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": -1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": 1.0,
+            "action": 1.0,
+            "teacher_value": 1.0
+          }
+        ],
+        "correct_fraction": 1.0,
+        "scope": "two finite numerical states; core-selected continuous actions and scores bound to captured pre-action contexts; runtime authority/recovery checked separately; no language task"
+      },
+      "zero_learning_rate": {
+        "seed": 7,
+        "relation": 1,
+        "learning_rate": 0,
+        "actual_scored_actions": 800,
+        "evaluations": 800,
+        "final_policy_checks": [
+          {
+            "state": -1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": 1.0,
+            "action": -1.0,
+            "teacher_value": -1.0
+          },
+          {
+            "state": -1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": 1.0,
+            "action": -1.0,
+            "teacher_value": -1.0
+          },
+          {
+            "state": -1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": 1.0,
+            "action": -1.0,
+            "teacher_value": -1.0
+          },
+          {
+            "state": -1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": 1.0,
+            "action": -1.0,
+            "teacher_value": -1.0
+          },
+          {
+            "state": -1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": 1.0,
+            "action": -1.0,
+            "teacher_value": -1.0
+          },
+          {
+            "state": -1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": 1.0,
+            "action": -1.0,
+            "teacher_value": -1.0
+          },
+          {
+            "state": -1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": 1.0,
+            "action": -1.0,
+            "teacher_value": -1.0
+          },
+          {
+            "state": -1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": 1.0,
+            "action": -1.0,
+            "teacher_value": -1.0
+          }
+        ],
+        "correct_fraction": 0.5,
+        "scope": "two finite numerical states; core-selected continuous actions and scores bound to captured pre-action contexts; runtime authority/recovery checked separately; no language task"
+      }
+    },
+    {
+      "trained": {
+        "seed": 19,
+        "relation": -1,
+        "learning_rate": 0.04,
+        "actual_scored_actions": 800,
+        "evaluations": 800,
+        "final_policy_checks": [
+          {
+            "state": -1.0,
+            "action": 1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": 1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": -1.0,
+            "action": 1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": 1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": -1.0,
+            "action": 1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": 1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": -1.0,
+            "action": 1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": 1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": -1.0,
+            "action": 1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": 1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": -1.0,
+            "action": 1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": 1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": -1.0,
+            "action": 1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": 1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": -1.0,
+            "action": 1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": 1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          }
+        ],
+        "correct_fraction": 1.0,
+        "scope": "two finite numerical states; core-selected continuous actions and scores bound to captured pre-action contexts; runtime authority/recovery checked separately; no language task"
+      },
+      "zero_learning_rate": {
+        "seed": 19,
+        "relation": -1,
+        "learning_rate": 0,
+        "actual_scored_actions": 800,
+        "evaluations": 800,
+        "final_policy_checks": [
+          {
+            "state": -1.0,
+            "action": -1.0,
+            "teacher_value": -1.0
+          },
+          {
+            "state": 1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": -1.0,
+            "action": -1.0,
+            "teacher_value": -1.0
+          },
+          {
+            "state": 1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": -1.0,
+            "action": -1.0,
+            "teacher_value": -1.0
+          },
+          {
+            "state": 1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": -1.0,
+            "action": -1.0,
+            "teacher_value": -1.0
+          },
+          {
+            "state": 1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": -1.0,
+            "action": -1.0,
+            "teacher_value": -1.0
+          },
+          {
+            "state": 1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": -1.0,
+            "action": -1.0,
+            "teacher_value": -1.0
+          },
+          {
+            "state": 1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": -1.0,
+            "action": -1.0,
+            "teacher_value": -1.0
+          },
+          {
+            "state": 1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": -1.0,
+            "action": -1.0,
+            "teacher_value": -1.0
+          },
+          {
+            "state": 1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          }
+        ],
+        "correct_fraction": 0.5,
+        "scope": "two finite numerical states; core-selected continuous actions and scores bound to captured pre-action contexts; runtime authority/recovery checked separately; no language task"
+      }
+    },
+    {
+      "trained": {
+        "seed": 19,
+        "relation": 1,
+        "learning_rate": 0.04,
+        "actual_scored_actions": 800,
+        "evaluations": 800,
+        "final_policy_checks": [
+          {
+            "state": -1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": 1.0,
+            "action": 1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": -1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": 1.0,
+            "action": 1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": -1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": 1.0,
+            "action": 1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": -1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": 1.0,
+            "action": 1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": -1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": 1.0,
+            "action": 1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": -1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": 1.0,
+            "action": 1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": -1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": 1.0,
+            "action": 1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": -1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": 1.0,
+            "action": 1.0,
+            "teacher_value": 1.0
+          }
+        ],
+        "correct_fraction": 1.0,
+        "scope": "two finite numerical states; core-selected continuous actions and scores bound to captured pre-action contexts; runtime authority/recovery checked separately; no language task"
+      },
+      "zero_learning_rate": {
+        "seed": 19,
+        "relation": 1,
+        "learning_rate": 0,
+        "actual_scored_actions": 800,
+        "evaluations": 800,
+        "final_policy_checks": [
+          {
+            "state": -1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": 1.0,
+            "action": -1.0,
+            "teacher_value": -1.0
+          },
+          {
+            "state": -1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": 1.0,
+            "action": -1.0,
+            "teacher_value": -1.0
+          },
+          {
+            "state": -1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": 1.0,
+            "action": -1.0,
+            "teacher_value": -1.0
+          },
+          {
+            "state": -1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": 1.0,
+            "action": -1.0,
+            "teacher_value": -1.0
+          },
+          {
+            "state": -1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": 1.0,
+            "action": -1.0,
+            "teacher_value": -1.0
+          },
+          {
+            "state": -1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": 1.0,
+            "action": -1.0,
+            "teacher_value": -1.0
+          },
+          {
+            "state": -1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": 1.0,
+            "action": -1.0,
+            "teacher_value": -1.0
+          },
+          {
+            "state": -1.0,
+            "action": -1.0,
+            "teacher_value": 1.0
+          },
+          {
+            "state": 1.0,
+            "action": -1.0,
+            "teacher_value": -1.0
+          }
+        ],
+        "correct_fraction": 0.5,
+        "scope": "two finite numerical states; core-selected continuous actions and scores bound to captured pre-action contexts; runtime authority/recovery checked separately; no language task"
+      }
+    }
+  ],
+  "program_discovery": [
+    {
+      "input_channel": "number.x",
+      "search_steps": 2,
+      "accepted_rewrites": 1,
+      "holdout_outputs": [
+        {
+          "answer": "-7"
+        },
+        {
+          "answer": "2"
+        },
+        {
+          "answer": "13"
+        }
+      ],
+      "heldout_correct": true,
+      "scope": "finite declared identity task; short-program search, not language understanding"
+    },
+    {
+      "input_channel": "sensor.unfamiliar",
+      "search_steps": 2,
+      "accepted_rewrites": 1,
+      "holdout_outputs": [
+        {
+          "answer": "-7"
+        },
+        {
+          "answer": "2"
+        },
+        {
+          "answer": "13"
+        }
+      ],
+      "heldout_correct": true,
+      "scope": "finite declared identity task; short-program search, not language understanding"
+    }
+  ],
+  "elapsed_seconds": 37.452349200000754,
+  "passed": true,
+  "failed_attempts": [
+    {
+      "generated_at_utc": "2026-11-02T17:37:49.978280+00:00",
+      "source_sha256": {
+        "AGENTS.md": "9445d300c2277d8e48104f661f052dea88795a0cc80c5cf39123020727056854",
+        "mind_seed/__init__.py": "43eab26ab82052619c88bcba24d6f215b39d5a8f02d6ae43e0a7705f8c4e33e5",
+        "mind_seed/checkpoint.py": "53011226a4497d419ce96427253354ba4d85b0c4ebba985fafe80ec0fc2ff939",
+        "mind_seed/cli.py": "fe2db3e57ca5d0a96ae1c0a247841b44a9c467207619a6eeb0f96af42edc7507",
+        "mind_seed/core.py": "88a47a75931787b7eb3c935e8fdcce3a47c6c3dca6861d4b42241b6636dad9c6",
+        "mind_seed/gate.py": "1259a237eac31742c3bf27f3232a142a65fab447bfaf17b711d596640ddc7cfb",
+        "mind_seed/machine.py": "488f00718d7d7f0c5c260299da1ab3182be3871463a99327654da737bbf03190",
+        "mind_seed/organ.py": "fde9ce9a1ea8c85e001e5440928fe0fb4149b190819909a18a78d72bb6388e79",
+        "mind_seed/runtime.py": "122c54e3d72e23f0346e9844d33ea20a8cd88a5682ae4c1eb8d42a38a8a3bf4d",
+        "mind_seed/schema.py": "ffbe2b18426d73a8c24fc8553ad6e448b532743983e6892e76ca47123bd94cc7",
+        "docs/PROJECT_CHARTER.md": "09c6b8c2250cfd369ea7bd881ea5ba99af22cef597f87431c73403e810aff9f5",
+        "docs/SEED_CORE_SPEC.md": "bc0c094693b083bda005b35f5c058ea9fb57e83c9614af2de5b8f3291d98de7d",
+        "pyproject.toml": "0f54488876a5ff0634ccd599e12bcb5c039522f1b961b39d57e144f5d67b6d5c",
+        "scripts/verify_seed.py": "26b94763dcbccad549d1fbcde495bb9146ed61e8c3a6bbfa846e83e049e8f204",
+        "tests/test_character.py": "5b4ec91760a531211d2cba2377fc338513a5eb8c8895ae0f871369c92ac38fd1",
+        "tests/test_life.py": "b4f05a631fa94e899f90dbfba2c5669726285b29f317ebe9fc15cf72c4384aa4",
+        "tests/test_organism.py": "9025412472a72829bc69326c3f19061fd4f428611bd5c144dae68a2cd82a63ff",
+        "tests/test_seed.py": "0d49d0b739fe963c3c339e03e9c3bcc8fd7900f6ccd42bae66d1af7bbb868f09"
+      },
+      "trusted_feedback_learning": [
+        {
+          "trained": {
+            "seed": 7,
+            "relation": -1,
+            "learning_rate": 0.04,
+            "actual_scored_actions": 128,
+            "evaluations": 128,
+            "final_policy_checks": [
+              {
+                "state": -1.0,
+                "action": 1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": 1.0,
+                "action": 1.0,
+                "teacher_value": -1.0
+              },
+              {
+                "state": -1.0,
+                "action": 1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": 1.0,
+                "action": 1.0,
+                "teacher_value": -1.0
+              },
+              {
+                "state": -1.0,
+                "action": 1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": 1.0,
+                "action": 1.0,
+                "teacher_value": -1.0
+              },
+              {
+                "state": -1.0,
+                "action": 1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": 1.0,
+                "action": 1.0,
+                "teacher_value": -1.0
+              },
+              {
+                "state": -1.0,
+                "action": 1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": 1.0,
+                "action": 1.0,
+                "teacher_value": -1.0
+              },
+              {
+                "state": -1.0,
+                "action": 1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": 1.0,
+                "action": 1.0,
+                "teacher_value": -1.0
+              },
+              {
+                "state": -1.0,
+                "action": 1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": 1.0,
+                "action": 1.0,
+                "teacher_value": -1.0
+              },
+              {
+                "state": -1.0,
+                "action": 1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": 1.0,
+                "action": 1.0,
+                "teacher_value": -1.0
+              }
+            ],
+            "correct_fraction": 0.5,
+            "scope": "two physical numerical states, continuous actual actions, delayed trusted single-action scores; no language task"
+          },
+          "zero_learning_rate": {
+            "seed": 7,
+            "relation": -1,
+            "learning_rate": 0,
+            "actual_scored_actions": 128,
+            "evaluations": 128,
+            "final_policy_checks": [
+              {
+                "state": -1.0,
+                "action": -1.0,
+                "teacher_value": -1.0
+              },
+              {
+                "state": 1.0,
+                "action": -1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": -1.0,
+                "action": -1.0,
+                "teacher_value": -1.0
+              },
+              {
+                "state": 1.0,
+                "action": -1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": -1.0,
+                "action": -1.0,
+                "teacher_value": -1.0
+              },
+              {
+                "state": 1.0,
+                "action": -1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": -1.0,
+                "action": -1.0,
+                "teacher_value": -1.0
+              },
+              {
+                "state": 1.0,
+                "action": -1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": -1.0,
+                "action": -1.0,
+                "teacher_value": -1.0
+              },
+              {
+                "state": 1.0,
+                "action": -1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": -1.0,
+                "action": -1.0,
+                "teacher_value": -1.0
+              },
+              {
+                "state": 1.0,
+                "action": -1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": -1.0,
+                "action": -1.0,
+                "teacher_value": -1.0
+              },
+              {
+                "state": 1.0,
+                "action": -1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": -1.0,
+                "action": -1.0,
+                "teacher_value": -1.0
+              },
+              {
+                "state": 1.0,
+                "action": -1.0,
+                "teacher_value": 1.0
+              }
+            ],
+            "correct_fraction": 0.5,
+            "scope": "two physical numerical states, continuous actual actions, delayed trusted single-action scores; no language task"
+          }
+        },
+        {
+          "trained": {
+            "seed": 7,
+            "relation": 1,
+            "learning_rate": 0.04,
+            "actual_scored_actions": 128,
+            "evaluations": 128,
+            "final_policy_checks": [
+              {
+                "state": -1.0,
+                "action": 1.0,
+                "teacher_value": -1.0
+              },
+              {
+                "state": 1.0,
+                "action": 1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": -1.0,
+                "action": 1.0,
+                "teacher_value": -1.0
+              },
+              {
+                "state": 1.0,
+                "action": 1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": -1.0,
+                "action": 1.0,
+                "teacher_value": -1.0
+              },
+              {
+                "state": 1.0,
+                "action": 1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": -1.0,
+                "action": 1.0,
+                "teacher_value": -1.0
+              },
+              {
+                "state": 1.0,
+                "action": 1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": -1.0,
+                "action": 1.0,
+                "teacher_value": -1.0
+              },
+              {
+                "state": 1.0,
+                "action": 1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": -1.0,
+                "action": 1.0,
+                "teacher_value": -1.0
+              },
+              {
+                "state": 1.0,
+                "action": 1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": -1.0,
+                "action": 1.0,
+                "teacher_value": -1.0
+              },
+              {
+                "state": 1.0,
+                "action": 1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": -1.0,
+                "action": 1.0,
+                "teacher_value": -1.0
+              },
+              {
+                "state": 1.0,
+                "action": 1.0,
+                "teacher_value": 1.0
+              }
+            ],
+            "correct_fraction": 0.5,
+            "scope": "two physical numerical states, continuous actual actions, delayed trusted single-action scores; no language task"
+          },
+          "zero_learning_rate": {
+            "seed": 7,
+            "relation": 1,
+            "learning_rate": 0,
+            "actual_scored_actions": 128,
+            "evaluations": 128,
+            "final_policy_checks": [
+              {
+                "state": -1.0,
+                "action": -1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": 1.0,
+                "action": -1.0,
+                "teacher_value": -1.0
+              },
+              {
+                "state": -1.0,
+                "action": -1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": 1.0,
+                "action": -1.0,
+                "teacher_value": -1.0
+              },
+              {
+                "state": -1.0,
+                "action": -1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": 1.0,
+                "action": -1.0,
+                "teacher_value": -1.0
+              },
+              {
+                "state": -1.0,
+                "action": -1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": 1.0,
+                "action": -1.0,
+                "teacher_value": -1.0
+              },
+              {
+                "state": -1.0,
+                "action": -1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": 1.0,
+                "action": -1.0,
+                "teacher_value": -1.0
+              },
+              {
+                "state": -1.0,
+                "action": -1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": 1.0,
+                "action": -1.0,
+                "teacher_value": -1.0
+              },
+              {
+                "state": -1.0,
+                "action": -1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": 1.0,
+                "action": -1.0,
+                "teacher_value": -1.0
+              },
+              {
+                "state": -1.0,
+                "action": -1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": 1.0,
+                "action": -1.0,
+                "teacher_value": -1.0
+              }
+            ],
+            "correct_fraction": 0.5,
+            "scope": "two physical numerical states, continuous actual actions, delayed trusted single-action scores; no language task"
+          }
+        },
+        {
+          "trained": {
+            "seed": 19,
+            "relation": -1,
+            "learning_rate": 0.04,
+            "actual_scored_actions": 128,
+            "evaluations": 128,
+            "final_policy_checks": [
+              {
+                "state": -1.0,
+                "action": -1.0,
+                "teacher_value": -1.0
+              },
+              {
+                "state": 1.0,
+                "action": -1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": -1.0,
+                "action": -1.0,
+                "teacher_value": -1.0
+              },
+              {
+                "state": 1.0,
+                "action": -1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": -1.0,
+                "action": -1.0,
+                "teacher_value": -1.0
+              },
+              {
+                "state": 1.0,
+                "action": -1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": -1.0,
+                "action": -1.0,
+                "teacher_value": -1.0
+              },
+              {
+                "state": 1.0,
+                "action": -1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": -1.0,
+                "action": -1.0,
+                "teacher_value": -1.0
+              },
+              {
+                "state": 1.0,
+                "action": -1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": -1.0,
+                "action": -1.0,
+                "teacher_value": -1.0
+              },
+              {
+                "state": 1.0,
+                "action": -1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": -1.0,
+                "action": -1.0,
+                "teacher_value": -1.0
+              },
+              {
+                "state": 1.0,
+                "action": -1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": -1.0,
+                "action": -1.0,
+                "teacher_value": -1.0
+              },
+              {
+                "state": 1.0,
+                "action": -1.0,
+                "teacher_value": 1.0
+              }
+            ],
+            "correct_fraction": 0.5,
+            "scope": "two physical numerical states, continuous actual actions, delayed trusted single-action scores; no language task"
+          },
+          "zero_learning_rate": {
+            "seed": 19,
+            "relation": -1,
+            "learning_rate": 0,
+            "actual_scored_actions": 128,
+            "evaluations": 128,
+            "final_policy_checks": [
+              {
+                "state": -1.0,
+                "action": -1.0,
+                "teacher_value": -1.0
+              },
+              {
+                "state": 1.0,
+                "action": -1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": -1.0,
+                "action": -1.0,
+                "teacher_value": -1.0
+              },
+              {
+                "state": 1.0,
+                "action": -1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": -1.0,
+                "action": -1.0,
+                "teacher_value": -1.0
+              },
+              {
+                "state": 1.0,
+                "action": -1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": -1.0,
+                "action": -1.0,
+                "teacher_value": -1.0
+              },
+              {
+                "state": 1.0,
+                "action": -1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": -1.0,
+                "action": -1.0,
+                "teacher_value": -1.0
+              },
+              {
+                "state": 1.0,
+                "action": -1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": -1.0,
+                "action": -1.0,
+                "teacher_value": -1.0
+              },
+              {
+                "state": 1.0,
+                "action": -1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": -1.0,
+                "action": -1.0,
+                "teacher_value": -1.0
+              },
+              {
+                "state": 1.0,
+                "action": -1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": -1.0,
+                "action": -1.0,
+                "teacher_value": -1.0
+              },
+              {
+                "state": 1.0,
+                "action": -1.0,
+                "teacher_value": 1.0
+              }
+            ],
+            "correct_fraction": 0.5,
+            "scope": "two physical numerical states, continuous actual actions, delayed trusted single-action scores; no language task"
+          }
+        },
+        {
+          "trained": {
+            "seed": 19,
+            "relation": 1,
+            "learning_rate": 0.04,
+            "actual_scored_actions": 128,
+            "evaluations": 128,
+            "final_policy_checks": [
+              {
+                "state": -1.0,
+                "action": -1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": 1.0,
+                "action": 1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": -1.0,
+                "action": -1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": 1.0,
+                "action": 1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": -1.0,
+                "action": -1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": 1.0,
+                "action": 1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": -1.0,
+                "action": -1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": 1.0,
+                "action": 1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": -1.0,
+                "action": -1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": 1.0,
+                "action": 1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": -1.0,
+                "action": -1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": 1.0,
+                "action": 1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": -1.0,
+                "action": -1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": 1.0,
+                "action": 1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": -1.0,
+                "action": -1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": 1.0,
+                "action": 1.0,
+                "teacher_value": 1.0
+              }
+            ],
+            "correct_fraction": 1.0,
+            "scope": "two physical numerical states, continuous actual actions, delayed trusted single-action scores; no language task"
+          },
+          "zero_learning_rate": {
+            "seed": 19,
+            "relation": 1,
+            "learning_rate": 0,
+            "actual_scored_actions": 128,
+            "evaluations": 128,
+            "final_policy_checks": [
+              {
+                "state": -1.0,
+                "action": -1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": 1.0,
+                "action": -1.0,
+                "teacher_value": -1.0
+              },
+              {
+                "state": -1.0,
+                "action": -1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": 1.0,
+                "action": -1.0,
+                "teacher_value": -1.0
+              },
+              {
+                "state": -1.0,
+                "action": -1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": 1.0,
+                "action": -1.0,
+                "teacher_value": -1.0
+              },
+              {
+                "state": -1.0,
+                "action": -1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": 1.0,
+                "action": -1.0,
+                "teacher_value": -1.0
+              },
+              {
+                "state": -1.0,
+                "action": -1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": 1.0,
+                "action": -1.0,
+                "teacher_value": -1.0
+              },
+              {
+                "state": -1.0,
+                "action": -1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": 1.0,
+                "action": -1.0,
+                "teacher_value": -1.0
+              },
+              {
+                "state": -1.0,
+                "action": -1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": 1.0,
+                "action": -1.0,
+                "teacher_value": -1.0
+              },
+              {
+                "state": -1.0,
+                "action": -1.0,
+                "teacher_value": 1.0
+              },
+              {
+                "state": 1.0,
+                "action": -1.0,
+                "teacher_value": -1.0
+              }
+            ],
+            "correct_fraction": 0.5,
+            "scope": "two physical numerical states, continuous actual actions, delayed trusted single-action scores; no language task"
+          }
+        }
+      ],
+      "finding": "The former endpoint-local perturbation omitted the opposite action domain; 128 scored steps did not settle all four conditions.",
+      "correction": "Existing birth exploration now samples the complete authorized interval; the declared 800-step course matches the whole-life learning regression."
+    }
+  ],
+  "interpretation": {
+    "bounded_online_learning": true,
+    "goal_selection_on_numeric_holdout": true,
+    "deterministic_process_resume": true,
+    "finite_contract_program_search": true,
+    "bounded_character_prediction": true,
+    "character_process_resume": true,
+    "teacher_score_changes_dialogue_policy_verified": false,
+    "trusted_score_changes_contextual_numerical_actions": true,
+    "general_rewrite_instrument_tests_are_not_natural_growth_evidence": true,
+    "unbounded_structural_improvement": false,
+    "general-intelligence_claim": false
+  }
+}

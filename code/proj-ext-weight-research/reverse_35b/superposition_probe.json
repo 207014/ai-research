@@ -1,0 +1,727 @@
+{
+ "layer": 39,
+ "expert": 128,
+ "geom_gate": {
+  "name": "输入键W1(gate)",
+  "n": 512,
+  "overlap_mean": 0.0119,
+  "overlap_absmax": 0.8052,
+  "overlap_frac_gt0.3": 0.0017,
+  "eff_rank": 466.5,
+  "sv_top5": [
+   4.32,
+   3.96,
+   3.8,
+   3.27,
+   3.09
+  ]
+ },
+ "geom_up": {
+  "name": "输入键W2(up)",
+  "n": 512,
+  "overlap_mean": -0.0001,
+  "overlap_absmax": 0.7505,
+  "overlap_frac_gt0.3": 0.0019,
+  "eff_rank": 463.0,
+  "sv_top5": [
+   6.74,
+   4.96,
+   3.68,
+   2.91,
+   2.82
+  ]
+ },
+ "geom_down": {
+  "name": "输出方向W3列",
+  "n": 512,
+  "overlap_mean": -0.0001,
+  "overlap_absmax": 0.657,
+  "overlap_frac_gt0.3": 0.0009,
+  "eff_rank": 471.2,
+  "sv_top5": [
+   3.12,
+   2.96,
+   2.73,
+   2.66,
+   2.47
+  ]
+ },
+ "firing": {
+  "the": {
+   "n_firing": 59,
+   "top_neurons": [
+    509,
+    383,
+    297,
+    36,
+    333
+   ],
+   "top_neuron_act": [
+    -0.0,
+    0.0,
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "promotes": [
+    " 今年は",
+    " './../../",
+    "防災",
+    "縣市",
+    "ļ"
+   ]
+  },
+  "中国": {
+   "n_firing": 98,
+   "top_neurons": [
+    194,
+    61,
+    122,
+    489,
+    175
+   ],
+   "top_neuron_act": [
+    -0.001,
+    0.001,
+    0.001,
+    0.0,
+    -0.0
+   ],
+   "promotes": [
+    "\\Storage",
+    "市级",
+    " ผล",
+    " Comerc",
+    " عادة"
+   ]
+  },
+  "computer": {
+   "n_firing": 132,
+   "top_neurons": [
+    298,
+    350,
+    323,
+    439,
+    37
+   ],
+   "top_neuron_act": [
+    -0.001,
+    -0.001,
+    -0.0,
+    -0.0,
+    0.0
+   ],
+   "promotes": [
+    " Animals",
+    " necessários",
+    "เพาะ",
+    " Pekerjaan",
+    " khen"
+   ]
+  },
+  "الله": {
+   "n_firing": 167,
+   "top_neurons": [
+    401,
+    253,
+    501,
+    57,
+    106
+   ],
+   "top_neuron_act": [
+    -0.001,
+    0.001,
+    0.001,
+    0.001,
+    0.001
+   ],
+   "promotes": [
+    "学到",
+    " устойчивость",
+    " 주고",
+    "kultur",
+    " paso"
+   ]
+  },
+  "Россия": {
+   "n_firing": 32,
+   "top_neurons": [
+    346,
+    444,
+    504,
+    503,
+    28
+   ],
+   "top_neuron_act": [
+    -0.004,
+    -0.003,
+    0.002,
+    -0.002,
+    0.002
+   ],
+   "promotes": [
+    "帮助我们",
+    "ظى",
+    "ชาร์",
+    "帮助孩子",
+    "感谢你"
+   ]
+  },
+  "日本": {
+   "n_firing": 108,
+   "top_neurons": [
+    446,
+    61,
+    154,
+    496,
+    354
+   ],
+   "top_neuron_act": [
+    0.001,
+    0.001,
+    0.001,
+    -0.001,
+    0.001
+   ],
+   "promotes": [
+    "器的",
+    "能力和",
+    "研究与",
+    "�",
+    "erte"
+   ]
+  },
+  "def": {
+   "n_firing": 171,
+   "top_neurons": [
+    356,
+    410,
+    345,
+    297,
+    411
+   ],
+   "top_neuron_act": [
+    0.0,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0
+   ],
+   "promotes": [
+    " Latvia",
+    " الإجتما",
+    "年で",
+    " enthusi",
+    "aper"
+   ]
+  },
+  "water": {
+   "n_firing": 87,
+   "top_neurons": [
+    237,
+    410,
+    281,
+    3,
+    492
+   ],
+   "top_neuron_act": [
+    -0.0,
+    -0.0,
+    0.0,
+    -0.0,
+    -0.0
+   ],
+   "promotes": [
+    "sjælland",
+    "رية",
+    "和在",
+    "海事",
+    "正如"
+   ]
+  },
+  "爱情": {
+   "n_firing": 94,
+   "top_neurons": [
+    122,
+    377,
+    241,
+    0,
+    67
+   ],
+   "top_neuron_act": [
+    0.001,
+    -0.001,
+    -0.001,
+    0.001,
+    0.001
+   ],
+   "promotes": [
+    "璋",
+    " już",
+    "ylko",
+    "raszamy",
+    "riteria"
+   ]
+  },
+  "return": {
+   "n_firing": 85,
+   "top_neurons": [
+    61,
+    401,
+    377,
+    197,
+    503
+   ],
+   "top_neuron_act": [
+    0.001,
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0
+   ],
+   "promotes": [
+    " 사용합니다",
+    ".change",
+    "创建活动",
+    " анги",
+    " Lopez"
+   ]
+  },
+  "数学": {
+   "n_firing": 88,
+   "top_neurons": [
+    194,
+    70,
+    28,
+    336,
+    1
+   ],
+   "top_neuron_act": [
+    -0.001,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "promotes": [
+    " Cidad",
+    "城际",
+    "lairage",
+    " Usia",
+    "Qur"
+   ]
+  },
+  "音楽": {
+   "n_firing": 98,
+   "top_neurons": [
+    2,
+    257,
+    76,
+    1,
+    362
+   ],
+   "top_neuron_act": [
+    0.002,
+    -0.001,
+    0.001,
+    0.001,
+    -0.001
+   ],
+   "promotes": [
+    ".action",
+    " EFFECT",
+    " challenges",
+    "」。",
+    "entic"
+   ]
+  },
+  "President": {
+   "n_firing": 101,
+   "top_neurons": [
+    3,
+    152,
+    488,
+    373,
+    503
+   ],
+   "top_neuron_act": [
+    -0.001,
+    0.0,
+    -0.0,
+    -0.0,
+    -0.0
+   ],
+   "promotes": [
+    " hebt",
+    "无常",
+    "或許",
+    "德",
+    "毒蛇"
+   ]
+  },
+  "函数": {
+   "n_firing": 136,
+   "top_neurons": [
+    243,
+    336,
+    500,
+    503,
+    61
+   ],
+   "top_neuron_act": [
+    0.0,
+    0.0,
+    -0.0,
+    -0.0,
+    -0.0
+   ],
+   "promotes": [
+    " Phật",
+    " contra",
+    " 장애인",
+    "压在",
+    " مسلم"
+   ]
+  },
+  "кафе": {
+   "n_firing": 107,
+   "top_neurons": [
+    257,
+    196,
+    355,
+    76,
+    408
+   ],
+   "top_neuron_act": [
+    -0.002,
+    0.001,
+    -0.001,
+    0.001,
+    -0.001
+   ],
+   "promotes": [
+    "Mozilla",
+    "#:",
+    "ovať",
+    " \"'.",
+    " Erm"
+   ]
+  },
+  "東京": {
+   "n_firing": 111,
+   "top_neurons": [
+    211,
+    22,
+    324,
+    175,
+    408
+   ],
+   "top_neuron_act": [
+    0.002,
+    -0.001,
+    -0.001,
+    -0.001,
+    -0.001
+   ],
+   "promotes": [
+    " say",
+    " when",
+    " said",
+    " if",
+    "預防"
+   ]
+  },
+  "import": {
+   "n_firing": 132,
+   "top_neurons": [
+    308,
+    16,
+    413,
+    150,
+    176
+   ],
+   "top_neuron_act": [
+    -0.0,
+    -0.0,
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "promotes": [
+    "катери",
+    "ls",
+    "Accepted",
+    "storm",
+    " Великобрит"
+   ]
+  },
+  "科学": {
+   "n_firing": 175,
+   "top_neurons": [
+    489,
+    372,
+    320,
+    144,
+    198
+   ],
+   "top_neuron_act": [
+    0.001,
+    -0.0,
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "promotes": [
+    "ấn",
+    " khơi",
+    " vybav",
+    "立业",
+    "山寨"
+   ]
+  },
+  "الحب": {
+   "n_firing": 100,
+   "top_neurons": [
+    204,
+    274,
+    496,
+    445,
+    405
+   ],
+   "top_neuron_act": [
+    0.001,
+    0.001,
+    -0.001,
+    0.001,
+    0.001
+   ],
+   "promotes": [
+    " impatto",
+    "רט",
+    " Nickel",
+    " aumentare",
+    "档次"
+   ]
+  },
+  "代码": {
+   "n_firing": 120,
+   "top_neurons": [
+    61,
+    439,
+    493,
+    2,
+    36
+   ],
+   "top_neuron_act": [
+    -0.001,
+    -0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "promotes": [
+    "çal",
+    "わか",
+    " pertimbangan",
+    " publicar",
+    "Pi"
+   ]
+  }
+ },
+ "superposition_neurons": 380,
+ "examples": [
+  {
+   "neuron": 61,
+   "words": [
+    "the",
+    "中国",
+    "computer",
+    "الله",
+    "日本",
+    "def",
+    "return",
+    "数学",
+    "函数",
+    "кафе",
+    "import",
+    "الحب",
+    "代码"
+   ]
+  },
+  {
+   "neuron": 336,
+   "words": [
+    "中国",
+    "الله",
+    "Россия",
+    "def",
+    "water",
+    "数学",
+    "音楽",
+    "President",
+    "函数",
+    "кафе",
+    "東京",
+    "import",
+    "科学"
+   ]
+  },
+  {
+   "neuron": 281,
+   "words": [
+    "the",
+    "中国",
+    "computer",
+    "الله",
+    "日本",
+    "water",
+    "爱情",
+    "return",
+    "音楽",
+    "President",
+    "кафе",
+    "import"
+   ]
+  },
+  {
+   "neuron": 408,
+   "words": [
+    "the",
+    "中国",
+    "日本",
+    "water",
+    "爱情",
+    "President",
+    "函数",
+    "кафе",
+    "東京",
+    "import",
+    "科学",
+    "الحب"
+   ]
+  },
+  {
+   "neuron": 122,
+   "words": [
+    "中国",
+    "computer",
+    "الله",
+    "Россия",
+    "日本",
+    "def",
+    "爱情",
+    "return",
+    "函数",
+    "кафе",
+    "科学"
+   ]
+  },
+  {
+   "neuron": 194,
+   "words": [
+    "the",
+    "中国",
+    "computer",
+    "日本",
+    "return",
+    "数学",
+    "音楽",
+    "кафе",
+    "import",
+    "科学",
+    "代码"
+   ]
+  },
+  {
+   "neuron": 205,
+   "words": [
+    "the",
+    "中国",
+    "computer",
+    "Россия",
+    "def",
+    "return",
+    "函数",
+    "кафе",
+    "東京",
+    "import",
+    "الحب"
+   ]
+  },
+  {
+   "neuron": 225,
+   "words": [
+    "the",
+    "computer",
+    "def",
+    "water",
+    "return",
+    "数学",
+    "音楽",
+    "President",
+    "кафе",
+    "東京",
+    "代码"
+   ]
+  },
+  {
+   "neuron": 298,
+   "words": [
+    "the",
+    "computer",
+    "الله",
+    "def",
+    "water",
+    "return",
+    "音楽",
+    "President",
+    "函数",
+    "кафе",
+    "科学"
+   ]
+  },
+  {
+   "neuron": 309,
+   "words": [
+    "الله",
+    "Россия",
+    "def",
+    "water",
+    "爱情",
+    "return",
+    "函数",
+    "кафе",
+    "import",
+    "科学",
+    "الحب"
+   ]
+  }
+ ],
+ "text_silent_neurons": 24,
+ "text_silent_ids": [
+  9,
+  69,
+  71,
+  93,
+  119,
+  121,
+  130,
+  158,
+  208,
+  244,
+  246,
+  249,
+  266,
+  279,
+  286,
+  288,
+  300,
+  306,
+  334,
+  375,
+  379,
+  388,
+  463,
+  472
+ ]
+}

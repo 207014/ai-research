@@ -1,0 +1,108 @@
+{
+ "rows": [
+  {
+   "name": "ultrafineweb_zh",
+   "label": "中文网页(面壁 Ultra-FineWeb)",
+   "kind": "web",
+   "files": 256,
+   "disk_gb": 70.84895798377693,
+   "docs": 34895872,
+   "chars": 52601624192
+  },
+  {
+   "name": "ultrafineweb_en_l1hq",
+   "label": "英文网页(Ultra-FineWeb L1HQ)",
+   "kind": "web",
+   "files": 1140,
+   "disk_gb": 69.08765021432191,
+   "docs": 26132220,
+   "chars": 129611107560
+  },
+  {
+   "name": "github_code_codeparrot",
+   "label": "GitHub 真实代码",
+   "kind": "code",
+   "files": 960,
+   "disk_gb": 163.28013885766268,
+   "docs": 63251520,
+   "chars": 355609206720
+  },
+  {
+   "name": "wikipedia",
+   "label": "Wikipedia 全语种",
+   "kind": "web",
+   "files": 480,
+   "disk_gb": 44.94758294057101,
+   "docs": 42305040,
+   "chars": 62797017120
+  },
+  {
+   "name": "pes2o_academic",
+   "label": "peS2o 学术论文",
+   "kind": "web",
+   "files": 26,
+   "disk_gb": 142.82553217094392,
+   "docs": 55419260,
+   "chars": 211426755176
+  },
+  {
+   "name": "arxiv",
+   "label": "Arxiv 论文",
+   "kind": "web",
+   "files": 20,
+   "disk_gb": 22.917687250301242,
+   "docs": 4594240,
+   "chars": 55915030930
+  },
+  {
+   "name": "cosmopedia_v2",
+   "label": "Cosmopedia 合成教材",
+   "kind": "web",
+   "files": 60,
+   "disk_gb": 63.54290548991412,
+   "docs": 22287390,
+   "chars": 83893843830
+  },
+  {
+   "name": "finemath_4plus",
+   "label": "FineMath 数学",
+   "kind": "web",
+   "files": 64,
+   "disk_gb": 12.1717045083642,
+   "docs": 4930112,
+   "chars": 23130943648
+  },
+  {
+   "name": "algebraic_stack",
+   "label": "代数栈",
+   "kind": "code",
+   "files": 16,
+   "disk_gb": 8.63975606765598,
+   "docs": 3950824,
+   "chars": 28157596080
+  },
+  {
+   "name": "open_web_math",
+   "label": "OpenWebMath 数学网页",
+   "kind": "web",
+   "files": 13,
+   "disk_gb": 13.808786438778043,
+   "docs": 1392384,
+   "chars": 10684851833
+  },
+  {
+   "name": "gutenberg_en",
+   "label": "Gutenberg 公版书",
+   "kind": "web",
+   "files": 37,
+   "disk_gb": 9.876388061791658,
+   "docs": 48285,
+   "chars": 19615901148
+  }
+ ],
+ "totals": {
+  "disk_gb": 621.9470899840817,
+  "docs": 259207147,
+  "chars": 1033443878237
+ }
+}

@@ -1,0 +1,39 @@
+{
+  "schema": "v5-perdim-drive-margin/2",
+  "T_action": 40,
+  "W_c_scale": 14,
+  "slow_dims": 4,
+  "pass_ge_1.5": 0,
+  "rows": [
+    {
+      "dim": 4,
+      "R": 2.1299,
+      "u_c": 0.5135,
+      "T_ua": 0.1768,
+      "ratio": 0.344
+    },
+    {
+      "dim": 5,
+      "R": 2.4319,
+      "u_c": 0.935,
+      "T_ua": 1.1311,
+      "ratio": 1.21
+    },
+    {
+      "dim": 6,
+      "R": 2.852,
+      "u_c": 1.3178,
+      "T_ua": 0.1074,
+      "ratio": 0.081
+    },
+    {
+      "dim": 7,
+      "R": 3.6943,
+      "u_c": 1.8928,
+      "T_ua": 0.7055,
+      "ratio": 0.373
+    }
+  ],
+  "passed": false,
+  "status": "invalid: one-step u_c formula, not 40-tick constant-drive threshold"
+}

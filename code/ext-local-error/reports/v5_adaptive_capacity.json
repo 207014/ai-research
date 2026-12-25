@@ -1,0 +1,29 @@
+{
+  "schema": "v5-adaptive-capacity/1",
+  "date": "2026-10-29",
+  "protocol": "docs/ADAPTIVE_CAPACITY_THEORY.md",
+  "command": "python -X utf8 tools/v5_adaptive_capacity.py",
+  "status": "passed",
+  "config": {
+    "input_dim": 8,
+    "dt": 0.1,
+    "tau_g": 0.5,
+    "delays": [5, 5],
+    "growth": "8 -> 16 -> 32 -> 64, append neurons only"
+  },
+  "results": [
+    {"N": 8, "rank": 8, "affine_rank": 9, "top1": 0.46875, "rank_monotone": true},
+    {"N": 16, "rank": 16, "affine_rank": 17, "top1": 0.90625, "rank_monotone": true},
+    {"N": 32, "rank": 32, "affine_rank": 33, "top1": 1.0, "rank_monotone": true},
+    {"N": 64, "rank": 64, "affine_rank": 64, "top1": 1.0, "rank_monotone": true}
+  ],
+  "passed": true,
+  "observations": {
+    "rank_monotone": "8 -> 16 -> 32 -> 64, no decrease",
+    "capacity_certificate": "N=64: rank=affine_rank=64",
+    "task_solvable_earlier": "N=32 already top1=1.0 despite affine_rank=33",
+    "certificate_conservative": "rank certificate requires 64; task labels need less"
+  },
+  "no_training": true,
+  "no_tuning": true
+}

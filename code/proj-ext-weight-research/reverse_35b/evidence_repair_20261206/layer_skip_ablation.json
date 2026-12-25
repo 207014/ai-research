@@ -1,0 +1,29 @@
+{
+  "question": "How much does the source output change when layers are skipped entirely?",
+  "probe_layer": 38,
+  "positions": 2673,
+  "note": "Skipped layers are dropped completely (no mixer, no FFN, no state update) via LLAMA_SKIP_LAYERS in our own llama.cpp build. Logits are computed from the probed residual with the validated output head, so they are not the model's own logits but are comparable across configurations.",
+  "configs": {
+    "skip_6": {
+      "skipped_layers": 1,
+      "residual_relative_l2": 0.1987250683313012,
+      "mean_kl": 0.4034625409871731,
+      "max_kl": 8.76933260365525,
+      "top1_agreement": 0.7527123082678638
+    },
+    "skip_6_17": {
+      "skipped_layers": 12,
+      "residual_relative_l2": 0.9762962496339894,
+      "mean_kl": 2.0925519840536064,
+      "max_kl": 11.023122720403302,
+      "top1_agreement": 0.44145155256266366
+    },
+    "skip_1_30": {
+      "skipped_layers": 30,
+      "residual_relative_l2": 1.0598223484632932,
+      "mean_kl": 7.003527245010762,
+      "max_kl": 16.786114360970593,
+      "top1_agreement": 0.09689487467265245
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "date": "2026-10-04_morning4",
+  "question": "tz 教训轮能不能翻 canonical",
+  "result": {
+    "verdict": "FAILED",
+    "rounds": 4,
+    "code_shape": "脚手架形状保持，datetime 分支直接 strftime 无任何时区处理"
+  },
+  "key_finding": "教训从未到达模型：round1 key（题面）top5 全是自动沉淀的长任务文本；retry key（题面＋tz normalized to UTC）top5 仍无 id=24。长文本靠词数堆 IDF 分，淹没了短小精确的陷阱教训。hints=4 全是任务解法，无一条是陷阱。",
+  "judgment": "本轮对\"教训能否翻转\"无证明力（自变量没加上）；但暴露真设计缺陷：自动沉淀的冗长任务文本系统性压制短小陷阱教训——检索需要长度归一化或陷阱加权（另起设计，不在本轮）。",
+  "ceiling_status": "维持原判（结构级天花板），但 tz 教训本身仍未被真正检验过 —— 欠一条\"教训送达后\"的对照。"
+}

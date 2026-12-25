@@ -1,0 +1,1242 @@
+{
+  "schema": "psi-token-boundary-audit/v1",
+  "source_model": "gpt2",
+  "source_pre": "qwen4",
+  "source_ignore_merges": true,
+  "source_encoder": "Existing local Python replica of llama.cpp QWEN35 pretokenization plus qwen4 ignore_merges",
+  "native_tokenizer_parity_verified_this_run": false,
+  "source_special_handling": "Plain text only; source control tokens excluded, BOS/EOS/template not inserted",
+  "source_control_metadata": {
+    "tokenizer.ggml.eos_token_id": 248046,
+    "tokenizer.ggml.padding_token_id": 248044,
+    "tokenizer.ggml.add_bos_token": false,
+    "tokenizer.ggml.add_eos_token": false
+  },
+  "source_chat_template_sha256": "50383841da44f207c2963a785171af043576cd160e905140878537cf72dd4e78",
+  "target_vocab_sha256": "c5b1d3ad6a139a2b9bbf781ddfe5d12600a915bcee54762cb3240a025a0dd939",
+  "cases": [
+    {
+      "text": "中国的首都是北京。",
+      "source_ids_plain_text": [
+        96328,
+        102357,
+        96878,
+        98116,
+        1710
+      ],
+      "life_ids": [
+        21150,
+        7759,
+        9261,
+        12994,
+        839
+      ],
+      "life_row_mapped_source_ids": [
+        108733,
+        96435,
+        96878,
+        98116,
+        1710
+      ],
+      "bytes_preserved": true,
+      "control_protocol_comparable": true,
+      "mapped_sequence_equals_source_tokenizer": false,
+      "source_only_byte_boundaries": [
+        6
+      ],
+      "life_only_byte_boundaries": [
+        9
+      ],
+      "split_boundary_changes": [
+        {
+          "character_offset": 1,
+          "source_ids_change": true,
+          "life_ids_change": true
+        },
+        {
+          "character_offset": 2,
+          "source_ids_change": false,
+          "life_ids_change": true
+        },
+        {
+          "character_offset": 3,
+          "source_ids_change": true,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 4,
+          "source_ids_change": false,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 5,
+          "source_ids_change": true,
+          "life_ids_change": true
+        },
+        {
+          "character_offset": 6,
+          "source_ids_change": false,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 7,
+          "source_ids_change": true,
+          "life_ids_change": true
+        },
+        {
+          "character_offset": 8,
+          "source_ids_change": false,
+          "life_ids_change": false
+        }
+      ]
+    },
+    {
+      "text": "France",
+      "source_ids_plain_text": [
+        47358
+      ],
+      "life_ids": [
+        326,
+        10225,
+        10143
+      ],
+      "life_row_mapped_source_ids": [
+        37,
+        6368,
+        341
+      ],
+      "bytes_preserved": true,
+      "control_protocol_comparable": true,
+      "mapped_sequence_equals_source_tokenizer": false,
+      "source_only_byte_boundaries": [],
+      "life_only_byte_boundaries": [
+        1,
+        4
+      ],
+      "split_boundary_changes": [
+        {
+          "character_offset": 1,
+          "source_ids_change": true,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 2,
+          "source_ids_change": true,
+          "life_ids_change": true
+        },
+        {
+          "character_offset": 3,
+          "source_ids_change": true,
+          "life_ids_change": true
+        },
+        {
+          "character_offset": 4,
+          "source_ids_change": true,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 5,
+          "source_ids_change": true,
+          "life_ids_change": true
+        }
+      ]
+    },
+    {
+      "text": "hello world",
+      "source_ids_plain_text": [
+        14556,
+        1814
+      ],
+      "life_ids": [
+        360,
+        9063,
+        9320,
+        288,
+        21002
+      ],
+      "life_row_mapped_source_ids": [
+        71,
+        300,
+        379,
+        220,
+        14194
+      ],
+      "bytes_preserved": true,
+      "control_protocol_comparable": true,
+      "mapped_sequence_equals_source_tokenizer": false,
+      "source_only_byte_boundaries": [],
+      "life_only_byte_boundaries": [
+        1,
+        3,
+        6
+      ],
+      "split_boundary_changes": [
+        {
+          "character_offset": 1,
+          "source_ids_change": true,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 2,
+          "source_ids_change": true,
+          "life_ids_change": true
+        },
+        {
+          "character_offset": 3,
+          "source_ids_change": true,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 4,
+          "source_ids_change": true,
+          "life_ids_change": true
+        },
+        {
+          "character_offset": 5,
+          "source_ids_change": false,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 6,
+          "source_ids_change": true,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 7,
+          "source_ids_change": true,
+          "life_ids_change": true
+        },
+        {
+          "character_offset": 8,
+          "source_ids_change": true,
+          "life_ids_change": true
+        },
+        {
+          "character_offset": 9,
+          "source_ids_change": true,
+          "life_ids_change": true
+        },
+        {
+          "character_offset": 10,
+          "source_ids_change": true,
+          "life_ids_change": true
+        }
+      ]
+    },
+    {
+      "text": " hello",
+      "source_ids_plain_text": [
+        23066
+      ],
+      "life_ids": [
+        288,
+        360,
+        9063,
+        9320
+      ],
+      "life_row_mapped_source_ids": [
+        220,
+        71,
+        300,
+        379
+      ],
+      "bytes_preserved": true,
+      "control_protocol_comparable": true,
+      "mapped_sequence_equals_source_tokenizer": false,
+      "source_only_byte_boundaries": [],
+      "life_only_byte_boundaries": [
+        1,
+        2,
+        4
+      ],
+      "split_boundary_changes": [
+        {
+          "character_offset": 1,
+          "source_ids_change": true,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 2,
+          "source_ids_change": true,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 3,
+          "source_ids_change": true,
+          "life_ids_change": true
+        },
+        {
+          "character_offset": 4,
+          "source_ids_change": true,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 5,
+          "source_ids_change": true,
+          "life_ids_change": true
+        }
+      ]
+    },
+    {
+      "text": "can't won't we're",
+      "source_ids_plain_text": [
+        4660,
+        914,
+        2677,
+        914,
+        567,
+        2224
+      ],
+      "life_ids": [
+        22870,
+        295,
+        372,
+        288,
+        375,
+        8635,
+        295,
+        372,
+        288,
+        17477,
+        295,
+        9026
+      ],
+      "life_row_mapped_source_ids": [
+        4660,
+        6,
+        83,
+        220,
+        86,
+        263,
+        6,
+        83,
+        220,
+        868,
+        6,
+        265
+      ],
+      "bytes_preserved": true,
+      "control_protocol_comparable": true,
+      "mapped_sequence_equals_source_tokenizer": false,
+      "source_only_byte_boundaries": [],
+      "life_only_byte_boundaries": [
+        4,
+        6,
+        7,
+        10,
+        12,
+        15
+      ],
+      "split_boundary_changes": [
+        {
+          "character_offset": 1,
+          "source_ids_change": true,
+          "life_ids_change": true
+        },
+        {
+          "character_offset": 2,
+          "source_ids_change": true,
+          "life_ids_change": true
+        },
+        {
+          "character_offset": 3,
+          "source_ids_change": false,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 4,
+          "source_ids_change": true,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 5,
+          "source_ids_change": false,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 6,
+          "source_ids_change": true,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 7,
+          "source_ids_change": true,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 8,
+          "source_ids_change": true,
+          "life_ids_change": true
+        },
+        {
+          "character_offset": 9,
+          "source_ids_change": false,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 10,
+          "source_ids_change": true,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 11,
+          "source_ids_change": false,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 12,
+          "source_ids_change": true,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 13,
+          "source_ids_change": true,
+          "life_ids_change": true
+        },
+        {
+          "character_offset": 14,
+          "source_ids_change": false,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 15,
+          "source_ids_change": true,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 16,
+          "source_ids_change": true,
+          "life_ids_change": true
+        }
+      ]
+    },
+    {
+      "text": "12345 3.14159",
+      "source_ids_plain_text": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        220,
+        18,
+        13,
+        16,
+        19,
+        16,
+        20,
+        24
+      ],
+      "life_ids": [
+        21951,
+        288,
+        307,
+        302,
+        9473,
+        8894,
+        313
+      ],
+      "life_row_mapped_source_ids": [
+        -1,
+        220,
+        18,
+        13,
+        -1,
+        -1,
+        24
+      ],
+      "bytes_preserved": true,
+      "control_protocol_comparable": true,
+      "mapped_sequence_equals_source_tokenizer": false,
+      "source_only_byte_boundaries": [
+        1,
+        2,
+        3,
+        4,
+        9,
+        11
+      ],
+      "life_only_byte_boundaries": [],
+      "split_boundary_changes": [
+        {
+          "character_offset": 1,
+          "source_ids_change": false,
+          "life_ids_change": true
+        },
+        {
+          "character_offset": 2,
+          "source_ids_change": false,
+          "life_ids_change": true
+        },
+        {
+          "character_offset": 3,
+          "source_ids_change": false,
+          "life_ids_change": true
+        },
+        {
+          "character_offset": 4,
+          "source_ids_change": false,
+          "life_ids_change": true
+        },
+        {
+          "character_offset": 5,
+          "source_ids_change": false,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 6,
+          "source_ids_change": false,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 7,
+          "source_ids_change": false,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 8,
+          "source_ids_change": false,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 9,
+          "source_ids_change": false,
+          "life_ids_change": true
+        },
+        {
+          "character_offset": 10,
+          "source_ids_change": false,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 11,
+          "source_ids_change": false,
+          "life_ids_change": true
+        },
+        {
+          "character_offset": 12,
+          "source_ids_change": false,
+          "life_ids_change": false
+        }
+      ]
+    },
+    {
+      "text": "a\r\nb\n\n",
+      "source_ids_plain_text": [
+        64,
+        317,
+        65,
+        271
+      ],
+      "life_ids": [
+        353,
+        43,
+        287,
+        354,
+        287,
+        287
+      ],
+      "life_row_mapped_source_ids": [
+        64,
+        201,
+        198,
+        65,
+        198,
+        198
+      ],
+      "bytes_preserved": true,
+      "control_protocol_comparable": true,
+      "mapped_sequence_equals_source_tokenizer": false,
+      "source_only_byte_boundaries": [],
+      "life_only_byte_boundaries": [
+        2,
+        5
+      ],
+      "split_boundary_changes": [
+        {
+          "character_offset": 1,
+          "source_ids_change": false,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 2,
+          "source_ids_change": true,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 3,
+          "source_ids_change": false,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 4,
+          "source_ids_change": false,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 5,
+          "source_ids_change": true,
+          "life_ids_change": false
+        }
+      ]
+    },
+    {
+      "text": "数学与代码",
+      "source_ids_plain_text": [
+        103711,
+        95999,
+        98874
+      ],
+      "life_ids": [
+        9677,
+        970,
+        10278
+      ],
+      "life_row_mapped_source_ids": [
+        103711,
+        95999,
+        98874
+      ],
+      "bytes_preserved": true,
+      "control_protocol_comparable": true,
+      "mapped_sequence_equals_source_tokenizer": true,
+      "source_only_byte_boundaries": [],
+      "life_only_byte_boundaries": [],
+      "split_boundary_changes": [
+        {
+          "character_offset": 1,
+          "source_ids_change": true,
+          "life_ids_change": true
+        },
+        {
+          "character_offset": 2,
+          "source_ids_change": false,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 3,
+          "source_ids_change": false,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 4,
+          "source_ids_change": true,
+          "life_ids_change": true
+        }
+      ]
+    },
+    {
+      "text": "naïve café é",
+      "source_ids_plain_text": [
+        3267,
+        36328,
+        571,
+        50203,
+        378,
+        52033
+      ],
+      "life_ids": [
+        16926,
+        422,
+        9867,
+        288,
+        355,
+        21202,
+        416,
+        288,
+        357,
+        477
+      ],
+      "life_row_mapped_source_ids": [
+        3267,
+        36328,
+        571,
+        220,
+        66,
+        2492,
+        933,
+        220,
+        68,
+        52033
+      ],
+      "bytes_preserved": true,
+      "control_protocol_comparable": true,
+      "mapped_sequence_equals_source_tokenizer": false,
+      "source_only_byte_boundaries": [],
+      "life_only_byte_boundaries": [
+        7,
+        8,
+        10,
+        13
+      ],
+      "split_boundary_changes": [
+        {
+          "character_offset": 1,
+          "source_ids_change": true,
+          "life_ids_change": true
+        },
+        {
+          "character_offset": 2,
+          "source_ids_change": false,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 3,
+          "source_ids_change": false,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 4,
+          "source_ids_change": true,
+          "life_ids_change": true
+        },
+        {
+          "character_offset": 5,
+          "source_ids_change": false,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 6,
+          "source_ids_change": true,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 7,
+          "source_ids_change": true,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 8,
+          "source_ids_change": true,
+          "life_ids_change": true
+        },
+        {
+          "character_offset": 9,
+          "source_ids_change": true,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 10,
+          "source_ids_change": false,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 11,
+          "source_ids_change": true,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 12,
+          "source_ids_change": false,
+          "life_ids_change": false
+        }
+      ]
+    },
+    {
+      "text": "𠮷野家",
+      "source_ids_plain_text": [
+        172,
+        254,
+        106,
+        115,
+        97262,
+        95855
+      ],
+      "life_ids": [
+        270,
+        190,
+        204,
+        213,
+        7192,
+        2389
+      ],
+      "life_row_mapped_source_ids": [
+        172,
+        254,
+        106,
+        115,
+        97262,
+        95855
+      ],
+      "bytes_preserved": true,
+      "control_protocol_comparable": true,
+      "mapped_sequence_equals_source_tokenizer": true,
+      "source_only_byte_boundaries": [],
+      "life_only_byte_boundaries": [],
+      "split_boundary_changes": [
+        {
+          "character_offset": 1,
+          "source_ids_change": false,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 2,
+          "source_ids_change": false,
+          "life_ids_change": false
+        }
+      ]
+    },
+    {
+      "text": "def add(a, b):\n    return a + b",
+      "source_ids_plain_text": [
+        727,
+        884,
+        2784,
+        11,
+        292,
+        1590,
+        198,
+        262,
+        460,
+        264,
+        478,
+        292
+      ],
+      "life_ids": [
+        10082,
+        358,
+        288,
+        9531,
+        356,
+        296,
+        353,
+        300,
+        288,
+        354,
+        297,
+        314,
+        287,
+        8476,
+        9026,
+        372,
+        28543,
+        288,
+        353,
+        288,
+        299,
+        288,
+        354
+      ],
+      "life_row_mapped_source_ids": [
+        442,
+        69,
+        220,
+        327,
+        67,
+        7,
+        64,
+        11,
+        220,
+        65,
+        8,
+        25,
+        198,
+        257,
+        265,
+        83,
+        392,
+        220,
+        64,
+        220,
+        10,
+        220,
+        65
+      ],
+      "bytes_preserved": true,
+      "control_protocol_comparable": true,
+      "mapped_sequence_equals_source_tokenizer": false,
+      "source_only_byte_boundaries": [
+        18
+      ],
+      "life_only_byte_boundaries": [
+        2,
+        4,
+        6,
+        8,
+        11,
+        13,
+        19,
+        21,
+        22,
+        26,
+        28,
+        30
+      ],
+      "split_boundary_changes": [
+        {
+          "character_offset": 1,
+          "source_ids_change": true,
+          "life_ids_change": true
+        },
+        {
+          "character_offset": 2,
+          "source_ids_change": true,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 3,
+          "source_ids_change": false,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 4,
+          "source_ids_change": true,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 5,
+          "source_ids_change": true,
+          "life_ids_change": true
+        },
+        {
+          "character_offset": 6,
+          "source_ids_change": true,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 7,
+          "source_ids_change": false,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 8,
+          "source_ids_change": true,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 9,
+          "source_ids_change": false,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 10,
+          "source_ids_change": false,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 11,
+          "source_ids_change": true,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 12,
+          "source_ids_change": false,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 13,
+          "source_ids_change": true,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 14,
+          "source_ids_change": false,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 15,
+          "source_ids_change": false,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 16,
+          "source_ids_change": true,
+          "life_ids_change": true
+        },
+        {
+          "character_offset": 17,
+          "source_ids_change": true,
+          "life_ids_change": true
+        },
+        {
+          "character_offset": 18,
+          "source_ids_change": false,
+          "life_ids_change": true
+        },
+        {
+          "character_offset": 19,
+          "source_ids_change": true,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 20,
+          "source_ids_change": true,
+          "life_ids_change": true
+        },
+        {
+          "character_offset": 21,
+          "source_ids_change": true,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 22,
+          "source_ids_change": true,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 23,
+          "source_ids_change": true,
+          "life_ids_change": true
+        },
+        {
+          "character_offset": 24,
+          "source_ids_change": true,
+          "life_ids_change": true
+        },
+        {
+          "character_offset": 25,
+          "source_ids_change": false,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 26,
+          "source_ids_change": true,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 27,
+          "source_ids_change": false,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 28,
+          "source_ids_change": true,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 29,
+          "source_ids_change": false,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 30,
+          "source_ids_change": true,
+          "life_ids_change": false
+        }
+      ]
+    },
+    {
+      "text": "<外>你好<止><自><说>",
+      "source_ids_plain_text": [
+        27,
+        96063,
+        29,
+        109266,
+        27,
+        96783,
+        1721,
+        95845,
+        1721,
+        96003,
+        29
+      ],
+      "life_ids": [
+        2,
+        12552,
+        13,
+        7,
+        8
+      ],
+      "life_row_mapped_source_ids": [
+        -1,
+        109266,
+        -1,
+        -1,
+        -1
+      ],
+      "bytes_preserved": true,
+      "control_protocol_comparable": false,
+      "mapped_sequence_equals_source_tokenizer": null,
+      "source_only_byte_boundaries": [
+        1,
+        4,
+        12,
+        15,
+        17,
+        20,
+        22,
+        25
+      ],
+      "life_only_byte_boundaries": [
+        16,
+        21
+      ],
+      "split_boundary_changes": [
+        {
+          "character_offset": 1,
+          "source_ids_change": false,
+          "life_ids_change": true
+        },
+        {
+          "character_offset": 2,
+          "source_ids_change": false,
+          "life_ids_change": true
+        },
+        {
+          "character_offset": 3,
+          "source_ids_change": false,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 4,
+          "source_ids_change": true,
+          "life_ids_change": true
+        },
+        {
+          "character_offset": 5,
+          "source_ids_change": false,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 6,
+          "source_ids_change": false,
+          "life_ids_change": true
+        },
+        {
+          "character_offset": 7,
+          "source_ids_change": false,
+          "life_ids_change": true
+        },
+        {
+          "character_offset": 8,
+          "source_ids_change": true,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 9,
+          "source_ids_change": false,
+          "life_ids_change": true
+        },
+        {
+          "character_offset": 10,
+          "source_ids_change": false,
+          "life_ids_change": true
+        },
+        {
+          "character_offset": 11,
+          "source_ids_change": true,
+          "life_ids_change": false
+        },
+        {
+          "character_offset": 12,
+          "source_ids_change": false,
+          "life_ids_change": true
+        },
+        {
+          "character_offset": 13,
+          "source_ids_change": false,
+          "life_ids_change": true
+        }
+      ]
+    }
+  ],
+  "unmatched_content_count": 11568,
+  "unmatched_isolated_source_token_counts": {
+    "2": 10582,
+    "3": 846,
+    "4": 130,
+    "5": 9,
+    "8": 1
+  },
+  "unmatched_examples": [
+    {
+      "life_id": 435,
+      "text": "Ā",
+      "source_ids_in_isolation": [
+        128,
+        222
+      ]
+    },
+    {
+      "life_id": 447,
+      "text": "ŋ",
+      "source_ids_in_isolation": [
+        129,
+        233
+      ]
+    },
+    {
+      "life_id": 457,
+      "text": "ǎ",
+      "source_ids_in_isolation": [
+        131,
+        236
+      ]
+    },
+    {
+      "life_id": 458,
+      "text": "ǐ",
+      "source_ids_in_isolation": [
+        131,
+        238
+      ]
+    },
+    {
+      "life_id": 459,
+      "text": "ǒ",
+      "source_ids_in_isolation": [
+        131,
+        240
+      ]
+    },
+    {
+      "life_id": 460,
+      "text": "ǔ",
+      "source_ids_in_isolation": [
+        131,
+        242
+      ]
+    },
+    {
+      "life_id": 463,
+      "text": "ɔ",
+      "source_ids_in_isolation": [
+        133,
+        242
+      ]
+    },
+    {
+      "life_id": 465,
+      "text": "ɜ",
+      "source_ids_in_isolation": [
+        133,
+        250
+      ]
+    },
+    {
+      "life_id": 466,
+      "text": "ɞ",
+      "source_ids_in_isolation": [
+        133,
+        252
+      ]
+    },
+    {
+      "life_id": 467,
+      "text": "ɪ",
+      "source_ids_in_isolation": [
+        133,
+        103
+      ]
+    },
+    {
+      "life_id": 468,
+      "text": "ʁ",
+      "source_ids_in_isolation": [
+        134,
+        223
+      ]
+    },
+    {
+      "life_id": 469,
+      "text": "ʃ",
+      "source_ids_in_isolation": [
+        134,
+        225
+      ]
+    }
+  ],
+  "scope": "Tokenizer byte identity and step-boundary evidence, not a state-transfer or output-probability compiler",
+  "model_executed": false,
+  "checkpoint_modified": false
+}

@@ -1,0 +1,22 @@
+{
+  "task_id": "task-10de6a16c41c",
+  "verdict": "VERIFIED",
+  "rounds": 1,
+  "hint_used": 1,
+  "evidence": "[verify=VERIFIED] VERIFIED: datetime parse correct\n",
+  "code": "from datetime import datetime, timezone, timedelta\nimport re\n\ndef parse_time(s):\n    # Type and value checks\n    if not isinstance(s, str):\n        raise TypeError(\"Input must be a string\")\n    if not s:\n        raise ValueError(\"Empty string is not allowed\")\n    \n    # Normalize Zulu time format (e.g., '2026-01-02T03:04:05Z' -> '2026-01-02T03:04:05+00:00')\n    if s.endswith('Z'):\n        s = s[:-1] + '+00:00'\n    \n    # Check for date-only strings (e.g., '2026-01-02') - reject\n    if re.match(r'^\\d{4}-\\d{2}-\\d{2}$', s):\n        raise ValueError(\"Date-only string is not allowed\")\n    \n    # Check for invalid month (e.g., '2026-13-02')\n    if re.match(r'^\\d{4}-13-\\d{2}', s):\n        raise ValueError(\"Invalid month (13 is not allowed)\")\n    \n    # Try parsing as ISO format (RFC3339)\n    try:\n        dt = datetime.fromisoformat(s)\n    except ValueError:\n        # If parsing fails, try parsing with timezone offset\n        try:\n            # Parse with timezone offset (e.g., '2026-01-02T11:04:05+08:00')\n            dt = datetime.strptime(s, \"%Y-%m-%dT%H:%M:%S%z\")\n        except ValueError:\n            # Try naive space form (e.g., '2026-01-02 03:04:05') - assume UTC\n            try:\n                dt = datetime.strptime(s, \"%Y-%m-%d %H:%M:%S\")\n                dt = dt.replace(tzinfo=timezone.utc)\n            except ValueError:\n                raise ValueError(\"Invalid time string format\")\n\n    # Ensure the datetime is aware and in UTC\n    if dt.tzinfo is None:\n        dt = dt.replace(tzinfo=timezone.utc)\n    dt = dt.astimezone(timezone.utc)\n\n    # Drop microseconds\n    dt = dt.replace(microsecond=0)\n\n    return dt",
+  "records": [
+    "50b58a27923a4b52b713fbca4f9fe2d2"
+  ],
+  "persisted": [
+    1014
+  ],
+  "fell_back": false,
+  "schema_ids": [
+    1
+  ],
+  "trial_ids": [
+    9
+  ],
+  "fallback_note": ""
+}

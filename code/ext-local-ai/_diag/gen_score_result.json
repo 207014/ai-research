@@ -1,0 +1,114 @@
+{
+  "ckpt": "C:\\AI\\xiaomeng成品\\数字神经生长体：DN-Growth\\归档\\legacy-quarantine_20260907\\model\\lm_ckpt_best.pt",
+  "ppl_probe": 22.175367387860117,
+  "params_M": 797.08656,
+  "missing_mtp": 0,
+  "missing_real": 0,
+  "elapsed_s": 157.2345027923584,
+  "results": {
+    "T1": {
+      "n": 50,
+      "top1_pct": 12.0,
+      "top5_pct": 34.0,
+      "ablation_top1_pct": 0.0,
+      "buckets": {
+        "3": {
+          "top1_pct": 11.538461538461538,
+          "n": 26
+        },
+        "4": {
+          "top1_pct": 12.5,
+          "n": 24
+        }
+      }
+    },
+    "T2": {
+      "n": 48,
+      "top1_pct": 22.916666666666668,
+      "top5_pct": 37.5,
+      "ablation_top1_pct": 0.0,
+      "buckets": {
+        "1": {
+          "top1_pct": 33.333333333333336,
+          "n": 12
+        },
+        "2": {
+          "top1_pct": 50.0,
+          "n": 12
+        },
+        "4": {
+          "top1_pct": 8.333333333333334,
+          "n": 12
+        },
+        "8": {
+          "top1_pct": 0.0,
+          "n": 12
+        }
+      }
+    },
+    "T3": {
+      "n": 48,
+      "top1_pct": 0.0,
+      "top5_pct": 8.333333333333334,
+      "buckets": {
+        "0": {
+          "top1_pct": 0.0,
+          "n": 12
+        },
+        "1": {
+          "top1_pct": 0.0,
+          "n": 12
+        },
+        "3": {
+          "top1_pct": 0.0,
+          "n": 12
+        },
+        "5": {
+          "top1_pct": 0.0,
+          "n": 12
+        }
+      }
+    },
+    "T4": {
+      "n": 48,
+      "top1_pct": 10.416666666666666,
+      "top5_pct": 31.25,
+      "ablation_top1_pct": 0.0,
+      "buckets": {
+        "let": {
+          "top1_pct": 18.75,
+          "n": 16
+        },
+        "num": {
+          "top1_pct": 0.0,
+          "n": 16
+        },
+        "sym": {
+          "top1_pct": 12.5,
+          "n": 16
+        }
+      }
+    },
+    "T5": {
+      "n": 50,
+      "top1_pct": 20.0,
+      "top5_pct": 34.0,
+      "ablation_top1_pct": 0.0,
+      "dual_correct_pct": 2.0,
+      "buckets": {
+        "-": {
+          "top1_pct": 20.0,
+          "n": 50
+        }
+      }
+    },
+    "T6": {
+      "n": 50,
+      "top1_pct": 28.0,
+      "top5_pct": 58.0,
+      "ablation_top1_pct": 0.0,
+      "clean_top1_pct": 10.0,
+      "noise_cost_pp": -18.0
+    }
+  }
+}

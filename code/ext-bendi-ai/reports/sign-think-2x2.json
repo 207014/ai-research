@@ -1,0 +1,12 @@
+{
+  "date": "2026-10-04",
+  "question": "思考承不承载 sign 的成功（连跪后立项）",
+  "matrix": {
+    "corpus_OFF": "FAILED r4（nothink 门）",
+    "empty_OFF": "FAILED r4",
+    "empty_ON": "UNRESOLVED r5（思考轮出散文，复现 2/2）",
+    "corpus_ON": "VERIFIED r5（复现 2/2：fallback 门＋本次，hints=5，persisted=31）"
+  },
+  "conclusion": "交互效应，非主效应：思考单独开有害（FAILED→UNRESOLVED，把有码错变成无码沉默）；思考＋记忆有益（唯一通过的两格都有 hints≥1）。思考是放大器：有料可想则过，无料则漫游。回退轮默认关保持（失败闭合）；记忆在场时开思考由调用方按任务决定（--think-fallback 已暴露）。",
+  "mechanism_note": "空库思考轮的散文输出支持 deliberation-material 假说：思考需要可 deliberation 的材料（hints），无材料时长考发散。样本小（每格 n=1~2），结论标为强假设待继续复核，不写死。"
+}

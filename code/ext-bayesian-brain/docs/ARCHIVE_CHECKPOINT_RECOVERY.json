@@ -1,0 +1,11 @@
+{
+  "archive": "delivery\\2026-10-26\\brain3_final_20261026_v2.tar.gz",
+  "member": "./checkpoint/brain3.pt",
+  "bytes": 18344063827,
+  "sha256": "59fdfee0bbb33ecf024c399c4f76cdd5a1794e0cdbd7186e8917af903aad429a",
+  "manifest_verified": true,
+  "destination": "D:\\贝叶斯大脑\\checkpoints\\brain3.pt",
+  "identity": "legacy_failed_baseline_before_current_runtime_fixes",
+  "training_started": false,
+  "elapsed_seconds": 104.1
+}

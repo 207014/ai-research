@@ -1,0 +1,25 @@
+{
+  "question": "Best accuracy achievable with life's tied native head",
+  "scale_scan": [
+    {
+      "mult": 0.25,
+      "correct": 65,
+      "total": 65
+    },
+    {
+      "mult": 0.5,
+      "correct": 62,
+      "total": 65
+    },
+    {
+      "mult": 1.0,
+      "correct": 58,
+      "total": 65
+    },
+    {
+      "mult": 2.0,
+      "correct": 57,
+      "total": 65
+    }
+  ]
+}

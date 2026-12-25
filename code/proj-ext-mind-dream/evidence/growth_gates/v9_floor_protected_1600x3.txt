@@ -1,0 +1,126 @@
+corpus=seed/experience.py usable=39882B train=1601B held=384B steps=1600
+PRE-REGISTERED: V: ng >= frozen+0.03 | G: growth >= ng-0.02 | G+: growth > ng+0.02
+--- seed 0 arm frozen ---
+  [frozen] step=178 bit=0.4418 byte=0.0000 nodes=16 2s
+  [frozen] step=356 bit=0.4415 byte=0.0000 nodes=16 4s
+  [frozen] step=533 bit=0.4424 byte=0.0000 nodes=16 6s
+  [frozen] step=711 bit=0.4415 byte=0.0000 nodes=16 8s
+  [frozen] step=889 bit=0.4413 byte=0.0000 nodes=16 10s
+  [frozen] step=1067 bit=0.4413 byte=0.0000 nodes=16 12s
+  [frozen] step=1244 bit=0.4415 byte=0.0000 nodes=16 15s
+  [frozen] step=1422 bit=0.4413 byte=0.0000 nodes=16 17s
+  [frozen] step=1600 bit=0.4427 byte=0.0000 nodes=16 19s
+--- seed 0 arm no_growth ---
+  [no_growth] step=178 bit=0.7467 byte=0.0157 nodes=16 2s
+  [no_growth] step=356 bit=0.7372 byte=0.0261 nodes=16 4s
+  [no_growth] step=533 bit=0.7299 byte=0.0392 nodes=16 6s
+  [no_growth] step=711 bit=0.7383 byte=0.0392 nodes=16 8s
+  [no_growth] step=889 bit=0.7174 byte=0.0104 nodes=16 10s
+  [no_growth] step=1067 bit=0.7456 byte=0.2428 nodes=16 12s
+  [no_growth] step=1244 bit=0.7723 byte=0.2428 nodes=16 14s
+  [no_growth] step=1422 bit=0.7714 byte=0.2402 nodes=16 16s
+  [no_growth] step=1600 bit=0.7940 byte=0.2428 nodes=16 18s
+--- seed 0 arm growth ---
+  [growth] step=178 bit=0.7467 byte=0.0157 nodes=16 2s
+  [growth] step=356 bit=0.7366 byte=0.0261 nodes=17 4s
+  [growth] step=533 bit=0.6632 byte=0.0052 nodes=17 8s
+  [growth] step=711 bit=0.6960 byte=0.0209 nodes=17 13s
+  [growth] step=889 bit=0.6745 byte=0.0104 nodes=16 17s
+  [growth] step=1067 bit=0.6745 byte=0.0104 nodes=16 20s
+  [growth] step=1244 bit=0.5762 byte=0.0000 nodes=16 27s
+  [growth] step=1422 bit=0.6089 byte=0.0000 nodes=16 33s
+  [growth] step=1600 bit=0.5762 byte=0.0000 nodes=16 40s
+
+=== seed 0 [77s] ===
+  frozen    bit_acc=[0.4418, 0.4415, 0.4424, 0.4415, 0.4413, 0.4413, 0.4415, 0.4413, 0.4427]
+  frozen    byte_full=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0] nodes=16
+  no_growth bit_acc=[0.7467, 0.7372, 0.7299, 0.7383, 0.7174, 0.7456, 0.7723, 0.7714, 0.794]
+  no_growth byte_full=[0.0157, 0.0261, 0.0392, 0.0392, 0.0104, 0.2428, 0.2428, 0.2402, 0.2428] nodes=16
+  growth    bit_acc=[0.7467, 0.7366, 0.6632, 0.696, 0.6745, 0.6745, 0.5762, 0.6089, 0.5762]
+  growth    byte_full=[0.0157, 0.0261, 0.0052, 0.0209, 0.0104, 0.0104, 0.0, 0.0, 0.0] nodes=16
+  V viability : ng 0.7940 vs frozen 0.4427 -> PASS
+  G non-harm  : growth 0.5762 vs ng 0.7940 -> FAIL
+  G+ benefit  : no
+--- seed 1 arm frozen ---
+  [frozen] step=178 bit=0.5303 byte=0.0000 nodes=16 2s
+  [frozen] step=356 bit=0.5309 byte=0.0000 nodes=16 4s
+  [frozen] step=533 bit=0.5303 byte=0.0000 nodes=16 6s
+  [frozen] step=711 bit=0.5300 byte=0.0000 nodes=16 8s
+  [frozen] step=889 bit=0.5303 byte=0.0000 nodes=16 10s
+  [frozen] step=1067 bit=0.5303 byte=0.0000 nodes=16 12s
+  [frozen] step=1244 bit=0.5306 byte=0.0000 nodes=16 14s
+  [frozen] step=1422 bit=0.5300 byte=0.0000 nodes=16 16s
+  [frozen] step=1600 bit=0.5306 byte=0.0000 nodes=16 18s
+--- seed 1 arm no_growth ---
+  [no_growth] step=178 bit=0.7488 byte=0.0104 nodes=16 2s
+  [no_growth] step=356 bit=0.7505 byte=0.0235 nodes=16 4s
+  [no_growth] step=533 bit=0.7227 byte=0.0496 nodes=16 6s
+  [no_growth] step=711 bit=0.7525 byte=0.0366 nodes=16 8s
+  [no_growth] step=889 bit=0.7195 byte=0.0157 nodes=16 10s
+  [no_growth] step=1067 bit=0.7287 byte=0.2167 nodes=16 12s
+  [no_growth] step=1244 bit=0.7746 byte=0.2454 nodes=16 14s
+  [no_growth] step=1422 bit=0.7717 byte=0.2428 nodes=16 16s
+  [no_growth] step=1600 bit=0.7926 byte=0.2350 nodes=16 18s
+--- seed 1 arm growth ---
+  [growth] step=178 bit=0.7488 byte=0.0104 nodes=16 2s
+  [growth] step=356 bit=0.7514 byte=0.0235 nodes=17 4s
+  [growth] step=533 bit=0.6304 byte=0.0261 nodes=17 8s
+  [growth] step=711 bit=0.6960 byte=0.0209 nodes=17 12s
+  [growth] step=889 bit=0.6745 byte=0.0104 nodes=18 17s
+  [growth] step=1067 bit=0.5762 byte=0.0000 nodes=18 22s
+  [growth] step=1244 bit=0.5762 byte=0.0000 nodes=18 26s
+  [growth] step=1422 bit=0.6089 byte=0.0000 nodes=18 31s
+  [growth] step=1600 bit=0.5762 byte=0.0000 nodes=18 35s
+
+=== seed 1 [71s] ===
+  frozen    bit_acc=[0.5303, 0.5309, 0.5303, 0.53, 0.5303, 0.5303, 0.5306, 0.53, 0.5306]
+  frozen    byte_full=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0] nodes=16
+  no_growth bit_acc=[0.7488, 0.7505, 0.7227, 0.7525, 0.7195, 0.7287, 0.7746, 0.7717, 0.7926]
+  no_growth byte_full=[0.0104, 0.0235, 0.0496, 0.0366, 0.0157, 0.2167, 0.2454, 0.2428, 0.235] nodes=16
+  growth    bit_acc=[0.7488, 0.7514, 0.6304, 0.696, 0.6745, 0.5762, 0.5762, 0.6089, 0.5762]
+  growth    byte_full=[0.0104, 0.0235, 0.0261, 0.0209, 0.0104, 0.0, 0.0, 0.0, 0.0] nodes=18
+  V viability : ng 0.7926 vs frozen 0.5306 -> PASS
+  G non-harm  : growth 0.5762 vs ng 0.7926 -> FAIL
+  G+ benefit  : no
+--- seed 2 arm frozen ---
+  [frozen] step=178 bit=0.3995 byte=0.0000 nodes=16 2s
+  [frozen] step=356 bit=0.3995 byte=0.0000 nodes=16 4s
+  [frozen] step=533 bit=0.3989 byte=0.0000 nodes=16 6s
+  [frozen] step=711 bit=0.3998 byte=0.0000 nodes=16 8s
+  [frozen] step=889 bit=0.3992 byte=0.0000 nodes=16 10s
+  [frozen] step=1067 bit=0.4001 byte=0.0000 nodes=16 12s
+  [frozen] step=1244 bit=0.3986 byte=0.0000 nodes=16 14s
+  [frozen] step=1422 bit=0.4001 byte=0.0000 nodes=16 16s
+  [frozen] step=1600 bit=0.3989 byte=0.0000 nodes=16 18s
+--- seed 2 arm no_growth ---
+  [no_growth] step=178 bit=0.7392 byte=0.0157 nodes=16 2s
+  [no_growth] step=356 bit=0.7322 byte=0.0366 nodes=16 4s
+  [no_growth] step=533 bit=0.7241 byte=0.0392 nodes=16 6s
+  [no_growth] step=711 bit=0.7267 byte=0.0392 nodes=16 8s
+  [no_growth] step=889 bit=0.7235 byte=0.0339 nodes=16 10s
+  [no_growth] step=1067 bit=0.7380 byte=0.1253 nodes=16 12s
+  [no_growth] step=1244 bit=0.7728 byte=0.2428 nodes=16 14s
+  [no_growth] step=1422 bit=0.7749 byte=0.2507 nodes=16 16s
+  [no_growth] step=1600 bit=0.7810 byte=0.1514 nodes=16 18s
+--- seed 2 arm growth ---
+  [growth] step=178 bit=0.7392 byte=0.0157 nodes=16 2s
+  [growth] step=356 bit=0.7296 byte=0.0392 nodes=16 4s
+  [growth] step=533 bit=0.7232 byte=0.0548 nodes=16 6s
+  [growth] step=711 bit=0.6745 byte=0.0104 nodes=16 10s
+  [growth] step=889 bit=0.6406 byte=0.0052 nodes=15 16s
+  [growth] step=1067 bit=0.6034 byte=0.0000 nodes=15 33s
+  [growth] step=1244 bit=0.5251 byte=0.0000 nodes=15 38s
+  [growth] step=1422 bit=0.5695 byte=0.0183 nodes=15 42s
+  [growth] step=1600 bit=0.5251 byte=0.0000 nodes=15 45s
+
+=== seed 2 [81s] ===
+  frozen    bit_acc=[0.3995, 0.3995, 0.3989, 0.3998, 0.3992, 0.4001, 0.3986, 0.4001, 0.3989]
+  frozen    byte_full=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0] nodes=16
+  no_growth bit_acc=[0.7392, 0.7322, 0.7241, 0.7267, 0.7235, 0.738, 0.7728, 0.7749, 0.781]
+  no_growth byte_full=[0.0157, 0.0366, 0.0392, 0.0392, 0.0339, 0.1253, 0.2428, 0.2507, 0.1514] nodes=16
+  growth    bit_acc=[0.7392, 0.7296, 0.7232, 0.6745, 0.6406, 0.6034, 0.5251, 0.5695, 0.5251]
+  growth    byte_full=[0.0157, 0.0392, 0.0548, 0.0104, 0.0052, 0.0, 0.0, 0.0183, 0.0] nodes=15
+  V viability : ng 0.7810 vs frozen 0.3989 -> PASS
+  G non-harm  : growth 0.5251 vs ng 0.7810 -> FAIL
+  G+ benefit  : no
+EXIT=0

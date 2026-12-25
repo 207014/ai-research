@@ -1,0 +1,40 @@
+{
+  "rows": [
+    {
+      "id": "gap-metrics",
+      "pass": false,
+      "rounds": 3,
+      "flipped": false
+    },
+    {
+      "id": "gap-kvstore",
+      "pass": false,
+      "rounds": 3,
+      "flipped": false
+    },
+    {
+      "id": "gap-pager",
+      "pass": false,
+      "rounds": 3,
+      "flipped": false
+    },
+    {
+      "id": "gap-duration",
+      "pass": false,
+      "rounds": 3,
+      "flipped": false
+    },
+    {
+      "id": "gap-sign",
+      "pass": false,
+      "rounds": 3,
+      "flipped": false
+    },
+    {
+      "id": "gap-retry-policy",
+      "pass": false,
+      "rounds": 3,
+      "flipped": false
+    }
+  ]
+}

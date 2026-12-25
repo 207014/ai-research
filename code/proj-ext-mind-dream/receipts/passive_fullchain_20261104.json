@@ -1,0 +1,34 @@
+{
+ "receipt": {
+  "kind": "passive_fullchain_copy_acceptance",
+  "date": "2026-11-04",
+  "source_commit": "c8bac6a",
+  "scope": "isolated 4975 copy: receive 2304B charter prose -> checkpoint -> restore_latest digest match -> continue 256B -> frozen held-out 768B",
+  "chain": "Runtime.receive -> journal -> checkpoint -> restore_latest -> continue -> held-out",
+  "memory_bytes": 131074,
+  "learner_budget": 131072,
+  "within_budget": true,
+  "restore_digest_match": true,
+  "continued_after_restore": true,
+  "held_bits": 4.3829,
+  "order0_bits": 6.001,
+  "beats_order0": true,
+  "before": {
+   "step": 4975,
+   "sequence": 13256
+  },
+  "after": {
+   "step": 4975,
+   "sequence": 13258
+  },
+  "compaction": "global value order (lowest-count keys, lowest-weight programs, oldest stream); deterministic; rollback with MEMORY_BUDGET_EXCEEDED when unmeetable",
+  "tests": "2 new (global+deterministic, rollback) passed alongside existing suite",
+  "review_points_closed": [
+   "global value order replaces fixed view order",
+   "explicit unmeetable-budget exit instead of jam",
+   "full Runtime chain on a 4975 copy, once"
+  ],
+  "open": "held-out 4.38 vs order-0 6.00 on diverse prose beats baseline but is weaker than repeated-text 1.44; decision-side INCOMPLETE unchanged",
+  "real_subject_untouched": true
+ }
+}

@@ -1,0 +1,3 @@
+- insert:
+    - id: session-context-panel-3
+      name: '@local/session-context-panel-3'

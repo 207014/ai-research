@@ -1,0 +1,12 @@
+{
+  "question": "Can life's independent 64x64 heads jointly carry one coupled 128x128 source head without loss?",
+  "tokens": 48,
+  "independent_heads_relative_l2": 0.09892870652467588,
+  "coupled_heads_relative_l2": 2.7622578653720515e-16,
+  "interpretation": "The same four 64x64 heads reproduce the source exactly once each head's kv is summed across key halves, and fail when each head uses only its own half. The failure is within-step coupling between heads, not capacity: life's heads cannot exchange kv inside one step, so splitting one source head across them is lossy by construction.",
+  "state_numbers_for_rank_100_head": 15600,
+  "life_state_entries_per_head": 4096,
+  "source_state_entries_per_head": 16384,
+  "life_residual_between_blocks": 512,
+  "note": "Exact arithmetic on synthetic inputs, no model load. The coupling is structural, so it does not depend on the particular tokens or on any measured activation."
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "task-7171ebe1d06a",
+  "verdict": "FAILED",
+  "rounds": 4,
+  "hint_used": 4,
+  "evidence": "[verify=FAILED] Traceback (most recent call last):\n  File \"C:\\scratch\\cni-x-proto\\tests\\test_materialize.py\", line 16, in <module>\n    assert sh(st) == hashlib.sha256(canonical(st)).hexdigest(), \"state hash canonical\"\nAssertionError: state hash canonical\n",
+  "code": "import json\nimport hashlib\nimport copy\n\ndef apply_event(state, event):\n    \"\"\"\n    Applies an event to the state, returning a new dict (never mutates inputs).\n    - event_type 'kv_set' with payload {k: non-empty string, v: any} sets state[kv][k] = v\n    - event_type 'counter_add' with payload {n: int, not bool} adds to state[counter]\n    - unknown types or bad shapes raise ValueError\n    \"\"\"\n    new_state = copy.deepcopy(state)\n    \n    if not isinstance(event, dict):\n        raise ValueError(\"Event must be a dictionary\")\n    \n    event_type = event.get('event_type')\n    if event_type not in ['kv_set', 'counter_add']:\n        raise ValueError(f\"Unknown event type: {event_type}\")\n    \n    if event_type == 'kv_set':\n        payload = event.get('payload')\n        if not isinstance(payload, dict):\n            raise ValueError(\"Payload must be a dictionary\")\n        \n        k = payload.get('k')\n        if not isinstance(k, str) or len(k) == 0:\n            raise ValueError(\"Key must be a non-empty string\")\n        \n        v = payload.get('v')\n        if not isinstance(v, (int, float, str, list, dict, bool, type(None))):\n            raise ValueError(\"Value must be a valid type\")\n        \n        if 'kv' not in new_state:\n            new_state['kv'] = {}\n        \n        new_state['kv'][k] = v\n    \n    elif event_type == 'counter_add':\n        payload = event.get('payload')\n        if not isinstance(payload, dict):\n            raise ValueError(\"Payload must be a dictionary\")\n        \n        n = payload.get('n')\n        if not isinstance(n, int) or n <= 0:\n            raise ValueError(\"n must be a positive integer\")\n        \n        if 'counter' not in new_state:\n            new_state['counter'] = 0\n        \n        new_state['counter'] += n\n    \n    return new_state\n\ndef state_hash(state):\n    \"\"\"\n    Returns the SHA-256 hex of the canonical JSON bytes of the state.\n    \"\"\"\n    canonical_json = json.dumps(state, sort_keys=True)\n    return hashlib.sha256(canonical_json.encode('utf-8')).hexdigest()\n\ndef rebuild(events, from_seq):\n    \"\"\"\n    Rebuilds the state from a sequence of events starting at from_seq.\n    - from_seq must be int >= 1 (reject bool)\n    - empty events returns {}\n    - from_seq beyond head raises ValueError\n    - the event at position from_seq-1 must carry seq equal to from_seq else ValueError (gap)\n    \"\"\"\n    if not events:\n        return {}\n    \n    if not isinstance(from_seq, int) or from_seq < 1:\n        raise ValueError(\"from_seq must be an integer >= 1\")\n    \n    if from_seq > len(events):\n        raise ValueError(\"from_seq is beyond the head of the event list\")\n    \n    if events[from_seq - 1].get('seq') != from_seq:\n        raise ValueError(\"Gap in sequence: event at position {} has seq {} instead of {}\".format(from_seq - 1, events[from_seq - 1].get('seq'), from_seq))\n    \n    state = {}\n    for i in range(from_seq - 1, len(events)):\n        event = events[i]\n        state = apply_event(state, event)\n    \n    return state",
+  "records": [
+    "f1b515d637ba4b49b7c15b0ffaaa7f66",
+    "82eb047a207a4e728fd8038378e3153d",
+    "fb65265c942b41a6906a8de3a3222494",
+    "c370afba15d74a98a3a82d4bffe9a525"
+  ],
+  "persisted": [],
+  "fell_back": false,
+  "schema_ids": [
+    1
+  ],
+  "trial_ids": [
+    9
+  ],
+  "fallback_note": ""
+}

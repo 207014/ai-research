@@ -1,0 +1,30 @@
+{
+  "schema": "v5-neuron-long-delay-boundary/1",
+  "date": "2026-10-29",
+  "protocol": "docs/LONG_DELAY_BOUNDARY_PROTOCOL.md",
+  "command": "python -X utf8 tools/v5_neuron_long_delay_boundary.py",
+  "status": "passed",
+  "structure": "input trace a=λa+x -> hidden drive -> dense current h readout",
+  "config": {
+    "input_dim": 8, "output_dim": 8, "n_cells": 16, "state_dim": 2,
+    "input_trace_lambda": 0.9, "mass_lr": 0.0,
+    "lr_input": 0.0, "lr_recurrent": 0.0,
+    "sparse_lr": 0.05, "sparse_W_max_norm": 10.0,
+    "train_episodes": 5000, "eval_episodes": 128
+  },
+  "results": [
+    {"delay": 1, "top1": [1.0, 1.0, 1.0], "pass_seeds": 3},
+    {"delay": 2, "top1": [1.0, 1.0, 1.0], "pass_seeds": 3},
+    {"delay": 4, "top1": [1.0, 1.0, 1.0], "pass_seeds": 3},
+    {"delay": 8, "top1": [1.0, 1.0, 1.0], "pass_seeds": 3},
+    {"delay": 16, "top1": [1.0, 1.0, 1.0], "pass_seeds": 3},
+    {"delay": 32, "top1": [1.0, 1.0, 1.0], "pass_seeds": 3}
+  ],
+  "largest_passing_delay": 32,
+  "boundary": "at least 32 steps under tested range",
+  "interpretation": {
+    "proves": "输入迹 + 隐藏层注入 + 稠密读出可稳定保持 cue 至少 32 步",
+    "does_not_prove": "超过 32 步的边界；未测 64/128",
+    "no_tuning": true
+  }
+}

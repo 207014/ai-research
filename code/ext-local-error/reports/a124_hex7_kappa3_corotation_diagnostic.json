@@ -1,0 +1,25 @@
+{
+  "gate": "A124_HEX7_kappa3_COROTATION_DIAGNOSTIC_ONLY",
+  "proof_status": "NOT_A_CERTIFICATE",
+  "scope": "only pre-registered H_3R x owner-local P_R mixed lifetime scalar with objective S/P corotation; no m1/m2 scan, morphology, division, learning/training, or physical parameter scan",
+  "controls": {
+    "tau_p": 1.0,
+    "rho": 1.0,
+    "horizon": 6.0,
+    "diagnostic_step": 0.025
+  },
+  "owner": 1,
+  "H3R_frobenius_norm_sq": 6.000000000000003,
+  "probe_trace": 1.0,
+  "G_tau_dot_P_diagnostic": 1.1028989861179384,
+  "kappa_3_corrected_diagnostic": 0.05269934486465271,
+  "kappa_3_weighted_sector_diagnostic": {
+    "m0": 0.009137268234297643,
+    "m1": 0.017145225846956554,
+    "m2": 0.017244947192042937,
+    "m3": 0.009171903591355597,
+    "sum": 0.052699344864652733,
+    "owner_local": 0.05269934486465271,
+    "sum_minus_owner_local": 2.0816681711721685e-17
+  }
+}

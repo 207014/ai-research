@@ -1,0 +1,21 @@
+{
+  "task_id": "task-8fe894add607",
+  "verdict": "VERIFIED",
+  "rounds": 1,
+  "hint_used": 1,
+  "evidence": "[verify=VERIFIED] VERIFIED: batch atomicity correct\n",
+  "code": "from ref_canonical import canonical\nimport hashlib\n\ndef append_batch(events, reqs):\n    \"\"\"\n    Appends a batch of events to the list. Each request must be a dict with a non-empty string 'event_type'.\n    Validates all requests first. If any is invalid, raises ValueError and leaves events untouched.\n    Returns the count of appended events.\n\n    Args:\n        events (list): List of event dictionaries.\n        reqs (list): List of request dictionaries, each with 'event_type'.\n\n    Returns:\n        int: Number of events appended.\n\n    Raises:\n        ValueError: If any request is invalid (e.g., missing 'event_type' or it's not a non-empty string).\n    \"\"\"\n    # Validate all requests first\n    for req in reqs:\n        if not isinstance(req, dict):\n            raise ValueError(\"Each request must be a dictionary\")\n        if 'event_type' not in req:\n            raise ValueError(\"Each request must have 'event_type' key\")\n        event_type = req['event_type']\n        if not isinstance(event_type, str) or len(event_type) == 0:\n            raise ValueError(\"event_type must be a non-empty string\")\n\n    # Assign sequence positions starting from len(events) + 1\n    seq = len(events) + 1\n    appended_count = 0\n\n    for req in reqs:\n        # Create the event dict\n        event = {\n            'seq': seq,\n            'event_type': req['event_type']\n        }\n        events.append(event)\n        appended_count += 1\n        seq += 1\n\n    return appended_count",
+  "records": [
+    "a90f5ebc99854ee99358d69cf3016c94"
+  ],
+  "persisted": [
+    15
+  ],
+  "fell_back": false,
+  "schema_ids": [
+    1
+  ],
+  "trial_ids": [
+    3
+  ]
+}

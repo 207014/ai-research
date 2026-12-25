@@ -1,0 +1,62 @@
+[
+ {
+  "chars": 300,
+  "position": "middle",
+  "answer": "",
+  "correct": false
+ },
+ {
+  "chars": 300,
+  "position": "start",
+  "answer": "42",
+  "correct": true
+ },
+ {
+  "chars": 800,
+  "position": "middle",
+  "answer": "42",
+  "correct": true
+ },
+ {
+  "chars": 800,
+  "position": "start",
+  "answer": "42",
+  "correct": true
+ },
+ {
+  "chars": 1500,
+  "position": "middle",
+  "answer": "42",
+  "correct": true
+ },
+ {
+  "chars": 1500,
+  "position": "start",
+  "answer": "42",
+  "correct": true
+ },
+ {
+  "chars": 3000,
+  "position": "middle",
+  "answer": "42",
+  "correct": true
+ },
+ {
+  "chars": 3000,
+  "position": "start",
+  "answer": "42",
+  "correct": true
+ },
+ {
+  "chars": 6000,
+  "position": "middle",
+  "answer": "42",
+  "correct": true
+ },
+ {
+  "chars": 6000,
+  "position": "start",
+  "answer": "42",
+  "correct": true
+ }
+]

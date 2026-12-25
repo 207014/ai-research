@@ -1,0 +1,27 @@
+{
+  "schema": "v5-continuous-free-run/1",
+  "date": "2026-10-29",
+  "protocol": "docs/CONTINUOUS_FREE_RUN_PROTOCOL.md",
+  "command": "python -X utf8 tools/v5_continuous_free_run.py",
+  "status": "failed_threshold",
+  "results": [
+    {"seed": 1, "R0": {"final_error": 8.49107964313589e-05, "monotone": true, "pass": true},
+     "Rne0": {"max_abs": 0.4471043646335602, "tail_amplitude": 0.011778682470321655, "finite": true, "pass": false},
+     "all_pass": false},
+    {"seed": 2, "R0": {"final_error": 6.169144035084173e-05, "monotone": true, "pass": true},
+     "Rne0": {"max_abs": 0.41016456484794617, "tail_amplitude": 0.0040973275899887085, "finite": true, "pass": true},
+     "all_pass": true},
+    {"seed": 3, "R0": {"final_error": 8.132333459798247e-05, "monotone": true, "pass": true},
+     "Rne0": {"max_abs": 0.45908215641975403, "tail_amplitude": 0.002638280391693115, "finite": true, "pass": true},
+     "all_pass": true}
+  ],
+  "pass_count": 2,
+  "passed": false,
+  "observation": {
+    "R0_converges_3of3": true,
+    "Rne0_bounded_3of3": true,
+    "Rne0_tail_threshold_missed_seed1": true
+  },
+  "interpretation": "R=0 free-run is correct; R!=0 is bounded but seed1 is not fully settled within 10*tau_H; threshold missed by 0.00178",
+  "decision": "freeze; no tuning; no rerun; do not claim free-run stability fully passed"
+}

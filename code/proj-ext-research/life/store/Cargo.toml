@@ -1,0 +1,15 @@
+[package]
+name = "life_store"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "life_store"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+rayon = "1"
+crc32fast = "1"
+
+[profile.test]
+opt-level = 2

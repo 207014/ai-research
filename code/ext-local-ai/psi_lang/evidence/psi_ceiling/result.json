@@ -1,0 +1,17 @@
+{
+ "clean_params": 1012,
+ "clean_acc": 1.0,
+ "trained_params": 52608,
+ "trained_acc": 0.687,
+ "composed_total": 1730,
+ "caps": {
+  "math_mod23": 1012,
+  "math_mod17": 544,
+  "language_induction": 174
+ },
+ "acc": {
+  "mod23": 1.0,
+  "mod17": 1.0,
+  "induction": 1.0
+ }
+}

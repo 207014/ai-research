@@ -1,0 +1,21 @@
+{
+  "task_id": "task-b8866257fbba",
+  "verdict": "VERIFIED",
+  "rounds": 1,
+  "hint_used": 1,
+  "evidence": "[verify=VERIFIED] VERIFIED: allowlist correct\n",
+  "code": "def check_type(t, allow):\n    \"\"\"\n    Check if `t` exactly matches one of the strings in the `allow` tuple.\n\n    Args:\n        t: The value to check.\n        allow: A tuple of strings that `t` must exactly match.\n\n    Returns:\n        bool: True if `t` is in `allow`, False otherwise.\n\n    Notes:\n        - If `t` is not a string, returns False.\n        - If `allow` is empty, returns False.\n    \"\"\"\n    if not isinstance(t, str):\n        return False\n    if not allow:\n        return False\n    return t in allow",
+  "records": [
+    "891f325db6a9448db600ca0dc5f8d61d"
+  ],
+  "persisted": [
+    14
+  ],
+  "fell_back": false,
+  "schema_ids": [
+    1
+  ],
+  "trial_ids": [
+    3
+  ]
+}

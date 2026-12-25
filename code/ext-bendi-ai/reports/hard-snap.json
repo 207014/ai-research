@@ -1,0 +1,6 @@
+{
+  "date": "2026-10-04_hardsnap",
+  "task": "P2-03 快照（manifest＋哈希双验）→ FAILED r4（篡改case：KeyError 不在拒收家族）",
+  "lesson": "手写 validate-before-index（4/4 品类）；教师本轮用量记了但无入库（第2次空回，flakiness 记观察）。",
+  "gpu": "配比 -ngl25＋-c8192 全程无冻（6800XT 报 4GB；权重3.1＋KV~0.5＋显示余量，配比守住）。-ngl0 退路作废，删纪律改配比。"
+}

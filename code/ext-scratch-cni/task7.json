@@ -1,0 +1,18 @@
+{
+  "task_id": "task-07151a0a519c",
+  "verdict": "VERIFIED",
+  "rounds": 2,
+  "hint_used": 2,
+  "evidence": "[verify=VERIFIED] VERIFIED: blob store correct\n",
+  "code": "import os\nimport tempfile\nimport hashlib\nimport shutil\n\ndef blob_put(dirpath, data):\n    # Create a temporary file in the specified directory\n    with tempfile.NamedTemporaryFile(dir=dirpath, delete=False) as tmpfile:\n        tmpfile.write(data)\n        tmpfile.flush()\n        os.fsync(tmpfile.fileno())\n    \n    # Generate the SHA-256 hash of the data\n    sha256_hash = hashlib.sha256(data).hexdigest()\n    \n    # Rename the temporary file to the hash value\n    tmpfile_path = tmpfile.name\n    dest_path = os.path.join(dirpath, sha256_hash)\n    shutil.move(tmpfile_path, dest_path)\n    \n    # Verify the size of the file\n    if os.path.getsize(dest_path) != len(data):\n        raise ValueError(\"Stored data size does not match original data size\")\n    \n    return sha256_hash\n\ndef blob_get(dirpath, ref):\n    path = os.path.join(dirpath, ref)\n    if not os.path.exists(path):\n        raise FileNotFoundError(f\"Blob with reference {ref} not found\")\n    \n    with open(path, 'rb') as f:\n        data = f.read()\n    \n    # Recompute the SHA-256 hash of the retrieved data\n    stored_hash = hashlib.sha256(data).hexdigest()\n    if stored_hash != ref:\n        raise ValueError(\"Stored content hash does not match reference\")\n    \n    return data",
+  "records": [
+    "ec07b7179c124c9ba15cbdc338cff5c7",
+    "a314424143d2405fa0d9c934597c2813"
+  ],
+  "persisted": [
+    9
+  ],
+  "fell_back": false,
+  "schema_ids": [],
+  "trial_ids": []
+}

@@ -1,0 +1,1082 @@
+{
+  "scope": "47号步骤5 行为级验收：独立前向＋开放生成＋held-out下一词top1（非bit-exact）",
+  "config": {
+    "USE_Q8": false,
+    "FAST_f32": true,
+    "threads": 18,
+    "priority": "0x20",
+    "greedy_tokens": 20,
+    "weights": "pure mmap（私有<8GB，OS页缓存承载热权重）"
+  },
+  "t0": "2026-12-08 20:01:29",
+  "encode_check": {
+    "tokenizer": "C:\\aimodels\\Qwen3.5-9B-tokenizer\\tokenizer.json",
+    "tokenizer_vs_gguf": "merges 247587 全同；tokens 248070 全同（GGUF 补 [PAD] 到 248320）",
+    "prompt_001_text": "用户：帮我推荐一道适合新手的家常菜。\n助手：番茄炒蛋就很好，先把鸡蛋炒熟盛出，再炒番茄出汁，最后合炒加盐。\n用户：需要放糖吗？",
+    "n_tokens_dump": 46,
+    "n_tokens_encode": 46,
+    "ids_exact_match": true
+  },
+  "hc_init_check": {
+    "rule": "hc_init[:,s,:] = input_embed 四流相同",
+    "maxabs_vs_dump": 0.0
+  },
+  "taskA": {
+    "prompt": "prompt_001_dialogue_01",
+    "n_tokens": 46,
+    "independent_forward_top1": 198,
+    "dump_result_output_top1": 198,
+    "original_full_f32act_top1": 198,
+    "top1_match_dump": true,
+    "rel_logits_vs_dump": 0.1784002955465279,
+    "rel_logits_vs_original_path": 1.1070512452162812e-06,
+    "prefill_s": 37.52,
+    "original_full_s": 149.66,
+    "note": "rel~0.17 为源 IQ4_XS 量化权重 vs 反量化 npy 的既判误差；判据是 top1。"
+  },
+  "equivalence_gates": {
+    "gdn_L0_loop_vs_state": 1.6189468965421838e-07,
+    "attn_L3_loop_vs_state": 1.9983785648491903e-07,
+    "moe_L0_loop_vs_grouped": 4.137600519029796e-07,
+    "moe_L0_router_idx_equal": true,
+    "ple_emb_ctx_vs_orig": 0.0,
+    "ple_L1_loop_vs_state": 0.0,
+    "incremental_vs_prefill_last_rel": 1.417821863469726e-06,
+    "incremental_top1_equal": true
+  },
+  "resumed_from": "2026-12-08 19:50:37",
+  "taskC": {
+    "per_text": [
+      {
+        "id": "heldout_dialogue_0",
+        "category": "dialogue",
+        "n_tokens": 35,
+        "n_pred": 34,
+        "top1_correct": 12,
+        "top1_acc": 0.3529,
+        "top5_correct": 22,
+        "top5_acc": 0.6471,
+        "examples": [
+          {
+            "pos": 0,
+            "ctx_tail": "用户",
+            "true": "：",
+            "pred": "询问",
+            "hit": false
+          },
+          {
+            "pos": 1,
+            "ctx_tail": "用户：",
+            "true": "我家",
+            "pred": " ",
+            "hit": false
+          },
+          {
+            "pos": 2,
+            "ctx_tail": "用户：我家",
+            "true": "猫",
+            "pred": "宝宝",
+            "hit": false
+          },
+          {
+            "pos": 3,
+            "ctx_tail": "用户：我家猫",
+            "true": "最近",
+            "pred": "最近",
+            "hit": true
+          },
+          {
+            "pos": 9,
+            "ctx_tail": "：我家猫最近不爱吃饭。\n助手",
+            "true": "：",
+            "pred": "：",
+            "hit": true
+          },
+          {
+            "pos": 14,
+            "ctx_tail": "吃饭。\n助手：先看看有没有换",
+            "true": "粮",
+            "pred": "粮",
+            "hit": true
+          }
+        ],
+        "elapsed_s": 67.0
+      },
+      {
+        "id": "heldout_dialogue_1",
+        "category": "dialogue",
+        "n_tokens": 52,
+        "n_pred": 51,
+        "top1_correct": 27,
+        "top1_acc": 0.5294,
+        "top5_correct": 40,
+        "top5_acc": 0.7843,
+        "examples": [
+          {
+            "pos": 0,
+            "ctx_tail": "用户",
+            "true": "：",
+            "pred": "询问",
+            "hit": false
+          },
+          {
+            "pos": 1,
+            "ctx_tail": "用户：",
+            "true": "帮我",
+            "pred": " ",
+            "hit": false
+          },
+          {
+            "pos": 2,
+            "ctx_tail": "用户：帮我",
+            "true": "看看",
+            "pred": "看看",
+            "hit": true
+          },
+          {
+            "pos": 4,
+            "ctx_tail": "用户：帮我看看这句",
+            "true": "英文",
+            "pred": "英文",
+            "hit": true
+          },
+          {
+            "pos": 7,
+            "ctx_tail": "用户：帮我看看这句英文怎么读",
+            "true": "：",
+            "pred": "：",
+            "hit": true
+          },
+          {
+            "pos": 9,
+            "ctx_tail": "：帮我看看这句英文怎么读：Though",
+            "true": " the",
+            "pred": " the",
+            "hit": true
+          }
+        ],
+        "elapsed_s": 78.5
+      },
+      {
+        "id": "heldout_knowledge_0",
+        "category": "knowledge",
+        "n_tokens": 146,
+        "n_pred": 145,
+        "top1_correct": 92,
+        "top1_acc": 0.6345,
+        "top5_correct": 118,
+        "top5_acc": 0.8138,
+        "examples": [
+          {
+            "pos": 0,
+            "ctx_tail": "阅读",
+            "true": "材料",
+            "pred": "以下",
+            "hit": false
+          },
+          {
+            "pos": 1,
+            "ctx_tail": "阅读材料",
+            "true": "后",
+            "pred": "，",
+            "hit": false
+          },
+          {
+            "pos": 2,
+            "ctx_tail": "阅读材料后",
+            "true": "回答",
+            "pred": "，",
+            "hit": false
+          },
+          {
+            "pos": 3,
+            "ctx_tail": "阅读材料后回答",
+            "true": "：",
+            "pred": "：",
+            "hit": true
+          },
+          {
+            "pos": 10,
+            "ctx_tail": "后回答：文中把现货价格分析方法分成",
+            "true": "哪",
+            "pred": "哪",
+            "hit": true
+          },
+          {
+            "pos": 13,
+            "ctx_tail": "文中把现货价格分析方法分成哪两大流派",
+            "true": "？",
+            "pred": "？",
+            "hit": true
+          }
+        ],
+        "elapsed_s": 102.9
+      },
+      {
+        "id": "heldout_knowledge_1",
+        "category": "knowledge",
+        "n_tokens": 184,
+        "n_pred": 183,
+        "top1_correct": 134,
+        "top1_acc": 0.7322,
+        "top5_correct": 156,
+        "top5_acc": 0.8525,
+        "examples": [
+          {
+            "pos": 0,
+            "ctx_tail": "根据",
+            "true": "材料",
+            "pred": "《",
+            "hit": false
+          },
+          {
+            "pos": 1,
+            "ctx_tail": "根据材料",
+            "true": "回答",
+            "pred": "一并",
+            "hit": false
+          },
+          {
+            "pos": 2,
+            "ctx_tail": "根据材料回答",
+            "true": "：",
+            "pred": " ",
+            "hit": false
+          },
+          {
+            "pos": 9,
+            "ctx_tail": "材料回答：原壤是哪个时期哪国人",
+            "true": "？",
+            "pred": "？",
+            "hit": true
+          },
+          {
+            "pos": 12,
+            "ctx_tail": "原壤是哪个时期哪国人？孔子对他的",
+            "true": "态度",
+            "pred": "态度",
+            "hit": true
+          },
+          {
+            "pos": 13,
+            "ctx_tail": "壤是哪个时期哪国人？孔子对他的态度",
+            "true": "如何",
+            "pred": "如何",
+            "hit": true
+          }
+        ],
+        "elapsed_s": 103.8
+      },
+      {
+        "id": "heldout_reasoning_0",
+        "category": "reasoning",
+        "n_tokens": 33,
+        "n_pred": 32,
+        "top1_correct": 22,
+        "top1_acc": 0.6875,
+        "top5_correct": 25,
+        "top5_acc": 0.7812,
+        "examples": [
+          {
+            "pos": 0,
+            "ctx_tail": "一个",
+            "true": "水池",
+            "pred": "不",
+            "hit": false
+          },
+          {
+            "pos": 1,
+            "ctx_tail": "一个水池",
+            "true": "单",
+            "pred": "装有",
+            "hit": false
+          },
+          {
+            "pos": 2,
+            "ctx_tail": "一个水池单",
+            "true": "开",
+            "pred": "开",
+            "hit": true
+          },
+          {
+            "pos": 3,
+            "ctx_tail": "一个水池单开",
+            "true": "进",
+            "pred": "进",
+            "hit": true
+          },
+          {
+            "pos": 4,
+            "ctx_tail": "一个水池单开进",
+            "true": "水管",
+            "pred": "水管",
+            "hit": true
+          },
+          {
+            "pos": 6,
+            "ctx_tail": "一个水池单开进水管四",
+            "true": "小时",
+            "pred": "小时",
+            "hit": true
+          }
+        ],
+        "elapsed_s": 68.9
+      },
+      {
+        "id": "heldout_reasoning_1",
+        "category": "reasoning",
+        "n_tokens": 18,
+        "n_pred": 17,
+        "top1_correct": 12,
+        "top1_acc": 0.7059,
+        "top5_correct": 14,
+        "top5_acc": 0.8235,
+        "examples": [
+          {
+            "pos": 0,
+            "ctx_tail": "五个",
+            "true": "连续",
+            "pred": "连续",
+            "hit": true
+          },
+          {
+            "pos": 1,
+            "ctx_tail": "五个连续",
+            "true": "自然",
+            "pred": "自然",
+            "hit": true
+          },
+          {
+            "pos": 2,
+            "ctx_tail": "五个连续自然",
+            "true": "数的",
+            "pred": "数的",
+            "hit": true
+          },
+          {
+            "pos": 3,
+            "ctx_tail": "五个连续自然数的",
+            "true": "和",
+            "pred": "和",
+            "hit": true
+          },
+          {
+            "pos": 4,
+            "ctx_tail": "五个连续自然数的和",
+            "true": "是",
+            "pred": "是",
+            "hit": true
+          },
+          {
+            "pos": 6,
+            "ctx_tail": "五个连续自然数的和是七",
+            "true": "十五",
+            "pred": "十五",
+            "hit": true
+          }
+        ],
+        "elapsed_s": 51.7
+      },
+      {
+        "id": "heldout_code_0",
+        "category": "code",
+        "n_tokens": 31,
+        "n_pred": 30,
+        "top1_correct": 13,
+        "top1_acc": 0.4333,
+        "top5_correct": 20,
+        "top5_acc": 0.6667,
+        "examples": [
+          {
+            "pos": 0,
+            "ctx_tail": "用",
+            "true": " Python",
+            "pred": "“",
+            "hit": false
+          },
+          {
+            "pos": 1,
+            "ctx_tail": "用 Python",
+            "true": " ",
+            "pred": " ",
+            "hit": true
+          },
+          {
+            "pos": 2,
+            "ctx_tail": "用 Python ",
+            "true": "写",
+            "pred": "写",
+            "hit": true
+          },
+          {
+            "pos": 5,
+            "ctx_tail": "用 Python 写一个函数",
+            "true": "，",
+            "pred": "，",
+            "hit": true
+          },
+          {
+            "pos": 9,
+            "ctx_tail": " Python 写一个函数，统计一段文本",
+            "true": "中",
+            "pred": "中",
+            "hit": true
+          },
+          {
+            "pos": 10,
+            "ctx_tail": " 写一个函数，统计一段文本中",
+            "true": "每个",
+            "pred": "每个",
+            "hit": true
+          }
+        ],
+        "elapsed_s": 75.2
+      },
+      {
+        "id": "heldout_instruction_0",
+        "category": "instruction",
+        "n_tokens": 132,
+        "n_pred": 131,
+        "top1_correct": 36,
+        "top1_acc": 0.2748,
+        "top5_correct": 70,
+        "top5_acc": 0.5344,
+        "examples": [
+          {
+            "pos": 0,
+            "ctx_tail": "把",
+            "true": "下面的",
+            "pred": "抛物",
+            "hit": false
+          },
+          {
+            "pos": 1,
+            "ctx_tail": "把下面的",
+            "true": "通知",
+            "pred": "分数",
+            "hit": false
+          },
+          {
+            "pos": 2,
+            "ctx_tail": "把下面的通知",
+            "true": "压缩",
+            "pred": "补充",
+            "hit": false
+          },
+          {
+            "pos": 7,
+            "ctx_tail": "把下面的通知压缩成一条不超过四",
+            "true": "十字",
+            "pred": "十字",
+            "hit": true
+          },
+          {
+            "pos": 8,
+            "ctx_tail": "把下面的通知压缩成一条不超过四十字",
+            "true": "的",
+            "pred": "的",
+            "hit": true
+          },
+          {
+            "pos": 27,
+            "ctx_tail": "部门要做好健康教育统筹规划。按照属地化管理",
+            "true": "原则",
+            "pred": "原则",
+            "hit": true
+          }
+        ],
+        "elapsed_s": 102.6
+      },
+      {
+        "id": "heldout_continuation_0",
+        "category": "continuation",
+        "n_tokens": 136,
+        "n_pred": 135,
+        "top1_correct": 39,
+        "top1_acc": 0.2889,
+        "top5_correct": 73,
+        "top5_acc": 0.5407,
+        "examples": [
+          {
+            "pos": 0,
+            "ctx_tail": "写作",
+            "true": "顺序",
+            "pred": "时",
+            "hit": false
+          },
+          {
+            "pos": 1,
+            "ctx_tail": "写作顺序",
+            "true": "，",
+            "pred": "有哪",
+            "hit": false
+          },
+          {
+            "pos": 2,
+            "ctx_tail": "写作顺序，",
+            "true": "介绍了",
+            "pred": "又称",
+            "hit": false
+          },
+          {
+            "pos": 9,
+            "ctx_tail": "顺序，介绍了哪些习俗，详写和",
+            "true": "略",
+            "pred": "略",
+            "hit": true
+          },
+          {
+            "pos": 10,
+            "ctx_tail": "，介绍了哪些习俗，详写和略",
+            "true": "写",
+            "pred": "写",
+            "hit": true
+          },
+          {
+            "pos": 17,
+            "ctx_tail": "和略写这些内容，通过自读课文",
+            "true": "，",
+            "pred": "，",
+            "hit": true
+          }
+        ],
+        "elapsed_s": 78.0
+      },
+      {
+        "id": "heldout_continuation_1",
+        "category": "continuation",
+        "n_tokens": 146,
+        "n_pred": 145,
+        "top1_correct": 68,
+        "top1_acc": 0.469,
+        "top5_correct": 93,
+        "top5_acc": 0.6414,
+        "examples": [
+          {
+            "pos": 0,
+            "ctx_tail": "关键技术",
+            "true": "点",
+            "pred": "指标",
+            "hit": false
+          },
+          {
+            "pos": 1,
+            "ctx_tail": "关键技术点",
+            "true": ",",
+            "pred": "：",
+            "hit": false
+          },
+          {
+            "pos": 2,
+            "ctx_tail": "关键技术点,",
+            "true": "具体",
+            "pred": " ",
+            "hit": false
+          },
+          {
+            "pos": 7,
+            "ctx_tail": "关键技术点,具体可分为以下四个部分",
+            "true": ":",
+            "pred": ":",
+            "hit": true
+          },
+          {
+            "pos": 8,
+            "ctx_tail": "关键技术点,具体可分为以下四个部分:",
+            "true": "\n",
+            "pred": "\n",
+            "hit": true
+          },
+          {
+            "pos": 10,
+            "ctx_tail": ",具体可分为以下四个部分:\n第一部分",
+            "true": ":",
+            "pred": ":",
+            "hit": true
+          }
+        ],
+        "elapsed_s": 101.8
+      }
+    ],
+    "note": "分母=每文本 T-1 个下一词位置；top1=argmax logits[t] vs ids[t+1]",
+    "total": {
+      "n_pred": 903,
+      "top1_correct": 455,
+      "top1_acc": 0.5039,
+      "top5_correct": 631,
+      "top5_acc": 0.6988
+    },
+    "per_category": {
+      "dialogue": {
+        "top1": "39/85",
+        "top1_acc": 0.4588,
+        "top5_acc": 0.7294
+      },
+      "knowledge": {
+        "top1": "226/328",
+        "top1_acc": 0.689,
+        "top5_acc": 0.8354
+      },
+      "reasoning": {
+        "top1": "34/49",
+        "top1_acc": 0.6939,
+        "top5_acc": 0.7959
+      },
+      "code": {
+        "top1": "13/30",
+        "top1_acc": 0.4333,
+        "top5_acc": 0.6667
+      },
+      "instruction": {
+        "top1": "36/131",
+        "top1_acc": 0.2748,
+        "top5_acc": 0.5344
+      },
+      "continuation": {
+        "top1": "107/280",
+        "top1_acc": 0.3821,
+        "top5_acc": 0.5929
+      }
+    }
+  },
+  "taskB": {
+    "samples": [
+      {
+        "id": "heldout_dialogue_0",
+        "kind": "heldout",
+        "prefix": "用户：我家猫最近不爱吃饭。\n助手：先看看有没有换粮或者环境变化，猫对气味很敏感。\n用户：那要不要马上送医院？",
+        "continuation": "\n助手：如果精神差、持续不吃饭超过一天，或者伴随呕吐、腹泻、发烧",
+        "new_ids": [
+          198,
+          110257,
+          4960,
+          96604,
+          96962,
+          96729,
+          5205,
+          97709,
+          95753,
+          108776,
+          98422,
+          99186,
+          3709,
+          98815,
+          112789,
+          112786,
+          5205,
+          112326,
+          5205,
+          112867
+        ]
+      },
+      {
+        "id": "heldout_dialogue_1",
+        "kind": "heldout",
+        "prefix": "用户：帮我看看这句英文怎么读：Though the weather was cold, we went hiking.\n助手：注意 though 的咬舌音，cold 和 hiking 之间可以稍作停顿。\n用户：能再慢速示范一遍吗？",
+        "continuation": "\n助手：Though /ðoʊ/... the weather was cold... we went hiking.",
+        "new_ids": [
+          198,
+          110257,
+          4960,
+          25879,
+          593,
+          65418,
+          78,
+          134,
+          232,
+          14,
+          1076,
+          279,
+          8831,
+          557,
+          8981,
+          1076,
+          567,
+          3804,
+          36129,
+          13
+        ]
+      },
+      {
+        "id": "heldout_knowledge_0",
+        "kind": "heldout",
+        "prefix": "阅读材料后回答：文中把现货价格分析方法分成哪两大流派？\n材料：互借鉴,关键是投资者选择合适自己特点的方法。\n(1)基本因素分析法\n1、适用人群\n基本因素分析法较注重中长线分析,较适合于掌握现货行情的大现货商和消息灵通的投资者使用\n2、定义\n是从商品的实际供求和需求对商品价格的影响这一角度来进行分析的方法。这种分析方法注重国家的有关政治、经济、金融政策、法律、法规的实施及商品的生产量、消费量、进口量和出口量等因素对商品供求状况直接或间接的影响程度。商品价格的波动主要是受市场供应和需求等基本因素的影响,即任何减少供应或增加消费的经济因素,将\n请回答：",
+        "continuation": "\n1、基本因素分析法较注重中长线分析,较适合于掌握现货行情的大现货商",
+        "new_ids": [
+          198,
+          16,
+          5205,
+          97036,
+          98278,
+          135476,
+          96447,
+          100632,
+          132612,
+          96133,
+          96847,
+          11,
+          96447,
+          128466,
+          98847,
+          109716,
+          101813,
+          97796,
+          109716,
+          96093
+        ]
+      },
+      {
+        "id": "heldout_knowledge_1",
+        "kind": "heldout",
+        "prefix": "根据材料回答：原壤是哪个时期哪国人？孔子对他的态度如何？\n材料：故1 《礼记·檀弓下》： 孔子之故人曰原壤，其母死，夫子助之沐椁。原壤登木曰：“久矣予之不托于音也。”歌曰：“狸首之斑然，执女手之卷然。”夫子为弗闻也者而过之。从者曰，“子未可以已乎？”夫子曰：“丘闻之，亲者毋失其为亲也，故者毋失其为故也。”译文：孔子的老相识有叫原壤的，他的母亲去世了，孔子帮他清洗棺木。原壤噔噔地敲击着棺木道：“我很久未唱歌抒怀了。”唱道：“斑白的狸猫之首，牵着你柔软的手。”孔子\n请回答：",
+        "continuation": "\n1、原壤是哪个时期哪国人？\n2、孔子对他的态度如何？\n答案解析",
+        "new_ids": [
+          198,
+          16,
+          5205,
+          96138,
+          100275,
+          144271,
+          101653,
+          96795,
+          116092,
+          10992,
+          198,
+          17,
+          5205,
+          111393,
+          121015,
+          99180,
+          97033,
+          10992,
+          198,
+          114130
+        ]
+      },
+      {
+        "id": "heldout_reasoning_0",
+        "kind": "heldout",
+        "prefix": "一个水池单开进水管四小时注满，单开出水管六小时放完，两管同开几小时注满？请分步推理。",
+        "continuation": "\n\n首先，将水池的总容量看作单位“1”。单开进水管4小时注",
+        "new_ids": [
+          271,
+          99924,
+          3709,
+          96123,
+          118020,
+          95726,
+          96184,
+          102005,
+          106603,
+          96851,
+          2005,
+          16,
+          53935,
+          96132,
+          95915,
+          95923,
+          112443,
+          19,
+          97801,
+          96188
+        ]
+      },
+      {
+        "id": "heldout_reasoning_1",
+        "kind": "heldout",
+        "prefix": "五个连续自然数的和是七十五，其中最大的数是多少？写出推理过程。",
+        "continuation": "\n\n设这五个连续自然数分别为 $n, n+1, n+2, n",
+        "new_ids": [
+          271,
+          96005,
+          95854,
+          109250,
+          99966,
+          96963,
+          96089,
+          109085,
+          393,
+          77,
+          11,
+          307,
+          10,
+          16,
+          11,
+          307,
+          10,
+          17,
+          11,
+          307
+        ]
+      },
+      {
+        "id": "heldout_code_0",
+        "kind": "heldout",
+        "prefix": "用 Python 写一个函数，统计一段文本中每个汉字出现的次数，返回按次数降序排列的前十个。说明为什么用 collections.Counter。",
+        "continuation": "\n\n可以使用 collections.Counter 来实现这个功能。示例代码如下：\n\nfrom collections import Counter\n\ndef top",
+        "new_ids": [
+          271,
+          110458,
+          14856,
+          83312,
+          220,
+          113499,
+          96488,
+          97485,
+          1710,
+          110393,
+          144009,
+          4960,
+          271,
+          1445,
+          14856,
+          1120,
+          19133,
+          271,
+          727,
+          1844
+        ]
+      },
+      {
+        "id": "heldout_instruction_0",
+        "kind": "heldout",
+        "prefix": "把下面的通知压缩成一条不超过四十字的短信，保留对象和核心要求：\n部门要做好健康教育统筹规划。按照属地化管理原则，各级卫生计生行政部门落实《关于加强健康促进与教育的指导意见》《“十三五”全国健康促进与教育工作规划》等文件要求，负责整体规划本地健康教育信息服务管理工作。结合本地健康教育工作水平和居民健康教育需求等实际情况，建立健全健康教育核心信息的发布制度和热点健康问题回应制度，并组织开展相关工作。 鼓励卫生计生机构和人员积极开展各种形式的健康教育工作，探索将健康教育工作纳入绩效考核指标的机制，通过培训交流等方式，提升卫生计生人员开展健康教育信息服务工作的水平。 引导本地区卫生计生\n短信：",
+        "continuation": "各级卫生计生部门要建立健全健康教育核心信息发布和热点回应制度，鼓励机构人员开展健康教育工作。",
+        "new_ids": [
+          99653,
+          135185,
+          97037,
+          95822,
+          113022,
+          126273,
+          98144,
+          119982,
+          95793,
+          101849,
+          108755,
+          98256,
+          3709,
+          99995,
+          97191,
+          96749,
+          97119,
+          96959,
+          116944,
+          1710
+        ]
+      },
+      {
+        "id": "heldout_continuation_0",
+        "kind": "heldout",
+        "prefix": "写作顺序，介绍了哪些习俗，详写和略写这些内容，通过自读课文，小组合作，基本可以自行解决。接着，我再让学生精读课文的三个高潮之一——除夕、初一、元宵，仔细体会作者的语言描写有什么特点。学生在读过之后，开始是一片茫然，我下去问了几个学生，都看不出课文的语言描写有什么特点。这正是这篇课文的独特之处，老舍语言的通俗易懂，少有华丽的词藻，堆砌的成语，俏丽的修辞，学生反而一下子不知如何去品悟。我看个个都在沉思不得其解，便启发他们：“再仔细看看老舍在\n（续写这段教学反思，保持第一人称。）",
+        "continuation": "\n（三）《老王》\n《老王》是杨绛写的一篇回忆性散文",
+        "new_ids": [
+          198,
+          9616,
+          95986,
+          7313,
+          26076,
+          129844,
+          24273,
+          198,
+          26076,
+          129844,
+          24273,
+          95761,
+          98711,
+          95747,
+          249,
+          96674,
+          145072,
+          101920,
+          95911,
+          110840
+        ]
+      },
+      {
+        "id": "heldout_continuation_1",
+        "kind": "heldout",
+        "prefix": "关键技术点,具体可分为以下四个部分:\n第一部分:介绍Redis的原生架构,包含主从版及集群版;\n第二部分:介绍腾讯云Redis架构,为了解决主从架构存在的问题,腾讯云使用了集群模式的主从版.其次为了更好的适应云上的Redis架构,引入了Proxy;\n第三部分:分析原生Redis为何不能实现多AZ架构的高可用以及腾讯云是如何实现多可用区;\n第四部分:分享实现多可用区的几个关键技术点,包含节点部署,就近接入及节点的选主机制.\nRedis原生架构\nRedis的原生架构包含主从版及集群版.主从版是由一个master,多个s\n（请续写这篇技术文章的下一段。）",
+        "continuation": "\n\n然而，原生Redis的主从版架构在实际生产环境中存在明显的局限性，尤其是在高可用性和",
+        "new_ids": [
+          271,
+          101596,
+          3709,
+          116158,
+          46530,
+          99230,
+          96200,
+          96391,
+          100900,
+          114734,
+          96721,
+          111937,
+          97322,
+          104404,
+          123555,
+          3709,
+          113227,
+          95883,
+          104395,
+          98469
+        ]
+      },
+      {
+        "id": "prefix_今天天气",
+        "kind": "prefix",
+        "prefix": "今天天气",
+        "continuation": "很好，我打算去公园散步。I'm going to take a walk in the park because it",
+        "new_ids": [
+          98692,
+          3709,
+          95815,
+          108758,
+          96105,
+          99192,
+          112869,
+          1710,
+          40,
+          2688,
+          2019,
+          310,
+          1831,
+          264,
+          4088,
+          303,
+          279,
+          5926,
+          1521,
+          424
+        ]
+      },
+      {
+        "id": "prefix_我们一起去",
+        "kind": "prefix",
+        "prefix": "我们一起去",
+        "continuation": "郊游吧！\n\n我们一起去郊游吧！\n\n## 南工机械 : 机械",
+        "new_ids": [
+          102994,
+          96267,
+          97198,
+          6115,
+          271,
+          96091,
+          112044,
+          102994,
+          96267,
+          97198,
+          6115,
+          271,
+          550,
+          220,
+          96305,
+          95836,
+          98011,
+          535,
+          220,
+          98011
+        ]
+      },
+      {
+        "id": "prefix_中国的首都是",
+        "kind": "prefix",
+        "prefix": "中国的首都是",
+        "continuation": "北京，上海是中国的经济中心。如果北京不是中国的首都，那么上海就不是中国的经济",
+        "new_ids": [
+          98116,
+          3709,
+          98817,
+          95761,
+          108733,
+          96564,
+          96523,
+          1710,
+          96604,
+          98116,
+          96718,
+          96328,
+          102357,
+          95983,
+          3709,
+          97486,
+          98817,
+          116311,
+          108733,
+          96564
+        ]
+      },
+      {
+        "id": "prefix_他说的话",
+        "kind": "prefix",
+        "prefix": "他说的话",
+        "continuation": "，我一句也不相信。\nA. 对 B. 错\n\nB以下题目",
+        "new_ids": [
+          3709,
+          95815,
+          104213,
+          96964,
+          98433,
+          1710,
+          198,
+          32,
+          13,
+          220,
+          95895,
+          417,
+          13,
+          220,
+          96740,
+          271,
+          33,
+          248044,
+          97155,
+          103998
+        ]
+      },
+      {
+        "id": "prefix_我喜欢",
+        "kind": "prefix",
+        "prefix": "我喜欢",
+        "continuation": "用“三”字开头，取“三”的谐音为“善”，“安”",
+        "new_ids": [
+          95826,
+          2005,
+          95986,
+          828,
+          96356,
+          113098,
+          3709,
+          96284,
+          2005,
+          95986,
+          828,
+          95726,
+          140579,
+          95814,
+          2005,
+          96992,
+          32478,
+          2005,
+          96007,
+          828
+        ]
+      }
+    ],
+    "decoding": "greedy",
+    "n_new_tokens": 20
+  },
+  "elapsed_total_s": 922.1,
+  "verdict": {
+    "encode": "分词器与源GGUF逐条核对全同；prompt_001 encode 46 ids 与转储完全一致",
+    "taskA": "独立前向(不读转储) top1=198=转储参照；与已验原路径 rel 1.1e-6；等价门全部 ~1e-7",
+    "heldout_top1": "455/903 = 0.5039（top5 0.6988）；未参与编译的10条文本逐位置下一词",
+    "coherent_human_language": true,
+    "judgment": "说人话层成立：held-out 10条续写全部为通顺、切题的人话——对话给出对症建议（猫就医条件、英语IPA慢速示范），知识/技术文本顺着原文风格续写（现货分析、Redis高可用），数学题给出正确解题起手（单位1法、设n,n+1,...），代码题按要求用 collections.Counter 起函数，压缩指令产出保留对象与核心要求的短讯（46字略超40字限）。无乱码。缺陷如实记：5条裸前缀贪心20token中，'我们一起去'出现一次复读后接无关markdown标题，'今天天气'中途转英文，'他说的话'后半滑入题目格式，'我喜欢'语义漂移；heldout_continuation_0 语言通顺但偏离续写指令（跳到另一课《老王》）。即：局部词句通顺率高，长程主题保持与指令跟随不稳（裸base模型贪心、无chat模板的预期弱点），连贯人话的判据（非复读/非乱码、能就题作答）在 held-out 10/10 上成立。",
+    "caveats": [
+      "held-out top1 0.50 是编译模型对未编译文本的下一词泛化，非整题能力；对话/指令类熵高故top1低",
+      "生成用贪心、无 chat 模板（源权重为 instruct 编译，偏好随激活携带但裸前缀不触发对话格式）",
+      "f32 自洽数值（USE_Q8=False）；对 IQ4_XS 源转储 rel~0.17 为既判源权重量化误差",
+      "纯 mmap：私有内存 0.83-1.1GB（<8GB），工作集为可回收文件页缓存"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "date": "2026-10-04_teacherflip",
+  "run": "dtparse 重跑 → VERIFIED r1（hints=1，persisted=1014，trial schema 9，schema 1 在场）",
+  "attribution": {
+    "1012": "shown 5→6，adopted 0→1（翻转证明✔）",
+    "1013": "shown 0→1，adopted 0→1（翻转证明✔）",
+    "24_tz": "adopted 1→2（助攻）",
+    "26_tzimport": "adopted 0→1（翻转，顺带）"
+  },
+  "teacher_record": "欠spec 0/2 改判（sign×2）＋ spec完备 2/2 翻转（1012、1013）。教师线正式成立：输入决定输出（spec完备是接单前提，已成门禁）。",
+  "code_note": "首轮代码同时呈现 1012（定义 parse_time）＋1013（Z→+00:00、拒纯日期）＋tz 系（astimezone）——多课合流一次过，正是记忆系统的设计目标。"
+}

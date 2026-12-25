@@ -1,0 +1,23 @@
+{
+  "task_id": "task-e985a07287be",
+  "verdict": "FAILED",
+  "rounds": 4,
+  "hint_used": 4,
+  "evidence": "[verify=FAILED] assert: AssertionError\n",
+  "code": "def parse_duration(s):\n    # Check if input is a string\n    if not isinstance(s, str):\n        return -1\n\n    # Check if the string is empty\n    if not s:\n        return -1\n\n    # Define a mapping from time units to seconds\n    unit_map = {\n        'h': 3600,\n        'm': 60,\n        's': 1\n    }\n\n    # Split the string into parts\n    parts = s.split()\n\n    # Check if parts are valid (e.g., \"1h30m\" → [\"1\", \"h\", \"30\", \"m\"])\n    if len(parts) != 3 or len(parts[0]) == 0 or len(parts[2]) == 0:\n        return -1\n\n    # Extract the number and unit from the first and third parts\n    try:\n        num1 = int(parts[0])\n        unit1 = parts[1]\n        num2 = int(parts[2])\n        unit2 = parts[3]\n    except (ValueError, IndexError):\n        return -1\n\n    # Check if units are valid\n    if unit1 not in unit_map or unit2 not in unit_map:\n        return -1\n\n    # Calculate total seconds\n    total_seconds = num1 * unit_map[unit1] + num2 * unit_map[unit2]\n\n    return total_seconds",
+  "records": [
+    "a28be5e71d784613933c360c8c570d3e",
+    "ffa392f59d4441d6af39119f069c4793",
+    "9f83f4009ef8426498c776645a5f6971",
+    "5092c9e13fd747129b2e81514b3ccd96"
+  ],
+  "persisted": [],
+  "fell_back": false,
+  "schema_ids": [
+    1
+  ],
+  "trial_ids": [
+    9
+  ],
+  "fallback_note": ""
+}

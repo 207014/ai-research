@@ -1,0 +1,102 @@
+[
+ {
+  "factor": 1.0,
+  "cases": [
+   {
+    "length": 500,
+    "answer": "42",
+    "correct": true,
+    "entropy": 1.587
+   },
+   {
+    "length": 1000,
+    "answer": "42",
+    "correct": true,
+    "entropy": 0.39
+   },
+   {
+    "length": 2000,
+    "answer": "4",
+    "correct": false,
+    "entropy": 0.696
+   }
+  ],
+  "correct_rate": 0.67,
+  "avg_entropy": 0.891
+ },
+ {
+  "factor": 1.5,
+  "cases": [
+   {
+    "length": 500,
+    "answer": "10",
+    "correct": false,
+    "entropy": 2.053
+   },
+   {
+    "length": 1000,
+    "answer": "42",
+    "correct": true,
+    "entropy": 1.187
+   },
+   {
+    "length": 2000,
+    "answer": "12",
+    "correct": false,
+    "entropy": 2.063
+   }
+  ],
+  "correct_rate": 0.33,
+  "avg_entropy": 1.768
+ },
+ {
+  "factor": 2.0,
+  "cases": [
+   {
+    "length": 500,
+    "answer": "17",
+    "correct": false,
+    "entropy": 1.866
+   },
+   {
+    "length": 1000,
+    "answer": "9",
+    "correct": false,
+    "entropy": 1.184
+   },
+   {
+    "length": 2000,
+    "answer": "12",
+    "correct": false,
+    "entropy": 1.695
+   }
+  ],
+  "correct_rate": 0.0,
+  "avg_entropy": 1.582
+ },
+ {
+  "factor": 3.0,
+  "cases": [
+   {
+    "length": 500,
+    "answer": "101",
+    "correct": false,
+    "entropy": 1.467
+   },
+   {
+    "length": 1000,
+    "answer": "23",
+    "correct": false,
+    "entropy": 1.923
+   },
+   {
+    "length": 2000,
+    "answer": "100",
+    "correct": false,
+    "entropy": 1.919
+   }
+  ],
+  "correct_rate": 0.0,
+  "avg_entropy": 1.77
+ }
+]

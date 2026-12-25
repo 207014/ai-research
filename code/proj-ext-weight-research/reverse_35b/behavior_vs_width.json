@@ -1,0 +1,189 @@
+{
+ "design": "扩维行为验收：512/1024/1536 三档 top1/top5 命中",
+ "basis_samples": 4440,
+ "n_positions": 7,
+ "note": "基由 long3 全40层 4440 样本求得（远超维数，无封顶）；验收位置仅7个（每dump末位真值）",
+ "d512_top1": "3/7",
+ "d512_top5": "4/7",
+ "d512_orig_top1": "7/7",
+ "d512_detail": [
+  {
+   "dump": "activations",
+   "pos": 0,
+   "truth": 96732,
+   "proj_top1": 96732,
+   "ok": true,
+   "top5_ok": true
+  },
+  {
+   "dump": "code",
+   "pos": 0,
+   "truth": 33932,
+   "proj_top1": 11,
+   "ok": false,
+   "top5_ok": true
+  },
+  {
+   "dump": "dialogue",
+   "pos": 0,
+   "truth": 98692,
+   "proj_top1": 109005,
+   "ok": false,
+   "top5_ok": false
+  },
+  {
+   "dump": "fact",
+   "pos": 0,
+   "truth": 98116,
+   "proj_top1": 98116,
+   "ok": true,
+   "top5_ok": true
+  },
+  {
+   "dump": "math",
+   "pos": 0,
+   "truth": 22,
+   "proj_top1": 98029,
+   "ok": false,
+   "top5_ok": false
+  },
+  {
+   "dump": "reason",
+   "pos": 0,
+   "truth": 96732,
+   "proj_top1": 96732,
+   "ok": true,
+   "top5_ok": true
+  },
+  {
+   "dump": "translate",
+   "pos": 0,
+   "truth": 99203,
+   "proj_top1": 131658,
+   "ok": false,
+   "top5_ok": false
+  }
+ ],
+ "d1024_top1": "5/7",
+ "d1024_top5": "6/7",
+ "d1024_orig_top1": "7/7",
+ "d1024_detail": [
+  {
+   "dump": "activations",
+   "pos": 0,
+   "truth": 96732,
+   "proj_top1": 96732,
+   "ok": true,
+   "top5_ok": true
+  },
+  {
+   "dump": "code",
+   "pos": 0,
+   "truth": 33932,
+   "proj_top1": 33932,
+   "ok": true,
+   "top5_ok": true
+  },
+  {
+   "dump": "dialogue",
+   "pos": 0,
+   "truth": 98692,
+   "proj_top1": 111591,
+   "ok": false,
+   "top5_ok": true
+  },
+  {
+   "dump": "fact",
+   "pos": 0,
+   "truth": 98116,
+   "proj_top1": 98116,
+   "ok": true,
+   "top5_ok": true
+  },
+  {
+   "dump": "math",
+   "pos": 0,
+   "truth": 22,
+   "proj_top1": 96370,
+   "ok": false,
+   "top5_ok": false
+  },
+  {
+   "dump": "reason",
+   "pos": 0,
+   "truth": 96732,
+   "proj_top1": 96732,
+   "ok": true,
+   "top5_ok": true
+  },
+  {
+   "dump": "translate",
+   "pos": 0,
+   "truth": 99203,
+   "proj_top1": 99203,
+   "ok": true,
+   "top5_ok": true
+  }
+ ],
+ "d1536_top1": "6/7",
+ "d1536_top5": "7/7",
+ "d1536_orig_top1": "7/7",
+ "d1536_detail": [
+  {
+   "dump": "activations",
+   "pos": 0,
+   "truth": 96732,
+   "proj_top1": 96732,
+   "ok": true,
+   "top5_ok": true
+  },
+  {
+   "dump": "code",
+   "pos": 0,
+   "truth": 33932,
+   "proj_top1": 33932,
+   "ok": true,
+   "top5_ok": true
+  },
+  {
+   "dump": "dialogue",
+   "pos": 0,
+   "truth": 98692,
+   "proj_top1": 98692,
+   "ok": true,
+   "top5_ok": true
+  },
+  {
+   "dump": "fact",
+   "pos": 0,
+   "truth": 98116,
+   "proj_top1": 98116,
+   "ok": true,
+   "top5_ok": true
+  },
+  {
+   "dump": "math",
+   "pos": 0,
+   "truth": 22,
+   "proj_top1": 96370,
+   "ok": false,
+   "top5_ok": true
+  },
+  {
+   "dump": "reason",
+   "pos": 0,
+   "truth": 96732,
+   "proj_top1": 96732,
+   "ok": true,
+   "top5_ok": true
+  },
+  {
+   "dump": "translate",
+   "pos": 0,
+   "truth": 99203,
+   "proj_top1": 99203,
+   "ok": true,
+   "top5_ok": true
+  }
+ ]
+}

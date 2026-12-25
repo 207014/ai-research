@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session Fixed Context",
+    "description": "Write a fixed context for the current session above the composer; once confirmed, every message you send there has it prepended. Change it anytime."
+  }
+}

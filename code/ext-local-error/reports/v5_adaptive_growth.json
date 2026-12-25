@@ -1,0 +1,38 @@
+{
+  "schema": "v5-adaptive-growth/1",
+  "date": "2026-10-29",
+  "command": "python -X utf8 tools/v5_adaptive_growth_probe.py",
+  "status": "passed",
+  "config": {
+    "n_cells": 96,
+    "n_cells_init": 8,
+    "state_dim": 4,
+    "continuous_time": true,
+    "conductance_synapse": true,
+    "mass_lr": 0.02,
+    "mass_threshold": 1.1,
+    "mass_decay": 0.0,
+    "steps": 2000,
+    "growth": "existing mass / split_accumulator / _divide_once only"
+  },
+  "snapshots": [
+    {"step": 100, "division_count": 0, "used_cells": 8, "mass_sum": 14.106, "mass_budget": 32.0, "free_cells": 88},
+    {"step": 300, "division_count": 0, "used_cells": 8, "mass_sum": 14.559, "mass_budget": 32.0, "free_cells": 88},
+    {"step": 600, "division_count": 1, "used_cells": 9, "mass_sum": 14.245, "mass_budget": 32.0, "free_cells": 87},
+    {"step": 1000, "division_count": 2, "used_cells": 10, "mass_sum": 15.220, "mass_budget": 32.0, "free_cells": 86},
+    {"step": 2000, "division_count": 5, "used_cells": 13, "mass_sum": 19.851, "mass_budget": 32.0, "free_cells": 83}
+  ],
+  "result": {
+    "division_count": 5,
+    "used_cells": 13,
+    "mass_sum": 19.851,
+    "mass_budget": 32.0,
+    "passed": true
+  },
+  "interpretation": {
+    "no_manual_n": true,
+    "single_growth_path": "mass/split_accumulator/_divide_once",
+    "conductance_state_copied_on_split": "covered by unit test",
+    "mass_budget_respected": true
+  }
+}

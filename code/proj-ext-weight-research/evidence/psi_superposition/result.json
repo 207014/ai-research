@@ -1,0 +1,9 @@
+{
+ "N": 32,
+ "d": 16,
+ "recovered": 18,
+ "mean_cos": 0.9058319926261902,
+ "edit_target": 0.8540582656860352,
+ "edit_interference": 0.7395685315132141,
+ "intrinsic_floor": 0.513581395149231
+}

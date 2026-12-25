@@ -1,0 +1,31 @@
+{
+ "design": "真实几何整批编入：共享512基 + 真实专家函数，非手写词表",
+ "layer": 39,
+ "fit_experts": 27,
+ "basis_from_inputs": [
+  211,
+  19,
+  4,
+  128
+ ],
+ "held_inputs": [
+  77,
+  67,
+  10,
+  159
+ ],
+ "life_vs_source_fit_cos": [
+  0.0783,
+  -0.1341,
+  0.0828,
+  -0.0204
+ ],
+ "life_vs_source_fit_mean": 0.0017,
+ "life_vs_source_held_cos": [
+  -0.2039,
+  0.153,
+  -0.1656,
+  0.0677
+ ],
+ "life_vs_source_held_mean": -0.0372
+}

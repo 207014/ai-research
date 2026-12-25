@@ -1,0 +1,153 @@
+{
+  "schema": "inverse-entropy-insight-probe/v1",
+  "source_fingerprint": "216426208b7c345c1f431abba1274ce43fc8d6a0822aa0398589146c68de5b70",
+  "config": {
+    "vocab_size": 16,
+    "input_dim": 24,
+    "state_dim": 48,
+    "delay_steps": 8,
+    "train_episodes": 12000,
+    "heldout_episodes": 2000,
+    "trace_every": 100,
+    "seed": 7,
+    "output_dir": "D:\\逆熵\\artifacts\\insight_20261028"
+  },
+  "field_config": {
+    "vocab_size": 16,
+    "input_dim": 24,
+    "state_dim": 48,
+    "time_scales": [
+      1.0,
+      16.0,
+      128.0
+    ],
+    "dt": 0.05,
+    "tau_input": 0.1,
+    "tau_context": 0.5,
+    "tau_readout": 16.0,
+    "tau_feedback": 0.05,
+    "tau_state": 1.0,
+    "tau_plasticity": 1.0,
+    "tau_covariance": 24.0,
+    "tau_action_field": 12.0,
+    "delay_steps": 8,
+    "lambda_k": 0.08,
+    "lambda_w": 0.12,
+    "lambda_p": 0.1,
+    "lambda_q": 0.001,
+    "lambda_action": 0.12,
+    "lambda_structure": 0.1,
+    "lambda_self_model": 0.14,
+    "eta_k": 0.9,
+    "eta_w": 0.55,
+    "eta_p": 0.75,
+    "eta_q": 3.0,
+    "eta_action": 0.35,
+    "eta_structure": 0.3,
+    "eta_self_model": 0.45,
+    "alpha_k": 0.08,
+    "alpha_w": 0.08,
+    "homeostasis_gain": 0.16,
+    "structural_gain": 0.45,
+    "target_state_energy": 0.8,
+    "target_effective_dimension": 12.0,
+    "open_forcing_gain": 0.24,
+    "open_drive_gain": 0.12,
+    "input_drive_gain": 4.0,
+    "feedback_drive_gain": 0.35,
+    "softmax_temperature": 1.0,
+    "epsilon": 1e-08,
+    "lambda_output_bias": 0.001,
+    "eta_output_bias": 0.35,
+    "lambda_input_output": 0.01,
+    "eta_input_output": 0.1
+  },
+  "historical_principles": {
+    "shell_0": "token frequency",
+    "shell_1": "local co-occurrence",
+    "shell_2": "long-range binding whose answer depends on earlier evidence",
+    "grokking": "shell 1 can improve invisibly while shell 2 still loses every argmax; an external transition can therefore look sudden",
+    "holdout": "unseen distractor compositions separate binding from memorized strings",
+    "evidence_withdrawal": "frozen heldout episodes use zero feedback and no parameter updates",
+    "counterevidence_gate": "counterfactual cues must produce distinct correct outputs before a candidate insight is named"
+  },
+  "train": {
+    "episodes": 12000,
+    "query_accuracy": 0.0005,
+    "surface_cross_entropy": 4.908235784478815,
+    "query_accuracy_last_window": 0.0,
+    "parameter_digest": "024500473f9e19a89ed7d442ad9eb756c31d4f3eb9e8838e7879b25eb8734c0d"
+  },
+  "frozen_heldout_withdrawn": {
+    "episodes": 2000,
+    "query_accuracy": 0.0,
+    "query_probability": 0.0754141226463838,
+    "chance": 0.0625,
+    "two_standard_error_threshold": 0.07332531754730548,
+    "beats_chance": false,
+    "beats_shell1": false,
+    "parameter_digest": "024500473f9e19a89ed7d442ad9eb756c31d4f3eb9e8838e7879b25eb8734c0d",
+    "parameter_digest_unchanged": true
+  },
+  "shell_baselines": {
+    "shell0_query_cross_entropy": 1.3872935285635488,
+    "shell0_query_top1": 0.25,
+    "shell1_query_cross_entropy": 1.3872935285635488,
+    "shell1_query_top1": 0.25,
+    "shell1_query_majority_token": 1.0
+  },
+  "counterfactual": [
+    {
+      "cue": 1,
+      "query_probability": 0.06950941584098028,
+      "query_prediction": 12,
+      "query_correct": 0
+    },
+    {
+      "cue": 2,
+      "query_probability": 0.06630778504690313,
+      "query_prediction": 12,
+      "query_correct": 0
+    },
+    {
+      "cue": 3,
+      "query_probability": 0.06625385638332831,
+      "query_prediction": 12,
+      "query_correct": 0
+    },
+    {
+      "cue": 4,
+      "query_probability": 0.10187518846183334,
+      "query_prediction": 12,
+      "query_correct": 0
+    }
+  ],
+  "counterfactual_prediction_separation": 1,
+  "max_moving_query_jump": 1.0,
+  "final_field_metrics": {
+    "prediction_energy": 0.06305555823391314,
+    "action_energy": 0.0,
+    "output_entropy": 2.244684397970053,
+    "self_model_energy": 0.0011731514351692686,
+    "open_drive_energy": 0.0030577397171811594,
+    "effective_dimension": 4.395581111002893,
+    "centered_state_energy": 0.035145159548893495,
+    "state_energy": 5.012206873803834,
+    "homeostasis_energy": 0.027162904763414798,
+    "eligibility_k_norm": 5.912782147275076,
+    "eligibility_w_norm": 12.86106457119596,
+    "input_context_energy": 0.47948456219722185,
+    "k_norm": 0.11744907099674141,
+    "w_norm": 0.12932375375550206,
+    "p_norm": 0.3802545360929159,
+    "q_norm": 7.090366216261882,
+    "b_norm": 0.520813706323536,
+    "output_bias_norm": 0.48210685926019753,
+    "a_norm": 0.011432029311616689,
+    "g_norm": 0.030451001599252084,
+    "r_norm": 0.012178198103259433,
+    "soft_topology_mean": 0.0004351463723394089
+  },
+  "candidate_insight": false,
+  "interpretation": "A candidate insight requires frozen heldout binding above chance, feedback withdrawal, unchanged parameters, and counterfactual separation. Local surface loss or a sudden train accuracy jump alone is insufficient."
+}

@@ -1,0 +1,62 @@
+[
+ {
+  "q": "一个房间3只猫，每只猫看到2只猫，房间共几只猫？",
+  "truth": "3",
+  "answer": "**答案：3 只猫。**\n\n**理由：**\n\n题目开头已经说了\"一个房间 3 只猫\"，后面那句\"每只猫看到 2 只猫\"并",
+  "correct": true,
+  "cot_analysis": {
+   "length": 1429,
+   "lines": 10,
+   "has_steps": true,
+   "has_self_check": false,
+   "language": "zh",
+   "math_symbols": 4
+  },
+  "cot_preview": "The user asks a riddle in Chinese: \"一个房间3只猫，每只猫看到2只猫，房间共几只猫？\" — \"A room has 3 cats, each cat sees 2 cats, how many cats in the room total?\"\n\nThis is a classic trick/logic question. The answer: 3 cats. Because each cat sees the other 2 cats. So the total is 3 cats — the statement \"3 cats in a room\" already tells us. Each cat sees the other two, consistent.\n\nBut there might be a trick variant: \"每只猫看"
+ },
+ {
+  "q": "17乘23等于多少？",
+  "truth": "391",
+  "answer": "**17 × 23 = 391**\n\n计算过程：\n- 17 × 20 = 340\n- 17 × 3 = 51\n- 340",
+  "correct": true,
+  "cot_analysis": {
+   "length": 160,
+   "lines": 4,
+   "has_steps": true,
+   "has_self_check": false,
+   "language": "zh",
+   "math_symbols": 11
+  },
+  "cot_preview": "The user asks in Chinese: \"17乘23等于多少?\" = \"What is 17 times 23?\"\n\n17 × 23 = 391.\n\nLet me verify: 17 × 23 = 17 × 20 + 17 × 3 = 340 + 51 = 391.\n\nAnswer in Chinese."
+ },
+ {
+  "q": "小明比小红高，小红比小刚高，谁最矮？",
+  "truth": "小刚",
+  "answer": "**小刚最矮。**\n\n推理过程：\n\n- 小明 > 小红（小明比小红高）\n- 小红 > 小刚（小红比小刚高）\n\n根据高矮关",
+  "correct": true,
+  "cot_analysis": {
+   "length": 327,
+   "lines": 4,
+   "has_steps": false,
+   "has_self_check": false,
+   "language": "zh",
+   "math_symbols": 0
+  },
+  "cot_preview": "The user asks in Chinese: \"小明比小红高，小红比小刚高，谁最矮？\" (Xiao Ming is taller than Xiao Hong, Xiao Hong is taller than Xiao Gang. Who is shortest?)\n\nAnswer: 小刚 (Xiao Gang) is the shortest.\n\nLet me explain the transitive reasoning: 小明 > 小红 > 小刚, so 小刚 is shortest, 小明 is tallest.\n\nI should answer in Chinese, concise with brief reasoning."
+ },
+ {
+  "q": "3加5乘2等于多少？",
+  "truth": "13",
+  "answer": "**答案：13**\n\n按照数学中的运算顺序（先乘除，后加减）：\n\n1. 先算乘法：5 × 2 = 10\n2. 再算加法：",
+  "correct": true,
+  "cot_analysis": {
+   "length": 316,
+   "lines": 4,
+   "has_steps": true,
+   "has_self_check": false,
+   "language": "zh",
+   "math_symbols": 8
+  },
+  "cot_preview": "The user asks in Chinese: \"3加5乘2等于多少?\" = \"3 plus 5 times 2 equals what?\"\n\nFollowing order of operations (multiplication before addition): 3 + 5×2 = 3 + 10 = 13.\n\nI should explain the order of operations. Also mention if interpreted left-to-right it'd be 16, but standard math convention gives 13.\n\nAnswer in Chinese."
+ }
+]

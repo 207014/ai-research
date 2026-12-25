@@ -1,0 +1,1563 @@
+{
+  "device": "privateuseone:0",
+  "handoffs": 39,
+  "positions": 343,
+  "rank_per_stream": 64,
+  "router_totals": {
+    "dump_state_fp32": {
+      "exact_vs_dump": 324,
+      "shared_vs_dump": 2725,
+      "exact_vs_full_fp32": 342,
+      "shared_vs_full_fp32": 2743,
+      "score_max_error_vs_full_fp32": 0.003563404083251953
+    },
+    "full_handoff_fp32": {
+      "exact_vs_dump": 323,
+      "shared_vs_dump": 2724,
+      "exact_vs_full_fp32": 343,
+      "shared_vs_full_fp32": 2744,
+      "score_max_error_vs_full_fp32": 0.0
+    },
+    "compressed_oracle_rms": {
+      "exact_vs_dump": 0,
+      "shared_vs_dump": 1093,
+      "exact_vs_full_fp32": 0,
+      "shared_vs_full_fp32": 1093,
+      "score_max_error_vs_full_fp32": 5.325453758239746
+    },
+    "compressed_carried_energy": {
+      "exact_vs_dump": 0,
+      "shared_vs_dump": 1083,
+      "exact_vs_full_fp32": 0,
+      "shared_vs_full_fp32": 1083,
+      "score_max_error_vs_full_fp32": 5.569930076599121
+    }
+  },
+  "source_manifest_sha256": "5cbf8de22694716772fe22dae5240afe78d478623f03f0296343f9499719a58a",
+  "basis_from_weights_only": true,
+  "source_mixer_output_supplied": true,
+  "compressed_route_evaluated_offline": true,
+  "layers": [
+    {
+      "layer": 1,
+      "sequence_kind": "GDN",
+      "positions": 9,
+      "ortho_error": 7.82012939453125e-05,
+      "full_handoff_max_error": 0.0003128126263618469,
+      "write_gate_max_error": 1.7078065872192383,
+      "carried_inv_rms_relative_max_error": 0.5137553215026855,
+      "router": {
+        "dump_state_fp32": {
+          "exact_vs_dump": 9,
+          "shared_vs_dump": 72,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.003563404083251953
+        },
+        "full_handoff_fp32": {
+          "exact_vs_dump": 9,
+          "shared_vs_dump": 72,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0
+        },
+        "compressed_oracle_rms": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 13,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 13,
+          "score_max_error_vs_full_fp32": 5.325453758239746
+        },
+        "compressed_carried_energy": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 12,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 12,
+          "score_max_error_vs_full_fp32": 5.569930076599121
+        }
+      }
+    },
+    {
+      "layer": 2,
+      "sequence_kind": "GDN",
+      "positions": 9,
+      "ortho_error": 7.033348083496094e-05,
+      "full_handoff_max_error": 0.0008417367935180664,
+      "write_gate_max_error": 1.2515456676483154,
+      "carried_inv_rms_relative_max_error": 0.20004892349243164,
+      "router": {
+        "dump_state_fp32": {
+          "exact_vs_dump": 8,
+          "shared_vs_dump": 71,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0011777877807617188
+        },
+        "full_handoff_fp32": {
+          "exact_vs_dump": 8,
+          "shared_vs_dump": 71,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0
+        },
+        "compressed_oracle_rms": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 24,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 25,
+          "score_max_error_vs_full_fp32": 5.117371559143066
+        },
+        "compressed_carried_energy": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 23,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 24,
+          "score_max_error_vs_full_fp32": 4.347900390625
+        }
+      }
+    },
+    {
+      "layer": 3,
+      "sequence_kind": "attention",
+      "positions": 9,
+      "ortho_error": 6.568431854248047e-05,
+      "full_handoff_max_error": 0.0004963874816894531,
+      "write_gate_max_error": 0.3655695915222168,
+      "carried_inv_rms_relative_max_error": 0.10384929180145264,
+      "router": {
+        "dump_state_fp32": {
+          "exact_vs_dump": 9,
+          "shared_vs_dump": 72,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0019073486328125
+        },
+        "full_handoff_fp32": {
+          "exact_vs_dump": 9,
+          "shared_vs_dump": 72,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0
+        },
+        "compressed_oracle_rms": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 30,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 30,
+          "score_max_error_vs_full_fp32": 1.412653923034668
+        },
+        "compressed_carried_energy": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 29,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 29,
+          "score_max_error_vs_full_fp32": 1.3972806930541992
+        }
+      }
+    },
+    {
+      "layer": 4,
+      "sequence_kind": "GDN",
+      "positions": 9,
+      "ortho_error": 4.0650367736816406e-05,
+      "full_handoff_max_error": 0.0011890530586242676,
+      "write_gate_max_error": 0.37598705291748047,
+      "carried_inv_rms_relative_max_error": 0.5182130336761475,
+      "router": {
+        "dump_state_fp32": {
+          "exact_vs_dump": 9,
+          "shared_vs_dump": 72,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0013246536254882812
+        },
+        "full_handoff_fp32": {
+          "exact_vs_dump": 9,
+          "shared_vs_dump": 72,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0
+        },
+        "compressed_oracle_rms": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 40,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 40,
+          "score_max_error_vs_full_fp32": 1.3614892959594727
+        },
+        "compressed_carried_energy": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 40,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 40,
+          "score_max_error_vs_full_fp32": 1.4812273979187012
+        }
+      }
+    },
+    {
+      "layer": 5,
+      "sequence_kind": "GDN",
+      "positions": 9,
+      "ortho_error": 6.054434925317764e-05,
+      "full_handoff_max_error": 0.0024886131286621094,
+      "write_gate_max_error": 0.12653255462646484,
+      "carried_inv_rms_relative_max_error": 1.4526050090789795,
+      "router": {
+        "dump_state_fp32": {
+          "exact_vs_dump": 8,
+          "shared_vs_dump": 71,
+          "exact_vs_full_fp32": 8,
+          "shared_vs_full_fp32": 71,
+          "score_max_error_vs_full_fp32": 0.0009737014770507812
+        },
+        "full_handoff_fp32": {
+          "exact_vs_dump": 7,
+          "shared_vs_dump": 70,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0
+        },
+        "compressed_oracle_rms": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 38,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 39,
+          "score_max_error_vs_full_fp32": 1.7272429466247559
+        },
+        "compressed_carried_energy": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 39,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 40,
+          "score_max_error_vs_full_fp32": 1.2726774215698242
+        }
+      }
+    },
+    {
+      "layer": 6,
+      "sequence_kind": "GDN",
+      "positions": 9,
+      "ortho_error": 5.181785672903061e-05,
+      "full_handoff_max_error": 0.01039743423461914,
+      "write_gate_max_error": 0.9748468399047852,
+      "carried_inv_rms_relative_max_error": 1.084517240524292,
+      "router": {
+        "dump_state_fp32": {
+          "exact_vs_dump": 9,
+          "shared_vs_dump": 72,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0016183853149414062
+        },
+        "full_handoff_fp32": {
+          "exact_vs_dump": 9,
+          "shared_vs_dump": 72,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0
+        },
+        "compressed_oracle_rms": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 19,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 19,
+          "score_max_error_vs_full_fp32": 3.9181151390075684
+        },
+        "compressed_carried_energy": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 15,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 15,
+          "score_max_error_vs_full_fp32": 4.179295063018799
+        }
+      }
+    },
+    {
+      "layer": 7,
+      "sequence_kind": "attention",
+      "positions": 9,
+      "ortho_error": 7.069110870361328e-05,
+      "full_handoff_max_error": 0.0006849765777587891,
+      "write_gate_max_error": 0.16087770462036133,
+      "carried_inv_rms_relative_max_error": 0.08460533618927002,
+      "router": {
+        "dump_state_fp32": {
+          "exact_vs_dump": 9,
+          "shared_vs_dump": 72,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0004887580871582031
+        },
+        "full_handoff_fp32": {
+          "exact_vs_dump": 9,
+          "shared_vs_dump": 72,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0
+        },
+        "compressed_oracle_rms": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 17,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 17,
+          "score_max_error_vs_full_fp32": 2.0288662910461426
+        },
+        "compressed_carried_energy": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 17,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 17,
+          "score_max_error_vs_full_fp32": 2.104449510574341
+        }
+      }
+    },
+    {
+      "layer": 8,
+      "sequence_kind": "GDN",
+      "positions": 9,
+      "ortho_error": 9.131431579589844e-05,
+      "full_handoff_max_error": 0.0006531327962875366,
+      "write_gate_max_error": 0.5059523582458496,
+      "carried_inv_rms_relative_max_error": 0.29033684730529785,
+      "router": {
+        "dump_state_fp32": {
+          "exact_vs_dump": 7,
+          "shared_vs_dump": 70,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0007436275482177734
+        },
+        "full_handoff_fp32": {
+          "exact_vs_dump": 7,
+          "shared_vs_dump": 70,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0
+        },
+        "compressed_oracle_rms": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 33,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 33,
+          "score_max_error_vs_full_fp32": 1.3801279067993164
+        },
+        "compressed_carried_energy": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 32,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 33,
+          "score_max_error_vs_full_fp32": 1.9332880973815918
+        }
+      }
+    },
+    {
+      "layer": 9,
+      "sequence_kind": "GDN",
+      "positions": 9,
+      "ortho_error": 0.00010037422180175781,
+      "full_handoff_max_error": 0.00043474137783050537,
+      "write_gate_max_error": 0.4842756986618042,
+      "carried_inv_rms_relative_max_error": 0.2761509418487549,
+      "router": {
+        "dump_state_fp32": {
+          "exact_vs_dump": 9,
+          "shared_vs_dump": 72,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0017590522766113281
+        },
+        "full_handoff_fp32": {
+          "exact_vs_dump": 9,
+          "shared_vs_dump": 72,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0
+        },
+        "compressed_oracle_rms": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 33,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 33,
+          "score_max_error_vs_full_fp32": 1.5203032493591309
+        },
+        "compressed_carried_energy": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 30,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 30,
+          "score_max_error_vs_full_fp32": 1.4962711334228516
+        }
+      }
+    },
+    {
+      "layer": 10,
+      "sequence_kind": "GDN",
+      "positions": 9,
+      "ortho_error": 5.9565529227256775e-05,
+      "full_handoff_max_error": 0.009456157684326172,
+      "write_gate_max_error": 0.44642043113708496,
+      "carried_inv_rms_relative_max_error": 0.872368335723877,
+      "router": {
+        "dump_state_fp32": {
+          "exact_vs_dump": 9,
+          "shared_vs_dump": 72,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0011534690856933594
+        },
+        "full_handoff_fp32": {
+          "exact_vs_dump": 9,
+          "shared_vs_dump": 72,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0
+        },
+        "compressed_oracle_rms": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 42,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 42,
+          "score_max_error_vs_full_fp32": 1.2586705684661865
+        },
+        "compressed_carried_energy": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 41,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 41,
+          "score_max_error_vs_full_fp32": 2.8067755699157715
+        }
+      }
+    },
+    {
+      "layer": 11,
+      "sequence_kind": "attention",
+      "positions": 9,
+      "ortho_error": 8.344650268554688e-05,
+      "full_handoff_max_error": 0.000965118408203125,
+      "write_gate_max_error": 0.5739662647247314,
+      "carried_inv_rms_relative_max_error": 0.030788719654083252,
+      "router": {
+        "dump_state_fp32": {
+          "exact_vs_dump": 9,
+          "shared_vs_dump": 72,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0015716552734375
+        },
+        "full_handoff_fp32": {
+          "exact_vs_dump": 9,
+          "shared_vs_dump": 72,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0
+        },
+        "compressed_oracle_rms": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 26,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 26,
+          "score_max_error_vs_full_fp32": 1.4662284851074219
+        },
+        "compressed_carried_energy": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 26,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 26,
+          "score_max_error_vs_full_fp32": 1.4446067810058594
+        }
+      }
+    },
+    {
+      "layer": 12,
+      "sequence_kind": "GDN",
+      "positions": 9,
+      "ortho_error": 5.5466778576374054e-05,
+      "full_handoff_max_error": 0.00048342347145080566,
+      "write_gate_max_error": 0.2098294496536255,
+      "carried_inv_rms_relative_max_error": 0.11354959011077881,
+      "router": {
+        "dump_state_fp32": {
+          "exact_vs_dump": 8,
+          "shared_vs_dump": 71,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0009212493896484375
+        },
+        "full_handoff_fp32": {
+          "exact_vs_dump": 8,
+          "shared_vs_dump": 71,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0
+        },
+        "compressed_oracle_rms": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 25,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 25,
+          "score_max_error_vs_full_fp32": 2.9698753356933594
+        },
+        "compressed_carried_energy": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 27,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 27,
+          "score_max_error_vs_full_fp32": 2.9773073196411133
+        }
+      }
+    },
+    {
+      "layer": 13,
+      "sequence_kind": "GDN",
+      "positions": 9,
+      "ortho_error": 8.106231689453125e-05,
+      "full_handoff_max_error": 0.00037169456481933594,
+      "write_gate_max_error": 0.25648123025894165,
+      "carried_inv_rms_relative_max_error": 0.1252371072769165,
+      "router": {
+        "dump_state_fp32": {
+          "exact_vs_dump": 9,
+          "shared_vs_dump": 72,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0007944107055664062
+        },
+        "full_handoff_fp32": {
+          "exact_vs_dump": 9,
+          "shared_vs_dump": 72,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0
+        },
+        "compressed_oracle_rms": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 18,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 18,
+          "score_max_error_vs_full_fp32": 3.339879035949707
+        },
+        "compressed_carried_energy": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 19,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 19,
+          "score_max_error_vs_full_fp32": 3.339993476867676
+        }
+      }
+    },
+    {
+      "layer": 14,
+      "sequence_kind": "GDN",
+      "positions": 9,
+      "ortho_error": 6.480328738689423e-05,
+      "full_handoff_max_error": 0.002226591110229492,
+      "write_gate_max_error": 0.21716563403606415,
+      "carried_inv_rms_relative_max_error": 0.2200331687927246,
+      "router": {
+        "dump_state_fp32": {
+          "exact_vs_dump": 9,
+          "shared_vs_dump": 72,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0007572174072265625
+        },
+        "full_handoff_fp32": {
+          "exact_vs_dump": 9,
+          "shared_vs_dump": 72,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0
+        },
+        "compressed_oracle_rms": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 44,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 44,
+          "score_max_error_vs_full_fp32": 2.1331052780151367
+        },
+        "compressed_carried_energy": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 43,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 43,
+          "score_max_error_vs_full_fp32": 2.106527805328369
+        }
+      }
+    },
+    {
+      "layer": 15,
+      "sequence_kind": "attention",
+      "positions": 9,
+      "ortho_error": 9.524822235107422e-05,
+      "full_handoff_max_error": 0.0010362863540649414,
+      "write_gate_max_error": 0.3195946216583252,
+      "carried_inv_rms_relative_max_error": 0.06666970252990723,
+      "router": {
+        "dump_state_fp32": {
+          "exact_vs_dump": 7,
+          "shared_vs_dump": 70,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0013041496276855469
+        },
+        "full_handoff_fp32": {
+          "exact_vs_dump": 7,
+          "shared_vs_dump": 70,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0
+        },
+        "compressed_oracle_rms": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 30,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 29,
+          "score_max_error_vs_full_fp32": 2.0175399780273438
+        },
+        "compressed_carried_energy": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 30,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 29,
+          "score_max_error_vs_full_fp32": 2.1298158168792725
+        }
+      }
+    },
+    {
+      "layer": 16,
+      "sequence_kind": "GDN",
+      "positions": 9,
+      "ortho_error": 0.00010104547254741192,
+      "full_handoff_max_error": 0.0009402036666870117,
+      "write_gate_max_error": 0.22130274772644043,
+      "carried_inv_rms_relative_max_error": 0.09574604034423828,
+      "router": {
+        "dump_state_fp32": {
+          "exact_vs_dump": 9,
+          "shared_vs_dump": 72,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0008273124694824219
+        },
+        "full_handoff_fp32": {
+          "exact_vs_dump": 9,
+          "shared_vs_dump": 72,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0
+        },
+        "compressed_oracle_rms": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 24,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 24,
+          "score_max_error_vs_full_fp32": 1.721346378326416
+        },
+        "compressed_carried_energy": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 24,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 24,
+          "score_max_error_vs_full_fp32": 1.7082619667053223
+        }
+      }
+    },
+    {
+      "layer": 17,
+      "sequence_kind": "GDN",
+      "positions": 9,
+      "ortho_error": 4.673004150390625e-05,
+      "full_handoff_max_error": 0.0002639293670654297,
+      "write_gate_max_error": 0.48240160942077637,
+      "carried_inv_rms_relative_max_error": 0.13572776317596436,
+      "router": {
+        "dump_state_fp32": {
+          "exact_vs_dump": 6,
+          "shared_vs_dump": 69,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.00037288665771484375
+        },
+        "full_handoff_fp32": {
+          "exact_vs_dump": 6,
+          "shared_vs_dump": 69,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0
+        },
+        "compressed_oracle_rms": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 19,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 19,
+          "score_max_error_vs_full_fp32": 2.446012020111084
+        },
+        "compressed_carried_energy": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 18,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 18,
+          "score_max_error_vs_full_fp32": 2.4526724815368652
+        }
+      }
+    },
+    {
+      "layer": 18,
+      "sequence_kind": "GDN",
+      "positions": 9,
+      "ortho_error": 5.602836608886719e-05,
+      "full_handoff_max_error": 0.001203298568725586,
+      "write_gate_max_error": 0.2639894485473633,
+      "carried_inv_rms_relative_max_error": 0.26875054836273193,
+      "router": {
+        "dump_state_fp32": {
+          "exact_vs_dump": 8,
+          "shared_vs_dump": 71,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0005435943603515625
+        },
+        "full_handoff_fp32": {
+          "exact_vs_dump": 8,
+          "shared_vs_dump": 71,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0
+        },
+        "compressed_oracle_rms": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 33,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 33,
+          "score_max_error_vs_full_fp32": 3.034914016723633
+        },
+        "compressed_carried_energy": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 31,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 31,
+          "score_max_error_vs_full_fp32": 2.600208282470703
+        }
+      }
+    },
+    {
+      "layer": 19,
+      "sequence_kind": "attention",
+      "positions": 9,
+      "ortho_error": 8.83936882019043e-05,
+      "full_handoff_max_error": 0.0010050535202026367,
+      "write_gate_max_error": 0.5709320306777954,
+      "carried_inv_rms_relative_max_error": 0.2920074462890625,
+      "router": {
+        "dump_state_fp32": {
+          "exact_vs_dump": 9,
+          "shared_vs_dump": 72,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0021805763244628906
+        },
+        "full_handoff_fp32": {
+          "exact_vs_dump": 9,
+          "shared_vs_dump": 72,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0
+        },
+        "compressed_oracle_rms": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 34,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 34,
+          "score_max_error_vs_full_fp32": 1.9210231304168701
+        },
+        "compressed_carried_energy": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 35,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 35,
+          "score_max_error_vs_full_fp32": 1.9256813526153564
+        }
+      }
+    },
+    {
+      "layer": 20,
+      "sequence_kind": "GDN",
+      "positions": 9,
+      "ortho_error": 0.00011696713045239449,
+      "full_handoff_max_error": 0.0005754232406616211,
+      "write_gate_max_error": 0.25335419178009033,
+      "carried_inv_rms_relative_max_error": 0.18327021598815918,
+      "router": {
+        "dump_state_fp32": {
+          "exact_vs_dump": 8,
+          "shared_vs_dump": 71,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0010371208190917969
+        },
+        "full_handoff_fp32": {
+          "exact_vs_dump": 8,
+          "shared_vs_dump": 71,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0
+        },
+        "compressed_oracle_rms": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 29,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 29,
+          "score_max_error_vs_full_fp32": 1.738133430480957
+        },
+        "compressed_carried_energy": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 30,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 30,
+          "score_max_error_vs_full_fp32": 1.6446223258972168
+        }
+      }
+    },
+    {
+      "layer": 21,
+      "sequence_kind": "GDN",
+      "positions": 9,
+      "ortho_error": 0.0001163482666015625,
+      "full_handoff_max_error": 0.0007621645927429199,
+      "write_gate_max_error": 0.3328585624694824,
+      "carried_inv_rms_relative_max_error": 0.07334315776824951,
+      "router": {
+        "dump_state_fp32": {
+          "exact_vs_dump": 8,
+          "shared_vs_dump": 71,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.000492095947265625
+        },
+        "full_handoff_fp32": {
+          "exact_vs_dump": 8,
+          "shared_vs_dump": 71,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0
+        },
+        "compressed_oracle_rms": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 25,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 24,
+          "score_max_error_vs_full_fp32": 1.9610624313354492
+        },
+        "compressed_carried_energy": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 25,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 24,
+          "score_max_error_vs_full_fp32": 1.9733943939208984
+        }
+      }
+    },
+    {
+      "layer": 22,
+      "sequence_kind": "GDN",
+      "positions": 9,
+      "ortho_error": 9.489059448242188e-05,
+      "full_handoff_max_error": 0.001313924789428711,
+      "write_gate_max_error": 0.5830501317977905,
+      "carried_inv_rms_relative_max_error": 0.33290207386016846,
+      "router": {
+        "dump_state_fp32": {
+          "exact_vs_dump": 6,
+          "shared_vs_dump": 69,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.00035381317138671875
+        },
+        "full_handoff_fp32": {
+          "exact_vs_dump": 6,
+          "shared_vs_dump": 69,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0
+        },
+        "compressed_oracle_rms": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 33,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 34,
+          "score_max_error_vs_full_fp32": 1.771385669708252
+        },
+        "compressed_carried_energy": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 31,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 31,
+          "score_max_error_vs_full_fp32": 1.564648151397705
+        }
+      }
+    },
+    {
+      "layer": 23,
+      "sequence_kind": "attention",
+      "positions": 9,
+      "ortho_error": 0.00011086463928222656,
+      "full_handoff_max_error": 0.00245511531829834,
+      "write_gate_max_error": 0.5902731418609619,
+      "carried_inv_rms_relative_max_error": 0.09438228607177734,
+      "router": {
+        "dump_state_fp32": {
+          "exact_vs_dump": 9,
+          "shared_vs_dump": 72,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0009860992431640625
+        },
+        "full_handoff_fp32": {
+          "exact_vs_dump": 9,
+          "shared_vs_dump": 72,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0
+        },
+        "compressed_oracle_rms": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 16,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 16,
+          "score_max_error_vs_full_fp32": 1.7772760391235352
+        },
+        "compressed_carried_energy": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 15,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 15,
+          "score_max_error_vs_full_fp32": 1.7719697952270508
+        }
+      }
+    },
+    {
+      "layer": 24,
+      "sequence_kind": "GDN",
+      "positions": 9,
+      "ortho_error": 8.767098188400269e-05,
+      "full_handoff_max_error": 0.0020313262939453125,
+      "write_gate_max_error": 0.3008991479873657,
+      "carried_inv_rms_relative_max_error": 0.19990575313568115,
+      "router": {
+        "dump_state_fp32": {
+          "exact_vs_dump": 9,
+          "shared_vs_dump": 72,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0024738311767578125
+        },
+        "full_handoff_fp32": {
+          "exact_vs_dump": 9,
+          "shared_vs_dump": 72,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0
+        },
+        "compressed_oracle_rms": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 36,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 36,
+          "score_max_error_vs_full_fp32": 1.7231707572937012
+        },
+        "compressed_carried_energy": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 36,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 36,
+          "score_max_error_vs_full_fp32": 1.56048583984375
+        }
+      }
+    },
+    {
+      "layer": 25,
+      "sequence_kind": "GDN",
+      "positions": 9,
+      "ortho_error": 7.230043411254883e-05,
+      "full_handoff_max_error": 0.012891769409179688,
+      "write_gate_max_error": 0.2625732421875,
+      "carried_inv_rms_relative_max_error": 0.505837082862854,
+      "router": {
+        "dump_state_fp32": {
+          "exact_vs_dump": 9,
+          "shared_vs_dump": 72,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0014543533325195312
+        },
+        "full_handoff_fp32": {
+          "exact_vs_dump": 9,
+          "shared_vs_dump": 72,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0
+        },
+        "compressed_oracle_rms": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 33,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 33,
+          "score_max_error_vs_full_fp32": 2.295281410217285
+        },
+        "compressed_carried_energy": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 31,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 31,
+          "score_max_error_vs_full_fp32": 1.9982609748840332
+        }
+      }
+    },
+    {
+      "layer": 26,
+      "sequence_kind": "GDN",
+      "positions": 9,
+      "ortho_error": 0.0001251697540283203,
+      "full_handoff_max_error": 0.0019474029541015625,
+      "write_gate_max_error": 0.5381834506988525,
+      "carried_inv_rms_relative_max_error": 0.1956179141998291,
+      "router": {
+        "dump_state_fp32": {
+          "exact_vs_dump": 9,
+          "shared_vs_dump": 72,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0009922981262207031
+        },
+        "full_handoff_fp32": {
+          "exact_vs_dump": 9,
+          "shared_vs_dump": 72,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0
+        },
+        "compressed_oracle_rms": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 31,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 31,
+          "score_max_error_vs_full_fp32": 2.048704147338867
+        },
+        "compressed_carried_energy": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 31,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 31,
+          "score_max_error_vs_full_fp32": 2.0691957473754883
+        }
+      }
+    },
+    {
+      "layer": 27,
+      "sequence_kind": "attention",
+      "positions": 9,
+      "ortho_error": 7.104873657226562e-05,
+      "full_handoff_max_error": 0.004655241966247559,
+      "write_gate_max_error": 0.18146681785583496,
+      "carried_inv_rms_relative_max_error": 0.18699181079864502,
+      "router": {
+        "dump_state_fp32": {
+          "exact_vs_dump": 9,
+          "shared_vs_dump": 72,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0005145072937011719
+        },
+        "full_handoff_fp32": {
+          "exact_vs_dump": 9,
+          "shared_vs_dump": 72,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0
+        },
+        "compressed_oracle_rms": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 22,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 22,
+          "score_max_error_vs_full_fp32": 1.694920539855957
+        },
+        "compressed_carried_energy": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 23,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 23,
+          "score_max_error_vs_full_fp32": 1.6918354034423828
+        }
+      }
+    },
+    {
+      "layer": 28,
+      "sequence_kind": "GDN",
+      "positions": 9,
+      "ortho_error": 9.713415056467056e-05,
+      "full_handoff_max_error": 0.002323150634765625,
+      "write_gate_max_error": 0.2114410400390625,
+      "carried_inv_rms_relative_max_error": 0.09573328495025635,
+      "router": {
+        "dump_state_fp32": {
+          "exact_vs_dump": 9,
+          "shared_vs_dump": 72,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0005402565002441406
+        },
+        "full_handoff_fp32": {
+          "exact_vs_dump": 9,
+          "shared_vs_dump": 72,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0
+        },
+        "compressed_oracle_rms": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 32,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 32,
+          "score_max_error_vs_full_fp32": 2.08029842376709
+        },
+        "compressed_carried_energy": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 32,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 32,
+          "score_max_error_vs_full_fp32": 1.9793992042541504
+        }
+      }
+    },
+    {
+      "layer": 29,
+      "sequence_kind": "GDN",
+      "positions": 9,
+      "ortho_error": 7.678382098674774e-05,
+      "full_handoff_max_error": 0.002472400665283203,
+      "write_gate_max_error": 0.5184803009033203,
+      "carried_inv_rms_relative_max_error": 0.3409423828125,
+      "router": {
+        "dump_state_fp32": {
+          "exact_vs_dump": 9,
+          "shared_vs_dump": 72,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.00016880035400390625
+        },
+        "full_handoff_fp32": {
+          "exact_vs_dump": 9,
+          "shared_vs_dump": 72,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0
+        },
+        "compressed_oracle_rms": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 31,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 31,
+          "score_max_error_vs_full_fp32": 2.3659496307373047
+        },
+        "compressed_carried_energy": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 33,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 33,
+          "score_max_error_vs_full_fp32": 1.81752347946167
+        }
+      }
+    },
+    {
+      "layer": 30,
+      "sequence_kind": "GDN",
+      "positions": 9,
+      "ortho_error": 8.249282836914062e-05,
+      "full_handoff_max_error": 0.007162332534790039,
+      "write_gate_max_error": 0.17513751983642578,
+      "carried_inv_rms_relative_max_error": 0.09274876117706299,
+      "router": {
+        "dump_state_fp32": {
+          "exact_vs_dump": 9,
+          "shared_vs_dump": 72,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0010967254638671875
+        },
+        "full_handoff_fp32": {
+          "exact_vs_dump": 9,
+          "shared_vs_dump": 72,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0
+        },
+        "compressed_oracle_rms": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 32,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 32,
+          "score_max_error_vs_full_fp32": 3.710688591003418
+        },
+        "compressed_carried_energy": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 32,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 32,
+          "score_max_error_vs_full_fp32": 3.6059226989746094
+        }
+      }
+    },
+    {
+      "layer": 31,
+      "sequence_kind": "attention",
+      "positions": 9,
+      "ortho_error": 5.453824996948242e-05,
+      "full_handoff_max_error": 0.00879669189453125,
+      "write_gate_max_error": 0.2863665223121643,
+      "carried_inv_rms_relative_max_error": 0.17434191703796387,
+      "router": {
+        "dump_state_fp32": {
+          "exact_vs_dump": 8,
+          "shared_vs_dump": 71,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0017628669738769531
+        },
+        "full_handoff_fp32": {
+          "exact_vs_dump": 8,
+          "shared_vs_dump": 71,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0
+        },
+        "compressed_oracle_rms": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 28,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 28,
+          "score_max_error_vs_full_fp32": 2.3664093017578125
+        },
+        "compressed_carried_energy": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 29,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 29,
+          "score_max_error_vs_full_fp32": 2.207095146179199
+        }
+      }
+    },
+    {
+      "layer": 32,
+      "sequence_kind": "GDN",
+      "positions": 9,
+      "ortho_error": 8.022412657737732e-05,
+      "full_handoff_max_error": 0.005549907684326172,
+      "write_gate_max_error": 0.3496870994567871,
+      "carried_inv_rms_relative_max_error": 0.24206304550170898,
+      "router": {
+        "dump_state_fp32": {
+          "exact_vs_dump": 9,
+          "shared_vs_dump": 72,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0011396408081054688
+        },
+        "full_handoff_fp32": {
+          "exact_vs_dump": 9,
+          "shared_vs_dump": 72,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0
+        },
+        "compressed_oracle_rms": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 41,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 41,
+          "score_max_error_vs_full_fp32": 1.997528076171875
+        },
+        "compressed_carried_energy": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 40,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 40,
+          "score_max_error_vs_full_fp32": 1.9882502555847168
+        }
+      }
+    },
+    {
+      "layer": 33,
+      "sequence_kind": "GDN",
+      "positions": 9,
+      "ortho_error": 6.532669067382812e-05,
+      "full_handoff_max_error": 0.006381988525390625,
+      "write_gate_max_error": 0.7624664306640625,
+      "carried_inv_rms_relative_max_error": 0.40018153190612793,
+      "router": {
+        "dump_state_fp32": {
+          "exact_vs_dump": 9,
+          "shared_vs_dump": 72,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.00017642974853515625
+        },
+        "full_handoff_fp32": {
+          "exact_vs_dump": 9,
+          "shared_vs_dump": 72,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0
+        },
+        "compressed_oracle_rms": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 27,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 27,
+          "score_max_error_vs_full_fp32": 1.5958900451660156
+        },
+        "compressed_carried_energy": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 27,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 27,
+          "score_max_error_vs_full_fp32": 1.3607101440429688
+        }
+      }
+    },
+    {
+      "layer": 34,
+      "sequence_kind": "GDN",
+      "positions": 9,
+      "ortho_error": 0.0001207590103149414,
+      "full_handoff_max_error": 0.003755927085876465,
+      "write_gate_max_error": 0.4249758720397949,
+      "carried_inv_rms_relative_max_error": 0.03829997777938843,
+      "router": {
+        "dump_state_fp32": {
+          "exact_vs_dump": 9,
+          "shared_vs_dump": 72,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0011644363403320312
+        },
+        "full_handoff_fp32": {
+          "exact_vs_dump": 9,
+          "shared_vs_dump": 72,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0
+        },
+        "compressed_oracle_rms": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 29,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 29,
+          "score_max_error_vs_full_fp32": 1.537337303161621
+        },
+        "compressed_carried_energy": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 29,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 29,
+          "score_max_error_vs_full_fp32": 1.55802583694458
+        }
+      }
+    },
+    {
+      "layer": 35,
+      "sequence_kind": "attention",
+      "positions": 9,
+      "ortho_error": 4.977872595191002e-05,
+      "full_handoff_max_error": 0.008981823921203613,
+      "write_gate_max_error": 0.48609352111816406,
+      "carried_inv_rms_relative_max_error": 0.13655483722686768,
+      "router": {
+        "dump_state_fp32": {
+          "exact_vs_dump": 9,
+          "shared_vs_dump": 72,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0015077590942382812
+        },
+        "full_handoff_fp32": {
+          "exact_vs_dump": 9,
+          "shared_vs_dump": 72,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0
+        },
+        "compressed_oracle_rms": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 27,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 27,
+          "score_max_error_vs_full_fp32": 2.0381107330322266
+        },
+        "compressed_carried_energy": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 27,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 27,
+          "score_max_error_vs_full_fp32": 1.961165428161621
+        }
+      }
+    },
+    {
+      "layer": 36,
+      "sequence_kind": "GDN",
+      "positions": 9,
+      "ortho_error": 8.483976125717163e-05,
+      "full_handoff_max_error": 0.15729904174804688,
+      "write_gate_max_error": 0.2879573106765747,
+      "carried_inv_rms_relative_max_error": 1.0185225009918213,
+      "router": {
+        "dump_state_fp32": {
+          "exact_vs_dump": 9,
+          "shared_vs_dump": 72,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.00295257568359375
+        },
+        "full_handoff_fp32": {
+          "exact_vs_dump": 9,
+          "shared_vs_dump": 72,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0
+        },
+        "compressed_oracle_rms": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 25,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 25,
+          "score_max_error_vs_full_fp32": 2.5422754287719727
+        },
+        "compressed_carried_energy": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 24,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 24,
+          "score_max_error_vs_full_fp32": 2.767666816711426
+        }
+      }
+    },
+    {
+      "layer": 37,
+      "sequence_kind": "GDN",
+      "positions": 9,
+      "ortho_error": 8.96453857421875e-05,
+      "full_handoff_max_error": 0.004387855529785156,
+      "write_gate_max_error": 0.2042320966720581,
+      "carried_inv_rms_relative_max_error": 0.31614065170288086,
+      "router": {
+        "dump_state_fp32": {
+          "exact_vs_dump": 8,
+          "shared_vs_dump": 71,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0017385482788085938
+        },
+        "full_handoff_fp32": {
+          "exact_vs_dump": 8,
+          "shared_vs_dump": 71,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0
+        },
+        "compressed_oracle_rms": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 27,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 26,
+          "score_max_error_vs_full_fp32": 2.276172637939453
+        },
+        "compressed_carried_energy": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 30,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 29,
+          "score_max_error_vs_full_fp32": 2.2202138900756836
+        }
+      }
+    },
+    {
+      "layer": 38,
+      "sequence_kind": "GDN",
+      "positions": 9,
+      "ortho_error": 4.586018621921539e-05,
+      "full_handoff_max_error": 0.0044078826904296875,
+      "write_gate_max_error": 0.2905309200286865,
+      "carried_inv_rms_relative_max_error": 0.29226207733154297,
+      "router": {
+        "dump_state_fp32": {
+          "exact_vs_dump": 8,
+          "shared_vs_dump": 71,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0015697479248046875
+        },
+        "full_handoff_fp32": {
+          "exact_vs_dump": 8,
+          "shared_vs_dump": 71,
+          "exact_vs_full_fp32": 9,
+          "shared_vs_full_fp32": 72,
+          "score_max_error_vs_full_fp32": 0.0
+        },
+        "compressed_oracle_rms": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 24,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 24,
+          "score_max_error_vs_full_fp32": 1.9144973754882812
+        },
+        "compressed_carried_energy": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 24,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 24,
+          "score_max_error_vs_full_fp32": 1.8197526931762695
+        }
+      }
+    },
+    {
+      "layer": 39,
+      "sequence_kind": "attention",
+      "positions": 1,
+      "ortho_error": 4.553794860839844e-05,
+      "full_handoff_max_error": 0.0034291744232177734,
+      "write_gate_max_error": 0.18239307403564453,
+      "carried_inv_rms_relative_max_error": 0.1083298921585083,
+      "router": {
+        "dump_state_fp32": {
+          "exact_vs_dump": 1,
+          "shared_vs_dump": 8,
+          "exact_vs_full_fp32": 1,
+          "shared_vs_full_fp32": 8,
+          "score_max_error_vs_full_fp32": 0.002532482147216797
+        },
+        "full_handoff_fp32": {
+          "exact_vs_dump": 1,
+          "shared_vs_dump": 8,
+          "exact_vs_full_fp32": 1,
+          "shared_vs_full_fp32": 8,
+          "score_max_error_vs_full_fp32": 0.0
+        },
+        "compressed_oracle_rms": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 3,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 3,
+          "score_max_error_vs_full_fp32": 2.088942527770996
+        },
+        "compressed_carried_energy": {
+          "exact_vs_dump": 0,
+          "shared_vs_dump": 3,
+          "exact_vs_full_fp32": 0,
+          "shared_vs_full_fp32": 3,
+          "score_max_error_vs_full_fp32": 1.8273725509643555
+        }
+      }
+    }
+  ]
+}

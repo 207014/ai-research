@@ -1,0 +1,30 @@
+{
+ "rows": [
+  {
+   "chars": 3000,
+   "base": "42",
+   "base_correct": true,
+   "comp_len": 15,
+   "fixed": "42",
+   "fixed_correct": true
+  },
+  {
+   "chars": 6000,
+   "base": "42",
+   "base_correct": true,
+   "comp_len": 19,
+   "fixed": "42",
+   "fixed_correct": true
+  },
+  {
+   "chars": 9000,
+   "base": "42",
+   "base_correct": true,
+   "comp_len": 12,
+   "fixed": "42",
+   "fixed_correct": true
+  }
+ ],
+ "base_halluc": 0.0,
+ "fixed_halluc": 0.0
+}

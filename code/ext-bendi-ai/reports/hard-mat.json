@@ -1,0 +1,8 @@
+{
+  "date": "2026-10-04_hardmat",
+  "task": "P1-02 物化器（通用归约＋任意位重建＋状态哈希）→ FAILED r4（hints=4）",
+  "failure": "state_hash 与 canonical 哈希不一致（模型哈希了非规范形式）",
+  "teach_inline": "开火但空回（用量记了，无入库）——fail-closed 正确",
+  "teach_retry": "手动重发（输入裁剪）→ fact 1016，三项对照闸全过，记候选。教训：teach 输入越长思考越长，2000+800 逼近 starvation；重试用短输入是有效 workaround，待机制化（输入预算）。",
+  "teacher_flakiness": "同失败连发两次：1 空 1 成。样本小，记观察不判。"
+}

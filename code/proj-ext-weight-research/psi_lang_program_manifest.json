@@ -1,0 +1,63 @@
+{
+ "language": "Ψ-lang",
+ "source": "Qwen4-35B-A3B",
+ "components": {
+  "embedding": {
+   "file": "token_embd_weight.npy",
+   "shape": [
+    248320,
+    2048
+   ],
+   "role": "词→方向(多语言几何)"
+  },
+  "experts": {
+   "file": "blk_{L}_ffn_*_exps_weight.npy",
+   "count": 10240,
+   "assoc_per": 512,
+   "role": "知识联想(方向关联)"
+  },
+  "engram": {
+   "file": "D:\\qwen4_35b_engram\\per_layer_token_embd_fp16.npy",
+   "shape": [
+    160003584,
+    128
+   ],
+   "role": "n-gram模式速查"
+  },
+  "attention": {
+   "file": "blk_{L}_attn_*",
+   "layers": [
+    3,
+    7,
+    11,
+    15,
+    19,
+    23,
+    27,
+    31,
+    35,
+    39
+   ],
+   "role": "关联路由"
+  },
+  "gdn": {
+   "file": "blk_{L}_ssm_*",
+   "role": "序列递归记忆"
+  },
+  "output": {
+   "file": "output_weight.npy",
+   "role": "方向→词(不绑定嵌入)"
+  }
+ },
+ "composition": {
+  "routing": "动态选8专家",
+  "hub_reuse": "枢纽专家跨层复用",
+  "crystallization": "逐层结晶",
+  "recurrence": "G层递归补容量"
+ },
+ "write_law": {
+  "single": "W+=(v-W@k)⊗k/(k·k)",
+  "multi": "W=V·K⁺"
+ },
+ "capability": "通用=通用联想积木×动态组合×层层涌现"
+}

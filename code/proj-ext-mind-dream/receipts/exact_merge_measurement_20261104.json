@@ -1,0 +1,38 @@
+{
+  "receipt": {
+    "kind": "exact_merge_measurement",
+    "date": "2026-11-04",
+    "source_commit_before": "09be4da",
+    "real_subject_untouched": true,
+    "question": "is an epsilon-tolerant merge buying anything over exact equality, and what does exact merging cost or save?",
+    "measurements": {
+      "mergeability_1500_bytes": {
+        "view_keys": 21909,
+        "exactly_equivalent": 19590,
+        "within_0.01": 19590,
+        "conclusion": "on this data the tolerance merges exactly the same contexts as exact equality, so the approximation buys nothing"
+      },
+      "end_to_end_3000_bytes_75_25": {
+        "no_merge": {"held_out_bits": 4.3546, "model_bytes": 694736, "seconds": 109.1},
+        "exact_merge": {"held_out_bits": 4.3546, "model_bytes": 686344, "merges": 4294, "seconds": 107.8},
+        "conclusion": "predictions unchanged, model 1.2% smaller"
+      },
+      "cost_gate_experiment": {
+        "idea": "merge only when the alias entry is cheaper than the counts it replaces",
+        "result": "0 merges, 0 bytes saved; the cost model did not match the real encoding",
+        "action": "gate removed, always merge on exact equality"
+      }
+    },
+    "changes": {
+      "merge_criterion": "exact equality of distributions, checked by cross-multiplying integer counts",
+      "forgetting_detector": "FORGET_EPSILON (0.01) now names the distance-to-aggregate detector used only for eviction eligibility",
+      "eager_merge": "learning merges at the end of each observe_data call instead of only under budget pressure",
+      "records": "merge_count increments; merge_threshold records 0 because merges are exact"
+    },
+    "boundaries": [
+      "exact merging introduces no merge-time error, but shared statistics still drift under later observations, so merged models continue to refuse strict certification (R3)",
+      "the epsilon diagnosis remains a detector for forgetting, not a bound"
+    ],
+    "checks": {"tests": "tests/test_experience.py 7 passed"}
+  }
+}

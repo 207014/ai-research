@@ -1,0 +1,54 @@
+{
+  "question": "How many dimensions of a source layer's output does the next layer actually read?",
+  "life_d": 512,
+  "layers": {
+    "0": {
+      "next_layer": 1,
+      "read_rows": 12804,
+      "columns": 2048,
+      "rank_99": 1865,
+      "rank_999": 2024,
+      "rank_9999": 2046,
+      "numerical_rank": 2048
+    },
+    "9": {
+      "next_layer": 10,
+      "read_rows": 12804,
+      "columns": 2048,
+      "rank_99": 1937,
+      "rank_999": 2036,
+      "rank_9999": 2047,
+      "numerical_rank": 2048
+    },
+    "19": {
+      "next_layer": 20,
+      "read_rows": 12804,
+      "columns": 2048,
+      "rank_99": 1942,
+      "rank_999": 2036,
+      "rank_9999": 2047,
+      "numerical_rank": 2048
+    },
+    "29": {
+      "next_layer": 30,
+      "read_rows": 12804,
+      "columns": 2048,
+      "rank_99": 1966,
+      "rank_999": 2039,
+      "rank_9999": 2048,
+      "numerical_rank": 2048
+    },
+    "38": {
+      "next_layer": 39,
+      "read_rows": 9732,
+      "columns": 2048,
+      "rank_99": 1910,
+      "rank_999": 2031,
+      "rank_9999": 2047,
+      "numerical_rank": 2048
+    }
+  },
+  "worst_rank_9999": 2048,
+  "reads_fit_in_512": false,
+  "note": "Row-space rank of the stacked next-layer read matrices. A rank above 512 means more than 512 directions of the block output enter the next layer's computation, so a 512-dim residual cannot carry that layer's output without loss, whatever algorithm is used to encode it."
+}

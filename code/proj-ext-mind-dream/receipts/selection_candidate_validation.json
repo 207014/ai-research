@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "date": "2026-11-04",
+  "branch": "main",
+  "head": "a0426f60c394cdcaa1b3b5cfab14a71e3e9235e7",
+  "scope": "finite one-bit selection correction proposed by the same Core, accepted by the future certificate, and validated on a disposable subject copy",
+  "source_sha256": {
+    "mind_seed/core.py": "a8bb9aad4b506ca720a3857b93c9299e65ea80b875ac115ddac52030bc37a743",
+    "scripts/teach.py": "2a899e5b3f66488e25938c13269bf4cfa21904f3ad7ed296dd21ccbbb4dbc255",
+    "tests/test_life.py": "5e568758b09b7e700c68921cafce64ee246f46630664fcc09d54f7c815c4a64a"
+  },
+  "candidate": {
+    "rule": "read current argmax and observation bits; flip the first bit where they disagree; copy the rest",
+    "source": "Same Core grammar (_selection_correction_code), not an external policy module",
+    "acceptance": "same future L_rewrite > U_keep certificate"
+  },
+  "certificate": {
+    "keep_bounds": ["15/16", "15/16"],
+    "rewrite_bounds": ["63/64", "63/64"],
+    "strict_improvement": true,
+    "frontiers": [{}, {}],
+    "support": {"status": "VALID", "lower": "1", "upper": "1", "model_tail": "0"},
+    "proof_steps": 12124,
+    "deployment_cost": "69001163/262144",
+    "checked_by_independent_checker": true,
+    "sequence": 11628,
+    "operations_digest": "7e17d30bf5d1c4d9",
+    "certificate_digest": "7e17d30bf5d1c4d93d8315eaab8c52c0a01b8bbb2abbe1b388afed067a14c5d5"
+  },
+  "branch_budget_finding": "With the earlier fixed 24/60 branch budget, the K=8 keep/rewrite trees stopped at branch-frontier and the rewrite interval remained [0,1]. Scaling to 8*opportunities+32 removed the frontier and produced the strict separation above.",
+  "probe": {
+    "subject": "disposable copy of work/character_subject at step 4501",
+    "start_step": 4501,
+    "end_step": 4533,
+    "start_sequence": 11623,
+    "end_sequence": 11734,
+    "course": {"K": 8, "window": 36, "opportunities": 26},
+    "segments": 4,
+    "lessons": 32,
+    "exact": 29,
+    "exact_rate": 0.90625,
+    "mean_bits": 7.90625,
+    "by_input": {
+      "A": {"count": 8, "exact": 8},
+      "B": {"count": 8, "exact": 8},
+      "C": {"count": 8, "exact": 5, "misses": "early C->A; one-bit correction needed several lessons to close a two-bit gap"},
+      "D": {"count": 8, "exact": 8}
+    },
+    "last_16_lessons": {"exact": 16, "count": 16},
+    "core_controlled": {"count": 32, "exact": 29},
+    "exploration": 0.0,
+    "rewrite_count": 1,
+    "rewrite_count_after": 2,
+    "search_cursor": [732, 736],
+    "goal_epoch": [391, 395],
+    "remaining_budget": "18789950569/655360",
+    "remaining_budget_decimal": "28671.189222717287",
+    "budget_used": "550.8685478210442",
+    "checkpoint_sha256": "248dee7301f3e9d7d6a76da18a9bf2ac30fd26d8b4e10f55353da6d2c09ff9e3",
+    "artifact": {
+      "name": "rewrite_000000011628_7e17d30bf5d1c4d9.json",
+      "bytes": 427937,
+      "sha256": "fd0177ef92789d45da19e165a8531a0a8935631e3ddc08aa7ac1130e780ad61e"
+    }
+  },
+  "finding": "The Core proposed a finite one-bit local correction, the independent certificate accepted it, and C/D became exact; the last 16 lessons were 16/16. This validates the mechanism chain: propose -> certify -> accept -> improve. It does not show that the rule was discovered from scratch or that random exploration is now learned.",
+  "boundaries": [
+    "The rule reads the observed input to choose the correction bit; it is a seed selection policy for the copy task, not a general exploration strategy.",
+    "The early C->A misses show a one-bit correction can need several lessons to close a two-bit gap; the rule is not an oracle.",
+    "The probe used a disposable copy; the real subject remains at step 4501, sequence 11623, rewrite_count 1, exploration 0, about 17222 budget, checkpoint 11617.",
+    "No reward, curiosity term, manual exploration reset or separate policy module was added.",
+    "The branch-budget scaling changes teacher proof work, not the acceptance standard."
+  ]
+}

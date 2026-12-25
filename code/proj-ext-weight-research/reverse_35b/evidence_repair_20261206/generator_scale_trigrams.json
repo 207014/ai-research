@@ -1,0 +1,27 @@
+{
+  "question": "Can the generator compile corpus trigram associations into life at scale, automatically?",
+  "training": "none",
+  "source": "zh_clean trigrams (a,b)->c; key = emb[a]+emb[b], value = emb[c]",
+  "cells": 1048576,
+  "results": [
+    {
+      "associations": 10000,
+      "collisions": 9549,
+      "collision_rate": 0.9549,
+      "retrieval_accuracy": 0.0565
+    },
+    {
+      "associations": 50000,
+      "collisions": 43858,
+      "collision_rate": 0.87716,
+      "retrieval_accuracy": 0.11856
+    },
+    {
+      "associations": 200000,
+      "collisions": 186402,
+      "collision_rate": 0.93201,
+      "retrieval_accuracy": 0.06645
+    }
+  ],
+  "note": "Associations are compiled from counted statistics with the proven clustering addressing; no per-item hand-writing. Retrieval asks whether life returns the specified next token."
+}

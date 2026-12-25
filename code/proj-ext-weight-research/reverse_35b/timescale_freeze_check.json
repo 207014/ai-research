@@ -1,0 +1,58 @@
+{
+ "steps": 1200,
+ "n_witness": 40,
+ "change": "sleep.upper_params 加 freeze_time_scale：冻 A_log/dt_bias/wa.bias（48标量）",
+ "criterion": "旧课速率 AND 新课acc AND L6半衰期",
+ "C 不冻时间尺度": {
+  "zh_before": 4.6428,
+  "zh_after": 4.6941,
+  "zh_delta": 0.0513,
+  "rate_per_1k": 0.0427,
+  "new_before": 0.23529411764705882,
+  "new_after": 0.35294117647058826,
+  "n_targets": 17,
+  "halflife_before": {
+   "L0": 0.6,
+   "L1": 8.3,
+   "L2": 16.9,
+   "L4": 82.6,
+   "L5": 331.6,
+   "L6": 731.5
+  },
+  "halflife_after": {
+   "L0": 0.6,
+   "L1": 8.3,
+   "L2": 15.3,
+   "L4": 59.3,
+   "L5": 230.1,
+   "L6": 528.3
+  },
+  "seconds": 815.7
+ },
+ "D 冻时间尺度": {
+  "zh_before": 4.6428,
+  "zh_after": 4.7117,
+  "zh_delta": 0.0689,
+  "rate_per_1k": 0.0574,
+  "new_before": 0.23529411764705882,
+  "new_after": 0.35294117647058826,
+  "n_targets": 17,
+  "halflife_before": {
+   "L0": 0.6,
+   "L1": 8.3,
+   "L2": 16.9,
+   "L4": 82.6,
+   "L5": 331.6,
+   "L6": 731.5
+  },
+  "halflife_after": {
+   "L0": 0.6,
+   "L1": 8.3,
+   "L2": 16.9,
+   "L4": 82.6,
+   "L5": 331.6,
+   "L6": 731.5
+  },
+  "seconds": 922.1
+ }
+}

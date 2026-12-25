@@ -1,0 +1,48 @@
+{
+ "steps": 1200,
+ "n_witness": 40,
+ "criterion": "旧课Δ AND 新课acc 都要看",
+ "design": "按年龄log2分桶抽旧课片段，与新课交替；分桶公式同 pick_replay",
+ "A 全量+无复习(原样)": {
+  "zh_before": 4.6428,
+  "zh_after": 5.4093,
+  "zh_delta": 0.7664,
+  "new_before": {
+   "answer_acc": 0.23529411764705882,
+   "n_targets": 17
+  },
+  "new_after": {
+   "answer_acc": 0.23529411764705882,
+   "n_targets": 17
+  },
+  "seconds": 826.3
+ },
+ "B 只上层+无复习": {
+  "zh_before": 4.6428,
+  "zh_after": 4.9874,
+  "zh_delta": 0.3446,
+  "new_before": {
+   "answer_acc": 0.23529411764705882,
+   "n_targets": 17
+  },
+  "new_after": {
+   "answer_acc": 0.23529411764705882,
+   "n_targets": 17
+  },
+  "seconds": 866.6
+ },
+ "C 只上层+年龄分桶复习": {
+  "zh_before": 4.6428,
+  "zh_after": 4.6885,
+  "zh_delta": 0.0457,
+  "new_before": {
+   "answer_acc": 0.23529411764705882,
+   "n_targets": 17
+  },
+  "new_after": {
+   "answer_acc": 0.35294117647058826,
+   "n_targets": 17
+  },
+  "seconds": 890.7
+ }
+}

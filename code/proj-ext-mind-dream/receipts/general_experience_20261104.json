@@ -1,0 +1,98 @@
+{
+  "receipt": {
+    "kind": "general_experience_learning",
+    "date": "2026-11-04",
+    "source_commit_before": "228dc88",
+    "test_suite": "127 passed",
+    "real_subject_untouched": true,
+    "real_subject_state": {
+      "step": 4975,
+      "sequence": 13256,
+      "rewrite_count": 2,
+      "budget": "2760676373/131072"
+    },
+    "implementation": {
+      "module": "mind_seed/experience.py",
+      "replaces": "the fixed three-law world.py (deleted)",
+      "representation": "finite byte/symbol stream; named integer features; context views (single and pair); bounded VM expression programs; explicit unknown hypothesis",
+      "likelihood": "one categorical predictive distribution P(target | features, kind) used for online updates and for the future kernel",
+      "evidence_kinds": [
+        "data",
+        "action",
+        "evaluation"
+      ],
+      "submodels": "one per observed feature signature, so first-step and second-step evidence do not share weights",
+      "programs": "general expression grammar (in/const/+,-,*,%,^,&,|, if) with seeded identities, constants, pairs, full interaction; bounded mutation/composition and pruning",
+      "memory": "context counts, program population and a bounded recent stream; raw data is not copied wholesale into every checkpoint",
+      "episodes": "runtime.begin_experience_episode() gives a generic trial boundary for previous-evidence conditioning"
+    },
+    "cross_format_heldout": [
+      {
+        "name": "add-rule bytes",
+        "train_bits": 4.2242,
+        "heldout_bits": 1.3222,
+        "order0_bits": 7.2787,
+        "data": "y=(prev0+prev1) mod 256"
+      },
+      {
+        "name": "UTF-8 text",
+        "train_bits": 1.9653,
+        "heldout_bits": 1.5551,
+        "order0_bits": 4.4166,
+        "data": "repeated and combined English sentences"
+      },
+      {
+        "name": "2D image",
+        "train_bits": 2.9249,
+        "heldout_bits": 2.864,
+        "order0_bits": 8.2218,
+        "data": "16-wide (x*7+y*3) mod 256 pixels"
+      },
+      {
+        "name": "PCM-like audio",
+        "train_bits": 4.5758,
+        "heldout_bits": 1.8251,
+        "order0_bits": 7.3674,
+        "data": "periodic sine bytes"
+      }
+    ],
+    "cross_format_note": "same learner, same code path, same features implementation; shape metadata only enables generic offsets; held-out model frozen while the context stream advanced",
+    "evaluation_model": {
+      "score_alphabet": [
+        "-1",
+        "0",
+        "1"
+      ],
+      "updates": 108,
+      "submodels": 2,
+      "views": 50,
+      "programs": 64,
+      "first_step_predictions": {
+        "nonzero_action": {
+          "-1": 0.499,
+          "1": 0.499
+        },
+        "zero_action": {
+          "0": 0.897
+        }
+      },
+      "second_step_examples": "after a nonzero first action, the conditional top score is correct (0.83-0.89 probability in the recorded examples)",
+      "future_kernel": "test_experience_evaluation_uses_the_same_likelihood_as_future_kernel compares the snapshot distribution with the future _kernel feedback distribution"
+    },
+    "learned_model_decision": {
+      "status": "INCOMPLETE_WAIT",
+      "first_action_lower": "0.2487",
+      "first_action_rival_upper": "0.7487",
+      "work_spent": 1440,
+      "work_limit": 4096,
+      "action_issued": false,
+      "note": "the learned stochastic model's strict per-step certificate does not separate the first action at epsilon=0; the runtime waits rather than fabricating a proof. The fixed two-world CertArgMax regression still passes."
+    },
+    "limitations": [
+      "the model is finite: 256-byte symbols, bounded views/programs and a bounded stream",
+      "the full-program product is a general interaction seed; laws outside the expression class and resource budget are not guaranteed",
+      "the learned-model decision certificate is conservative and currently waits; improving the finite quantum/model or the acceptance epsilon is next work",
+      "no real 4975 training; no general 通用智能 claim"
+    ]
+  }
+}

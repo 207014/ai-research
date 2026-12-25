@@ -1,0 +1,202 @@
+[
+ {
+  "folder": "mixture_of_thoughts",
+  "repo": "open-r1/Mixture-of-Thoughts",
+  "status": "OK",
+  "size_gb": "5.7",
+  "n_files": "31",
+  "license": "-",
+  "note": "dl=16677",
+  "cap_gb": 7
+ },
+ {
+  "folder": "opencode_reasoning",
+  "repo": "nvidia/OpenCodeReasoning",
+  "status": "OK",
+  "size_gb": "9.1",
+  "n_files": "40",
+  "license": "cc-by-4.0",
+  "note": "dl=11482",
+  "cap_gb": 11
+ },
+ {
+  "folder": "openthoughts_114k",
+  "repo": "open-thoughts/OpenThoughts-114k",
+  "status": "OK",
+  "size_gb": "3.3",
+  "n_files": "18",
+  "license": "apache-2.0",
+  "note": "dl=83547",
+  "cap_gb": 4
+ },
+ {
+  "folder": "openthoughts3_1.2m",
+  "repo": "open-thoughts/OpenThoughts3-1.2M",
+  "status": "OK",
+  "size_gb": "26.3",
+  "n_files": "120",
+  "license": "apache-2.0",
+  "note": "dl=21589",
+  "cap_gb": 29
+ },
+ {
+  "folder": "chinese_r1_110k",
+  "repo": "Congliu/Chinese-DeepSeek-R1-Distill-data-110k",
+  "status": "OK",
+  "size_gb": "0.6",
+  "n_files": "1",
+  "license": "apache-2.0",
+  "note": "dl=1144",
+  "cap_gb": 3
+ },
+ {
+  "folder": "chinese_r1_110k_sft",
+  "repo": "Congliu/Chinese-DeepSeek-R1-Distill-SFT-110k",
+  "status": "OK",
+  "size_gb": "0.0",
+  "n_files": "0",
+  "license": "-",
+  "note": "dl=?",
+  "cap_gb": 3
+ },
+ {
+  "folder": "magpie_qwen2_zh",
+  "repo": "Magpie-Align/Magpie-Qwen2-Pro-200K-Chinese",
+  "status": "OK",
+  "size_gb": "0.5",
+  "n_files": "2",
+  "license": "-",
+  "note": "dl=1661",
+  "cap_gb": 1
+ },
+ {
+  "folder": "coig_cqia",
+  "repo": "m-a-p/COIG-CQIA",
+  "status": "OK",
+  "size_gb": "0.3",
+  "n_files": "46",
+  "license": "-",
+  "note": "dl=7586",
+  "cap_gb": 2
+ },
+ {
+  "folder": "tulu3_sft",
+  "repo": "allenai/tulu-3-sft-mixture",
+  "status": "OK",
+  "size_gb": "1.3",
+  "n_files": "6",
+  "license": "odc-by",
+  "note": "dl=31999",
+  "cap_gb": 2
+ },
+ {
+  "folder": "bespoke_stratos",
+  "repo": "bespokelabs/Bespoke-Stratos-17k",
+  "status": "OK",
+  "size_gb": "0.1",
+  "n_files": "1",
+  "license": "apache-2.0",
+  "note": "dl=26014",
+  "cap_gb": 1
+ },
+ {
+  "folder": "supenor_reasoning",
+  "repo": "Alibaba-Apsara/Superior-Reasoning-SFT-gpt-oss-120b",
+  "status": "OK",
+  "size_gb": "23.1",
+  "n_files": "2",
+  "license": "cc-by-4.0",
+  "note": "dl=1584",
+  "cap_gb": 6
+ },
+ {
+  "folder": "glm51_reasoning",
+  "repo": "Jackrong/GLM-5.1-Reasoning-1M-Cleaned",
+  "status": "OK",
+  "size_gb": "29.6",
+  "n_files": "7",
+  "license": "apache-2.0",
+  "note": "dl=813",
+  "cap_gb": 45
+ },
+ {
+  "folder": "ultradata_agent",
+  "repo": "openbmb/UltraData-SFT-Agent-2609",
+  "status": "OK",
+  "size_gb": "50.5",
+  "n_files": "50",
+  "license": "apache-2.0",
+  "note": "dl=24569",
+  "cap_gb": 55
+ },
+ {
+  "folder": "ultradata_sft",
+  "repo": "openbmb/UltraData-SFT-2605",
+  "status": "OK",
+  "size_gb": "297.1",
+  "n_files": "1504",
+  "license": "apache-2.0",
+  "note": "gated=auto",
+  "cap_gb": 60
+ },
+ {
+  "folder": "openo1_sft",
+  "repo": "O1-OPEN/OpenO1-SFT",
+  "status": "OK",
+  "size_gb": "0.4",
+  "n_files": "1",
+  "license": "apache-2.0",
+  "note": "dl=577",
+  "cap_gb": 37
+ },
+ {
+  "folder": "medical_o1",
+  "repo": "FreedomIntelligence/medical-o1-reasoning-SFT",
+  "status": "OK",
+  "size_gb": "0.2",
+  "n_files": "4",
+  "license": "apache-2.0",
+  "note": "dl=21558",
+  "cap_gb": 1
+ },
+ {
+  "folder": "numina_math",
+  "repo": "AI-MO/NuminaMath-CoT",
+  "status": "OK",
+  "size_gb": "1.1",
+  "n_files": "6",
+  "license": "apache-2.0",
+  "note": "dl=289139",
+  "cap_gb": 2
+ },
+ {
+  "folder": "open_math_reasoning",
+  "repo": "nvidia/OpenMathReasoning",
+  "status": "OK",
+  "size_gb": "46.1",
+  "n_files": "231",
+  "license": "cc-by-4.0",
+  "note": "dl=69427",
+  "cap_gb": 8
+ },
+ {
+  "folder": "science_reasoning",
+  "repo": "nvidia/OpenScienceReasoning-2",
+  "status": "OK",
+  "size_gb": "14.6",
+  "n_files": "1",
+  "license": "cc-by-4.0",
+  "note": "dl=17145",
+  "cap_gb": 16
+ },
+ {
+  "folder": "sharegpt_zh",
+  "repo": "shareAI/ShareGPT-Chinese-English-90k",
+  "status": "OK",
+  "size_gb": "1.4",
+  "n_files": "12",
+  "license": "apache-2.0",
+  "note": "dl=1308",
+  "cap_gb": 2
+ }
+]

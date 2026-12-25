@@ -1,0 +1,4 @@
+PASS | 全部 python 代码块 ast.parse | blocks=11
+PASS | 标题结构 | headings=79
+PASS | 关键块 exec 无异常 | exec 块数=9
+PASS | 小世界 8 tick 运行（有限 + I1/I3） | L_last=0.82174, max|H|=0.20936, min_e=1.5551

@@ -1,0 +1,75 @@
+{
+  "id": "SEMANTIC-CANDIDATE-INTEGRATED-V1",
+  "frozenBeforeImplementation": true,
+  "date": "2026-11-27",
+  "purpose": "Integrate learned key, semantic candidate generation, event prediction, and online coverage in the minimal identifiable task; not real-language semantics or G7 evidence.",
+  "data": {
+    "latentLabels": 2,
+    "outcomeLabels": 4,
+    "seenSurfaces": ["s1", "s2"],
+    "unseenQuerySurface": "s3",
+    "surfaceFeatures": { "s1": [1, 0], "s2": [0, 1], "s3": [0.5, 0.5] },
+    "contextNoiseStd": 0.35,
+    "contextPrototypes": { "z0": [0.9, 0.1, 0], "z1": [0.1, 0.9, 0] },
+    "trainQueries": 400,
+    "calibrationQueries": 200,
+    "testQueries": 1000,
+    "calibrationSurface": "s3",
+    "testSurface": "s3",
+    "seeds": [11, 23, 37, 51, 73],
+    "history": "train events only; calibration and test events never enter candidate history"
+  },
+  "model": {
+    "queryKeyOperator": "canonical binary contrast A in R^5; class logits [A*x, 0] remove the common-additive softmax gauge",
+    "valueHead": "Dirichlet-smoothed empirical p(y|z), train only",
+    "candidateGeneration": "top-1 latent for A; split-conformal latent set for B; union of latent inverted-index buckets",
+    "conformalAlpha": 0.1,
+    "conformalQuantileLevelFormula": "ceil((n+1)*(1-alpha))/n",
+    "optimizer": "damped Newton with Armijo backtracking",
+    "maxIterations": 100
+  },
+  "gates": {
+    "A": {
+      "name": "offline semantic candidate recall",
+      "meanTop1LatentRecallMin": 0.9,
+      "meanTop1EventRecallMin": 0.9,
+      "meanTop1EventPrecisionMin": 0.9,
+      "literalUnseenSurfaceEventRecallExpected": 0.0,
+      "candidateBudgetComparison": "semantic and literal both select one latent/surface key; event buckets are aggregated as sufficient statistics"
+    },
+    "B": {
+      "name": "online marginal coverage with non-trivial candidates",
+      "meanCoverageMin": 0.88,
+      "minSeedCoverageMin": 0.85,
+      "meanSingletonRateMin": 0.8,
+      "maxMeanCandidateSize": 1.5,
+      "emptyCandidatePrecisionConvention": 0,
+      "reportEmptyCandidateRate": true
+    },
+    "Prediction": {
+      "name": "semantic event NLL gain over prior",
+      "meanNllGainMin": 0.05,
+      "allSeedsPositive": true
+    },
+    "Mdl": {
+      "name": "held-out marginal NLL plus amortized code under one accounting rule",
+      "quantizationBitsPerParameter": 16,
+      "sharedOverheadBits": 32,
+      "semanticParameterCount": 13,
+      "literalParameterCount": 4,
+      "semanticMdlMustBeatLiteral": true
+    },
+    "Overall": "A and B and Prediction and Mdl and all leakage checks must pass; no parameter or threshold changes after results."
+  },
+  "leakageChecks": [
+    "test and calibration surface s3 is absent from train and candidate-history surface IDs",
+    "s3 feature lies in the span of s1/s2 features",
+    "A and value head fit on train only",
+    "calibration latent labels are used only for the conformal threshold",
+    "calibration and test queries are exchangeable s3 samples generated after the surface generator is frozen",
+    "calibration events are excluded from candidate history",
+    "test latent labels are used only by the evaluator",
+    "test events are excluded from candidate history"
+  ],
+  "boundary": "Synthetic minimal identifiable task only. It does not prove emergent latent semantics, real-language candidate generation, composition, causal understanding, G2/G7, digital life, or 通用智能."
+}

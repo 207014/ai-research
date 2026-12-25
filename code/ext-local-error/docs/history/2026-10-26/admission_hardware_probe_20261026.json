@@ -1,0 +1,60 @@
+{
+  "probe": "admission_hardware_span_fit",
+  "is_training_course": false,
+  "optimizer_steps": 0,
+  "device": "cuda",
+  "amp": "bf16",
+  "row": "long_00477",
+  "events": 22,
+  "spans": [
+    [
+      "g477_r0_t1",
+      "g477_r0_t2",
+      2
+    ],
+    [
+      "g477_r0_t3",
+      "g477_r0_t4",
+      2
+    ],
+    [
+      "g477_r1_c1",
+      "g477_r1_c2",
+      2
+    ],
+    [
+      "g477_r1_c4",
+      "g477_r1_c5",
+      2
+    ],
+    [
+      "g477_r2_e01",
+      "g477_r2_e02",
+      2
+    ],
+    [
+      "g477_r2_e04",
+      "g477_r3_e0_0",
+      3
+    ],
+    [
+      "g477_r3_e0_1",
+      "g477_r3_e0_2",
+      2
+    ],
+    [
+      "g477_r3_probe",
+      "g477_r3_reply",
+      2
+    ]
+  ],
+  "credit_span_source": "declared",
+  "longest_span_events": 3,
+  "tokens": 1051,
+  "duration_seconds": 14.71,
+  "peak_gpu_gib": 13.35,
+  "grad_norm": 20.014636993408203,
+  "finite_grad": true,
+  "state_norm": 361.3218688964844,
+  "active_recall_supported": false
+}

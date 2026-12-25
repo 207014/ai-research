@@ -1,0 +1,12 @@
+# 闸2 冒烟声明（D2 §2）。未配置 checks 则闸2判 UNRESOLVED。
+# start: 启动被测服务的命令（argv 数组）；为空表示服务已在跑，只做 checks。
+# health_url: 启动后等待可用的地址；为空则不等待。
+# checks: 逐个 HTTP 检查，expect 子串必须出现在返回里。
+
+start: null
+health_url: null
+checks:
+  - name: example-health
+    url: http://127.0.0.1:18080/health
+    expect: ""
+    timeout_s: 15

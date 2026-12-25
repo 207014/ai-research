@@ -1,0 +1,309 @@
+warning: in the working copy of 'D:\NexModels\research\mimo-v2.6\exact-runtime-prototype\vulkan_device_local_cross_dispatch_sync_probe.cpp', LF will be replaced by CRLF the next time Git touches it
+diff --git "a/D:\\NexModels\\research\\mimo-v2.6\\exact-runtime-prototype\\vulkan_device_local_cross_dispatch_sync_probe.cpp" "b/C:\\AI\\mimo.cpp"
+index 0878dfe..2f53d3a 100644
+--- "a/D:\\NexModels\\research\\mimo-v2.6\\exact-runtime-prototype\\vulkan_device_local_cross_dispatch_sync_probe.cpp"
++++ "b/C:\\AI\\mimo.cpp"
+@@ -639,6 +639,16 @@ int main(int argc,char** argv){
+             }
+             layer_router_payloads.push_back(std::move(binding));
+         }
++        std::vector<uint32_t> full_layer_ids;
++        for(int i=1;i<argc;++i) {
++            if(std::string(argv[i])!="--layer-full") continue;
++            if(i+1>=argc) throw std::runtime_error("--layer-full requires a layer");
++            size_t consumed=0;
++            const unsigned long parsed=std::stoul(argv[i+1],&consumed,10);
++            if(consumed!=std::strlen(argv[i+1]) || parsed>69ul)
++                throw std::runtime_error("--layer-full layer outside [0,69]");
++            full_layer_ids.push_back(static_cast<uint32_t>(parsed));
++        }
+         const int payload_manifest_marker_index = arg_index("--layer-payload-manifest");
+         if (payload_manifest_marker_index < 0 || payload_manifest_marker_index + 1 >= argc)
+             throw std::runtime_error("--layer-payload-manifest requires one path");
+@@ -691,6 +701,21 @@ int main(int argc,char** argv){
+             if(attention_tail_payloads[i].layer_idx!=expected)
+                 throw std::runtime_error("attention-tail layers must be one contiguous chain starting at layer 2");
+         }
++        if(full_layer_ids.size()>1u)
++            throw std::runtime_error("--layer-full accepts exactly one bounded layer");
++        const bool full_layer_bound=!full_layer_ids.empty();
++        const uint32_t full_layer_id=full_layer_bound ? full_layer_ids.front() : UINT32_MAX;
++        if(full_layer_bound) {
++            if(std::find_if(attention_tail_payloads.begin(),attention_tail_payloads.end(),[&](const auto& p){ return p.layer_idx==full_layer_id; })==attention_tail_payloads.end())
++                throw std::runtime_error("--layer-full requires matching attention payloads");
++            if(std::find_if(layer_router_payloads.begin(),layer_router_payloads.end(),[&](const auto& p){ return p.layer_idx==full_layer_id; })==layer_router_payloads.end())
++                throw std::runtime_error("--layer-full requires matching router payload");
++            const LayerConfigV1& full_config=layer_table.layers.at(full_layer_id);
++            if(full_config.mlp_kind!="routed_moe" || full_config.experts!=384u || full_config.top_k!=8u)
++                throw std::runtime_error("--layer-full requires a routed 384-expert layer");
++            if(full_layer_id<2u || full_layer_id!=attention_tail_payloads.back().layer_idx)
++                throw std::runtime_error("bounded full-layer gate must close the final requested SWA layer");
++        }
+         auto tail_for_layer = [&](uint32_t layer) -> const AttentionTailPayloadV1* {
+             for(const AttentionTailPayloadV1& binding:attention_tail_payloads)
+                 if(binding.layer_idx==layer) return &binding;
+@@ -1093,6 +1118,10 @@ int main(int argc,char** argv){
+             entry.ring_meta_zero_staging=&attention_ring_meta_zero_staging;
+             entry.post_norm_output_staging=&storage.post_norm_output_staging;
+             entry.device_bound=true;
++            if(full_layer_bound && layer==full_layer_id) {
++                entry.mlp_stage_bound=true;
++                entry.page_stage_bound=true;
++            }
+         }
+         auto write_attention_tail_descriptors = [&](LayerResourceBinding& stage) {
+             if(!stage.ready_for_dispatch())
+@@ -1195,6 +1224,27 @@ int main(int argc,char** argv){
+             uint32_t job_position=0;
+             bool initialize_kv_state=false;
+         } pending_page_resume;
++        auto inspect_page_requests=[&](const std::vector<uint8_t>& request_bytes, uint32_t expected_layer) {
++            if(request_bytes.size()!=resident_page_request_bytes)
++                throw std::runtime_error("page request phase returned invalid ABI size");
++            const auto* requests=reinterpret_cast<const PageRequestRecord*>(request_bytes.data());
++            uint32_t requested_count=0u, rejected_count=0u, requested_layer=UINT32_MAX;
++            for(uint32_t i=0u;i<8u;i++) {
++                if(requests[i].status==1u) {
++                    if(requested_layer==UINT32_MAX) requested_layer=requests[i].layer;
++                    else if(requests[i].layer!=requested_layer)
++                        throw std::runtime_error("page request records disagree on layer identity");
++                    ++requested_count;
++                } else if(requests[i].status==3u) {
++                    ++rejected_count;
++                }
++            }
++            if(rejected_count!=0u)
++                throw std::runtime_error("paged page request phase returned rejected page");
++            if(requested_count!=0u && requested_layer!=expected_layer)
++                throw std::runtime_error("page request layer identity mismatch");
++            return std::pair<uint32_t,uint32_t>{requested_layer,requested_count};
++        };
+         auto commit_pages=[&](const PendingPageResumeV1& pending, uint32_t generation, uint32_t layer_id, const std::vector<uint8_t>& table_bytes,
+                               const std::vector<uint8_t>& ready_bytes,
+                               std::vector<PageCommitPage>& pages){
+@@ -1634,13 +1684,9 @@ int main(int argc,char** argv){
+                 return;
+             }
+             if(mode==LayerExecutionModeV1::FullLayer) {
+-                if(!stage.full_layer_ready())
+-                    throw std::runtime_error("full-layer mode requires bound MLP and page stages at layer "+std::to_string(config.layer));
+-                // The full-layer body is deliberately not allowed to fall
+-                // through to the attention-tail implementation.  It will be
+-                // enabled only when the layer's MLP/page executor is attached
+-                // to this same entry.
+-                throw std::runtime_error("full-layer executor body is not bound at layer "+std::to_string(config.layer));
++                if(!stage.full_layer_ready() || config.mlp_kind!="routed_moe" || config.attention_kind!="sliding_window")
++                    throw std::runtime_error("full-layer mode requires a bound routed SWA layer at layer "+std::to_string(config.layer));
++                return;
+             }
+             throw std::runtime_error("unknown layer execution mode");
+         };
+@@ -1652,8 +1698,10 @@ int main(int argc,char** argv){
+                 throw std::runtime_error("record_layer_step resource binding mismatch");
+             const LayerStepBindingV1& step=*step_ptr;
+             const LayerConfigV1& config=*step.config;
+-            if(config.executor_variant!="swa_moe" || config.attention_kind!="sliding_window" || config.window==0u || !config.sink_bias || !std::isfinite(config.rope_theta))
++            if(mode==LayerExecutionModeV1::AttentionTail && (config.executor_variant!="swa_moe" || config.attention_kind!="sliding_window" || config.window==0u || !config.sink_bias || !std::isfinite(config.rope_theta)))
+                 throw std::runtime_error("record_layer_step requires a canonical SWA layer row");
++            if(mode==LayerExecutionModeV1::FullLayer && (config.mlp_kind!="routed_moe" || config.attention_kind!="sliding_window" || config.window==0u || !config.sink_bias || !std::isfinite(config.rope_theta)))
++                throw std::runtime_error("record_layer_step full-layer row is not canonical");
+             const AttentionLayerHostPayloadV1& host=*stage.host_payload;
+             if(host.layer_idx!=step.layer_idx)
+                 throw std::runtime_error("record_layer_step host payload layer mismatch");
+@@ -1676,6 +1724,16 @@ int main(int argc,char** argv){
+             load_staging(5,*stage.oproj_staging);
+             load_staging(6,*stage.post_norm_staging);
+             load_staging(7,*stage.sink_staging);
++            if(mode==LayerExecutionModeV1::FullLayer) {
++                if(stage.router_payload==nullptr || stage.router_payload->paths[0].empty() || stage.router_payload->paths[1].empty())
++                    throw std::runtime_error("full-layer router payload is missing at layer "+std::to_string(step.layer_idx));
++                const std::vector<uint8_t> router_payload=read_file(stage.router_payload->paths[0]);
++                const std::vector<uint8_t> correction_payload=read_file(stage.router_payload->paths[1]);
++                if(router_payload.size()!=router_weight_bytes || correction_payload.size()!=router_correction_bytes)
++                    throw std::runtime_error("full-layer router payload geometry mismatch at layer "+std::to_string(step.layer_idx));
++                router_ws.upload(router_payload);
++                correction_s.upload(correction_payload);
++            }
+             const uint32_t predecessor_layer=step.layer_idx==0u ? 0u : step.layer_idx-1u;
+             const std::string predecessor_commit="layer"+std::to_string(predecessor_layer)+".commit";
+             const std::string current_input="layer"+std::to_string(step.layer_idx)+".input_rms";
+@@ -1706,19 +1764,22 @@ int main(int argc,char** argv){
+             auto add_pre=[&](Buffer& b){ VkBufferMemoryBarrier x{}; barrier(x,b.b,b.bytes,VK_ACCESS_SHADER_READ_BIT|VK_ACCESS_SHADER_WRITE_BIT,VK_ACCESS_TRANSFER_WRITE_BIT); pre.push_back(x); };
+              add_pre(*stage.input_norm_weight); add_pre(*stage.qkv_weight); add_pre(*stage.qkv_scale); add_pre(*stage.rope_cos); add_pre(*stage.rope_sin); add_pre(*stage.oproj_weight); add_pre(*stage.post_norm_weight); add_pre(*stage.sink_bias);
+             if(initialize_kv_state){ add_pre(*stage.key_ring); add_pre(*stage.value_ring); add_pre(*stage.ring_meta); }
++            if(mode==LayerExecutionModeV1::FullLayer) { add_pre(router_w); add_pre(l1_correction); }
+             vkCmdPipelineBarrier(cb,VK_PIPELINE_STAGE_COMPUTE_SHADER_BIT|VK_PIPELINE_STAGE_TRANSFER_BIT,VK_PIPELINE_STAGE_TRANSFER_BIT,0,0,nullptr,(uint32_t)pre.size(),pre.data(),0,nullptr);
+             auto copy_payload=[&](Buffer& src,Buffer& dst){ VkBufferCopy c{0,0,src.bytes}; vkCmdCopyBuffer(cb,src.b,dst.b,1,&c); };
+              copy_payload(*stage.input_norm_staging,*stage.input_norm_weight); copy_payload(*stage.qkv_staging,*stage.qkv_weight); copy_payload(*stage.qkv_scale_staging,*stage.qkv_scale); copy_payload(*stage.rope_cos_staging,*stage.rope_cos); copy_payload(*stage.rope_sin_staging,*stage.rope_sin); copy_payload(*stage.oproj_staging,*stage.oproj_weight); copy_payload(*stage.post_norm_staging,*stage.post_norm_weight); copy_payload(*stage.sink_staging,*stage.sink_bias);
+             if(initialize_kv_state){ copy_payload(*stage.key_ring_zero_staging,*stage.key_ring); copy_payload(*stage.value_ring_zero_staging,*stage.value_ring); copy_payload(*stage.ring_meta_zero_staging,*stage.ring_meta); }
++            if(mode==LayerExecutionModeV1::FullLayer) { copy_payload(router_ws,router_w); copy_payload(correction_s,l1_correction); }
+             std::vector<VkBufferMemoryBarrier> ready;
+             auto add_ready=[&](Buffer& b){ VkBufferMemoryBarrier x{}; barrier(x,b.b,b.bytes,VK_ACCESS_TRANSFER_WRITE_BIT,VK_ACCESS_SHADER_READ_BIT|VK_ACCESS_SHADER_WRITE_BIT); ready.push_back(x); };
+              add_ready(*stage.input_norm_weight); add_ready(*stage.qkv_weight); add_ready(*stage.qkv_scale); add_ready(*stage.rope_cos); add_ready(*stage.rope_sin); add_ready(*stage.oproj_weight); add_ready(*stage.post_norm_weight); add_ready(*stage.sink_bias);
+             if(initialize_kv_state){ add_ready(*stage.key_ring); add_ready(*stage.value_ring); add_ready(*stage.ring_meta); }
++            if(mode==LayerExecutionModeV1::FullLayer) { add_ready(router_w); add_ready(l1_correction); }
+             if(snapshot_layer1){ VkBufferMemoryBarrier x{}; barrier(x,post_norm.b,post_norm.bytes,VK_ACCESS_TRANSFER_READ_BIT,VK_ACCESS_SHADER_WRITE_BIT); ready.push_back(x); }
+             vkCmdPipelineBarrier(cb,VK_PIPELINE_STAGE_TRANSFER_BIT,VK_PIPELINE_STAGE_COMPUTE_SHADER_BIT,0,0,nullptr,(uint32_t)ready.size(),ready.data(),0,nullptr);
+             std::vector<VkBufferMemoryBarrier> reuse;
+             auto add_reuse=[&](Buffer& b,VkAccessFlags src=VK_ACCESS_SHADER_WRITE_BIT){ VkBufferMemoryBarrier x{}; barrier(x,b.b,b.bytes,src,VK_ACCESS_SHADER_WRITE_BIT); reuse.push_back(x); };
+-             add_reuse(layer1_normed_bf16); add_reuse(qkv_out); add_reuse(*stage.rotated_qkv); add_reuse(*stage.key_ring); add_reuse(*stage.value_ring); add_reuse(*stage.ring_meta); add_reuse(attn_out); add_reuse(oproj_out); add_reuse(resid_out); add_reuse(post_inv); add_reuse(post_norm);
++            add_reuse(layer1_normed_bf16); add_reuse(qkv_out); add_reuse(router_logits); add_reuse(router_topk_indices); add_reuse(router_topk_weights); add_reuse(*stage.rotated_qkv); add_reuse(*stage.key_ring); add_reuse(*stage.value_ring); add_reuse(*stage.ring_meta); add_reuse(attn_out); add_reuse(oproj_out); add_reuse(resid_out); add_reuse(post_inv); add_reuse(post_norm);
+             vkCmdPipelineBarrier(cb,VK_PIPELINE_STAGE_COMPUTE_SHADER_BIT,VK_PIPELINE_STAGE_COMPUTE_SHADER_BIT,0,0,nullptr,(uint32_t)reuse.size(),reuse.data(),0,nullptr);
+              compute_barrier(*stage.input_boundary);
+             const uint32_t rms_shape[6]={T,H,H/2u,H/2u,eps,0};
+@@ -1743,7 +1804,22 @@ int main(int argc,char** argv){
+              bind_dispatch(post_reduce,(*stage.sets)[6],reduce_shape,6,T); compute_barrier(post_inv);
+             const uint32_t apply_shape[6]={T,H,H/2u,H/2u,0u,0u};
+              bind_dispatch(post_apply,(*stage.sets)[7],apply_shape,6,(T*((H+1u)/2u)+63u)/64u); compute_barrier(post_norm);
+-             VkBufferMemoryBarrier hidden_commit_barriers[2]{};
++            if(mode==LayerExecutionModeV1::FullLayer) {
++                const uint32_t topk_shape[6]={384u,H,8u,H/2u,H/2u,0u};
++                bind_dispatch(router_topk,sets[30],topk_shape,6,1u);
++                compute_barrier(router_logits);
++                compute_barrier(router_topk_indices);
++                compute_barrier(router_topk_weights);
++                const uint32_t page_manager_pc[8]={config.top_k,config.experts,step.layer_idx,job_position,config.top_k,active_generation,0u,0u};
++                bind_dispatch(page_manager,page_manager_set,page_manager_pc,8,1u);
++                compute_barrier(resident_page_requests);
++                VkBufferMemoryBarrier stage_out{};
++                barrier(stage_out,post_norm.b,post_norm.bytes,VK_ACCESS_SHADER_WRITE_BIT,VK_ACCESS_TRANSFER_READ_BIT);
++                vkCmdPipelineBarrier(cb,VK_PIPELINE_STAGE_COMPUTE_SHADER_BIT,VK_PIPELINE_STAGE_TRANSFER_BIT,0,0,nullptr,1,&stage_out,0,nullptr);
++                cpbuf(cb,post_norm,*stage.post_norm_output_staging);
++                return;
++            }
++            VkBufferMemoryBarrier hidden_commit_barriers[2]{};
+              barrier(hidden_commit_barriers[0],post_norm.b,post_norm.bytes,VK_ACCESS_SHADER_WRITE_BIT,VK_ACCESS_SHADER_READ_BIT);
+              barrier(hidden_commit_barriers[1],stage.output_boundary->b,stage.output_boundary->bytes,VK_ACCESS_SHADER_READ_BIT|VK_ACCESS_SHADER_WRITE_BIT,VK_ACCESS_SHADER_WRITE_BIT);
+              vkCmdPipelineBarrier(cb,VK_PIPELINE_STAGE_COMPUTE_SHADER_BIT,VK_PIPELINE_STAGE_COMPUTE_SHADER_BIT,0,0,nullptr,2,hidden_commit_barriers,0,nullptr);
+@@ -1761,8 +1837,9 @@ int main(int argc,char** argv){
+             for(size_t index=0;index<ordered_layer_steps.size();++index) {
+                 const uint32_t layer_id=ordered_layer_steps[index];
+                 LayerResourceBinding& stage=layer_resource_bindings.at(layer_id);
+-                validate_layer_execution_mode(stage,mode);
+-                record_layer_step(job_position,stage,mode,snapshot_layer1,initialize_kv_state.at(layer_id));
++                const LayerExecutionModeV1 stage_mode=(full_layer_bound && layer_id==full_layer_id) ? LayerExecutionModeV1::FullLayer : mode;
++                validate_layer_execution_mode(stage,stage_mode);
++                record_layer_step(job_position,stage,stage_mode,snapshot_layer1,initialize_kv_state.at(layer_id));
+                 snapshot_layer1=false;
+                 // The eight weight payloads are one shared host staging
+                 // workspace.  Submit each completed layer before loading the
+@@ -1978,8 +2055,8 @@ int main(int argc,char** argv){
+ 
+             // Feed the mode-selected input boundary through the one shared
+             // hidden_bf16 + position + KV/page-state consumer ABI.
+-            record_layer1_tail(job_position,include_expert);
+-            if(include_expert) record_ordered_layer_steps(job_position,initialize_kv_state,LayerExecutionModeV1::AttentionTail);
++            record_layer1_tail(job_position,include_expert || full_layer_bound);
++            if(include_expert || full_layer_bound) record_ordered_layer_steps(job_position,initialize_kv_state,LayerExecutionModeV1::AttentionTail);
+ 
+             record_job_outputs(include_expert);
+              check(vkEndCommandBuffer(cb),"end job");
+@@ -2037,7 +2114,12 @@ int main(int argc,char** argv){
+                  compute_barrier(resident_page_requests);
+              }
+              record_moe_expert_suffix(resume_step,resume_layer,resume_binding.hidden_output_slot);
+-             if(!ordered_layer_steps.empty()) record_ordered_layer_steps(job_position,initialize_kv_state,LayerExecutionModeV1::AttentionTail);
++             // The bounded full-layer gate already consumed the final requested
++             // attention stage before PAGE_COMMIT. Its continuation is only the
++             // expert suffix; replaying that stage would double-append KV and
++             // reissue the page request.
++             if(!ordered_layer_steps.empty() && !(full_layer_bound && resume_layer==full_layer_id))
++                 record_ordered_layer_steps(job_position,initialize_kv_state,LayerExecutionModeV1::AttentionTail);
+              record_job_outputs(true);
+              check(vkEndCommandBuffer(cb),"end expert continuation");
+         };
+@@ -2303,28 +2385,21 @@ int main(int argc,char** argv){
+                      const auto request_phase_pages=resident_page_requests_s.download();
+                      write_file(final_out_path+".router_topk_indices.bin",request_phase_topk);
+                      write_file(final_out_path+".resident_page_requests.bin",request_phase_pages);
+-                     uint32_t requested_count=0, rejected_count=0;
+-                     if(request_phase_pages.size()==resident_page_request_bytes) {
+-                         const auto* requests=reinterpret_cast<const PageRequestRecord*>(request_phase_pages.data());
+-                         for(uint32_t i=0;i<8u;i++) {
+-                             if(requests[i].status==1u) ++requested_count;
+-                             else if(requests[i].status==3u) ++rejected_count;
+-                         }
+-                     } else {
+-                         throw std::runtime_error("paged page request phase returned invalid ABI size");
+-                     }
+-                     if(rejected_count!=0u) throw std::runtime_error("paged page request phase returned rejected page");
+-                     if(requested_count!=0u) {
+-                         pending_page_resume.active=true;
+-                         pending_page_resume.committed=false;
+-                         pending_page_resume.layer_id=active_layer;
+-                         pending_page_resume.job_position=job_position;
+-                         pending_page_resume.initialize_kv_state=initialize_kv_state.at(active_layer);
+-                         std::cout << "RESULT " << job_id << " 0 1 0 0 page_pause=1 expert_done=0"
+-                                   << " device_local_cross_dispatch_sync=1 page_request_layer=" << active_layer
+-                                   << " page_request_count=" << requested_count << " runtime_ready=0\n" << std::flush;
+-                         continue;
+-                     }
++                      const uint32_t request_expected_layer=full_layer_bound ? full_layer_id : active_layer;
++                      const auto request_summary=inspect_page_requests(request_phase_pages,request_expected_layer);
++                      const uint32_t requested_layer=request_summary.first;
++                      const uint32_t requested_count=request_summary.second;
++                      if(requested_count!=0u) {
++                          pending_page_resume.active=true;
++                          pending_page_resume.committed=false;
++                          pending_page_resume.layer_id=requested_layer;
++                          pending_page_resume.job_position=job_position;
++                          pending_page_resume.initialize_kv_state=initialize_kv_state.at(requested_layer);
++                          std::cout << "RESULT " << job_id << " 0 1 0 0 page_pause=1 expert_done=0"
++                                    << " device_local_cross_dispatch_sync=1 page_request_layer=" << requested_layer
++                                    << " page_request_count=" << requested_count << " runtime_ready=0\n" << std::flush;
++                          continue;
++                      }
+                  }
+              } else if(resident_top8_bound) {
+                  // A routed layer is recorded in two command-buffer phases:
+@@ -2338,31 +2413,25 @@ int main(int argc,char** argv){
+                  const auto request_phase_pages=resident_page_requests_s.download();
+                  write_file(final_out_path+".router_topk_indices.bin",request_phase_topk);
+                  write_file(final_out_path+".resident_page_requests.bin",request_phase_pages);
+-                 uint32_t requested_count=0, rejected_count=0;
+-                 if(request_phase_pages.size()==resident_page_request_bytes) {
+-                     const auto* requests=reinterpret_cast<const PageRequestRecord*>(request_phase_pages.data());
+-                     for(uint32_t i=0;i<8u;i++) {
+-                         if(requests[i].status==1u) ++requested_count;
+-                         else if(requests[i].status==3u) ++rejected_count;
+-                     }
+-                 } else {
+-                     throw std::runtime_error("page request phase returned invalid ABI size");
+-                 }
+-                 if(rejected_count!=0u) throw std::runtime_error("page request phase returned rejected page");
+-                 if(requested_count!=0u) {
+-                     pending_page_resume.active=true;
+-                     pending_page_resume.committed=false;
+-                     pending_page_resume.layer_id=active_layer;
+-                     pending_page_resume.job_position=job_position;
+-                     pending_page_resume.initialize_kv_state=initialize_kv_state.at(active_layer);
+-                     std::cout << "RESULT " << job_id << " 0 1 0 0 page_pause=1 expert_done=0"
+-                               << " device_local_cross_dispatch_sync=1 page_request_layer=" << active_layer
+-                               << " page_request_count=" << requested_count << " runtime_ready=0\n" << std::flush;
+-                     continue;
+-                 }
+-                 record_job_resume(job_position,initialize_kv_state,
+-                                   layer_table.layers.at(active_layer),
+-                                   layer_step_bindings.at(active_layer));
++                  const uint32_t request_expected_layer=full_layer_bound ? full_layer_id : active_layer;
++                  const auto request_summary=inspect_page_requests(request_phase_pages,request_expected_layer);
++                  const uint32_t requested_layer=request_summary.first;
++                  const uint32_t requested_count=request_summary.second;
++                  if(requested_count!=0u) {
++                      pending_page_resume.active=true;
++                      pending_page_resume.committed=false;
++                      pending_page_resume.layer_id=requested_layer;
++                      pending_page_resume.job_position=job_position;
++                      pending_page_resume.initialize_kv_state=initialize_kv_state.at(requested_layer);
++                      std::cout << "RESULT " << job_id << " 0 1 0 0 page_pause=1 expert_done=0"
++                                << " device_local_cross_dispatch_sync=1 page_request_layer=" << requested_layer
++                                << " page_request_count=" << requested_count << " runtime_ready=0\n" << std::flush;
++                      continue;
++                  }
++                  const uint32_t resume_layer=full_layer_bound ? full_layer_id : active_layer;
++                  record_job_resume(job_position,initialize_kv_state,
++                                    layer_table.layers.at(resume_layer),
++                                    layer_step_bindings.at(resume_layer));
+                  submit_wait();
+              } else {
+                  record_job(job_position,initialize_kv_state,true);

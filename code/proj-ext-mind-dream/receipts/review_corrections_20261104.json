@@ -1,0 +1,34 @@
+{
+  "receipt": {
+    "kind": "review_corrections",
+    "date": "2026-11-04",
+    "source_commit_before": "401b9d3",
+    "real_subject_untouched": true,
+    "corrections": {
+      "future_snapshot": {
+        "problem": "the snapshot truncated views/programs to a fixed count and renormalized, so it was not the learner's distribution; the equality test only compared the truncated snapshot with the kernel that used it",
+        "fix": "defaults now carry the whole model; explicit limits record the omitted mass fraction as truncated_mass, so a truncated snapshot cannot be mistaken for the learner",
+        "not_yet": "the kernel does not consume truncated_mass; using a truncated snapshot in a certificate still lacks an error bound"
+      },
+      "merge_bound": {
+        "problem": "a single fixed 0.01 was recorded; approximate equality is not transitive, so chained merges drift further",
+        "fix": "the bound accumulates epsilon per merged key (capped at 1.0)",
+        "not_yet": "this is a naive upper bound, not a proven multi-step error; certificates do not use it"
+      },
+      "s4": {
+        "problem": "S4 was described as zero behavior change",
+        "reality": "batching changes the transaction boundary under memory pressure: 314 -> 384 retained bytes on the measured workload",
+        "fix": "plan and status now classify it as a transaction-boundary change with unchanged criteria"
+      },
+      "pause": "U2-U4 and any new organization feature are paused until the proof obligations are closed"
+    },
+    "proof_obligations": [
+      "bidirectional encoding between records (K,Theta,L) and units (x,theta,E) with operation semantics",
+      "multi-step distribution error bound under a coupling condition; non-transitivity handled",
+      "merge_bound and truncated_mass consumed by future value intervals",
+      "migration semantics mu: c -> c' for identity, progress, authorization, in-flight actions, recoverable computation",
+      "task-free learning needs a declared task set, resources and safety preconditions",
+      "record structure is an initial encoding, not a fixed final form"
+    ]
+  }
+}

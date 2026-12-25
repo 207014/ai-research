@@ -1,0 +1,97 @@
+{
+  "scope": "整链协调硬验收：自研架构编译身体自由跑 held-out vs 35B",
+  "device": "cpu",
+  "ckpt": "D:\\研究\\life\\checkpoints\\compiled_35b_self\\weights_int8.pt",
+  "ref_35b": {
+    "heldout_top1": 0.5039,
+    "heldout_top5": 0.6988,
+    "source": "native_behavior_verify.json"
+  },
+  "taskC": {
+    "per_text": [
+      {
+        "id": "heldout_dialogue_0",
+        "category": "dialogue",
+        "n_pred": 34,
+        "top1_acc": 0.3529,
+        "top5_acc": 0.6471
+      },
+      {
+        "id": "heldout_dialogue_1",
+        "category": "dialogue",
+        "n_pred": 51,
+        "top1_acc": 0.549,
+        "top5_acc": 0.7647
+      },
+      {
+        "id": "heldout_knowledge_0",
+        "category": "knowledge",
+        "n_pred": 145,
+        "top1_acc": 0.6621,
+        "top5_acc": 0.7862
+      },
+      {
+        "id": "heldout_knowledge_1",
+        "category": "knowledge",
+        "n_pred": 183,
+        "top1_acc": 0.7322,
+        "top5_acc": 0.8579
+      },
+      {
+        "id": "heldout_reasoning_0",
+        "category": "reasoning",
+        "n_pred": 32,
+        "top1_acc": 0.6875,
+        "top5_acc": 0.75
+      },
+      {
+        "id": "heldout_reasoning_1",
+        "category": "reasoning",
+        "n_pred": 17,
+        "top1_acc": 0.6471,
+        "top5_acc": 0.8235
+      },
+      {
+        "id": "heldout_code_0",
+        "category": "code",
+        "n_pred": 30,
+        "top1_acc": 0.5,
+        "top5_acc": 0.7
+      },
+      {
+        "id": "heldout_instruction_0",
+        "category": "instruction",
+        "n_pred": 131,
+        "top1_acc": 0.2672,
+        "top5_acc": 0.5725
+      },
+      {
+        "id": "heldout_continuation_0",
+        "category": "continuation",
+        "n_pred": 135,
+        "top1_acc": 0.2815,
+        "top5_acc": 0.5333
+      },
+      {
+        "id": "heldout_continuation_1",
+        "category": "continuation",
+        "n_pred": 145,
+        "top1_acc": 0.4414,
+        "top5_acc": 0.6552
+      }
+    ],
+    "total": {
+      "n_pred": 903,
+      "top1_acc": 0.5039,
+      "top5_acc": 0.701
+    }
+  },
+  "taskB": {
+    "samples": []
+  },
+  "elapsed_s": 913.2,
+  "expert_cache": {
+    "hits": 0,
+    "misses": 33207
+  }
+}

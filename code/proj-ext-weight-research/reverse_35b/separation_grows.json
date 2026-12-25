@@ -1,0 +1,55 @@
+{
+ "design": "纯观察：轮数↑ 重叠是否↓、命中是否↑；不划分区不指定映射",
+ "rounds": [
+  {
+   "round": 0,
+   "n_fact_cells": 2613,
+   "n_ctrl_cells": 2387,
+   "n_inter": 1009,
+   "overlap_frac": 0.42270632593213237,
+   "hit": 0,
+   "disc": 0,
+   "ctrl_changed": 0
+  },
+  {
+   "round": 1,
+   "n_fact_cells": 2519,
+   "n_ctrl_cells": 2427,
+   "n_inter": 973,
+   "overlap_frac": 0.4009064688916358,
+   "hit": 1,
+   "disc": 1,
+   "ctrl_changed": 6
+  },
+  {
+   "round": 3,
+   "n_fact_cells": 2442,
+   "n_ctrl_cells": 2416,
+   "n_inter": 978,
+   "overlap_frac": 0.40480132450331124,
+   "hit": 5,
+   "disc": 5,
+   "ctrl_changed": 9
+  },
+  {
+   "round": 6,
+   "n_fact_cells": 2594,
+   "n_ctrl_cells": 2380,
+   "n_inter": 959,
+   "overlap_frac": 0.40294117647058825,
+   "hit": 5,
+   "disc": 4,
+   "ctrl_changed": 9
+  },
+  {
+   "round": 12,
+   "n_fact_cells": 2674,
+   "n_ctrl_cells": 2354,
+   "n_inter": 1014,
+   "overlap_frac": 0.43075615972812237,
+   "hit": 8,
+   "disc": 8,
+   "ctrl_changed": 10
+  }
+ ]
+}

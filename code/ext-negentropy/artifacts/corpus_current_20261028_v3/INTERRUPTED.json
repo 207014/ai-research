@@ -1,0 +1,12 @@
+{
+  "schema": "inverse-entropy-corpus-run/v1",
+  "status": "INTERRUPTED_BEFORE_RECEIPT",
+  "reason": "The full byte stream measures shell-0/1 surface prediction and cannot test the Brain3-derived long-range-binding insight contract; it was stopped before writing a formal receipt.",
+  "source": "D:\\逆熵\\corpus_experiment.py",
+  "output_dir": "D:\\逆熵\\artifacts\\corpus_current_20261028_v3",
+  "observed_progress": {
+    "seed_0": "train, online validation, frozen validation and free-generation stages completed",
+    "seed_1": "training stopped at approximately 3,000,000 / 6,337,844 steps"
+  },
+  "formal_receipt_written": false
+}

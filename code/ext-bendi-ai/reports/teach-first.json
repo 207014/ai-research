@@ -1,0 +1,8 @@
+{
+  "date": "2026-10-04_teacherfirst",
+  "plumbing": "PASS 全链：FAILED 终局自动触发 → deepseek 写教训 → 入库 teacher-deepseek-teacher → 用量落盘（216＋1332 tokens）。传输链（代理/session/UA/effort/cap）全部打通。",
+  "content": "FAIL：教训写错。闸要普通 sha256(secret+path+timestamp)，它教 HMAC-SHA256 且顺序写反。对照闸 spec 逐字核对，错两处。",
+  "disposal": "改判 FAILED（排除注入、保留审计；理由：与闸 spec 矛盾）。不删除（1011 那次是输入错误，本次是内容错误，改判比删除更诚实）。",
+  "design_confirmed": "[unverified] 机制保住了底线（无账本记录，进 prompt 自动带标）；flip-rate＋人工复核缺一不可，教师免检入库的假设已证否。",
+  "next": "教师教训需验证环（人工复核或翻转统计）才能转正；熔断 WIP（连续5零翻转停调）优先级提前。"
+}

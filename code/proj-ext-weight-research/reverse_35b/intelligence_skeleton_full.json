@@ -1,0 +1,14 @@
+{
+ "regions": "A查询/B缓冲/O归纳推理输出/K知识",
+ "rope_cut": 83,
+ "n_knowledge": 17,
+ "results": {
+  "knowledge_K": "17/17",
+  "induction_O": "30/30",
+  "transitive_1": "30/30",
+  "transitive_2": "30/30",
+  "transitive_3": "30/30",
+  "transitive_4": "30/30",
+  "transitive_5": "30/30"
+ }
+}

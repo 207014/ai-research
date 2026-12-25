@@ -1,0 +1,48 @@
+{"prompt": "m>", "expect": "o", "candidates": ["o"], "k": 0, "rule": "shift+2", "id": "T3-001", "test": "T3"}
+{"prompt": "k>", "expect": "m", "candidates": ["m"], "k": 0, "rule": "shift+2", "id": "T3-002", "test": "T3"}
+{"prompt": "y>", "expect": "a", "candidates": ["a"], "k": 0, "rule": "shift+2", "id": "T3-003", "test": "T3"}
+{"prompt": "s>", "expect": "u", "candidates": ["u"], "k": 0, "rule": "shift+2", "id": "T3-004", "test": "T3"}
+{"prompt": "o>", "expect": "q", "candidates": ["q"], "k": 0, "rule": "shift+2", "id": "T3-005", "test": "T3"}
+{"prompt": "r>", "expect": "t", "candidates": ["t"], "k": 0, "rule": "shift+2", "id": "T3-006", "test": "T3"}
+{"prompt": "j>", "expect": "l", "candidates": ["l"], "k": 0, "rule": "shift+2", "id": "T3-007", "test": "T3"}
+{"prompt": "d>", "expect": "f", "candidates": ["f"], "k": 0, "rule": "shift+2", "id": "T3-008", "test": "T3"}
+{"prompt": "q>", "expect": "s", "candidates": ["s"], "k": 0, "rule": "shift+2", "id": "T3-009", "test": "T3"}
+{"prompt": "z>", "expect": "b", "candidates": ["b"], "k": 0, "rule": "shift+2", "id": "T3-010", "test": "T3"}
+{"prompt": "y>", "expect": "a", "candidates": ["a"], "k": 0, "rule": "shift+2", "id": "T3-011", "test": "T3"}
+{"prompt": "v>", "expect": "x", "candidates": ["x"], "k": 0, "rule": "shift+2", "id": "T3-012", "test": "T3"}
+{"prompt": "u>w y>", "expect": "a", "candidates": ["w", "a"], "k": 1, "rule": "shift+2", "id": "T3-013", "test": "T3"}
+{"prompt": "f>h p>", "expect": "r", "candidates": ["h", "r"], "k": 1, "rule": "shift+2", "id": "T3-014", "test": "T3"}
+{"prompt": "n>p a>", "expect": "c", "candidates": ["p", "c"], "k": 1, "rule": "shift+2", "id": "T3-015", "test": "T3"}
+{"prompt": "a>c z>", "expect": "b", "candidates": ["c", "b"], "k": 1, "rule": "shift+2", "id": "T3-016", "test": "T3"}
+{"prompt": "b>d n>", "expect": "p", "candidates": ["d", "p"], "k": 1, "rule": "shift+2", "id": "T3-017", "test": "T3"}
+{"prompt": "t>v b>", "expect": "d", "candidates": ["v", "d"], "k": 1, "rule": "shift+2", "id": "T3-018", "test": "T3"}
+{"prompt": "n>p p>", "expect": "r", "candidates": ["p", "r"], "k": 1, "rule": "shift+2", "id": "T3-019", "test": "T3"}
+{"prompt": "v>x u>", "expect": "w", "candidates": ["x", "w"], "k": 1, "rule": "shift+2", "id": "T3-020", "test": "T3"}
+{"prompt": "i>k e>", "expect": "g", "candidates": ["k", "g"], "k": 1, "rule": "shift+2", "id": "T3-021", "test": "T3"}
+{"prompt": "h>j y>", "expect": "a", "candidates": ["j", "a"], "k": 1, "rule": "shift+2", "id": "T3-022", "test": "T3"}
+{"prompt": "r>t f>", "expect": "h", "candidates": ["t", "h"], "k": 1, "rule": "shift+2", "id": "T3-023", "test": "T3"}
+{"prompt": "r>t y>", "expect": "a", "candidates": ["t", "a"], "k": 1, "rule": "shift+2", "id": "T3-024", "test": "T3"}
+{"prompt": "q>s s>u j>l p>", "expect": "r", "candidates": ["s", "u", "l", "r"], "k": 3, "rule": "shift+2", "id": "T3-025", "test": "T3"}
+{"prompt": "t>v m>o k>m s>", "expect": "u", "candidates": ["v", "o", "m", "u"], "k": 3, "rule": "shift+2", "id": "T3-026", "test": "T3"}
+{"prompt": "f>h g>i a>c m>", "expect": "o", "candidates": ["h", "i", "c", "o"], "k": 3, "rule": "shift+2", "id": "T3-027", "test": "T3"}
+{"prompt": "l>n j>l g>i u>", "expect": "w", "candidates": ["n", "l", "i", "w"], "k": 3, "rule": "shift+2", "id": "T3-028", "test": "T3"}
+{"prompt": "p>r j>l k>m l>", "expect": "n", "candidates": ["r", "l", "m", "n"], "k": 3, "rule": "shift+2", "id": "T3-029", "test": "T3"}
+{"prompt": "l>n v>x u>w k>", "expect": "m", "candidates": ["n", "x", "w", "m"], "k": 3, "rule": "shift+2", "id": "T3-030", "test": "T3"}
+{"prompt": "v>x y>a s>u u>", "expect": "w", "candidates": ["x", "a", "u", "w"], "k": 3, "rule": "shift+2", "id": "T3-031", "test": "T3"}
+{"prompt": "p>r g>i b>d t>", "expect": "v", "candidates": ["r", "i", "d", "v"], "k": 3, "rule": "shift+2", "id": "T3-032", "test": "T3"}
+{"prompt": "z>b x>z m>o p>", "expect": "r", "candidates": ["b", "z", "o", "r"], "k": 3, "rule": "shift+2", "id": "T3-033", "test": "T3"}
+{"prompt": "h>j a>c c>e s>", "expect": "u", "candidates": ["j", "c", "e", "u"], "k": 3, "rule": "shift+2", "id": "T3-034", "test": "T3"}
+{"prompt": "o>q q>s r>t x>", "expect": "z", "candidates": ["q", "s", "t", "z"], "k": 3, "rule": "shift+2", "id": "T3-035", "test": "T3"}
+{"prompt": "u>w r>t v>x i>", "expect": "k", "candidates": ["w", "t", "x", "k"], "k": 3, "rule": "shift+2", "id": "T3-036", "test": "T3"}
+{"prompt": "l>n b>d v>x p>r t>v e>", "expect": "g", "candidates": ["n", "d", "x", "r", "v", "g"], "k": 5, "rule": "shift+2", "id": "T3-037", "test": "T3"}
+{"prompt": "q>s t>v j>l u>w s>u l>", "expect": "n", "candidates": ["s", "v", "l", "w", "u", "n"], "k": 5, "rule": "shift+2", "id": "T3-038", "test": "T3"}
+{"prompt": "d>f i>k t>v y>a k>m m>", "expect": "o", "candidates": ["f", "k", "v", "a", "m", "o"], "k": 5, "rule": "shift+2", "id": "T3-039", "test": "T3"}
+{"prompt": "m>o r>t o>q t>v w>y g>", "expect": "i", "candidates": ["o", "t", "q", "v", "y", "i"], "k": 5, "rule": "shift+2", "id": "T3-040", "test": "T3"}
+{"prompt": "z>b x>z n>p j>l t>v i>", "expect": "k", "candidates": ["b", "z", "p", "l", "v", "k"], "k": 5, "rule": "shift+2", "id": "T3-041", "test": "T3"}
+{"prompt": "y>a u>w e>g w>y l>n q>", "expect": "s", "candidates": ["a", "w", "g", "y", "n", "s"], "k": 5, "rule": "shift+2", "id": "T3-042", "test": "T3"}
+{"prompt": "a>c s>u o>q d>f j>l v>", "expect": "x", "candidates": ["c", "u", "q", "f", "l", "x"], "k": 5, "rule": "shift+2", "id": "T3-043", "test": "T3"}
+{"prompt": "q>s r>t t>v p>r h>j c>", "expect": "e", "candidates": ["s", "t", "v", "r", "j", "e"], "k": 5, "rule": "shift+2", "id": "T3-044", "test": "T3"}
+{"prompt": "c>e j>l n>p y>a e>g l>", "expect": "n", "candidates": ["e", "l", "p", "a", "g", "n"], "k": 5, "rule": "shift+2", "id": "T3-045", "test": "T3"}
+{"prompt": "w>y b>d e>g h>j q>s t>", "expect": "v", "candidates": ["y", "d", "g", "j", "s", "v"], "k": 5, "rule": "shift+2", "id": "T3-046", "test": "T3"}
+{"prompt": "l>n x>z r>t t>v y>a c>", "expect": "e", "candidates": ["n", "z", "t", "v", "a", "e"], "k": 5, "rule": "shift+2", "id": "T3-047", "test": "T3"}
+{"prompt": "z>b v>x o>q h>j q>s r>", "expect": "t", "candidates": ["b", "x", "q", "j", "s", "t"], "k": 5, "rule": "shift+2", "id": "T3-048", "test": "T3"}

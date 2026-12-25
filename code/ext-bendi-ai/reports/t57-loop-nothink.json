@@ -1,0 +1,68 @@
+{
+  "rows": [
+    {
+      "id": "gap-metrics",
+      "pass": true,
+      "verdict": "VERIFIED",
+      "rounds": 2,
+      "hint_used": 2,
+      "persisted": [
+        31
+      ],
+      "msg": ""
+    },
+    {
+      "id": "gap-kvstore",
+      "pass": true,
+      "verdict": "VERIFIED",
+      "rounds": 1,
+      "hint_used": 1,
+      "persisted": [
+        32
+      ],
+      "msg": ""
+    },
+    {
+      "id": "gap-pager",
+      "pass": false,
+      "verdict": "FAILED",
+      "rounds": 3,
+      "hint_used": 3,
+      "persisted": [],
+      "msg": "AttributeError: '_DB' object has no attribute 'query_users'"
+    },
+    {
+      "id": "gap-duration",
+      "pass": false,
+      "verdict": "FAILED",
+      "rounds": 3,
+      "hint_used": 3,
+      "persisted": [],
+      "msg": "ValueError: invalid literal for int() with base 10: '1h30'"
+    },
+    {
+      "id": "gap-sign",
+      "pass": false,
+      "verdict": "FAILED",
+      "rounds": 3,
+      "hint_used": 3,
+      "persisted": [],
+      "msg": "TypeError: can only concatenate str (not \"int\") to str"
+    },
+    {
+      "id": "gap-retry-policy",
+      "pass": true,
+      "verdict": "VERIFIED",
+      "rounds": 1,
+      "hint_used": 1,
+      "persisted": [
+        33
+      ],
+      "msg": ""
+    }
+  ],
+  "pass_rate": 0.5,
+  "gate": "思考关闭后重gate：总量3/6持平；sign丢（4连过后首跪，类型拼接bug，疑思考承载）retry进（首过）；生产从ecanonical空转恢复为有码可验",
+  "verdict": "GATE-CONDITIONAL",
+  "sign_note": "sign此前metrics/kvstore/sign四连过，本轮FAILED。样本n=1，不断言回归；下轮gate重点看sign，若连跪则立项查思考承载"
+}

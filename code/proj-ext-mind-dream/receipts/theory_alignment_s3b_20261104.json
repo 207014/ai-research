@@ -1,0 +1,29 @@
+{
+  "receipt": {
+    "kind": "theory_alignment_s3b",
+    "date": "2026-11-04",
+    "source_commit_before": "1c7fd5e",
+    "plan": "docs/THEORY_ALIGNMENT_PLAN.md",
+    "theory": "幻.txt eq. (9) and line 257: keep a past only while it still changes the future conditional; memory is the decision-useful part of b",
+    "change": {
+      "old": "evict the lowest count first, via a policy coefficient",
+      "new": "merge equivalent contexts first (S3a), then evict by decision value ascending",
+      "decision_value": "(mass share of the context) * max_y |p_key(y) - p_view(y)|",
+      "programs": "ordered by mass; a per-context decision value would need a context",
+      "removed_outputs": ["w.count", "w.program"],
+      "core_lever": "budget_share decides when forgetting starts; the criterion itself is theory-derived, not a knob"
+    },
+    "checks": {
+      "constructed_view": {"a": {"1": 10}, "b": {"2": 10}, "c": {"1": 10, "2": 10}, "d": {"3": 1}},
+      "decision_values": {"a": 0.1249, "b": 0.1249, "c": 0.0119, "d": 0.0238},
+      "eviction_order": ["c", "d", "a", "b"],
+      "tests": "tests/test_experience.py 5 passed"
+    },
+    "real_subject_untouched": true,
+    "boundaries": [
+      "finite approximation of the theory's decision relevance",
+      "programs are ordered by mass, not by a per-context decision value",
+      "cross-view equivalence is still not handled"
+    ]
+  }
+}

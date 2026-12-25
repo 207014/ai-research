@@ -1,0 +1,23 @@
+{
+  "task_id": "task-f93e60bae2b9",
+  "verdict": "FAILED",
+  "rounds": 4,
+  "hint_used": 4,
+  "evidence": "[verify=FAILED] Traceback (most recent call last):\n  File \"C:\\scratch\\cni-x-proto\\tests\\test_snapshot.py\", line 20, in <module>\n    try: rs(ev2, man)\n  File \"C:\\Users\\Yangx\\AppData\\Local\\Temp\\bendi_zgpyvzf.py\", line 36, in restore\n    state = rebuild(events)\n  File \"C:\\Users\\Yangx\\AppData\\Local\\Temp\\bendi_zgpyvzf.py\", line 25, in rebuild\n    value = event['payload']['v']\nKeyError: 'v'\n",
+  "code": "import hashlib\nimport json\nimport copy\nfrom typing import Dict, List, Any, Optional, Union\n\ndef take_snapshot(events: List[Dict]) -> Dict:\n    state = rebuild(events)\n    canonical_state = json.dumps(state, sort_keys=True, separators=(',', ':')).encode('utf-8')\n    state_hash = hashlib.sha256(canonical_state).hexdigest()\n    \n    canonical_events = json.dumps(events, sort_keys=True, separators=(',', ':')).encode('utf-8')\n    events_hash = hashlib.sha256(canonical_events).hexdigest()\n    \n    return {\n        'at_seq': len(events),\n        'state_hash': state_hash,\n        'events_hash': events_hash\n    }\n\ndef rebuild(events: List[Dict]) -> Dict:\n    state = {'kv': {}, 'counter': 0}\n    for event in events:\n        if event['event_type'] == 'kv_set':\n            key = event['payload']['k']\n            value = event['payload']['v']\n            state['kv'][key] = value\n        elif event['event_type'] == 'counter_add':\n            delta = event['payload']['n']\n            state['counter'] += delta\n    return state\n\ndef restore(events: List[Dict], manifest: Dict) -> Dict:\n    if len(events) != manifest['at_seq']:\n        raise ValueError(\"Event count does not match manifest at_seq\")\n    \n    state = rebuild(events)\n    canonical_state = json.dumps(state, sort_keys=True, separators=(',', ':')).encode('utf-8')\n    if hashlib.sha256(canonical_state).hexdigest() != manifest['state_hash']:\n        raise ValueError(\"State hash does not match manifest state_hash\")\n    \n    canonical_events = json.dumps(events, sort_keys=True, separators=(',', ':')).encode('utf-8')\n    if hashlib.sha256(canonical_events).hexdigest() != manifest['events_hash']:\n        raise ValueError(\"Events hash does not match manifest events_hash\")\n    \n    return state",
+  "records": [
+    "a1310004cc184d48bbf3f19067d574e8",
+    "e9753b953b634748ad506f6ed84612e4",
+    "3c85675a295d49faa6ab2ffd9c2e1750",
+    "fc1b08b3e37c4619b352e2f699a41706"
+  ],
+  "persisted": [],
+  "fell_back": false,
+  "schema_ids": [
+    1
+  ],
+  "trial_ids": [
+    8
+  ],
+  "fallback_note": ""
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Theory Gate",
+    "description": "Tool-level enforcement: file edits and commands are rejected until a valid THEORY.md exists; valid theory unlocks automatically with no human approval, and each new instruction re-locks it."
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "gate": "A124_validated_mixed_block_contractivity_acceptance",
+  "scope": "one certified segment only; no 3x3 result, morphology/division/training",
+  "max_first_one_step_radii_decimal": [
+    "0.000004860000379404",
+    "0.000003976870070192"
+  ],
+  "max_mixed_one_step_radii_decimal": [
+    "0.068174549363647995",
+    "0.137374063181116604",
+    "0.001380642840818094"
+  ],
+  "checks": {
+    "all_nine_segment_forcing_intervals_valid": true,
+    "all_nine_block_mixed_steps_finite": true,
+    "all_nine_gap_aware_tail_bounds_finite_nonnegative": true,
+    "all_first_tangent_block_steps_finite": true,
+    "triangular_radius_dimensions_frozen": true
+  },
+  "passed": true
+}

@@ -1,0 +1,18 @@
+{
+  "P1_copy_span": {
+    "2": 85.0,
+    "4": 62.5,
+    "8": 72.5,
+    "12": 55.0
+  },
+  "P2_long_template": {
+    "n": 30,
+    "top1_pct": 40.0,
+    "ablation_top1_pct": 0.0
+  },
+  "P3_direct_bind": {
+    "n": 40,
+    "top1_pct": 32.5,
+    "ablation_top1_pct": 0.0
+  }
+}

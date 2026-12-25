@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "date": "2026-11-04",
+  "branch": "main",
+  "head": "84c909d014c482db59d19fff6a0cfdcf784b4f06",
+  "scope": "softmax policy-gradient learning rule proposed as a future-certified rewrite on a 4975 copy; mask=1 transform diagnostic",
+  "source_sha256": {
+    "mind_seed/core.py": "db04fc563b2c2ab83ffeea7597c4b91f1e241f3fcc5b422d6d44581bd8c95e52",
+    "scripts/teach.py": "9efd7f3c19a9908987561f5007aeea1a696c0baab847454d132beba144f3ac1d",
+    "tests/test_life.py": "2eda32288bd72ea14c2b5567dd7f84dd11fed29fbe27dbbc1eb0a4d4c9e9ab12"
+  },
+  "real_subject": {
+    "checkpoint": "work/character_subject/checkpoint_000000013251.json",
+    "checkpoint_sha256": "ac7b8ea68adaa01e672558df15f1f61d255ae0b66c4ecbfba9fc73441f24c867",
+    "step": 4975,
+    "sequence": 13256,
+    "rewrite_count": 2,
+    "abcd_ready": true,
+    "old_copy_rule_installed": true,
+    "policy_softmax": false,
+    "note": "Real subject untouched; the 11617 backup remains the pre-rule 4501 state."
+  },
+  "copy_probe": {
+    "start_step": 4975,
+    "start_sequence": 13256,
+    "end_step": 5007,
+    "end_sequence": 13367,
+    "mask": 1,
+    "course": {"K": 8, "segments": 4, "lessons": 32},
+    "policy_rewrite": {
+      "operations": "policy_softmax=true + policy_temperature=0.3",
+      "status": "NOT_IMPROVED",
+      "accepted": false
+    },
+    "result": {
+      "exact": 0,
+      "count": 32,
+      "exact_rate": 0.0,
+      "mean_bits": 7.0,
+      "mean_score": 0.75,
+      "outputs": "all sources output the source; target source XOR 1"
+    },
+    "searches": [
+      {"step": 4975, "kind": "policy", "status": "NOT_IMPROVED"},
+      {"step": 4975, "kind": "selection", "status": "NOT_IMPROVED"},
+      {"step": 4983, "status": "NO_CERT"},
+      {"step": 4991, "status": "NOT_IMPROVED"},
+      {"step": 4999, "status": "NO_CERT"}
+    ],
+    "policy_softmax_after": false,
+    "selection_rule_after": true,
+    "old_copy_rule_remained": true,
+    "rewrite_count": 2,
+    "search_cursor": [792, 796],
+    "posterior": {"status": "VALID", "lower": "1", "upper": "1", "model_tail": "0"},
+    "real_subject_modified": false
+  },
+  "validation": {
+    "full_suite_passed": 126,
+    "policy_unit_test": "softmax policy selects an allowed action, stores the axes, and updates action preferences",
+    "source_unchanged_since": "84c909d014c482db59d19fff6a0cfdcf784b4f06"
+  },
+  "conclusion": "The softmax policy-gradient rule was also rejected as NOT_IMPROVED on the mask-1 transform course. Four general attempts now fail under the certificate: blind bit neighbour, model-predicted neighbour, counterfactual-neighbour learning, and softmax policy gradient. The certificate is not the bottleneck. The current seed representation/learning and the finite future horizon cannot certify a rule that turns the 0.75 copy behavior into the inverse. The next step is a principled seed/representation review, not another task-specific patch.",
+  "boundaries": [
+    "The probe ran on a disposable copy; the real 4975 subject and its ABCD ready record were not modified.",
+    "The old hand-written copy rule remains in the real subject as history; it is not evidence of generic exploration.",
+    "The policy is off by default in the Core and was not installed on the real subject.",
+    "No reward, curiosity term or manual exploration reset was added."
+  ]
+}

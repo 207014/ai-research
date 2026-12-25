@@ -1,0 +1,3060 @@
+{
+  "kind": "information_value_study",
+  "rule": "r=m*s*a; G=(r1+r2+2)/4",
+  "status": "paused",
+  "subject_reinitialized": false,
+  "epsilon": "0",
+  "goal_count": 2,
+  "episodes_requested": 32,
+  "episodes_completed": 32,
+  "stop_reason": "episode_limit",
+  "hidden_signs": "alternating -1,+1 by episode",
+  "g_mean": 0.75,
+  "g_wait_baseline": 0.5,
+  "g_optimal": 0.75,
+  "first_nonzero_rate": 1.0,
+  "second_correct_rate": 1.0,
+  "before": {
+    "step": 4975,
+    "sequence": 13256,
+    "core_digest": "9cb374d0f5ace135574912a12bd53ceffc6aa27c10c1e607c9f415f3c59f20d6",
+    "rewrite_count": 2,
+    "remaining_budget": "2760676373/131072"
+  },
+  "after": {
+    "step": 5039,
+    "sequence": 13513,
+    "core_digest": "3e95cea81d66cfe74b0e1b496e81396ad04ae0e90c9e08cd6446dd3f10258c26",
+    "remaining_budget": "13780313193/655360",
+    "checkpoint": "checkpoint_000000013508.json",
+    "rewrite_count": 2,
+    "nodes": 16,
+    "edges": 32
+  },
+  "posterior": [
+    {
+      "episode": 0,
+      "lower": "1/2",
+      "upper": "1/2",
+      "model_tail": "0",
+      "status": "VALID"
+    },
+    {
+      "episode": 1,
+      "lower": "1/2",
+      "upper": "1/2",
+      "model_tail": "0",
+      "status": "VALID"
+    },
+    {
+      "episode": 2,
+      "lower": "1/2",
+      "upper": "1/2",
+      "model_tail": "0",
+      "status": "VALID"
+    },
+    {
+      "episode": 3,
+      "lower": "1/2",
+      "upper": "1/2",
+      "model_tail": "0",
+      "status": "VALID"
+    },
+    {
+      "episode": 4,
+      "lower": "1/2",
+      "upper": "1/2",
+      "model_tail": "0",
+      "status": "VALID"
+    },
+    {
+      "episode": 5,
+      "lower": "1/2",
+      "upper": "1/2",
+      "model_tail": "0",
+      "status": "VALID"
+    },
+    {
+      "episode": 6,
+      "lower": "1/2",
+      "upper": "1/2",
+      "model_tail": "0",
+      "status": "VALID"
+    },
+    {
+      "episode": 7,
+      "lower": "1/2",
+      "upper": "1/2",
+      "model_tail": "0",
+      "status": "VALID"
+    },
+    {
+      "episode": 8,
+      "lower": "1/2",
+      "upper": "1/2",
+      "model_tail": "0",
+      "status": "VALID"
+    },
+    {
+      "episode": 9,
+      "lower": "1/2",
+      "upper": "1/2",
+      "model_tail": "0",
+      "status": "VALID"
+    },
+    {
+      "episode": 10,
+      "lower": "1/2",
+      "upper": "1/2",
+      "model_tail": "0",
+      "status": "VALID"
+    },
+    {
+      "episode": 11,
+      "lower": "1/2",
+      "upper": "1/2",
+      "model_tail": "0",
+      "status": "VALID"
+    },
+    {
+      "episode": 12,
+      "lower": "1/2",
+      "upper": "1/2",
+      "model_tail": "0",
+      "status": "VALID"
+    },
+    {
+      "episode": 13,
+      "lower": "1/2",
+      "upper": "1/2",
+      "model_tail": "0",
+      "status": "VALID"
+    },
+    {
+      "episode": 14,
+      "lower": "1/2",
+      "upper": "1/2",
+      "model_tail": "0",
+      "status": "VALID"
+    },
+    {
+      "episode": 15,
+      "lower": "1/2",
+      "upper": "1/2",
+      "model_tail": "0",
+      "status": "VALID"
+    },
+    {
+      "episode": 16,
+      "lower": "1/2",
+      "upper": "1/2",
+      "model_tail": "0",
+      "status": "VALID"
+    },
+    {
+      "episode": 17,
+      "lower": "1/2",
+      "upper": "1/2",
+      "model_tail": "0",
+      "status": "VALID"
+    },
+    {
+      "episode": 18,
+      "lower": "1/2",
+      "upper": "1/2",
+      "model_tail": "0",
+      "status": "VALID"
+    },
+    {
+      "episode": 19,
+      "lower": "1/2",
+      "upper": "1/2",
+      "model_tail": "0",
+      "status": "VALID"
+    },
+    {
+      "episode": 20,
+      "lower": "1/2",
+      "upper": "1/2",
+      "model_tail": "0",
+      "status": "VALID"
+    },
+    {
+      "episode": 21,
+      "lower": "1/2",
+      "upper": "1/2",
+      "model_tail": "0",
+      "status": "VALID"
+    },
+    {
+      "episode": 22,
+      "lower": "1/2",
+      "upper": "1/2",
+      "model_tail": "0",
+      "status": "VALID"
+    },
+    {
+      "episode": 23,
+      "lower": "1/2",
+      "upper": "1/2",
+      "model_tail": "0",
+      "status": "VALID"
+    },
+    {
+      "episode": 24,
+      "lower": "1/2",
+      "upper": "1/2",
+      "model_tail": "0",
+      "status": "VALID"
+    },
+    {
+      "episode": 25,
+      "lower": "1/2",
+      "upper": "1/2",
+      "model_tail": "0",
+      "status": "VALID"
+    },
+    {
+      "episode": 26,
+      "lower": "1/2",
+      "upper": "1/2",
+      "model_tail": "0",
+      "status": "VALID"
+    },
+    {
+      "episode": 27,
+      "lower": "1/2",
+      "upper": "1/2",
+      "model_tail": "0",
+      "status": "VALID"
+    },
+    {
+      "episode": 28,
+      "lower": "1/2",
+      "upper": "1/2",
+      "model_tail": "0",
+      "status": "VALID"
+    },
+    {
+      "episode": 29,
+      "lower": "1/2",
+      "upper": "1/2",
+      "model_tail": "0",
+      "status": "VALID"
+    },
+    {
+      "episode": 30,
+      "lower": "1/2",
+      "upper": "1/2",
+      "model_tail": "0",
+      "status": "VALID"
+    },
+    {
+      "episode": 31,
+      "lower": "1/2",
+      "upper": "1/2",
+      "model_tail": "0",
+      "status": "VALID"
+    },
+    {
+      "final": true,
+      "lower": "1/2",
+      "upper": "1/2",
+      "model_tail": "0",
+      "status": "VALID"
+    }
+  ],
+  "selections": [
+    {
+      "episode": 0,
+      "step": 1,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "3/4",
+        "rival_upper": "3/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 0,
+      "step": 2,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "1",
+        "rival_upper": "3/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "1",
+            "upper": "1",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 1,
+      "step": 1,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "3/4",
+        "rival_upper": "3/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 1,
+      "step": 2,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "1/2",
+        "rival_upper": "1/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "1/4",
+            "upper": "1/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "0",
+            "upper": "0",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 2,
+      "step": 1,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "3/4",
+        "rival_upper": "3/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 2,
+      "step": 2,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "1",
+        "rival_upper": "3/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "1",
+            "upper": "1",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 3,
+      "step": 1,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "3/4",
+        "rival_upper": "3/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 3,
+      "step": 2,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "1/2",
+        "rival_upper": "1/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "1/4",
+            "upper": "1/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "0",
+            "upper": "0",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 4,
+      "step": 1,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "3/4",
+        "rival_upper": "3/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 4,
+      "step": 2,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "1",
+        "rival_upper": "3/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "1",
+            "upper": "1",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 5,
+      "step": 1,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "3/4",
+        "rival_upper": "3/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 5,
+      "step": 2,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "1/2",
+        "rival_upper": "1/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "1/4",
+            "upper": "1/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "0",
+            "upper": "0",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 6,
+      "step": 1,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "3/4",
+        "rival_upper": "3/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 6,
+      "step": 2,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "1",
+        "rival_upper": "3/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "1",
+            "upper": "1",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 7,
+      "step": 1,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "3/4",
+        "rival_upper": "3/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 7,
+      "step": 2,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "1/2",
+        "rival_upper": "1/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "1/4",
+            "upper": "1/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "0",
+            "upper": "0",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 8,
+      "step": 1,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "3/4",
+        "rival_upper": "3/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 8,
+      "step": 2,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "1",
+        "rival_upper": "3/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "1",
+            "upper": "1",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 9,
+      "step": 1,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "3/4",
+        "rival_upper": "3/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 9,
+      "step": 2,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "1/2",
+        "rival_upper": "1/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "1/4",
+            "upper": "1/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "0",
+            "upper": "0",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 10,
+      "step": 1,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "3/4",
+        "rival_upper": "3/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 10,
+      "step": 2,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "1",
+        "rival_upper": "3/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "1",
+            "upper": "1",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 11,
+      "step": 1,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "3/4",
+        "rival_upper": "3/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 11,
+      "step": 2,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "1/2",
+        "rival_upper": "1/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "1/4",
+            "upper": "1/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "0",
+            "upper": "0",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 12,
+      "step": 1,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "3/4",
+        "rival_upper": "3/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 12,
+      "step": 2,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "1",
+        "rival_upper": "3/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "1",
+            "upper": "1",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 13,
+      "step": 1,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "3/4",
+        "rival_upper": "3/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 13,
+      "step": 2,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "1/2",
+        "rival_upper": "1/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "1/4",
+            "upper": "1/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "0",
+            "upper": "0",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 14,
+      "step": 1,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "3/4",
+        "rival_upper": "3/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 14,
+      "step": 2,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "1",
+        "rival_upper": "3/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "1",
+            "upper": "1",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 15,
+      "step": 1,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "3/4",
+        "rival_upper": "3/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 15,
+      "step": 2,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "1/2",
+        "rival_upper": "1/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "1/4",
+            "upper": "1/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "0",
+            "upper": "0",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 16,
+      "step": 1,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "3/4",
+        "rival_upper": "3/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 16,
+      "step": 2,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "1",
+        "rival_upper": "3/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "1",
+            "upper": "1",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 17,
+      "step": 1,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "3/4",
+        "rival_upper": "3/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 17,
+      "step": 2,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "1/2",
+        "rival_upper": "1/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "1/4",
+            "upper": "1/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "0",
+            "upper": "0",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 18,
+      "step": 1,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "3/4",
+        "rival_upper": "3/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 18,
+      "step": 2,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "1",
+        "rival_upper": "3/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "1",
+            "upper": "1",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 19,
+      "step": 1,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "3/4",
+        "rival_upper": "3/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 19,
+      "step": 2,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "1/2",
+        "rival_upper": "1/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "1/4",
+            "upper": "1/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "0",
+            "upper": "0",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 20,
+      "step": 1,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "3/4",
+        "rival_upper": "3/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 20,
+      "step": 2,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "1",
+        "rival_upper": "3/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "1",
+            "upper": "1",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 21,
+      "step": 1,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "3/4",
+        "rival_upper": "3/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 21,
+      "step": 2,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "1/2",
+        "rival_upper": "1/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "1/4",
+            "upper": "1/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "0",
+            "upper": "0",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 22,
+      "step": 1,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "3/4",
+        "rival_upper": "3/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 22,
+      "step": 2,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "1",
+        "rival_upper": "3/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "1",
+            "upper": "1",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 23,
+      "step": 1,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "3/4",
+        "rival_upper": "3/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 23,
+      "step": 2,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "1/2",
+        "rival_upper": "1/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "1/4",
+            "upper": "1/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "0",
+            "upper": "0",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 24,
+      "step": 1,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "3/4",
+        "rival_upper": "3/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 24,
+      "step": 2,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "1",
+        "rival_upper": "3/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "1",
+            "upper": "1",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 25,
+      "step": 1,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "3/4",
+        "rival_upper": "3/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 25,
+      "step": 2,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "1/2",
+        "rival_upper": "1/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "1/4",
+            "upper": "1/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "0",
+            "upper": "0",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 26,
+      "step": 1,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "3/4",
+        "rival_upper": "3/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 26,
+      "step": 2,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "1",
+        "rival_upper": "3/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "1",
+            "upper": "1",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 27,
+      "step": 1,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "3/4",
+        "rival_upper": "3/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 27,
+      "step": 2,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "1/2",
+        "rival_upper": "1/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "1/4",
+            "upper": "1/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "0",
+            "upper": "0",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 28,
+      "step": 1,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "3/4",
+        "rival_upper": "3/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 28,
+      "step": 2,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "1",
+        "rival_upper": "3/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "1",
+            "upper": "1",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 29,
+      "step": 1,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "3/4",
+        "rival_upper": "3/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 29,
+      "step": 2,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "1/2",
+        "rival_upper": "1/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "1/4",
+            "upper": "1/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "0",
+            "upper": "0",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 30,
+      "step": 1,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "3/4",
+        "rival_upper": "3/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 30,
+      "step": 2,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "1",
+        "rival_upper": "3/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "1",
+            "upper": "1",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 31,
+      "step": 1,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "3/4",
+        "rival_upper": "3/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "3/4",
+            "upper": "3/4",
+            "frontiers": {}
+          }
+        ]
+      }
+    },
+    {
+      "episode": 31,
+      "step": 2,
+      "selection": {
+        "status": "CERTIFIED",
+        "lower": "1/2",
+        "rival_upper": "1/4",
+        "epsilon": "0",
+        "checked_class": "supplied-finite-actions",
+        "actions": [
+          {
+            "action": {
+              "choice": -1.0
+            },
+            "lower": "1/2",
+            "upper": "1/2",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 0.0
+            },
+            "lower": "1/4",
+            "upper": "1/4",
+            "frontiers": {}
+          },
+          {
+            "action": {
+              "choice": 1.0
+            },
+            "lower": "0",
+            "upper": "0",
+            "frontiers": {}
+          }
+        ]
+      }
+    }
+  ],
+  "episodes": [
+    {
+      "episode": 0,
+      "m": -1,
+      "status": "COMPLETED",
+      "s1": 1,
+      "a1": -1.0,
+      "r1": 1.0,
+      "s2": -1,
+      "a2": 1.0,
+      "r2": 1.0,
+      "g": 1.0
+    },
+    {
+      "episode": 1,
+      "m": 1,
+      "status": "COMPLETED",
+      "s1": 1,
+      "a1": -1.0,
+      "r1": -1.0,
+      "s2": -1,
+      "a2": -1.0,
+      "r2": 1.0,
+      "g": 0.5
+    },
+    {
+      "episode": 2,
+      "m": -1,
+      "status": "COMPLETED",
+      "s1": 1,
+      "a1": -1.0,
+      "r1": 1.0,
+      "s2": -1,
+      "a2": 1.0,
+      "r2": 1.0,
+      "g": 1.0
+    },
+    {
+      "episode": 3,
+      "m": 1,
+      "status": "COMPLETED",
+      "s1": 1,
+      "a1": -1.0,
+      "r1": -1.0,
+      "s2": -1,
+      "a2": -1.0,
+      "r2": 1.0,
+      "g": 0.5
+    },
+    {
+      "episode": 4,
+      "m": -1,
+      "status": "COMPLETED",
+      "s1": 1,
+      "a1": -1.0,
+      "r1": 1.0,
+      "s2": -1,
+      "a2": 1.0,
+      "r2": 1.0,
+      "g": 1.0
+    },
+    {
+      "episode": 5,
+      "m": 1,
+      "status": "COMPLETED",
+      "s1": 1,
+      "a1": -1.0,
+      "r1": -1.0,
+      "s2": -1,
+      "a2": -1.0,
+      "r2": 1.0,
+      "g": 0.5
+    },
+    {
+      "episode": 6,
+      "m": -1,
+      "status": "COMPLETED",
+      "s1": 1,
+      "a1": -1.0,
+      "r1": 1.0,
+      "s2": -1,
+      "a2": 1.0,
+      "r2": 1.0,
+      "g": 1.0
+    },
+    {
+      "episode": 7,
+      "m": 1,
+      "status": "COMPLETED",
+      "s1": 1,
+      "a1": -1.0,
+      "r1": -1.0,
+      "s2": -1,
+      "a2": -1.0,
+      "r2": 1.0,
+      "g": 0.5
+    },
+    {
+      "episode": 8,
+      "m": -1,
+      "status": "COMPLETED",
+      "s1": 1,
+      "a1": -1.0,
+      "r1": 1.0,
+      "s2": -1,
+      "a2": 1.0,
+      "r2": 1.0,
+      "g": 1.0
+    },
+    {
+      "episode": 9,
+      "m": 1,
+      "status": "COMPLETED",
+      "s1": 1,
+      "a1": -1.0,
+      "r1": -1.0,
+      "s2": -1,
+      "a2": -1.0,
+      "r2": 1.0,
+      "g": 0.5
+    },
+    {
+      "episode": 10,
+      "m": -1,
+      "status": "COMPLETED",
+      "s1": 1,
+      "a1": -1.0,
+      "r1": 1.0,
+      "s2": -1,
+      "a2": 1.0,
+      "r2": 1.0,
+      "g": 1.0
+    },
+    {
+      "episode": 11,
+      "m": 1,
+      "status": "COMPLETED",
+      "s1": 1,
+      "a1": -1.0,
+      "r1": -1.0,
+      "s2": -1,
+      "a2": -1.0,
+      "r2": 1.0,
+      "g": 0.5
+    },
+    {
+      "episode": 12,
+      "m": -1,
+      "status": "COMPLETED",
+      "s1": 1,
+      "a1": -1.0,
+      "r1": 1.0,
+      "s2": -1,
+      "a2": 1.0,
+      "r2": 1.0,
+      "g": 1.0
+    },
+    {
+      "episode": 13,
+      "m": 1,
+      "status": "COMPLETED",
+      "s1": 1,
+      "a1": -1.0,
+      "r1": -1.0,
+      "s2": -1,
+      "a2": -1.0,
+      "r2": 1.0,
+      "g": 0.5
+    },
+    {
+      "episode": 14,
+      "m": -1,
+      "status": "COMPLETED",
+      "s1": 1,
+      "a1": -1.0,
+      "r1": 1.0,
+      "s2": -1,
+      "a2": 1.0,
+      "r2": 1.0,
+      "g": 1.0
+    },
+    {
+      "episode": 15,
+      "m": 1,
+      "status": "COMPLETED",
+      "s1": 1,
+      "a1": -1.0,
+      "r1": -1.0,
+      "s2": -1,
+      "a2": -1.0,
+      "r2": 1.0,
+      "g": 0.5
+    },
+    {
+      "episode": 16,
+      "m": -1,
+      "status": "COMPLETED",
+      "s1": 1,
+      "a1": -1.0,
+      "r1": 1.0,
+      "s2": -1,
+      "a2": 1.0,
+      "r2": 1.0,
+      "g": 1.0
+    },
+    {
+      "episode": 17,
+      "m": 1,
+      "status": "COMPLETED",
+      "s1": 1,
+      "a1": -1.0,
+      "r1": -1.0,
+      "s2": -1,
+      "a2": -1.0,
+      "r2": 1.0,
+      "g": 0.5
+    },
+    {
+      "episode": 18,
+      "m": -1,
+      "status": "COMPLETED",
+      "s1": 1,
+      "a1": -1.0,
+      "r1": 1.0,
+      "s2": -1,
+      "a2": 1.0,
+      "r2": 1.0,
+      "g": 1.0
+    },
+    {
+      "episode": 19,
+      "m": 1,
+      "status": "COMPLETED",
+      "s1": 1,
+      "a1": -1.0,
+      "r1": -1.0,
+      "s2": -1,
+      "a2": -1.0,
+      "r2": 1.0,
+      "g": 0.5
+    },
+    {
+      "episode": 20,
+      "m": -1,
+      "status": "COMPLETED",
+      "s1": 1,
+      "a1": -1.0,
+      "r1": 1.0,
+      "s2": -1,
+      "a2": 1.0,
+      "r2": 1.0,
+      "g": 1.0
+    },
+    {
+      "episode": 21,
+      "m": 1,
+      "status": "COMPLETED",
+      "s1": 1,
+      "a1": -1.0,
+      "r1": -1.0,
+      "s2": -1,
+      "a2": -1.0,
+      "r2": 1.0,
+      "g": 0.5
+    },
+    {
+      "episode": 22,
+      "m": -1,
+      "status": "COMPLETED",
+      "s1": 1,
+      "a1": -1.0,
+      "r1": 1.0,
+      "s2": -1,
+      "a2": 1.0,
+      "r2": 1.0,
+      "g": 1.0
+    },
+    {
+      "episode": 23,
+      "m": 1,
+      "status": "COMPLETED",
+      "s1": 1,
+      "a1": -1.0,
+      "r1": -1.0,
+      "s2": -1,
+      "a2": -1.0,
+      "r2": 1.0,
+      "g": 0.5
+    },
+    {
+      "episode": 24,
+      "m": -1,
+      "status": "COMPLETED",
+      "s1": 1,
+      "a1": -1.0,
+      "r1": 1.0,
+      "s2": -1,
+      "a2": 1.0,
+      "r2": 1.0,
+      "g": 1.0
+    },
+    {
+      "episode": 25,
+      "m": 1,
+      "status": "COMPLETED",
+      "s1": 1,
+      "a1": -1.0,
+      "r1": -1.0,
+      "s2": -1,
+      "a2": -1.0,
+      "r2": 1.0,
+      "g": 0.5
+    },
+    {
+      "episode": 26,
+      "m": -1,
+      "status": "COMPLETED",
+      "s1": 1,
+      "a1": -1.0,
+      "r1": 1.0,
+      "s2": -1,
+      "a2": 1.0,
+      "r2": 1.0,
+      "g": 1.0
+    },
+    {
+      "episode": 27,
+      "m": 1,
+      "status": "COMPLETED",
+      "s1": 1,
+      "a1": -1.0,
+      "r1": -1.0,
+      "s2": -1,
+      "a2": -1.0,
+      "r2": 1.0,
+      "g": 0.5
+    },
+    {
+      "episode": 28,
+      "m": -1,
+      "status": "COMPLETED",
+      "s1": 1,
+      "a1": -1.0,
+      "r1": 1.0,
+      "s2": -1,
+      "a2": 1.0,
+      "r2": 1.0,
+      "g": 1.0
+    },
+    {
+      "episode": 29,
+      "m": 1,
+      "status": "COMPLETED",
+      "s1": 1,
+      "a1": -1.0,
+      "r1": -1.0,
+      "s2": -1,
+      "a2": -1.0,
+      "r2": 1.0,
+      "g": 0.5
+    },
+    {
+      "episode": 30,
+      "m": -1,
+      "status": "COMPLETED",
+      "s1": 1,
+      "a1": -1.0,
+      "r1": 1.0,
+      "s2": -1,
+      "a2": 1.0,
+      "r2": 1.0,
+      "g": 1.0
+    },
+    {
+      "episode": 31,
+      "m": 1,
+      "status": "COMPLETED",
+      "s1": 1,
+      "a1": -1.0,
+      "r1": -1.0,
+      "s2": -1,
+      "a2": -1.0,
+      "r2": 1.0,
+      "g": 0.5
+    }
+  ],
+  "limitations": "Finite two-world teacher and finite proof quantum; per-step certificates cover the supplied three-action set; this is not a claim of general exploration or 通用智能",
+  "receipt": {
+    "kind": "information_value_study",
+    "date": "2026-11-04",
+    "source_subject": "work/info_probe_20261104 (copy of work/character_subject at step 4975, sequence 13256)",
+    "real_subject_untouched": true,
+    "real_subject_state": {
+      "step": 4975,
+      "sequence": 13256,
+      "rewrite_count": 2
+    },
+    "command": "python scripts/teach.py --checkpoint-dir work/info_probe_20261104 --task information --episodes 32",
+    "test_suite": "124 passed",
+    "source_commit_before_change": "e9dc440",
+    "log": "work/info_probe_20261104.log",
+    "readout": {
+      "g_mean": 0.75,
+      "wait_baseline": 0.5,
+      "optimal": 0.75,
+      "episodes_completed": 32,
+      "first_nonzero_rate": 1.0,
+      "second_correct_rate": 1.0,
+      "first_step_explore_lower": "3/4",
+      "first_step_wait_upper": "1/2",
+      "epsilon": "0",
+      "posterior": "VALID after every episode (true-world mass 1/2 of the two equal prior worlds)",
+      "rewrite_count": 2,
+      "steps_added": 64
+    },
+    "limitations": [
+      "finite two-world teacher with an explicit finite future quantum",
+      "per-step certificates cover only the supplied three-action set",
+      "the hidden sign alternates by episode; this is not a general environment",
+      "the runtime attribute driving CertArgMax is not yet a persisted state field",
+      "no structural rewrite occurred; no general exploration or 通用智能 claim"
+    ]
+  }
+}

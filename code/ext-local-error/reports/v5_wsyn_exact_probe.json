@@ -1,0 +1,20 @@
+﻿{
+  "schema": "v5-wsyn-exact-gradient-probe/1",
+  "date": "2026-10-30",
+  "status": "failed_loo_z",
+  "activity": {"w_syn_diff": 0.0010050806449726224, "W_diff": 0.0},
+  "train_steps": 4000,
+  "samples": 300,
+  "loo_z": 0.3233333333333333,
+  "loo_o": 0.71,
+  "threshold_loo_z": 0.80,
+  "delta_e_measured": false,
+  "diagnosis": {
+    "path_active": true,
+    "exact_local_derivative": "delta_v=(1-beta)gate((1-eq^2)Wc*delta).sum; dV/dg includes target and decay",
+    "z_not_carried": true,
+    "cause": "local one-step gradient does not create z-carrying recurrent state; temporal credit/state dynamics still missing",
+    "no_tuning": true,
+    "no_acceptance_rerun": true
+  }
+}

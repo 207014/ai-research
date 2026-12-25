@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "date": "2026-11-04",
+  "branch": "main",
+  "head_before_commit": "35b0d153b9460bf60ba65485743990c6cae11a2b",
+  "scope": "settle hot path retires only the just-settled command; accepted rewrite operations and certificate are bound to a durable audit artifact and verified on restore",
+  "source_sha256": {
+    "mind_seed/runtime.py": "11e4f2555c8711735290694c08c8a296be0eb25e584d495b2f931bd3a0530a3d",
+    "mind_seed/checkpoint.py": "e8ef3d67e1453c137489248cffdac7f65861e904bdd0a205d11a6357e5d7e0ed",
+    "mind_seed/future.py": "6d9b2bae296d93d05a5b887f091186c84e00b98e08ef1bfc83e8f355c756c31b",
+    "tests/test_execution.py": "66e74c0d2ecbaf76f1d4e8648ecb6299176866c7aa622adb5b381ddd2f1ce93f",
+    "tests/test_future.py": "96778d8a45a0047b3101f788ac05c33805443513aa1b8f30e0eefa4dd1780add"
+  },
+  "changes": {
+    "settle": "_settled_organ_state now receives only the command IDs whose results are durable; restore still performs one explicit full cleanup.",
+    "audit": "Accepted rewrites append a bounded rewrite_audit entry with operations, digests, cost, migration bytes and goal epoch. The full certificate is written atomically under checkpoint_dir/artifacts before the state commit; the state stores its reference. Restore verifies artifact digest and state binding. Without a checkpoint directory, only an inline certificate up to 4 MiB is accepted.",
+    "future_clone": "The isolated future continuation carries the current rewrite audit references; it never writes artifacts or live state."
+  },
+  "validation": {
+    "full_suite_passed": 120,
+    "full_suite_failed": 0,
+    "basetemp": "C:/Users/<user>/AppData/Local/Temp/mind_seed_pytest_full",
+    "note": "A basetemp containing the project's Chinese path makes subprocess stdout decode as GBK; the same tests pass with an ASCII basetemp. This is an execution-environment encoding boundary, not a source failure.",
+    "affected_files": [
+      "tests/test_execution.py",
+      "tests/test_future.py",
+      "tests/test_character.py",
+      "tests/test_life.py"
+    ],
+    "subject_copy_probe": {
+      "source": "work/character_subject checkpoint_000000010370.json and journal, copied to a temporary ASCII directory",
+      "restored_step": 4309,
+      "restored_sequence": 10373,
+      "rewrite_count": 1,
+      "exploration": 0.0,
+      "no_new_snapshot_on_restore": true,
+      "hot_settle_command_ids": 1,
+      "hot_settle_entry_bytes": 1243,
+      "restore_cleanup_command_ids": 4309,
+      "restore_cleanup_entry_bytes": 104139,
+      "state_dict_bytes_before": 4542653,
+      "state_dict_bytes_after_one_lesson": 4550726,
+      "copy_deleted": true,
+      "real_subject_modified": false
+    }
+  },
+  "boundaries": [
+    "The first accepted rewrite predates this audit change; its complete certificate remains unavailable beyond the event digest, cost and migration bytes already recorded.",
+    "The restore-time full settle cleanup remains one explicit request per restore; it is not the per-tick hot path.",
+    "The audit artifact is evidence, not a second cognitive store; it is never read by the Core's learning, selection or proposal programs.",
+    "No new organ, planner, critic or memory agent was introduced."
+  ]
+}

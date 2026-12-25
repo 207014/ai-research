@@ -1,0 +1,33 @@
+{
+  "schema": "v5-sequence-memory-probe/1",
+  "date": "2026-10-30",
+  "protocol": "docs/CANONICAL_SEQUENCE_PROTOCOL.md",
+  "config": "configs/canonical.json",
+  "level": "memory_probe",
+  "claim": "conductance can serve as the sequence memory channel; not evidence that R!=0 canonical requires conductance",
+  "command": "python -X utf8 tools/v5_sequence_memory_probe.py",
+  "status": "failed",
+  "main": [
+    {"seed": 1, "seen": 0.3333333333333333, "heldout": 0.0},
+    {"seed": 2, "seen": 0.5555555555555556, "heldout": 0.0},
+    {"seed": 3, "seen": 0.5555555555555556, "heldout": 0.0}
+  ],
+  "ablations": {
+    "no_cond_trace": {"heldout": [0.3333, 0.0, 0.0], "pass_2of3": false},
+    "wc_zero": {"heldout": [0.0, 0.0, 0.0], "pass_2of3": false},
+    "wc_equal": {"heldout": [0.0, 0.0, 0.0], "pass_2of3": false},
+    "trace_only": {"heldout": [0.3333, 0.0, 0.0], "pass_2of3": false}
+  },
+  "main_pass": false,
+  "passed": false,
+  "interpretation": {
+    "certificate_passed": true,
+    "learning_failed": true,
+    "seen_partial": true,
+    "heldout_zero": true,
+    "ablation_invalid": "main did not pass; ablation deltas have no meaning",
+    "no_tuning": true,
+    "no_rerun": true
+  },
+  "next": "read-only root cause of training/generalization; do not tune"
+}

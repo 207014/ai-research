@@ -1,0 +1,116 @@
+{
+  "recorded_at": "2026-11-07T15:04:40.421310+00:00",
+  "status": "training_resumed",
+  "batch_id": "presence-c1-batch-003",
+  "diagnosis": "Host memory pressure: Windows resource-exhaustion events overlap the failed training run. Same saved archive decodes successfully; capped and dynamic decompression both peak near 22.6 MB. The 831 MB format limit is not a preallocation and is not evidence of a decompressor bug.",
+  "source_changed": false,
+  "source_digest": "c41aac2d6330264c0890651ff99fbcdf6642a8014db1dacbdc14fe63e0ada13b",
+  "allocation_evidence": "work/growth_archive_buffer/20261107/allocation.json",
+  "original_failure": "work/presence_learning/presence-c1-batch-003/resume_attempts/3bc19a49cf2b4ac8b1eb6dc38d611797/failure.json",
+  "boundary": {
+    "meta": {
+      "chain_digest": "5570fbe1e034e849ae3bbed919a9e00ff0eb214fb01038d66e0ebefcc7043b0b",
+      "commit_id": 18197,
+      "payload_bytes": 13463734,
+      "payload_sha256": "c53803f78590fa744dc76700afd8e35bc97fdb229dec23dca284951fd2fac4a8",
+      "schema": 2,
+      "step": 16992,
+      "snapshot_commit_id": 18194,
+      "state_sha256": "09e0ce18cfc608ca852263d73b1ffbcab34416fcc910d61067c503c41d529e0b"
+    },
+    "state_digest": "09e0ce18cfc608ca852263d73b1ffbcab34416fcc910d61067c503c41d529e0b",
+    "step": 6145,
+    "nodes": 16,
+    "rewrite_count": 98,
+    "next_index": 145,
+    "current": {
+      "index": 145,
+      "stage": "tick",
+      "lesson_id": "presence.presence-c1-004.C1.145",
+      "evaluation_id": "evaluation.presence.presence-c1-004.C1.145"
+    },
+    "rows_digest": "a9d05f04348b7126040468bfbe1c06360f2801a1d6c3fead5907c3fafdc22a89",
+    "full_score": 107,
+    "organ_correct": 109,
+    "budget": "1061536255/131072",
+    "pending_id": "16993:ae1269500fbc5f70",
+    "pending_has_result": true,
+    "organ_output_count": 1
+  },
+  "recovery": "Same request, course, run IDs, payloads and budgets; saved external result settled through native reconcile_pending, without re-executing the organ. No source transition needed.",
+  "launch": {
+    "runner": "D:/幻梦/work/presence_learning/presence-c1-batch-003/run_training.py",
+    "pid": 77628,
+    "total": 512,
+    "source_changed": false,
+    "stderr": "D:/幻梦/work/presence_learning/presence-c1-batch-003/resume_20261107T230441.stderr.txt",
+    "stdout": "D:/幻梦/work/presence_learning/presence-c1-batch-003/resume_20261107T230441.stdout.txt",
+    "resume_from": 145,
+    "started_at": "2026-11-07T23:04:42.8194864+08:00"
+  },
+  "system_memory_evidence": "work\\growth_archive_buffer\\20261107\\system_memory.json",
+  "resume_observation": {
+    "observed_at": "2026-11-07T23:07:16.3793330+08:00",
+    "stderr": "D:/幻梦/work/presence_learning/presence-c1-batch-003/resume_20261107T230441.stderr.txt",
+    "pid": 77628,
+    "alive": true,
+    "stdout": "D:/幻梦/work/presence_learning/presence-c1-batch-003/resume_20261107T230441.stdout.txt",
+    "stderr_bytes": 0,
+    "private_bytes": 972173312,
+    "last_settled": {
+      "actual_action": -1.0,
+      "index": 148,
+      "evaluation_id": "evaluation.presence.presence-c1-004.C1.148",
+      "condition": "empty",
+      "command_id": "17004:f98671cb4b58cab4",
+      "feedback": 1.0
+    },
+    "status": "running",
+    "last_row_artifact": "presence_row_05a6cef9e9a7ec296a6e332ea9408c42c9b1c8504e3c7191faa375c252751e56",
+    "settled": 149
+  },
+  "resumed_rows": [
+    {
+      "index": 145,
+      "command_id": "16993:ae1269500fbc5f70",
+      "evaluation_id": "evaluation.presence.presence-c1-004.C1.145",
+      "feedback": 1.0,
+      "condition": "input",
+      "actual_action": 1.0
+    },
+    {
+      "index": 146,
+      "command_id": "16996:3ba3e45cfb8655e7",
+      "evaluation_id": "evaluation.presence.presence-c1-004.C1.146",
+      "feedback": 1.0,
+      "condition": "empty",
+      "actual_action": -1.0
+    },
+    {
+      "index": 147,
+      "command_id": "17000:96e1427dbb84839a",
+      "evaluation_id": "evaluation.presence.presence-c1-004.C1.147",
+      "feedback": 1.0,
+      "condition": "input",
+      "actual_action": 1.0
+    },
+    {
+      "index": 148,
+      "command_id": "17004:f98671cb4b58cab4",
+      "evaluation_id": "evaluation.presence.presence-c1-004.C1.148",
+      "feedback": 1.0,
+      "condition": "empty",
+      "actual_action": -1.0
+    }
+  ],
+  "observed_summary": {
+    "settled": 149,
+    "full_score": 111,
+    "organ_correct": 113,
+    "input_count": 75,
+    "input_correct": 73,
+    "empty_count": 74,
+    "empty_correct": 40
+  },
+  "verification": "One same-archive allocation comparison and one observed native recovery; no production code changed and no regression suite rerun."
+}

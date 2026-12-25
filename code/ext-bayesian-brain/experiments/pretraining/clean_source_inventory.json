@@ -1,0 +1,16 @@
+{
+  "quality2_shards": {
+    "ultrafineweb_zh": 256,
+    "ultrafineweb_en_l1hq": 1140,
+    "github_code_codeparrot": 960,
+    "wikipedia": 41,
+    "pes2o_academic": 26,
+    "arxiv": 20,
+    "cosmopedia_v2": 60,
+    "finemath_4plus": 64,
+    "algebraic_stack": 16,
+    "open_web_math": 13,
+    "gutenberg_en": 37
+  },
+  "all_sources_present": true
+}

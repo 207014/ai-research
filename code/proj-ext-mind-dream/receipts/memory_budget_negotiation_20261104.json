@@ -1,0 +1,65 @@
+{
+  "receipt": {
+    "kind": "memory_budget_negotiation",
+    "date": "2026-11-04",
+    "source_commit_before": "5d37276",
+    "scope": "replace the fixed quarter share with a negotiated residual allocation; record the owner red line that memory organization itself must be grown and rewritten by the same Core",
+    "real_subject_untouched": true,
+    "rule": {
+      "bound": "memory_capacity * 128, the same bound enforced by commit and from_state_dict",
+      "allocation": "learner room = min(total - (non-learner bytes) - margin, total * declared share)",
+      "default_share": "1/2",
+      "structural_ceiling": "3/4",
+      "minimum": 2048,
+      "margin": 1024,
+      "share_source": "experience model field budget_share, rewriteable through the same certificate",
+      "determinism": "derived only from persisted state; a restored subject computes the same budget",
+      "audit": "each input.accepted event records learner_budget_bytes"
+    },
+    "impact_check": {
+      "method": "one targeted check, not a test-suite run",
+      "fresh_budget_bytes": 262144,
+      "bound_bytes": 524288,
+      "input_bytes": 600,
+      "status": "ACCEPTED",
+      "learned": "600/600",
+      "model_bytes": 239693,
+      "budget_bytes": 262144,
+      "forgetting": 48,
+      "share_rewrite": {"from": "1/2", "to": "3/4", "budget_bytes": 393216},
+      "foreign_memory_200k": {"budget_bytes": 323215},
+      "restore_same_budget": true,
+      "longer_run_4000_bytes": {
+        "status": "ACCEPTED",
+        "learned": "4000/4000",
+        "model_bytes": 261959,
+        "budget_bytes": 262144,
+        "forgetting": 52484
+      }
+    },
+    "observations": [
+      "the negotiated ceiling doubles the old room and yields automatically when other Core memory grows",
+      "600 bytes of diverse prose already approach the budget (~400 model bytes per input byte), so share size is not the real bottleneck"
+    ],
+    "red_line_recorded": {
+      "doc": "docs/PROJECT_CHARTER.md section 12",
+      "constraints": [
+        "no pre-fixed final memory shape",
+        "memory must grow from the same Core executable program, not host-language managers",
+        "resources expand on demand within authorized physical limits, with safe degradation",
+        "growth must preserve continuity and mathematical honesty"
+      ],
+      "unified_target": "memory formation, organization, retrieval, forgetting and structural rewrite as one executable, learnable, rewriteable computation in the same Core"
+    },
+    "not_claimed": [
+      "self-grown memory organization",
+      "self-improved memory algorithm",
+      "memory system completeness"
+    ],
+    "unfinished": [
+      "memory organization as a Core-rewriteable computation",
+      "representation efficiency (model bytes per learned symbol)",
+      "per-symbol compaction cost (full serialization dominates on large batches)"
+    ]
+  }
+}

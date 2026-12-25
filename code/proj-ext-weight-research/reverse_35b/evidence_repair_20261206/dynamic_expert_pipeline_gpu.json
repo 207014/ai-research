@@ -1,0 +1,7 @@
+{
+  "device": "privateuseone:0",
+  "mechanism": "life FFN动态firing + GDN S动态down 完整专家管线",
+  "cos_mean": 1.000000006519258,
+  "cos_min": 0.9999998807907104,
+  "note": "cos~1=完整动态专家管线成立(两边动态);低=非线性firing或S施加须改进"
+}

@@ -1,0 +1,9 @@
+{
+  "device": "privateuseone:0",
+  "layer": 39,
+  "n_expert_evals": 8,
+  "static_pin_cos_mean": 0.8741546199567868,
+  "dynamic_active_cos_mean": 0.9365087065114768,
+  "dynamic_active_cos_min": 0.8853336919254792,
+  "note": "动态>>静态=per-input活跃投影fit512绕静态墙(owner方向证实);动态~静态=活跃方向也超512"
+}

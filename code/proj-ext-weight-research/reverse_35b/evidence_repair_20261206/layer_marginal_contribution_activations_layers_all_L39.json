@@ -1,0 +1,325 @@
+{
+  "question": "Which source layers contribute least to the output, and are therefore candidates to skip?",
+  "dump": "activations_layers_all",
+  "baseline_layer": 39,
+  "positions": 1,
+  "skipped_empty_records": 5,
+  "method": "First-order: remove layer L's increment from the baseline residual and recompute logits. Excludes second-order effects of later layers recomputing on a changed residual.",
+  "layers_ranked_least_impact_first": [
+    7,
+    13,
+    9,
+    11,
+    10,
+    6,
+    8,
+    19,
+    1,
+    17,
+    12,
+    15,
+    16,
+    2,
+    20,
+    22,
+    4,
+    23,
+    3,
+    21,
+    5,
+    18,
+    24,
+    25,
+    31,
+    28,
+    26,
+    27,
+    30,
+    14,
+    29,
+    33,
+    32,
+    35,
+    34,
+    38,
+    36,
+    37,
+    39
+  ],
+  "per_layer": {
+    "7": {
+      "mean_kl": 7.82997195802027e-06,
+      "max_kl": 7.82997195802027e-06,
+      "mean_logits_relative_l2": 0.0024745949915329552,
+      "top1_flips": 0,
+      "samples": 1
+    },
+    "13": {
+      "mean_kl": 8.228845010315658e-06,
+      "max_kl": 8.228845010315658e-06,
+      "mean_logits_relative_l2": 0.001894908608115829,
+      "top1_flips": 0,
+      "samples": 1
+    },
+    "9": {
+      "mean_kl": 9.52658571095487e-06,
+      "max_kl": 9.52658571095487e-06,
+      "mean_logits_relative_l2": 0.002901887912390566,
+      "top1_flips": 0,
+      "samples": 1
+    },
+    "11": {
+      "mean_kl": 1.1347649483874444e-05,
+      "max_kl": 1.1347649483874444e-05,
+      "mean_logits_relative_l2": 0.0016468076400270257,
+      "top1_flips": 0,
+      "samples": 1
+    },
+    "10": {
+      "mean_kl": 1.6131720561934876e-05,
+      "max_kl": 1.6131720561934876e-05,
+      "mean_logits_relative_l2": 0.0022975108653211177,
+      "top1_flips": 0,
+      "samples": 1
+    },
+    "6": {
+      "mean_kl": 2.0843535122392856e-05,
+      "max_kl": 2.0843535122392856e-05,
+      "mean_logits_relative_l2": 0.00191303462734867,
+      "top1_flips": 0,
+      "samples": 1
+    },
+    "8": {
+      "mean_kl": 2.5760723349504895e-05,
+      "max_kl": 2.5760723349504895e-05,
+      "mean_logits_relative_l2": 0.003746324138748493,
+      "top1_flips": 0,
+      "samples": 1
+    },
+    "19": {
+      "mean_kl": 3.3845786978720166e-05,
+      "max_kl": 3.3845786978720166e-05,
+      "mean_logits_relative_l2": 0.003936383354154185,
+      "top1_flips": 0,
+      "samples": 1
+    },
+    "1": {
+      "mean_kl": 3.5271309176038214e-05,
+      "max_kl": 3.5271309176038214e-05,
+      "mean_logits_relative_l2": 0.004195133383513937,
+      "top1_flips": 0,
+      "samples": 1
+    },
+    "17": {
+      "mean_kl": 3.892185739840403e-05,
+      "max_kl": 3.892185739840403e-05,
+      "mean_logits_relative_l2": 0.0035129735535500374,
+      "top1_flips": 0,
+      "samples": 1
+    },
+    "12": {
+      "mean_kl": 4.623610134133249e-05,
+      "max_kl": 4.623610134133249e-05,
+      "mean_logits_relative_l2": 0.002940127508893179,
+      "top1_flips": 0,
+      "samples": 1
+    },
+    "15": {
+      "mean_kl": 5.7090676079565044e-05,
+      "max_kl": 5.7090676079565044e-05,
+      "mean_logits_relative_l2": 0.004085556407635987,
+      "top1_flips": 0,
+      "samples": 1
+    },
+    "16": {
+      "mean_kl": 6.088719948969225e-05,
+      "max_kl": 6.088719948969225e-05,
+      "mean_logits_relative_l2": 0.0027633466898077225,
+      "top1_flips": 0,
+      "samples": 1
+    },
+    "2": {
+      "mean_kl": 7.576799256682286e-05,
+      "max_kl": 7.576799256682286e-05,
+      "mean_logits_relative_l2": 0.004014469309000622,
+      "top1_flips": 0,
+      "samples": 1
+    },
+    "20": {
+      "mean_kl": 8.1793791225572e-05,
+      "max_kl": 8.1793791225572e-05,
+      "mean_logits_relative_l2": 0.006386060960812326,
+      "top1_flips": 0,
+      "samples": 1
+    },
+    "22": {
+      "mean_kl": 0.0001808717736361573,
+      "max_kl": 0.0001808717736361573,
+      "mean_logits_relative_l2": 0.009449389928603587,
+      "top1_flips": 0,
+      "samples": 1
+    },
+    "4": {
+      "mean_kl": 0.00022629870617616398,
+      "max_kl": 0.00022629870617616398,
+      "mean_logits_relative_l2": 0.011452794997201284,
+      "top1_flips": 0,
+      "samples": 1
+    },
+    "23": {
+      "mean_kl": 0.0003770774554315507,
+      "max_kl": 0.0003770774554315507,
+      "mean_logits_relative_l2": 0.009382211603305527,
+      "top1_flips": 0,
+      "samples": 1
+    },
+    "3": {
+      "mean_kl": 0.0004296133117610326,
+      "max_kl": 0.0004296133117610326,
+      "mean_logits_relative_l2": 0.006652504045142571,
+      "top1_flips": 0,
+      "samples": 1
+    },
+    "21": {
+      "mean_kl": 0.00044936048439480004,
+      "max_kl": 0.00044936048439480004,
+      "mean_logits_relative_l2": 0.009299591036424899,
+      "top1_flips": 0,
+      "samples": 1
+    },
+    "5": {
+      "mean_kl": 0.0007327372653941184,
+      "max_kl": 0.0007327372653941184,
+      "mean_logits_relative_l2": 0.011324973830903508,
+      "top1_flips": 0,
+      "samples": 1
+    },
+    "18": {
+      "mean_kl": 0.0014574485775155361,
+      "max_kl": 0.0014574485775155361,
+      "mean_logits_relative_l2": 0.025655182760231852,
+      "top1_flips": 0,
+      "samples": 1
+    },
+    "24": {
+      "mean_kl": 0.0015684670364499787,
+      "max_kl": 0.0015684670364499787,
+      "mean_logits_relative_l2": 0.01892539054045498,
+      "top1_flips": 0,
+      "samples": 1
+    },
+    "25": {
+      "mean_kl": 0.0022017984322199135,
+      "max_kl": 0.0022017984322199135,
+      "mean_logits_relative_l2": 0.017824345805539092,
+      "top1_flips": 0,
+      "samples": 1
+    },
+    "31": {
+      "mean_kl": 0.0024189267566896507,
+      "max_kl": 0.0024189267566896507,
+      "mean_logits_relative_l2": 0.032053925662965235,
+      "top1_flips": 0,
+      "samples": 1
+    },
+    "28": {
+      "mean_kl": 0.004699886637019908,
+      "max_kl": 0.004699886637019908,
+      "mean_logits_relative_l2": 0.03737258376287819,
+      "top1_flips": 0,
+      "samples": 1
+    },
+    "26": {
+      "mean_kl": 0.006306780352380744,
+      "max_kl": 0.006306780352380744,
+      "mean_logits_relative_l2": 0.04161717849058609,
+      "top1_flips": 0,
+      "samples": 1
+    },
+    "27": {
+      "mean_kl": 0.009304665059136387,
+      "max_kl": 0.009304665059136387,
+      "mean_logits_relative_l2": 0.027417298771264684,
+      "top1_flips": 0,
+      "samples": 1
+    },
+    "30": {
+      "mean_kl": 0.010839028986500252,
+      "max_kl": 0.010839028986500252,
+      "mean_logits_relative_l2": 0.0456292614923197,
+      "top1_flips": 0,
+      "samples": 1
+    },
+    "14": {
+      "mean_kl": 0.027651642000576248,
+      "max_kl": 0.027651642000576248,
+      "mean_logits_relative_l2": 0.05494754602450602,
+      "top1_flips": 0,
+      "samples": 1
+    },
+    "29": {
+      "mean_kl": 0.03724956493933201,
+      "max_kl": 0.03724956493933201,
+      "mean_logits_relative_l2": 0.054855884544065425,
+      "top1_flips": 0,
+      "samples": 1
+    },
+    "33": {
+      "mean_kl": 0.05577844170809803,
+      "max_kl": 0.05577844170809803,
+      "mean_logits_relative_l2": 0.07835586112550867,
+      "top1_flips": 0,
+      "samples": 1
+    },
+    "32": {
+      "mean_kl": 0.23065075635799734,
+      "max_kl": 0.23065075635799734,
+      "mean_logits_relative_l2": 0.1519872477299498,
+      "top1_flips": 0,
+      "samples": 1
+    },
+    "35": {
+      "mean_kl": 0.3894085721468186,
+      "max_kl": 0.3894085721468186,
+      "mean_logits_relative_l2": 0.09927588043769063,
+      "top1_flips": 1,
+      "samples": 1
+    },
+    "34": {
+      "mean_kl": 0.6181872083312112,
+      "max_kl": 0.6181872083312112,
+      "mean_logits_relative_l2": 0.11838635846019348,
+      "top1_flips": 1,
+      "samples": 1
+    },
+    "38": {
+      "mean_kl": 0.8182917732207583,
+      "max_kl": 0.8182917732207583,
+      "mean_logits_relative_l2": 0.21399484758143703,
+      "top1_flips": 0,
+      "samples": 1
+    },
+    "36": {
+      "mean_kl": 0.9895814878411553,
+      "max_kl": 0.9895814878411553,
+      "mean_logits_relative_l2": 0.2140019932421706,
+      "top1_flips": 1,
+      "samples": 1
+    },
+    "37": {
+      "mean_kl": 1.0020660189383608,
+      "max_kl": 1.0020660189383608,
+      "mean_logits_relative_l2": 0.14913245755099214,
+      "top1_flips": 1,
+      "samples": 1
+    },
+    "39": {
+      "mean_kl": 1.0652429427149983,
+      "max_kl": 1.0652429427149983,
+      "mean_logits_relative_l2": 0.4989498787769386,
+      "top1_flips": 0,
+      "samples": 1
+    }
+  },
+  "note": "Candidates only. When the baseline is not the final layer, the baseline logits are not the model's true logits; relative comparison between layers still holds."
+}

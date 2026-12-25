@@ -1,0 +1,58 @@
+........................................................................ [ 15%]
+........................................................................ [ 31%]
+........................................................................ [ 47%]
+........................................................................ [ 62%]
+........................................................................ [ 78%]
+....................F................................................... [ 94%]
+..........................                                               [100%]
+================================== FAILURES ===================================
+____________________ test_generation_parity_kept_families _____________________
+
+    def test_generation_parity_kept_families():
+        old, new = _pair()
+        kept_seen = set()
+        for ordinal in range(600):
+            po = old._structured_rewrite(ordinal)
+            pn = new._structured_rewrite(ordinal)
+            name = FAMILY_NAMES[ordinal % len(FAMILY_NAMES)]
+            if name in RESTORED_FAMILIES:
+                assert pn is not None, (ordinal, name)
+                assert pn.operations[0]["op"] in ("learning", "experience"), (ordinal, name)
+                continue
+            if name not in KEPT_FAMILIES:
+                assert pn is None, (ordinal, name)
+                continue
+            if po is None:
+                assert pn is None, (ordinal, name)
+                continue
+            kept_seen.add(name)
+            assert pn is not None, (ordinal, name)
+            if name == "add_node":
+                op = pn.operations[0]
+                assert op["op"] == "add_node" and 0 <= op["parent"] < new.node_count
+                continue
+            if name == "proposal_rule":
+                op = pn.operations[0]
+                assert op["op"] == "rule" and op["name"] == "proposal"
+                if op["code"]:
+                    assert any(instr[0] == "emit" and instr[1] == "rewrite.ordinal" for instr in op["code"])
+                continue
+            if name == "program":
+                # C11 intentionally expands the program grammar (reachability fix):
+                # the clean seed generates diverse temporal programs over reachable VM
+                # inputs/ops, so exact code parity with the impoverished old family
+                # (default / emit-previous only) no longer holds. Gate validity instead.
+                op = pn.operations[0]
+                assert op["op"] == "program" and "code" in op and "node" in op
+                continue
+>           assert list(po.operations) == list(pn.operations), (ordinal, name)
+E           AssertionError: (8, 'connect')
+E           assert [{'op': 'conn...eight': -3.0}] == [{'op': 'conn...weight': 0.0}]
+E             
+E             At index 0 diff: {'op': 'connect', 'source': 0, 'target': 0, 'weight': -3.0} != {'op': 'connect', 'source': 0, 'target': 0, 'weight': 0.0}
+E             Use -v to get more diff
+
+tests\test_seed_growth_rewrite.py:96: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_seed_growth_rewrite.py::test_generation_parity_kept_families
+1 failed, 457 passed in 22.00s

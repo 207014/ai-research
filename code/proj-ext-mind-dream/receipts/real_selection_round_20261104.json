@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "date": "2026-11-04",
+  "branch": "main",
+  "head": "6428c5714c2b856d071536bba20580bacf126940",
+  "scope": "apply the accepted one-bit selection rule to the real subject; preserve the pre-round backup and the accepted certificate artifact",
+  "backup": {
+    "checkpoint": "work/character_subject_sequence_11617_backup.json",
+    "checkpoint_sha256": "a52955ac135cd2961cd351671fe7078e648fa439423118830015e115d94a8f14",
+    "training_log": "work/training_sequence_11617_backup.jsonl",
+    "training_log_sha256": "ea7f1113dbb7114dab52ce37f0eea95dcd6006f35996bf9fa877298c2d956cf7",
+    "training_progress": "work/training_progress_sequence_11617_backup.json",
+    "training_progress_sha256": "504ad4a4a530f3f0ea94b6c62425004286eac881c0d4792b8f6cf1a7ed4ad885"
+  },
+  "subject": {
+    "before_step": 4501,
+    "after_step": 4533,
+    "before_sequence": 11623,
+    "after_sequence": 11734,
+    "checkpoint": "work/character_subject/checkpoint_000000011734.json",
+    "checkpoint_sha256": "248dee7301f3e9d7d6a76da18a9bf2ac30fd26d8b4e10f55353da6d2c09ff9e3",
+    "nodes": 16,
+    "edges": 32,
+    "exploration": 0.0,
+    "rewrite_count_before": 1,
+    "rewrite_count_after": 2,
+    "search_cursor_before": 732,
+    "search_cursor_after": 736,
+    "goal_epoch_before": 391,
+    "goal_epoch_after": 395,
+    "remaining_budget": "18789950569/655360",
+    "remaining_budget_decimal": "28671.189222717287",
+    "budget_used": "550.8685478210442"
+  },
+  "course": {"K": 8, "window": 36, "opportunities": 26, "segments": 4, "lessons": 32},
+  "certificate": {
+    "sequence": 11628,
+    "keep_bounds": ["15/16", "15/16"],
+    "rewrite_bounds": ["63/64", "63/64"],
+    "strict_improvement": true,
+    "frontiers": [{}, {}],
+    "proof_steps": 12124,
+    "support": {"status": "VALID", "lower": "1", "upper": "1", "model_tail": "0"},
+    "artifact": {
+      "name": "rewrite_000000011628_7e17d30bf5d1c4d9.json",
+      "path": "work/character_subject/artifacts/rewrite_000000011628_7e17d30bf5d1c4d9.json",
+      "bytes": 427937,
+      "sha256": "fd0177ef92789d45da19e165a8531a0a8935631e3ddc08aa7ac1130e780ad61e"
+    },
+    "selection_rule_installed": true,
+    "rewrite_audit_entries": 1
+  },
+  "result": {
+    "exact": 29,
+    "count": 32,
+    "exact_rate": 0.90625,
+    "mean_bits": 7.90625,
+    "by_input": {
+      "A": {"count": 8, "exact": 8, "outputs": {"A": 8}},
+      "B": {"count": 8, "exact": 8, "outputs": {"B": 8}},
+      "C": {"count": 8, "exact": 5, "outputs": {"C": 5, "A": 3}, "note": "early C->A: a two-bit gap needs several one-bit corrections"},
+      "D": {"count": 8, "exact": 8, "outputs": {"D": 8}}
+    },
+    "last_16_lessons": {"exact": 16, "count": 16},
+    "core_controlled": {"count": 32, "exact": 29},
+    "normal_choice": {"count": 0},
+    "exploration_rows": 0
+  },
+  "validation": {
+    "full_suite_passed": 123,
+    "selection_rule_unit_test": "test_selection_correction_flips_one_bit_toward_input",
+    "source_unchanged_since": "a0426f60c394cdcaa1b3b5cfab14a71e3e9235e7"
+  },
+  "boundaries": [
+    "The selection rule reads the observed input to choose the correction bit; it is a seed selection policy for this copy task, not a general learned exploration strategy.",
+    "The pre-round checkpoint 11617 is preserved outside the live subject directory; the live snapshot has advanced to 11734.",
+    "C's three early misses were C->A, not a failure of the certificate; the one-bit rule needed several lessons to close a two-bit gap.",
+    "The last 16 lessons were 16/16, but the full ABCD ready window is 512 rows; 170 rows are currently recorded and the subject has not been declared ready.",
+    "No reward, curiosity term, manual exploration reset or separate policy module was added."
+  ],
+  "next": {
+    "ready_rows": 170,
+    "ready_window": 512,
+    "remaining_rows": 342,
+    "estimated_units": "about 6k at the observed 8-lesson segment cost",
+    "remaining_budget": "28671.19",
+    "note": "A continuation round can reach the 512-row window if the owner authorizes it."
+  }
+}

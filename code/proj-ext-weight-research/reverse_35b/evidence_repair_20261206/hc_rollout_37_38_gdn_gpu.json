@@ -1,0 +1,209 @@
+{
+  "device": "privateuseone:0",
+  "positions_per_layer": 39,
+  "dynamic_replayed_attention_layers": [
+    37
+  ],
+  "scope": "Source-space rollout from captured L36 residual. Oracle replays attention and FFN increments; neither branch resets the residual. Recomputed GDN starts with zero convolution history and fast state per source prompt. Extracted FP32 weights versus quantized GGUF references. Not a life forward.",
+  "snapshots": [
+    {
+      "directory": "C:\\\u6743\u91cd\u7814\u7a76\\reverse_35b\\activations",
+      "manifest_sha256": "5cbf8de22694716772fe22dae5240afe78d478623f03f0296343f9499719a58a",
+      "records": 1982,
+      "unique_binary_files": 1982,
+      "counter_resets": 0,
+      "size_mismatches": 0,
+      "status": "structurally_valid",
+      "errors": [],
+      "note": "Structural validation does not establish model capability or prompt provenance."
+    },
+    {
+      "directory": "C:\\\u6743\u91cd\u7814\u7a76\\reverse_35b\\multitask\\math",
+      "manifest_sha256": "9686c21c9e15493dc2a6a1c336ac57f159ba9eb85025130cf9eb40d1ae8098e6",
+      "records": 618,
+      "unique_binary_files": 618,
+      "counter_resets": 0,
+      "size_mismatches": 0,
+      "status": "structurally_valid",
+      "errors": [],
+      "note": "Structural validation does not establish model capability or prompt provenance."
+    },
+    {
+      "directory": "C:\\\u6743\u91cd\u7814\u7a76\\reverse_35b\\multitask\\code",
+      "manifest_sha256": "a969d7cbeccde24ef881aa15814c4361e745dac225a6c8cbb6bd6da1704cc6a6",
+      "records": 618,
+      "unique_binary_files": 618,
+      "counter_resets": 0,
+      "size_mismatches": 0,
+      "status": "structurally_valid",
+      "errors": [],
+      "note": "Structural validation does not establish model capability or prompt provenance."
+    },
+    {
+      "directory": "C:\\\u6743\u91cd\u7814\u7a76\\reverse_35b\\multitask\\dialogue",
+      "manifest_sha256": "bda7d563df6702e1db55123c0116794191b40f337cb2bbc0f2abed175e35a42f",
+      "records": 618,
+      "unique_binary_files": 618,
+      "counter_resets": 0,
+      "size_mismatches": 0,
+      "status": "structurally_valid",
+      "errors": [],
+      "note": "Structural validation does not establish model capability or prompt provenance."
+    },
+    {
+      "directory": "C:\\\u6743\u91cd\u7814\u7a76\\reverse_35b\\multitask\\fact",
+      "manifest_sha256": "bda7d563df6702e1db55123c0116794191b40f337cb2bbc0f2abed175e35a42f",
+      "records": 618,
+      "unique_binary_files": 618,
+      "counter_resets": 0,
+      "size_mismatches": 0,
+      "status": "structurally_valid",
+      "errors": [],
+      "note": "Structural validation does not establish model capability or prompt provenance."
+    },
+    {
+      "directory": "C:\\\u6743\u91cd\u7814\u7a76\\reverse_35b\\multitask\\translate",
+      "manifest_sha256": "9686c21c9e15493dc2a6a1c336ac57f159ba9eb85025130cf9eb40d1ae8098e6",
+      "records": 618,
+      "unique_binary_files": 618,
+      "counter_resets": 0,
+      "size_mismatches": 0,
+      "status": "structurally_valid",
+      "errors": [],
+      "note": "Structural validation does not establish model capability or prompt provenance."
+    },
+    {
+      "directory": "C:\\\u6743\u91cd\u7814\u7a76\\reverse_35b\\multitask\\reason",
+      "manifest_sha256": "460b4332936dd1a127ab1330ee9deef414e65175acbefa4013f6e19a5fe0058b",
+      "records": 618,
+      "unique_binary_files": 618,
+      "counter_resets": 0,
+      "size_mismatches": 0,
+      "status": "structurally_valid",
+      "errors": [],
+      "note": "Structural validation does not establish model capability or prompt provenance."
+    }
+  ],
+  "layers": [
+    {
+      "layer": 37,
+      "exact_routes": 37,
+      "replayed_input_exact_routes": 37,
+      "routed_relative_l2": 0.042597685009241104,
+      "replayed_input_routed_relative_l2": 0.042597685009241104,
+      "ffn_relative_l2": 0.038338202983140945,
+      "replayed_input_ffn_relative_l2": 0.03833819925785065,
+      "ffn_delta_from_state_handoff_relative_l2": 2.1891972323828668e-07,
+      "oracle_state_relative_l2": 0.0003258053620811552,
+      "dynamic_state_relative_l2": 0.00552723603323102,
+      "dynamic_increment_vs_oracle_relative_l2": 0.041471563279628754,
+      "by_sequence": [
+        {
+          "sequence": "activations",
+          "tokens": 9,
+          "exact_routes": 8,
+          "replayed_input_exact_routes": 8
+        },
+        {
+          "sequence": "math",
+          "tokens": 4,
+          "exact_routes": 4,
+          "replayed_input_exact_routes": 4
+        },
+        {
+          "sequence": "code",
+          "tokens": 7,
+          "exact_routes": 7,
+          "replayed_input_exact_routes": 7
+        },
+        {
+          "sequence": "dialogue",
+          "tokens": 3,
+          "exact_routes": 3,
+          "replayed_input_exact_routes": 3
+        },
+        {
+          "sequence": "fact",
+          "tokens": 3,
+          "exact_routes": 3,
+          "replayed_input_exact_routes": 3
+        },
+        {
+          "sequence": "translate",
+          "tokens": 4,
+          "exact_routes": 4,
+          "replayed_input_exact_routes": 4
+        },
+        {
+          "sequence": "reason",
+          "tokens": 9,
+          "exact_routes": 8,
+          "replayed_input_exact_routes": 8
+        }
+      ]
+    },
+    {
+      "layer": 38,
+      "exact_routes": 22,
+      "replayed_input_exact_routes": 37,
+      "routed_relative_l2": 0.3117746412754059,
+      "replayed_input_routed_relative_l2": 0.05854290351271629,
+      "ffn_relative_l2": 0.35700076818466187,
+      "replayed_input_ffn_relative_l2": 0.04684404283761978,
+      "ffn_delta_from_state_handoff_relative_l2": 0.3589639663696289,
+      "oracle_state_relative_l2": 0.0005185084301047027,
+      "dynamic_state_relative_l2": 0.2009984850883484,
+      "dynamic_increment_vs_oracle_relative_l2": 0.40388956665992737,
+      "attn_dynamic_vs_dump_relative_l2": 1.559744119644165,
+      "attn_replayed_input_vs_dump_relative_l2": 0.8600680232048035,
+      "attn_delta_from_state_handoff_relative_l2": 1.7736339569091797,
+      "gdn_final_state_delta_from_state_handoff_relative_l2": 0.8489508628845215,
+      "first_sequence_replayed_hc_input_vs_dump_relative_l2": 0.0036379597149789333,
+      "first_sequence_gdn_from_dump_input_vs_dump_relative_l2": 1.0000027418136597,
+      "by_sequence": [
+        {
+          "sequence": "activations",
+          "tokens": 9,
+          "exact_routes": 1,
+          "replayed_input_exact_routes": 8
+        },
+        {
+          "sequence": "math",
+          "tokens": 4,
+          "exact_routes": 4,
+          "replayed_input_exact_routes": 4
+        },
+        {
+          "sequence": "code",
+          "tokens": 7,
+          "exact_routes": 7,
+          "replayed_input_exact_routes": 7
+        },
+        {
+          "sequence": "dialogue",
+          "tokens": 3,
+          "exact_routes": 3,
+          "replayed_input_exact_routes": 3
+        },
+        {
+          "sequence": "fact",
+          "tokens": 3,
+          "exact_routes": 3,
+          "replayed_input_exact_routes": 3
+        },
+        {
+          "sequence": "translate",
+          "tokens": 4,
+          "exact_routes": 4,
+          "replayed_input_exact_routes": 4
+        },
+        {
+          "sequence": "reason",
+          "tokens": 9,
+          "exact_routes": 0,
+          "replayed_input_exact_routes": 8
+        }
+      ]
+    }
+  ]
+}

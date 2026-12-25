@@ -1,0 +1,24 @@
+{
+  "task_id": "task-6562ad4944eb",
+  "verdict": "VERIFIED",
+  "rounds": 4,
+  "hint_used": 4,
+  "evidence": "[verify=VERIFIED] VERIFIED: gap detection correct\n",
+  "code": "def find_gaps(events):\n    if not events:\n        return []\n    \n    # Extract sequence numbers from events\n    seq_numbers = [event['seq'] for event in events]\n    \n    # Find the maximum sequence number\n    max_seq = max(seq_numbers)\n    \n    # Generate the full sequence from 1 to max_seq\n    full_seq = set(range(1, max_seq + 1))\n    \n    # Find missing sequences\n    missing = sorted(full_seq - set(seq_numbers))\n    \n    return missing",
+  "records": [
+    "f3e50ebd367540feb27f7923a25e18f6",
+    "7df2e44d08554a8ca4a323ca8c86a0f5",
+    "fa396a04309b4a42b260b81f2885c9d1",
+    "cb62772d667d4fafb85b6c9d93948806"
+  ],
+  "persisted": [
+    18
+  ],
+  "fell_back": false,
+  "schema_ids": [
+    1
+  ],
+  "trial_ids": [
+    4
+  ]
+}

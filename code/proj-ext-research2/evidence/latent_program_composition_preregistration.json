@@ -1,0 +1,144 @@
+{
+  "id": "LATENT-PROGRAM-COMPOSITION-V1",
+  "frozenBeforeImplementation": false,
+  "freezeStatus": "The original pre-implementation draft is preserved. This audited amendment is frozen before the authority run but after implementation edits and one discarded diagnostic run; it is not a strict pre-implementation registration.",
+  "auditAmendment": {
+    "date": "2026-11-28",
+    "preAuditPreregistration": "latent_program_composition_preregistration_pre_audit.json",
+    "preAuditSha256": "fb6648d2738a14fdc27afc5a98ca18e84c76bb046cf8aaf147a62f477e0c2096",
+    "reason": "Independent design audit found rank-2 context centers, no held-out noncommuting pair, an invalid online wrong-law control, direct-baseline parameter undercount, and incomplete MDL/aggregation definitions. All are corrected before the authority run.",
+    "discardedDiagnosticLog": "latent_program_composition_run1.log",
+    "discardedRangeViolationLog": "latent_program_composition_final.log",
+    "rangeFix": "Project every Newton candidate onto the already-declared [-32,32] parameter box; no data, threshold, or decision rule changes.",
+    "implementationAuditFixes": "Use genuinely rank-3 context centers and separate wrongLawOnlineAccuracy from the preregistered context-only wrongLawAccuracy field.",
+    "discardedRankAndFieldLog": "latent_program_composition_final2.log",
+    "authorityLog": "latent_program_composition_final3.log"
+  },
+  "date": "2026-11-28",
+  "purpose": "Test query-level latent primitive induction followed by prediction of unseen ordered compositions in a fixed finite permutation DSL; not grammar emergence, real semantics, G2/G7, digital life, or 通用智能.",
+  "data": {
+    "labels": 4,
+    "primitivePrograms": 3,
+    "primitivePermutations": {
+      "g0": [0, 1, 2, 3],
+      "g1": [1, 0, 2, 3],
+      "g2": [1, 2, 3, 0]
+    },
+    "contextDim": 3,
+    "contextCenters": [[-1, 0, 0], [1, 1, 0], [0, 1, 1]],
+    "contextNoiseStd": 0.35,
+    "outcomeNoise": 0.05,
+    "repeatsPerQuery": 20,
+    "primitiveTrainQueries": 180,
+    "anchorTrainQueriesPerPair": 30,
+    "anchorTrainPairs": [[0, 1], [1, 0], [1, 2], [2, 2]],
+    "primitiveTestQueries": 120,
+    "compositionTestQueriesPerPair": 40,
+    "compositionTestPairs": [[0, 0], [0, 2], [1, 1], [2, 0], [2, 1]],
+    "noncommutingHeldoutPairs": [[2, 1]],
+    "seeds": [11, 23, 37, 51, 73],
+    "baseLabel": "uniform over all four labels per query; known input to the likelihood, never a latent label",
+    "rngStreams": {
+      "train": "xorshift(seed)",
+      "test": "xorshift((seed xor 0x9e3779b9) mod 2^32)",
+      "control": "xorshift((seed xor 0x85ebca6b) mod 2^32)"
+    },
+    "history": "all repeats are generated per query; online scoring uses prefixes of the same query and never updates the gate or law"
+  },
+  "assumptions": {
+    "leftAfterRight": "g_i composed after g_j, i.e. g_i[g_j[u]]",
+    "rightAfterLeft": "g_j composed after g_i, i.e. g_j[g_i[u]]",
+    "leftRightConditionalIndependence": "p(i,j|cL,cR)=pi(i|cL)*pi(j|cR)",
+    "repeatConditionalIndependence": "repeated outcomes are conditionally independent given the query program and base label",
+    "truePrograms": "used only for data generation and evaluation, never as model inputs",
+    "trueLaw": "used only for data generation and evaluation, never for law selection or prediction",
+    "noiseAndContextProtocol": "fixed protocol constants shared by all candidates; not candidate-specific description cost"
+  },
+  "model": {
+    "primitiveCandidateLibrary": "the three fixed permutations above; selection is latent, library is not claimed to be induced",
+    "primitiveGate": "softmax over three primitive candidates from a 3D context vector; six free logit parameters and no bias",
+    "primitiveLikelihood": "product over repeats of (1-noise) for the permuted label and noise/(labels-1) otherwise",
+    "em": {
+      "responsibilityPerQuery": true,
+      "maxIterations": 100,
+      "deterministicRestarts": 3,
+      "restartNames": ["zero", "farthest-context-prototypes", "median-context-prototypes"],
+      "restartSelection": "lowest primitive training marginal NLL; all restarts reported",
+      "mStep": "damped Newton on the exact softmax cross-entropy with current responsibilities; max 200 Newton iterations, backtracking, and projection onto the declared [-32,32] parameter box",
+      "monotonicityTolerance": 1e-8,
+      "collapseDefinition": "minimum mean responsibility mass over the three candidates < 0.01"
+    },
+    "compositionLaws": ["leftAfterRight", "rightAfterLeft"],
+    "lawLikelihood": "sum over candidate primitive pairs of gate(left)*gate(right)*product_t P_composed(y_t|base,u)",
+    "lawTieTolerance": "absolute difference in total anchor log-likelihood <= 1e-9 is AMBIGUOUS",
+    "deployment": "marginalize primitive pairs and update their posterior from each observed repeat; no true primitive or law enters prediction",
+    "structuredParameterCount": 6,
+    "libraryDescriptionBits": 24,
+    "lawSelectionBits": 1
+  },
+  "baselines": {
+    "directMarginal": "single softmax from [leftContext(3),rightContext(3),baseOneHot(4)] to outcome; primitive queries pad the absent right context with zeros; 30 free parameters; same damped Newton/backtracking optimizer with max 200 iterations and [-32,32] projection",
+    "adaptiveNonlatent": "per-query Dirichlet posterior initialized from directMarginal, strength=5",
+    "wrongLawControl": "context-only first-outcome prediction on the held-out noncommuting pair (2,1), with pair posterior frozen to the gate prior; no online pair swapping is allowed",
+    "conditionalEntropy": "true composed program with known law and known primitives; lower bound only"
+  },
+  "identifiability": {
+    "contextCenterRankRequired": 3,
+    "trainingContextSampleRankRequired": 3,
+    "primitiveLibraryPairwiseDistinct": true,
+    "noncommutingAnchorRequired": true,
+    "noncommutingAnchorPresent": [1, 2],
+    "noncommutingPairHeldout": [2, 1],
+    "testPairsDisjointFromAnchorPairs": true,
+    "recoveryMatching": "exact fixed-library candidate index; no label-permutation ambiguity because the library order is part of the protocol",
+    "commutingOnlyAnchorNegativeControl": "candidate pair set restricted to [[0,0],[1,1],[2,2]]; the two laws then have identical likelihood and must be AMBIGUOUS"
+  },
+  "aggregation": {
+    "primitiveRecovery": "query-level exact candidate accuracy on 120 held-out primitive queries per seed",
+    "composedAccuracy": "micro accuracy over all repeated outcomes on all five held-out composition pairs",
+    "nll": "total negative log-likelihood divided by total scored outcomes; seeds averaged equally",
+    "wrongLawAccuracy": "query-level first-outcome accuracy on the 40 held-out (2,1) queries per seed",
+    "mdl": "training total NLL converted to bits plus model description; held-out online codelength is reported separately and never enters training MDL"
+  },
+  "gates": {
+    "PrimitiveInduction": {
+      "meanHeldoutPrimitiveRecoveryMin": 0.95,
+      "allSeedRecoveryAtLeast": 0.9,
+      "collapseRateMax": 0.0,
+      "allRestartsReported": true,
+      "contextRank": 3
+    },
+    "LawInduction": {
+      "correctLawSelections": 5,
+      "commutingOnlyAnchorAmbiguousSelections": 5
+    },
+    "UnseenComposition": {
+      "meanComposedAccuracyMin": 0.9,
+      "allSeedComposedAccuracyAtLeast": 0.85,
+      "accuracyThresholdRationale": "5% label noise imposes a 0.95 Bayes accuracy ceiling; 0.90/0.85 are finite-sample gates below that ceiling, not post-result tuning",
+      "meanNllGainVsDirectMin": 0.05,
+      "allSeedNllGainsVsDirectPositive": true,
+      "allSeedMdlGainsPositive": true,
+      "wrongLawContextOnlyAccuracyAtLeastBelowTrueBy": 0.2,
+      "parameterRange": "all structured and direct parameters must lie in [-32,32] for the declared 16-bit sign+magnitude code"
+    },
+    "Leakage": {
+      "testPairsDisjoint": true,
+      "trueProgramsNotInputs": true,
+      "trueLawNotInput": true,
+      "testObservationsNotUsedForFitOrLawSelection": true,
+      "independentRngSubstreams": true
+    },
+    "Overall": "PrimitiveInduction and LawInduction and UnseenComposition and Leakage must all pass; no post-result parameter or threshold changes."
+  },
+  "mdl": {
+    "quantization": "each real parameter uses one sign bit and 15 magnitude bits over [-32,32]; 16 bits per parameter",
+    "directParameterCount": 30,
+    "structuredBits": "6*16 + 24 library + 1 law selection = 121",
+    "directBits": "30*16 = 480",
+    "libraryEncoding": "three permutations * four labels * two bits per label = 24 bits",
+    "noiseAndContextCost": "fixed shared protocol constants, excluded from candidate-specific description for both models",
+    "comparison": "training total NLL/ln2 plus description; test data never enters training MDL"
+  },
+  "boundary": "Fixed finite permutation library and two candidate composition laws. The experiment tests latent primitive selection and extrapolation to one unseen noncommuting ordered pair, not induction of the DSL, unbounded program composition, natural-language semantics, grammar/stack emergence, G2/G7, digital life, or 通用智能."
+}

@@ -1,0 +1,114 @@
+{
+  "gate": "A124_HEX7_D6_zero_structure_credit_interior_entry",
+  "scope": "finite exact-rational/quadratic-radical sign certificate only; no ODE integration, finite difference, morphology run, division, learning, training, or parameter scan",
+  "frozen_fixture": {
+    "n_material": 7,
+    "n_environment": 6,
+    "probe_mean_lifetime": 1.0,
+    "cohesive_cutoff": 1.25,
+    "source_inventory": 2.0,
+    "source_rate": 0.125,
+    "loss_rate": 0.125
+  },
+  "resource_generator": {
+    "offdiagonal_nonnegative": true,
+    "column_sums_exact": [
+      "-1/8",
+      "-1/8",
+      "-1/8",
+      "-1/8",
+      "-1/8",
+      "-1/8",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "resolvent_nonnegative": true,
+    "a_CC_exact": "192810776/314171429",
+    "a_AA_exact": "1195191782682944923110281/1668194626500180555386324",
+    "runtime_max_abs_error": 4.440892098500626e-16,
+    "derived_machine_roundoff_bound": 3.849663698929362e-13
+  },
+  "geometry_coupling": {
+    "D_C_squared_exact": "4279087803649720320*sqrt(3)/7592591292300157 + 119150211691643940864/98703686799902041",
+    "D_A_squared_exact": "1109600272690302717902531727277056*sqrt(3)/117581670223926645710137790317835 + 1902767647471969804710206089600307398735257524526834/4348239549818870164532035452150343016576384739025",
+    "47_squared_minus_D_C_squared_exact": "98886232449339667705/98703686799902041 - 4279087803649720320*sqrt(3)/7592591292300157",
+    "22_squared_minus_D_A_squared_exact": "201780294640363354923299069240458621287712689161266/4348239549818870164532035452150343016576384739025 - 1109600272690302717902531727277056*sqrt(3)/117581670223926645710137790317835",
+    "D_C_sign_proof": {
+      "A": "98886232449339667705/98703686799902041",
+      "B": "-4279087803649720320/7592591292300157",
+      "square_margin": "495016605333537243661506333229822450225/9742417787893156411089527195965681"
+    },
+    "D_A_sign_proof": {
+      "A": "201780294640363354923299069240458621287712689161266/4348239549818870164532035452150343016576384739025",
+      "B": "-1109600272690302717902531727277056/117581670223926645710137790317835",
+      "square_margin": "35664000380215125596690477316065523270133020433182214568803925426724191246417915510810283721044629956/18907187182609010671499215607381160009382190202962235112576121617139422925015002166180917357950625"
+    },
+    "D_C_decimal": 46.72592809530328,
+    "D_A_decimal": 21.305868774989808,
+    "material_endpoint_coefficients_center": [
+      "5194264320/314171429 + 411905088*sqrt(3)/24167033",
+      "77874048/24167033",
+      "77874048/24167033",
+      "77874048/24167033",
+      "77874048/24167033",
+      "77874048/24167033",
+      "77874048/24167033"
+    ],
+    "material_endpoint_coefficients_boundary": [
+      "323643575038059483228*sqrt(3)/262525907481458604335 + 1714231886976/447885968101",
+      "3702607621539948244648224/189567571193202335839355",
+      "517638716564062010968953/122661369595601511425465",
+      "1540678581041033586000996/2085243283125225694232905",
+      "892889200776890752850016/2085243283125225694232905",
+      "1540678581041033586000996/2085243283125225694232905",
+      "517638716564062010968953/122661369595601511425465"
+    ]
+  },
+  "mechanical": {
+    "kF_center_squared_exact": "39366/390625",
+    "kF_radial_squared_exact": "282123/6250000",
+    "kF_tangential_squared_exact": "177147/6250000",
+    "one_ninth_minus_kF_center_squared": "36331/3515625",
+    "one_sixteenth_minus_kF_radial_squared": "54251/3125000",
+    "one_twentyfifth_minus_kF_tangential_squared": "72853/6250000",
+    "alpha_hex7_exact": "24*(7-sqrt(13))",
+    "alpha_gt_81_square_margin": 81
+  },
+  "strict_credit_lower_bounds": {
+    "g_C_exact": "1072927088809/772861715340",
+    "g_C_decimal": 1.3882523451650004,
+    "g_C_gt": "1",
+    "g_R_exact": "680846448541510729812065089/683959796865074027708392840",
+    "g_R_decimal": 0.9954480536168452,
+    "g_R_gt": "9/10",
+    "g_T_exact": "690021518987261722866689871/683959796865074027708392840",
+    "g_T_decimal": 1.0088626877631865,
+    "g_T_gt": "1"
+  },
+  "checks": {
+    "exact_support_counts": true,
+    "metzler_offdiagonal_nonnegative": true,
+    "resource_column_sums_nonpositive": true,
+    "resolvent_entrywise_nonnegative": true,
+    "resolvent_center_diagonal_identity": true,
+    "resolvent_boundary_diagonal_identity": true,
+    "runtime_resource_generator_matches_exact_formula_to_machine_roundoff": true,
+    "D_center_lt_47_exact": true,
+    "D_boundary_lt_22_exact": true,
+    "center_probe_force_lt_one_third_exact": true,
+    "radial_probe_force_lt_one_quarter_exact": true,
+    "tangential_probe_force_lt_one_fifth_exact": true,
+    "hex7_mechanical_gap_gt_81_exact": true,
+    "g_C_gt_1_exact": true,
+    "g_R_gt_nine_tenths_exact": true,
+    "g_T_gt_1_exact": true
+  },
+  "all_three_strictly_positive_proved": true,
+  "passed": true
+}

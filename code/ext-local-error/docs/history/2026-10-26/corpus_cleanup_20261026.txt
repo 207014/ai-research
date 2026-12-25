@@ -1,0 +1,13 @@
+﻿84.07 GB	D:\语料\hf_dl
+35.91 GB	D:\语料\zh_hf
+42.29 GB	D:\语料\zh_parts_b
+8.72 GB	D:\语料\code_parts
+8.37 GB	D:\语料\en_parts
+11.65 GB	D:\语料\blocks_code0
+12.59 GB	D:\语料\blocks_code1
+9.44 GB	D:\语料\blocks_en0
+3.57 GB	D:\语料\blocks_en1
+18.47 GB	D:\语料\blocks_zh_b0
+18.37 GB	D:\语料\blocks_zh_b1
+18.62 GB	D:\语料\blocks_zh_b2
+19.01 GB	D:\语料\blocks_zh_b3

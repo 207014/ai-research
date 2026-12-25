@@ -1,0 +1,9 @@
+[package]
+name = "gpu_bench"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+bytemuck = "1"
+pollster = "0.3"
+wgpu = "0.20.1"

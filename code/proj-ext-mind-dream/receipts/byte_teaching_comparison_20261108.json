@@ -1,0 +1,83 @@
+{
+  "date": "2026-11-08",
+  "kind": "byte_teacher_missing_task_comparison",
+  "basis_commit": "f9946de",
+  "actual_failed_batch": "../work/byte_learning/byte-copy-batch-001/result.json",
+  "read_only_analysis": "../work/byte_learning/byte-copy-batch-001/completion_analysis.json",
+  "confirmed": {
+    "all_evaluations": 128,
+    "evaluations_with_comparison_value": 0,
+    "task_worse_trials_retained": [
+      {
+        "comparison": {
+          "step": 7544,
+          "actual_output": null,
+          "actual_score": -1.0,
+          "baseline_output": 222,
+          "baseline_score": 0.0
+        },
+        "growth_receipt": {
+          "accepted": true,
+          "baseline_loss": "4542602084684439149/2500000000000000000",
+          "certified": false,
+          "cost": "2934085/262144",
+          "evidence_kind": "same-experience-prediction-loss",
+          "expected_feedbacks": 1,
+          "feedbacks": 1,
+          "neutral": true,
+          "observed_improvement": false,
+          "operations_digest": "aaaa6d7995fb152b118aad94b0a073ed076d8832c458346baf06a163d5b5e4cf",
+          "samples": 2,
+          "source": "short_code_enumeration",
+          "start_step": 7543,
+          "status": "TRIAL_RETAINED",
+          "trial_loss": "4542602084684439149/2500000000000000000"
+        }
+      },
+      {
+        "comparison": {
+          "step": 7663,
+          "actual_output": null,
+          "actual_score": -1.0,
+          "baseline_output": 255,
+          "baseline_score": -0.5
+        },
+        "growth_receipt": {
+          "accepted": true,
+          "baseline_loss": "20007412507150779987/10000000000000000000",
+          "certified": false,
+          "cost": "3553241/262144",
+          "evidence_kind": "same-experience-prediction-loss",
+          "expected_feedbacks": 1,
+          "feedbacks": 1,
+          "neutral": true,
+          "observed_improvement": false,
+          "operations_digest": "297897fc3a8b826060fb2dea76536cc54d5ed68d31a04c0e66d7ab4177ecb936",
+          "samples": 2,
+          "source": "short_code_enumeration",
+          "start_step": 7662,
+          "status": "TRIAL_RETAINED",
+          "trial_loss": "20007412507150779987/10000000000000000000"
+        }
+      }
+    ],
+    "reason": "The selected legacy byte-copy entry omitted comparison_value in both its teacher model and actual feedback call. Runtime therefore used prediction loss alone. C1 already used same-input task score first."
+  },
+  "fix": "Pass the existing same-input byte-copy comparison score in the teacher model and real feedback call, using actual_score for both action sets. No new Core rule, growth threshold or proof admission.",
+  "verification": {
+    "unique_cases_passed": 5,
+    "cases": [
+      "byte teacher rejects task-worse selection with identical prediction losses",
+      "multi-lesson single epoch and trials",
+      "multi-lesson restart",
+      "presence-to-copy log handoff and restart",
+      "teacher law, prior support and explicit proof frontier"
+    ],
+    "fixture_correction": "Initial new fixture omitted action. prefix on baseline emissions; corrected fixture only and reran that case.",
+    "full_suite_run": false
+  },
+  "source_sha256": "04734f2491c521b298c11e8cefa8efeea6687d28264770ea9b53631b96720045",
+  "formal_subject_modified_by_fix": false,
+  "additional_training_started": false,
+  "outcome_claim": "The interface is repaired; the recorded 128-lesson batch remains a failed exact-copy result."
+}

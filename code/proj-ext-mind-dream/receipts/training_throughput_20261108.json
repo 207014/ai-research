@@ -1,0 +1,73 @@
+{
+  "date": "2026-11-08",
+  "kind": "training_throughput_repair",
+  "git_base": "b772098f3dbd14be3a5ae458a8d74c8dc65e64e7",
+  "source_sha256": {
+    "mind_seed/__init__.py": "ee8286d24817ecb5874a8bd410a57df6fff91e98e9bb309f4653f7fe6bbe6a8b",
+    "mind_seed/checkpoint.py": "ac238098eb49a24ecc6c88ef5dfe1f98e9825519ef00998996d36103a2eda6c9",
+    "mind_seed/cli.py": "96baf3e70b7f8f6cf7b3ea8b8e2a93b12d1336c96915189d973c6af56d5e1912",
+    "mind_seed/core.py": "c48bcbc17b97619c44d7f86d9b9e71b296ecae759aa728fa9b03b3002ab10d79",
+    "mind_seed/experience.py": "b7dcadf8596e30c4ea32437195aaa27e02abd2090454d749609e95106fa4ce39",
+    "mind_seed/future.py": "e357b5e2d731a572aabe1cc6b74524a6fb7e98fe48fc7a28c60cc27b9b3c1a83",
+    "mind_seed/gate.py": "2ab7efbce7b5016a84dd5f7a48b303af994281e50f0f3bcb032123462fad2e4e",
+    "mind_seed/machine.py": "0ba8b223d2b570eeb4c67a1c04f7162e0bc3e8b1470129d1c200048cc2ea02ff",
+    "mind_seed/organ.py": "f6a160a610bfbb9e162ececa5c58a176d7d4e14dd53c5153c9d3d2c7faa23d0d",
+    "mind_seed/runtime.py": "5937d3ab12c871d1b148507d4c093abde93d05bdb8a791ad1fdff42db6bc798b",
+    "mind_seed/schema.py": "49de15cff0dbd01d812a4c8c6b3d07a0dbf3f602c2716a1df9a841743ed9c5c2",
+    "scripts/analyze_representation.py": "ba13730e9675e808aa0dd72bb4741877b637f57108d43bd29cec514abad95200",
+    "scripts/continuation_acceptance.py": "2ddf9bebde9f0d9410ab46f3b3adaa861548e71767a87fc5a8768a19b5b2b0dc",
+    "scripts/measure_execution.py": "3e96311968b3e48cfae05bb8ac916fdbede173030438f2e5d2548212bb381e19",
+    "scripts/sequence_acceptance.py": "53eed9cb2d80d75a1c6f1a8cbe3446b77459ad48c20047f2bb5a132b980b3a99",
+    "scripts/sequence_formal.py": "d8030eb7c861a0dac6d52e6a04ed90060b931641cb39cd225d35d061763e9558",
+    "scripts/teach.py": "adcc6afc45154d529968c4c5617ae2b6c99963068567ca2fa7269c9e04cb06ba",
+    "scripts/verify_seed.py": "f4e5aea67f060d451aa41cd7ccf06dce86d1cc650f83b3b5cac470eee6d12463",
+    "scripts/verify_seed_rules.py": "f65832e690439d4eb5bfd211a9fa2c15194078af4858a23c371085b7c7b087f6"
+  },
+  "changes": [
+    "Use exact FrozenJSON byte_length instead of thawing/encoding whole state for each experience capacity query",
+    "Reuse one snapshot-bound growth baseline object across successful commits; clone it for each staged update and copy current life; clear cache on restart or mismatched snapshot",
+    "Copy-teacher log handoff floor prevents relabeling previous-course receipts and persists across restart"
+  ],
+  "mechanisms_preserved": [
+    "same formal subject",
+    "ordinary learning",
+    "exploration",
+    "growth trials and withdrawal",
+    "real-life receipts on rollback",
+    "atomic journal and restart validation",
+    "resource grants"
+  ],
+  "verification": {
+    "unique_related_cases_passed": 47,
+    "scope": "test_open_core.py, test_open_growth_runtime.py; three byte-teaching cases and explicit future proof frontier",
+    "runs": [
+      {
+        "passed": 41,
+        "failed": 2,
+        "failure": "new fixture used encoding_capacity=50000 below permitted minimum; corrected fixture only"
+      },
+      {
+        "passed": 7,
+        "failed": 1,
+        "failure": "new C1 fixture had 2 instead of required 5 transition-covering interactions; corrected fixture only"
+      },
+      {
+        "passed": 1,
+        "failed": 0
+      },
+      {
+        "passed": 3,
+        "failed": 0,
+        "reason": "persist byte-log handoff floor across restart"
+      }
+    ],
+    "full_suite_run": false
+  },
+  "profiling": {
+    "before": "../work/training_throughput/20261108/components_before.json",
+    "after": "../work/training_throughput/20261108/components_after.json",
+    "component_only": true,
+    "formal_subject_written_by_profile": false
+  },
+  "formal_training_request": "../work/byte_learning/byte-copy-batch-001/request.json"
+}

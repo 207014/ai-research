@@ -1,0 +1,440 @@
+{"idx":0,"name":"hc_mixed-0","ne":[2048,15,1,1],"file":"00000_hc_mixed_0.f32"}
+{"idx":1,"name":"v_conv_predelta-0","ne":[128,32,15,1],"file":"00001_v_conv_predelta_0.f32"}
+{"idx":2,"name":"q_conv_predelta-0","ne":[128,16,15,1],"file":"00002_q_conv_predelta_0.f32"}
+{"idx":3,"name":"k_conv_predelta-0","ne":[128,16,15,1],"file":"00003_k_conv_predelta_0.f32"}
+{"idx":4,"name":"gate-0","ne":[32,15,1,1],"file":"00004_gate_0.f32"}
+{"idx":5,"name":"gate-0 (reshaped)","ne":[1,32,15,1],"file":"00005_gate_0__reshaped_.f32"}
+{"idx":6,"name":"z-0","ne":[4096,15,1,1],"file":"00006_z_0.f32"}
+{"idx":7,"name":"z-0 (view)","ne":[128,32,15,1],"file":"00007_z_0__view_.f32"}
+{"idx":8,"name":"beta_sigmoid-0","ne":[1,32,15,1],"file":"00008_beta_sigmoid_0.f32"}
+{"idx":9,"name":"final_output-0","ne":[4096,15,1,1],"file":"00009_final_output_0.f32"}
+{"idx":10,"name":"linear_attn_out-0","ne":[2048,15,1,1],"file":"00010_linear_attn_out_0.f32"}
+{"idx":11,"name":"hc_mixed-0","ne":[2048,15,1,1],"file":"00011_hc_mixed_0.f32"}
+{"idx":12,"name":"hc_mixed-0 (reshaped)","ne":[2048,1,15,1],"file":"00012_hc_mixed_0__reshaped_.f32"}
+{"idx":13,"name":"hc_mixed-1","ne":[2048,15,1,1],"file":"00013_hc_mixed_1.f32"}
+{"idx":14,"name":"v_conv_predelta-1","ne":[128,32,15,1],"file":"00014_v_conv_predelta_1.f32"}
+{"idx":15,"name":"q_conv_predelta-1","ne":[128,16,15,1],"file":"00015_q_conv_predelta_1.f32"}
+{"idx":16,"name":"k_conv_predelta-1","ne":[128,16,15,1],"file":"00016_k_conv_predelta_1.f32"}
+{"idx":17,"name":"gate-1","ne":[32,15,1,1],"file":"00017_gate_1.f32"}
+{"idx":18,"name":"gate-1 (reshaped)","ne":[1,32,15,1],"file":"00018_gate_1__reshaped_.f32"}
+{"idx":19,"name":"z-1","ne":[4096,15,1,1],"file":"00019_z_1.f32"}
+{"idx":20,"name":"z-1 (view)","ne":[128,32,15,1],"file":"00020_z_1__view_.f32"}
+{"idx":21,"name":"beta_sigmoid-1","ne":[1,32,15,1],"file":"00021_beta_sigmoid_1.f32"}
+{"idx":22,"name":"final_output-1","ne":[4096,15,1,1],"file":"00022_final_output_1.f32"}
+{"idx":23,"name":"linear_attn_out-1","ne":[2048,15,1,1],"file":"00023_linear_attn_out_1.f32"}
+{"idx":24,"name":"hc_mixed-1","ne":[2048,15,1,1],"file":"00024_hc_mixed_1.f32"}
+{"idx":25,"name":"hc_mixed-1 (reshaped)","ne":[2048,1,15,1],"file":"00025_hc_mixed_1__reshaped_.f32"}
+{"idx":26,"name":"hc_mixed-2","ne":[2048,15,1,1],"file":"00026_hc_mixed_2.f32"}
+{"idx":27,"name":"v_conv_predelta-2","ne":[128,32,15,1],"file":"00027_v_conv_predelta_2.f32"}
+{"idx":28,"name":"q_conv_predelta-2","ne":[128,16,15,1],"file":"00028_q_conv_predelta_2.f32"}
+{"idx":29,"name":"k_conv_predelta-2","ne":[128,16,15,1],"file":"00029_k_conv_predelta_2.f32"}
+{"idx":30,"name":"gate-2","ne":[32,15,1,1],"file":"00030_gate_2.f32"}
+{"idx":31,"name":"gate-2 (reshaped)","ne":[1,32,15,1],"file":"00031_gate_2__reshaped_.f32"}
+{"idx":32,"name":"z-2","ne":[4096,15,1,1],"file":"00032_z_2.f32"}
+{"idx":33,"name":"z-2 (view)","ne":[128,32,15,1],"file":"00033_z_2__view_.f32"}
+{"idx":34,"name":"beta_sigmoid-2","ne":[1,32,15,1],"file":"00034_beta_sigmoid_2.f32"}
+{"idx":35,"name":"final_output-2","ne":[4096,15,1,1],"file":"00035_final_output_2.f32"}
+{"idx":36,"name":"linear_attn_out-2","ne":[2048,15,1,1],"file":"00036_linear_attn_out_2.f32"}
+{"idx":37,"name":"hc_mixed-2","ne":[2048,15,1,1],"file":"00037_hc_mixed_2.f32"}
+{"idx":38,"name":"hc_mixed-2 (reshaped)","ne":[2048,1,15,1],"file":"00038_hc_mixed_2__reshaped_.f32"}
+{"idx":39,"name":"hc_mixed-3","ne":[2048,15,1,1],"file":"00039_hc_mixed_3.f32"}
+{"idx":40,"name":"gate_reshaped-3","ne":[4096,15,1,1],"file":"00040_gate_reshaped_3.f32"}
+{"idx":41,"name":"gate_sigmoid-3","ne":[4096,15,1,1],"file":"00041_gate_sigmoid_3.f32"}
+{"idx":42,"name":"hc_mixed-3","ne":[2048,15,1,1],"file":"00042_hc_mixed_3.f32"}
+{"idx":43,"name":"hc_mixed-3 (reshaped)","ne":[2048,1,15,1],"file":"00043_hc_mixed_3__reshaped_.f32"}
+{"idx":44,"name":"hc_mixed-4","ne":[2048,15,1,1],"file":"00044_hc_mixed_4.f32"}
+{"idx":45,"name":"v_conv_predelta-4","ne":[128,32,15,1],"file":"00045_v_conv_predelta_4.f32"}
+{"idx":46,"name":"q_conv_predelta-4","ne":[128,16,15,1],"file":"00046_q_conv_predelta_4.f32"}
+{"idx":47,"name":"k_conv_predelta-4","ne":[128,16,15,1],"file":"00047_k_conv_predelta_4.f32"}
+{"idx":48,"name":"gate-4","ne":[32,15,1,1],"file":"00048_gate_4.f32"}
+{"idx":49,"name":"gate-4 (reshaped)","ne":[1,32,15,1],"file":"00049_gate_4__reshaped_.f32"}
+{"idx":50,"name":"z-4","ne":[4096,15,1,1],"file":"00050_z_4.f32"}
+{"idx":51,"name":"z-4 (view)","ne":[128,32,15,1],"file":"00051_z_4__view_.f32"}
+{"idx":52,"name":"beta_sigmoid-4","ne":[1,32,15,1],"file":"00052_beta_sigmoid_4.f32"}
+{"idx":53,"name":"final_output-4","ne":[4096,15,1,1],"file":"00053_final_output_4.f32"}
+{"idx":54,"name":"linear_attn_out-4","ne":[2048,15,1,1],"file":"00054_linear_attn_out_4.f32"}
+{"idx":55,"name":"hc_mixed-4","ne":[2048,15,1,1],"file":"00055_hc_mixed_4.f32"}
+{"idx":56,"name":"hc_mixed-4 (reshaped)","ne":[2048,1,15,1],"file":"00056_hc_mixed_4__reshaped_.f32"}
+{"idx":57,"name":"hc_mixed-5","ne":[2048,15,1,1],"file":"00057_hc_mixed_5.f32"}
+{"idx":58,"name":"v_conv_predelta-5","ne":[128,32,15,1],"file":"00058_v_conv_predelta_5.f32"}
+{"idx":59,"name":"q_conv_predelta-5","ne":[128,16,15,1],"file":"00059_q_conv_predelta_5.f32"}
+{"idx":60,"name":"k_conv_predelta-5","ne":[128,16,15,1],"file":"00060_k_conv_predelta_5.f32"}
+{"idx":61,"name":"gate-5","ne":[32,15,1,1],"file":"00061_gate_5.f32"}
+{"idx":62,"name":"gate-5 (reshaped)","ne":[1,32,15,1],"file":"00062_gate_5__reshaped_.f32"}
+{"idx":63,"name":"z-5","ne":[4096,15,1,1],"file":"00063_z_5.f32"}
+{"idx":64,"name":"z-5 (view)","ne":[128,32,15,1],"file":"00064_z_5__view_.f32"}
+{"idx":65,"name":"beta_sigmoid-5","ne":[1,32,15,1],"file":"00065_beta_sigmoid_5.f32"}
+{"idx":66,"name":"final_output-5","ne":[4096,15,1,1],"file":"00066_final_output_5.f32"}
+{"idx":67,"name":"linear_attn_out-5","ne":[2048,15,1,1],"file":"00067_linear_attn_out_5.f32"}
+{"idx":68,"name":"hc_mixed-5","ne":[2048,15,1,1],"file":"00068_hc_mixed_5.f32"}
+{"idx":69,"name":"hc_mixed-5 (reshaped)","ne":[2048,1,15,1],"file":"00069_hc_mixed_5__reshaped_.f32"}
+{"idx":70,"name":"hc_mixed-6","ne":[2048,15,1,1],"file":"00070_hc_mixed_6.f32"}
+{"idx":71,"name":"v_conv_predelta-6","ne":[128,32,15,1],"file":"00071_v_conv_predelta_6.f32"}
+{"idx":72,"name":"q_conv_predelta-6","ne":[128,16,15,1],"file":"00072_q_conv_predelta_6.f32"}
+{"idx":73,"name":"k_conv_predelta-6","ne":[128,16,15,1],"file":"00073_k_conv_predelta_6.f32"}
+{"idx":74,"name":"gate-6","ne":[32,15,1,1],"file":"00074_gate_6.f32"}
+{"idx":75,"name":"gate-6 (reshaped)","ne":[1,32,15,1],"file":"00075_gate_6__reshaped_.f32"}
+{"idx":76,"name":"z-6","ne":[4096,15,1,1],"file":"00076_z_6.f32"}
+{"idx":77,"name":"z-6 (view)","ne":[128,32,15,1],"file":"00077_z_6__view_.f32"}
+{"idx":78,"name":"beta_sigmoid-6","ne":[1,32,15,1],"file":"00078_beta_sigmoid_6.f32"}
+{"idx":79,"name":"final_output-6","ne":[4096,15,1,1],"file":"00079_final_output_6.f32"}
+{"idx":80,"name":"linear_attn_out-6","ne":[2048,15,1,1],"file":"00080_linear_attn_out_6.f32"}
+{"idx":81,"name":"hc_mixed-6","ne":[2048,15,1,1],"file":"00081_hc_mixed_6.f32"}
+{"idx":82,"name":"hc_mixed-6 (reshaped)","ne":[2048,1,15,1],"file":"00082_hc_mixed_6__reshaped_.f32"}
+{"idx":83,"name":"hc_mixed-7","ne":[2048,15,1,1],"file":"00083_hc_mixed_7.f32"}
+{"idx":84,"name":"gate_reshaped-7","ne":[4096,15,1,1],"file":"00084_gate_reshaped_7.f32"}
+{"idx":85,"name":"gate_sigmoid-7","ne":[4096,15,1,1],"file":"00085_gate_sigmoid_7.f32"}
+{"idx":86,"name":"hc_mixed-7","ne":[2048,15,1,1],"file":"00086_hc_mixed_7.f32"}
+{"idx":87,"name":"hc_mixed-7 (reshaped)","ne":[2048,1,15,1],"file":"00087_hc_mixed_7__reshaped_.f32"}
+{"idx":88,"name":"hc_mixed-8","ne":[2048,15,1,1],"file":"00088_hc_mixed_8.f32"}
+{"idx":89,"name":"v_conv_predelta-8","ne":[128,32,15,1],"file":"00089_v_conv_predelta_8.f32"}
+{"idx":90,"name":"q_conv_predelta-8","ne":[128,16,15,1],"file":"00090_q_conv_predelta_8.f32"}
+{"idx":91,"name":"k_conv_predelta-8","ne":[128,16,15,1],"file":"00091_k_conv_predelta_8.f32"}
+{"idx":92,"name":"gate-8","ne":[32,15,1,1],"file":"00092_gate_8.f32"}
+{"idx":93,"name":"gate-8 (reshaped)","ne":[1,32,15,1],"file":"00093_gate_8__reshaped_.f32"}
+{"idx":94,"name":"z-8","ne":[4096,15,1,1],"file":"00094_z_8.f32"}
+{"idx":95,"name":"z-8 (view)","ne":[128,32,15,1],"file":"00095_z_8__view_.f32"}
+{"idx":96,"name":"beta_sigmoid-8","ne":[1,32,15,1],"file":"00096_beta_sigmoid_8.f32"}
+{"idx":97,"name":"final_output-8","ne":[4096,15,1,1],"file":"00097_final_output_8.f32"}
+{"idx":98,"name":"linear_attn_out-8","ne":[2048,15,1,1],"file":"00098_linear_attn_out_8.f32"}
+{"idx":99,"name":"hc_mixed-8","ne":[2048,15,1,1],"file":"00099_hc_mixed_8.f32"}
+{"idx":100,"name":"hc_mixed-8 (reshaped)","ne":[2048,1,15,1],"file":"00100_hc_mixed_8__reshaped_.f32"}
+{"idx":101,"name":"hc_mixed-9","ne":[2048,15,1,1],"file":"00101_hc_mixed_9.f32"}
+{"idx":102,"name":"v_conv_predelta-9","ne":[128,32,15,1],"file":"00102_v_conv_predelta_9.f32"}
+{"idx":103,"name":"q_conv_predelta-9","ne":[128,16,15,1],"file":"00103_q_conv_predelta_9.f32"}
+{"idx":104,"name":"k_conv_predelta-9","ne":[128,16,15,1],"file":"00104_k_conv_predelta_9.f32"}
+{"idx":105,"name":"gate-9","ne":[32,15,1,1],"file":"00105_gate_9.f32"}
+{"idx":106,"name":"gate-9 (reshaped)","ne":[1,32,15,1],"file":"00106_gate_9__reshaped_.f32"}
+{"idx":107,"name":"z-9","ne":[4096,15,1,1],"file":"00107_z_9.f32"}
+{"idx":108,"name":"z-9 (view)","ne":[128,32,15,1],"file":"00108_z_9__view_.f32"}
+{"idx":109,"name":"beta_sigmoid-9","ne":[1,32,15,1],"file":"00109_beta_sigmoid_9.f32"}
+{"idx":110,"name":"final_output-9","ne":[4096,15,1,1],"file":"00110_final_output_9.f32"}
+{"idx":111,"name":"linear_attn_out-9","ne":[2048,15,1,1],"file":"00111_linear_attn_out_9.f32"}
+{"idx":112,"name":"hc_mixed-9","ne":[2048,15,1,1],"file":"00112_hc_mixed_9.f32"}
+{"idx":113,"name":"hc_mixed-9 (reshaped)","ne":[2048,1,15,1],"file":"00113_hc_mixed_9__reshaped_.f32"}
+{"idx":114,"name":"hc_mixed-10","ne":[2048,15,1,1],"file":"00114_hc_mixed_10.f32"}
+{"idx":115,"name":"v_conv_predelta-10","ne":[128,32,15,1],"file":"00115_v_conv_predelta_10.f32"}
+{"idx":116,"name":"q_conv_predelta-10","ne":[128,16,15,1],"file":"00116_q_conv_predelta_10.f32"}
+{"idx":117,"name":"k_conv_predelta-10","ne":[128,16,15,1],"file":"00117_k_conv_predelta_10.f32"}
+{"idx":118,"name":"gate-10","ne":[32,15,1,1],"file":"00118_gate_10.f32"}
+{"idx":119,"name":"gate-10 (reshaped)","ne":[1,32,15,1],"file":"00119_gate_10__reshaped_.f32"}
+{"idx":120,"name":"z-10","ne":[4096,15,1,1],"file":"00120_z_10.f32"}
+{"idx":121,"name":"z-10 (view)","ne":[128,32,15,1],"file":"00121_z_10__view_.f32"}
+{"idx":122,"name":"beta_sigmoid-10","ne":[1,32,15,1],"file":"00122_beta_sigmoid_10.f32"}
+{"idx":123,"name":"final_output-10","ne":[4096,15,1,1],"file":"00123_final_output_10.f32"}
+{"idx":124,"name":"linear_attn_out-10","ne":[2048,15,1,1],"file":"00124_linear_attn_out_10.f32"}
+{"idx":125,"name":"hc_mixed-10","ne":[2048,15,1,1],"file":"00125_hc_mixed_10.f32"}
+{"idx":126,"name":"hc_mixed-10 (reshaped)","ne":[2048,1,15,1],"file":"00126_hc_mixed_10__reshaped_.f32"}
+{"idx":127,"name":"hc_mixed-11","ne":[2048,15,1,1],"file":"00127_hc_mixed_11.f32"}
+{"idx":128,"name":"gate_reshaped-11","ne":[4096,15,1,1],"file":"00128_gate_reshaped_11.f32"}
+{"idx":129,"name":"gate_sigmoid-11","ne":[4096,15,1,1],"file":"00129_gate_sigmoid_11.f32"}
+{"idx":130,"name":"hc_mixed-11","ne":[2048,15,1,1],"file":"00130_hc_mixed_11.f32"}
+{"idx":131,"name":"hc_mixed-11 (reshaped)","ne":[2048,1,15,1],"file":"00131_hc_mixed_11__reshaped_.f32"}
+{"idx":132,"name":"hc_mixed-12","ne":[2048,15,1,1],"file":"00132_hc_mixed_12.f32"}
+{"idx":133,"name":"v_conv_predelta-12","ne":[128,32,15,1],"file":"00133_v_conv_predelta_12.f32"}
+{"idx":134,"name":"q_conv_predelta-12","ne":[128,16,15,1],"file":"00134_q_conv_predelta_12.f32"}
+{"idx":135,"name":"k_conv_predelta-12","ne":[128,16,15,1],"file":"00135_k_conv_predelta_12.f32"}
+{"idx":136,"name":"gate-12","ne":[32,15,1,1],"file":"00136_gate_12.f32"}
+{"idx":137,"name":"gate-12 (reshaped)","ne":[1,32,15,1],"file":"00137_gate_12__reshaped_.f32"}
+{"idx":138,"name":"z-12","ne":[4096,15,1,1],"file":"00138_z_12.f32"}
+{"idx":139,"name":"z-12 (view)","ne":[128,32,15,1],"file":"00139_z_12__view_.f32"}
+{"idx":140,"name":"beta_sigmoid-12","ne":[1,32,15,1],"file":"00140_beta_sigmoid_12.f32"}
+{"idx":141,"name":"final_output-12","ne":[4096,15,1,1],"file":"00141_final_output_12.f32"}
+{"idx":142,"name":"linear_attn_out-12","ne":[2048,15,1,1],"file":"00142_linear_attn_out_12.f32"}
+{"idx":143,"name":"hc_mixed-12","ne":[2048,15,1,1],"file":"00143_hc_mixed_12.f32"}
+{"idx":144,"name":"hc_mixed-12 (reshaped)","ne":[2048,1,15,1],"file":"00144_hc_mixed_12__reshaped_.f32"}
+{"idx":145,"name":"hc_mixed-13","ne":[2048,15,1,1],"file":"00145_hc_mixed_13.f32"}
+{"idx":146,"name":"v_conv_predelta-13","ne":[128,32,15,1],"file":"00146_v_conv_predelta_13.f32"}
+{"idx":147,"name":"q_conv_predelta-13","ne":[128,16,15,1],"file":"00147_q_conv_predelta_13.f32"}
+{"idx":148,"name":"k_conv_predelta-13","ne":[128,16,15,1],"file":"00148_k_conv_predelta_13.f32"}
+{"idx":149,"name":"gate-13","ne":[32,15,1,1],"file":"00149_gate_13.f32"}
+{"idx":150,"name":"gate-13 (reshaped)","ne":[1,32,15,1],"file":"00150_gate_13__reshaped_.f32"}
+{"idx":151,"name":"z-13","ne":[4096,15,1,1],"file":"00151_z_13.f32"}
+{"idx":152,"name":"z-13 (view)","ne":[128,32,15,1],"file":"00152_z_13__view_.f32"}
+{"idx":153,"name":"beta_sigmoid-13","ne":[1,32,15,1],"file":"00153_beta_sigmoid_13.f32"}
+{"idx":154,"name":"final_output-13","ne":[4096,15,1,1],"file":"00154_final_output_13.f32"}
+{"idx":155,"name":"linear_attn_out-13","ne":[2048,15,1,1],"file":"00155_linear_attn_out_13.f32"}
+{"idx":156,"name":"hc_mixed-13","ne":[2048,15,1,1],"file":"00156_hc_mixed_13.f32"}
+{"idx":157,"name":"hc_mixed-13 (reshaped)","ne":[2048,1,15,1],"file":"00157_hc_mixed_13__reshaped_.f32"}
+{"idx":158,"name":"hc_mixed-14","ne":[2048,15,1,1],"file":"00158_hc_mixed_14.f32"}
+{"idx":159,"name":"v_conv_predelta-14","ne":[128,32,15,1],"file":"00159_v_conv_predelta_14.f32"}
+{"idx":160,"name":"q_conv_predelta-14","ne":[128,16,15,1],"file":"00160_q_conv_predelta_14.f32"}
+{"idx":161,"name":"k_conv_predelta-14","ne":[128,16,15,1],"file":"00161_k_conv_predelta_14.f32"}
+{"idx":162,"name":"gate-14","ne":[32,15,1,1],"file":"00162_gate_14.f32"}
+{"idx":163,"name":"gate-14 (reshaped)","ne":[1,32,15,1],"file":"00163_gate_14__reshaped_.f32"}
+{"idx":164,"name":"z-14","ne":[4096,15,1,1],"file":"00164_z_14.f32"}
+{"idx":165,"name":"z-14 (view)","ne":[128,32,15,1],"file":"00165_z_14__view_.f32"}
+{"idx":166,"name":"beta_sigmoid-14","ne":[1,32,15,1],"file":"00166_beta_sigmoid_14.f32"}
+{"idx":167,"name":"final_output-14","ne":[4096,15,1,1],"file":"00167_final_output_14.f32"}
+{"idx":168,"name":"linear_attn_out-14","ne":[2048,15,1,1],"file":"00168_linear_attn_out_14.f32"}
+{"idx":169,"name":"hc_mixed-14","ne":[2048,15,1,1],"file":"00169_hc_mixed_14.f32"}
+{"idx":170,"name":"hc_mixed-14 (reshaped)","ne":[2048,1,15,1],"file":"00170_hc_mixed_14__reshaped_.f32"}
+{"idx":171,"name":"hc_mixed-15","ne":[2048,15,1,1],"file":"00171_hc_mixed_15.f32"}
+{"idx":172,"name":"gate_reshaped-15","ne":[4096,15,1,1],"file":"00172_gate_reshaped_15.f32"}
+{"idx":173,"name":"gate_sigmoid-15","ne":[4096,15,1,1],"file":"00173_gate_sigmoid_15.f32"}
+{"idx":174,"name":"hc_mixed-15","ne":[2048,15,1,1],"file":"00174_hc_mixed_15.f32"}
+{"idx":175,"name":"hc_mixed-15 (reshaped)","ne":[2048,1,15,1],"file":"00175_hc_mixed_15__reshaped_.f32"}
+{"idx":176,"name":"hc_mixed-16","ne":[2048,15,1,1],"file":"00176_hc_mixed_16.f32"}
+{"idx":177,"name":"v_conv_predelta-16","ne":[128,32,15,1],"file":"00177_v_conv_predelta_16.f32"}
+{"idx":178,"name":"q_conv_predelta-16","ne":[128,16,15,1],"file":"00178_q_conv_predelta_16.f32"}
+{"idx":179,"name":"k_conv_predelta-16","ne":[128,16,15,1],"file":"00179_k_conv_predelta_16.f32"}
+{"idx":180,"name":"gate-16","ne":[32,15,1,1],"file":"00180_gate_16.f32"}
+{"idx":181,"name":"gate-16 (reshaped)","ne":[1,32,15,1],"file":"00181_gate_16__reshaped_.f32"}
+{"idx":182,"name":"z-16","ne":[4096,15,1,1],"file":"00182_z_16.f32"}
+{"idx":183,"name":"z-16 (view)","ne":[128,32,15,1],"file":"00183_z_16__view_.f32"}
+{"idx":184,"name":"beta_sigmoid-16","ne":[1,32,15,1],"file":"00184_beta_sigmoid_16.f32"}
+{"idx":185,"name":"final_output-16","ne":[4096,15,1,1],"file":"00185_final_output_16.f32"}
+{"idx":186,"name":"linear_attn_out-16","ne":[2048,15,1,1],"file":"00186_linear_attn_out_16.f32"}
+{"idx":187,"name":"hc_mixed-16","ne":[2048,15,1,1],"file":"00187_hc_mixed_16.f32"}
+{"idx":188,"name":"hc_mixed-16 (reshaped)","ne":[2048,1,15,1],"file":"00188_hc_mixed_16__reshaped_.f32"}
+{"idx":189,"name":"hc_mixed-17","ne":[2048,15,1,1],"file":"00189_hc_mixed_17.f32"}
+{"idx":190,"name":"v_conv_predelta-17","ne":[128,32,15,1],"file":"00190_v_conv_predelta_17.f32"}
+{"idx":191,"name":"q_conv_predelta-17","ne":[128,16,15,1],"file":"00191_q_conv_predelta_17.f32"}
+{"idx":192,"name":"k_conv_predelta-17","ne":[128,16,15,1],"file":"00192_k_conv_predelta_17.f32"}
+{"idx":193,"name":"gate-17","ne":[32,15,1,1],"file":"00193_gate_17.f32"}
+{"idx":194,"name":"gate-17 (reshaped)","ne":[1,32,15,1],"file":"00194_gate_17__reshaped_.f32"}
+{"idx":195,"name":"z-17","ne":[4096,15,1,1],"file":"00195_z_17.f32"}
+{"idx":196,"name":"z-17 (view)","ne":[128,32,15,1],"file":"00196_z_17__view_.f32"}
+{"idx":197,"name":"beta_sigmoid-17","ne":[1,32,15,1],"file":"00197_beta_sigmoid_17.f32"}
+{"idx":198,"name":"final_output-17","ne":[4096,15,1,1],"file":"00198_final_output_17.f32"}
+{"idx":199,"name":"linear_attn_out-17","ne":[2048,15,1,1],"file":"00199_linear_attn_out_17.f32"}
+{"idx":200,"name":"hc_mixed-17","ne":[2048,15,1,1],"file":"00200_hc_mixed_17.f32"}
+{"idx":201,"name":"hc_mixed-17 (reshaped)","ne":[2048,1,15,1],"file":"00201_hc_mixed_17__reshaped_.f32"}
+{"idx":202,"name":"hc_mixed-18","ne":[2048,15,1,1],"file":"00202_hc_mixed_18.f32"}
+{"idx":203,"name":"v_conv_predelta-18","ne":[128,32,15,1],"file":"00203_v_conv_predelta_18.f32"}
+{"idx":204,"name":"q_conv_predelta-18","ne":[128,16,15,1],"file":"00204_q_conv_predelta_18.f32"}
+{"idx":205,"name":"k_conv_predelta-18","ne":[128,16,15,1],"file":"00205_k_conv_predelta_18.f32"}
+{"idx":206,"name":"gate-18","ne":[32,15,1,1],"file":"00206_gate_18.f32"}
+{"idx":207,"name":"gate-18 (reshaped)","ne":[1,32,15,1],"file":"00207_gate_18__reshaped_.f32"}
+{"idx":208,"name":"z-18","ne":[4096,15,1,1],"file":"00208_z_18.f32"}
+{"idx":209,"name":"z-18 (view)","ne":[128,32,15,1],"file":"00209_z_18__view_.f32"}
+{"idx":210,"name":"beta_sigmoid-18","ne":[1,32,15,1],"file":"00210_beta_sigmoid_18.f32"}
+{"idx":211,"name":"final_output-18","ne":[4096,15,1,1],"file":"00211_final_output_18.f32"}
+{"idx":212,"name":"linear_attn_out-18","ne":[2048,15,1,1],"file":"00212_linear_attn_out_18.f32"}
+{"idx":213,"name":"hc_mixed-18","ne":[2048,15,1,1],"file":"00213_hc_mixed_18.f32"}
+{"idx":214,"name":"hc_mixed-18 (reshaped)","ne":[2048,1,15,1],"file":"00214_hc_mixed_18__reshaped_.f32"}
+{"idx":215,"name":"hc_mixed-19","ne":[2048,15,1,1],"file":"00215_hc_mixed_19.f32"}
+{"idx":216,"name":"gate_reshaped-19","ne":[4096,15,1,1],"file":"00216_gate_reshaped_19.f32"}
+{"idx":217,"name":"gate_sigmoid-19","ne":[4096,15,1,1],"file":"00217_gate_sigmoid_19.f32"}
+{"idx":218,"name":"hc_mixed-19","ne":[2048,15,1,1],"file":"00218_hc_mixed_19.f32"}
+{"idx":219,"name":"hc_mixed-19 (reshaped)","ne":[2048,1,15,1],"file":"00219_hc_mixed_19__reshaped_.f32"}
+{"idx":220,"name":"hc_mixed-20","ne":[2048,15,1,1],"file":"00220_hc_mixed_20.f32"}
+{"idx":221,"name":"v_conv_predelta-20","ne":[128,32,15,1],"file":"00221_v_conv_predelta_20.f32"}
+{"idx":222,"name":"q_conv_predelta-20","ne":[128,16,15,1],"file":"00222_q_conv_predelta_20.f32"}
+{"idx":223,"name":"k_conv_predelta-20","ne":[128,16,15,1],"file":"00223_k_conv_predelta_20.f32"}
+{"idx":224,"name":"gate-20","ne":[32,15,1,1],"file":"00224_gate_20.f32"}
+{"idx":225,"name":"gate-20 (reshaped)","ne":[1,32,15,1],"file":"00225_gate_20__reshaped_.f32"}
+{"idx":226,"name":"z-20","ne":[4096,15,1,1],"file":"00226_z_20.f32"}
+{"idx":227,"name":"z-20 (view)","ne":[128,32,15,1],"file":"00227_z_20__view_.f32"}
+{"idx":228,"name":"beta_sigmoid-20","ne":[1,32,15,1],"file":"00228_beta_sigmoid_20.f32"}
+{"idx":229,"name":"final_output-20","ne":[4096,15,1,1],"file":"00229_final_output_20.f32"}
+{"idx":230,"name":"linear_attn_out-20","ne":[2048,15,1,1],"file":"00230_linear_attn_out_20.f32"}
+{"idx":231,"name":"hc_mixed-20","ne":[2048,15,1,1],"file":"00231_hc_mixed_20.f32"}
+{"idx":232,"name":"hc_mixed-20 (reshaped)","ne":[2048,1,15,1],"file":"00232_hc_mixed_20__reshaped_.f32"}
+{"idx":233,"name":"hc_mixed-21","ne":[2048,15,1,1],"file":"00233_hc_mixed_21.f32"}
+{"idx":234,"name":"v_conv_predelta-21","ne":[128,32,15,1],"file":"00234_v_conv_predelta_21.f32"}
+{"idx":235,"name":"q_conv_predelta-21","ne":[128,16,15,1],"file":"00235_q_conv_predelta_21.f32"}
+{"idx":236,"name":"k_conv_predelta-21","ne":[128,16,15,1],"file":"00236_k_conv_predelta_21.f32"}
+{"idx":237,"name":"gate-21","ne":[32,15,1,1],"file":"00237_gate_21.f32"}
+{"idx":238,"name":"gate-21 (reshaped)","ne":[1,32,15,1],"file":"00238_gate_21__reshaped_.f32"}
+{"idx":239,"name":"z-21","ne":[4096,15,1,1],"file":"00239_z_21.f32"}
+{"idx":240,"name":"z-21 (view)","ne":[128,32,15,1],"file":"00240_z_21__view_.f32"}
+{"idx":241,"name":"beta_sigmoid-21","ne":[1,32,15,1],"file":"00241_beta_sigmoid_21.f32"}
+{"idx":242,"name":"final_output-21","ne":[4096,15,1,1],"file":"00242_final_output_21.f32"}
+{"idx":243,"name":"linear_attn_out-21","ne":[2048,15,1,1],"file":"00243_linear_attn_out_21.f32"}
+{"idx":244,"name":"hc_mixed-21","ne":[2048,15,1,1],"file":"00244_hc_mixed_21.f32"}
+{"idx":245,"name":"hc_mixed-21 (reshaped)","ne":[2048,1,15,1],"file":"00245_hc_mixed_21__reshaped_.f32"}
+{"idx":246,"name":"hc_mixed-22","ne":[2048,15,1,1],"file":"00246_hc_mixed_22.f32"}
+{"idx":247,"name":"v_conv_predelta-22","ne":[128,32,15,1],"file":"00247_v_conv_predelta_22.f32"}
+{"idx":248,"name":"q_conv_predelta-22","ne":[128,16,15,1],"file":"00248_q_conv_predelta_22.f32"}
+{"idx":249,"name":"k_conv_predelta-22","ne":[128,16,15,1],"file":"00249_k_conv_predelta_22.f32"}
+{"idx":250,"name":"gate-22","ne":[32,15,1,1],"file":"00250_gate_22.f32"}
+{"idx":251,"name":"gate-22 (reshaped)","ne":[1,32,15,1],"file":"00251_gate_22__reshaped_.f32"}
+{"idx":252,"name":"z-22","ne":[4096,15,1,1],"file":"00252_z_22.f32"}
+{"idx":253,"name":"z-22 (view)","ne":[128,32,15,1],"file":"00253_z_22__view_.f32"}
+{"idx":254,"name":"beta_sigmoid-22","ne":[1,32,15,1],"file":"00254_beta_sigmoid_22.f32"}
+{"idx":255,"name":"final_output-22","ne":[4096,15,1,1],"file":"00255_final_output_22.f32"}
+{"idx":256,"name":"linear_attn_out-22","ne":[2048,15,1,1],"file":"00256_linear_attn_out_22.f32"}
+{"idx":257,"name":"hc_mixed-22","ne":[2048,15,1,1],"file":"00257_hc_mixed_22.f32"}
+{"idx":258,"name":"hc_mixed-22 (reshaped)","ne":[2048,1,15,1],"file":"00258_hc_mixed_22__reshaped_.f32"}
+{"idx":259,"name":"hc_mixed-23","ne":[2048,15,1,1],"file":"00259_hc_mixed_23.f32"}
+{"idx":260,"name":"gate_reshaped-23","ne":[4096,15,1,1],"file":"00260_gate_reshaped_23.f32"}
+{"idx":261,"name":"gate_sigmoid-23","ne":[4096,15,1,1],"file":"00261_gate_sigmoid_23.f32"}
+{"idx":262,"name":"hc_mixed-23","ne":[2048,15,1,1],"file":"00262_hc_mixed_23.f32"}
+{"idx":263,"name":"hc_mixed-23 (reshaped)","ne":[2048,1,15,1],"file":"00263_hc_mixed_23__reshaped_.f32"}
+{"idx":264,"name":"hc_mixed-24","ne":[2048,15,1,1],"file":"00264_hc_mixed_24.f32"}
+{"idx":265,"name":"v_conv_predelta-24","ne":[128,32,15,1],"file":"00265_v_conv_predelta_24.f32"}
+{"idx":266,"name":"q_conv_predelta-24","ne":[128,16,15,1],"file":"00266_q_conv_predelta_24.f32"}
+{"idx":267,"name":"k_conv_predelta-24","ne":[128,16,15,1],"file":"00267_k_conv_predelta_24.f32"}
+{"idx":268,"name":"gate-24","ne":[32,15,1,1],"file":"00268_gate_24.f32"}
+{"idx":269,"name":"gate-24 (reshaped)","ne":[1,32,15,1],"file":"00269_gate_24__reshaped_.f32"}
+{"idx":270,"name":"z-24","ne":[4096,15,1,1],"file":"00270_z_24.f32"}
+{"idx":271,"name":"z-24 (view)","ne":[128,32,15,1],"file":"00271_z_24__view_.f32"}
+{"idx":272,"name":"beta_sigmoid-24","ne":[1,32,15,1],"file":"00272_beta_sigmoid_24.f32"}
+{"idx":273,"name":"final_output-24","ne":[4096,15,1,1],"file":"00273_final_output_24.f32"}
+{"idx":274,"name":"linear_attn_out-24","ne":[2048,15,1,1],"file":"00274_linear_attn_out_24.f32"}
+{"idx":275,"name":"hc_mixed-24","ne":[2048,15,1,1],"file":"00275_hc_mixed_24.f32"}
+{"idx":276,"name":"hc_mixed-24 (reshaped)","ne":[2048,1,15,1],"file":"00276_hc_mixed_24__reshaped_.f32"}
+{"idx":277,"name":"hc_mixed-25","ne":[2048,15,1,1],"file":"00277_hc_mixed_25.f32"}
+{"idx":278,"name":"v_conv_predelta-25","ne":[128,32,15,1],"file":"00278_v_conv_predelta_25.f32"}
+{"idx":279,"name":"q_conv_predelta-25","ne":[128,16,15,1],"file":"00279_q_conv_predelta_25.f32"}
+{"idx":280,"name":"k_conv_predelta-25","ne":[128,16,15,1],"file":"00280_k_conv_predelta_25.f32"}
+{"idx":281,"name":"gate-25","ne":[32,15,1,1],"file":"00281_gate_25.f32"}
+{"idx":282,"name":"gate-25 (reshaped)","ne":[1,32,15,1],"file":"00282_gate_25__reshaped_.f32"}
+{"idx":283,"name":"z-25","ne":[4096,15,1,1],"file":"00283_z_25.f32"}
+{"idx":284,"name":"z-25 (view)","ne":[128,32,15,1],"file":"00284_z_25__view_.f32"}
+{"idx":285,"name":"beta_sigmoid-25","ne":[1,32,15,1],"file":"00285_beta_sigmoid_25.f32"}
+{"idx":286,"name":"final_output-25","ne":[4096,15,1,1],"file":"00286_final_output_25.f32"}
+{"idx":287,"name":"linear_attn_out-25","ne":[2048,15,1,1],"file":"00287_linear_attn_out_25.f32"}
+{"idx":288,"name":"hc_mixed-25","ne":[2048,15,1,1],"file":"00288_hc_mixed_25.f32"}
+{"idx":289,"name":"hc_mixed-25 (reshaped)","ne":[2048,1,15,1],"file":"00289_hc_mixed_25__reshaped_.f32"}
+{"idx":290,"name":"hc_mixed-26","ne":[2048,15,1,1],"file":"00290_hc_mixed_26.f32"}
+{"idx":291,"name":"v_conv_predelta-26","ne":[128,32,15,1],"file":"00291_v_conv_predelta_26.f32"}
+{"idx":292,"name":"q_conv_predelta-26","ne":[128,16,15,1],"file":"00292_q_conv_predelta_26.f32"}
+{"idx":293,"name":"k_conv_predelta-26","ne":[128,16,15,1],"file":"00293_k_conv_predelta_26.f32"}
+{"idx":294,"name":"gate-26","ne":[32,15,1,1],"file":"00294_gate_26.f32"}
+{"idx":295,"name":"gate-26 (reshaped)","ne":[1,32,15,1],"file":"00295_gate_26__reshaped_.f32"}
+{"idx":296,"name":"z-26","ne":[4096,15,1,1],"file":"00296_z_26.f32"}
+{"idx":297,"name":"z-26 (view)","ne":[128,32,15,1],"file":"00297_z_26__view_.f32"}
+{"idx":298,"name":"beta_sigmoid-26","ne":[1,32,15,1],"file":"00298_beta_sigmoid_26.f32"}
+{"idx":299,"name":"final_output-26","ne":[4096,15,1,1],"file":"00299_final_output_26.f32"}
+{"idx":300,"name":"linear_attn_out-26","ne":[2048,15,1,1],"file":"00300_linear_attn_out_26.f32"}
+{"idx":301,"name":"hc_mixed-26","ne":[2048,15,1,1],"file":"00301_hc_mixed_26.f32"}
+{"idx":302,"name":"hc_mixed-26 (reshaped)","ne":[2048,1,15,1],"file":"00302_hc_mixed_26__reshaped_.f32"}
+{"idx":303,"name":"hc_mixed-27","ne":[2048,15,1,1],"file":"00303_hc_mixed_27.f32"}
+{"idx":304,"name":"gate_reshaped-27","ne":[4096,15,1,1],"file":"00304_gate_reshaped_27.f32"}
+{"idx":305,"name":"gate_sigmoid-27","ne":[4096,15,1,1],"file":"00305_gate_sigmoid_27.f32"}
+{"idx":306,"name":"hc_mixed-27","ne":[2048,15,1,1],"file":"00306_hc_mixed_27.f32"}
+{"idx":307,"name":"hc_mixed-27 (reshaped)","ne":[2048,1,15,1],"file":"00307_hc_mixed_27__reshaped_.f32"}
+{"idx":308,"name":"hc_mixed-28","ne":[2048,15,1,1],"file":"00308_hc_mixed_28.f32"}
+{"idx":309,"name":"v_conv_predelta-28","ne":[128,32,15,1],"file":"00309_v_conv_predelta_28.f32"}
+{"idx":310,"name":"q_conv_predelta-28","ne":[128,16,15,1],"file":"00310_q_conv_predelta_28.f32"}
+{"idx":311,"name":"k_conv_predelta-28","ne":[128,16,15,1],"file":"00311_k_conv_predelta_28.f32"}
+{"idx":312,"name":"gate-28","ne":[32,15,1,1],"file":"00312_gate_28.f32"}
+{"idx":313,"name":"gate-28 (reshaped)","ne":[1,32,15,1],"file":"00313_gate_28__reshaped_.f32"}
+{"idx":314,"name":"z-28","ne":[4096,15,1,1],"file":"00314_z_28.f32"}
+{"idx":315,"name":"z-28 (view)","ne":[128,32,15,1],"file":"00315_z_28__view_.f32"}
+{"idx":316,"name":"beta_sigmoid-28","ne":[1,32,15,1],"file":"00316_beta_sigmoid_28.f32"}
+{"idx":317,"name":"final_output-28","ne":[4096,15,1,1],"file":"00317_final_output_28.f32"}
+{"idx":318,"name":"linear_attn_out-28","ne":[2048,15,1,1],"file":"00318_linear_attn_out_28.f32"}
+{"idx":319,"name":"hc_mixed-28","ne":[2048,15,1,1],"file":"00319_hc_mixed_28.f32"}
+{"idx":320,"name":"hc_mixed-28 (reshaped)","ne":[2048,1,15,1],"file":"00320_hc_mixed_28__reshaped_.f32"}
+{"idx":321,"name":"hc_mixed-29","ne":[2048,15,1,1],"file":"00321_hc_mixed_29.f32"}
+{"idx":322,"name":"v_conv_predelta-29","ne":[128,32,15,1],"file":"00322_v_conv_predelta_29.f32"}
+{"idx":323,"name":"q_conv_predelta-29","ne":[128,16,15,1],"file":"00323_q_conv_predelta_29.f32"}
+{"idx":324,"name":"k_conv_predelta-29","ne":[128,16,15,1],"file":"00324_k_conv_predelta_29.f32"}
+{"idx":325,"name":"gate-29","ne":[32,15,1,1],"file":"00325_gate_29.f32"}
+{"idx":326,"name":"gate-29 (reshaped)","ne":[1,32,15,1],"file":"00326_gate_29__reshaped_.f32"}
+{"idx":327,"name":"z-29","ne":[4096,15,1,1],"file":"00327_z_29.f32"}
+{"idx":328,"name":"z-29 (view)","ne":[128,32,15,1],"file":"00328_z_29__view_.f32"}
+{"idx":329,"name":"beta_sigmoid-29","ne":[1,32,15,1],"file":"00329_beta_sigmoid_29.f32"}
+{"idx":330,"name":"final_output-29","ne":[4096,15,1,1],"file":"00330_final_output_29.f32"}
+{"idx":331,"name":"linear_attn_out-29","ne":[2048,15,1,1],"file":"00331_linear_attn_out_29.f32"}
+{"idx":332,"name":"hc_mixed-29","ne":[2048,15,1,1],"file":"00332_hc_mixed_29.f32"}
+{"idx":333,"name":"hc_mixed-29 (reshaped)","ne":[2048,1,15,1],"file":"00333_hc_mixed_29__reshaped_.f32"}
+{"idx":334,"name":"hc_mixed-30","ne":[2048,15,1,1],"file":"00334_hc_mixed_30.f32"}
+{"idx":335,"name":"v_conv_predelta-30","ne":[128,32,15,1],"file":"00335_v_conv_predelta_30.f32"}
+{"idx":336,"name":"q_conv_predelta-30","ne":[128,16,15,1],"file":"00336_q_conv_predelta_30.f32"}
+{"idx":337,"name":"k_conv_predelta-30","ne":[128,16,15,1],"file":"00337_k_conv_predelta_30.f32"}
+{"idx":338,"name":"gate-30","ne":[32,15,1,1],"file":"00338_gate_30.f32"}
+{"idx":339,"name":"gate-30 (reshaped)","ne":[1,32,15,1],"file":"00339_gate_30__reshaped_.f32"}
+{"idx":340,"name":"z-30","ne":[4096,15,1,1],"file":"00340_z_30.f32"}
+{"idx":341,"name":"z-30 (view)","ne":[128,32,15,1],"file":"00341_z_30__view_.f32"}
+{"idx":342,"name":"beta_sigmoid-30","ne":[1,32,15,1],"file":"00342_beta_sigmoid_30.f32"}
+{"idx":343,"name":"final_output-30","ne":[4096,15,1,1],"file":"00343_final_output_30.f32"}
+{"idx":344,"name":"linear_attn_out-30","ne":[2048,15,1,1],"file":"00344_linear_attn_out_30.f32"}
+{"idx":345,"name":"hc_mixed-30","ne":[2048,15,1,1],"file":"00345_hc_mixed_30.f32"}
+{"idx":346,"name":"hc_mixed-30 (reshaped)","ne":[2048,1,15,1],"file":"00346_hc_mixed_30__reshaped_.f32"}
+{"idx":347,"name":"hc_mixed-31","ne":[2048,15,1,1],"file":"00347_hc_mixed_31.f32"}
+{"idx":348,"name":"gate_reshaped-31","ne":[4096,15,1,1],"file":"00348_gate_reshaped_31.f32"}
+{"idx":349,"name":"gate_sigmoid-31","ne":[4096,15,1,1],"file":"00349_gate_sigmoid_31.f32"}
+{"idx":350,"name":"hc_mixed-31","ne":[2048,15,1,1],"file":"00350_hc_mixed_31.f32"}
+{"idx":351,"name":"hc_mixed-31 (reshaped)","ne":[2048,1,15,1],"file":"00351_hc_mixed_31__reshaped_.f32"}
+{"idx":352,"name":"hc_mixed-32","ne":[2048,15,1,1],"file":"00352_hc_mixed_32.f32"}
+{"idx":353,"name":"v_conv_predelta-32","ne":[128,32,15,1],"file":"00353_v_conv_predelta_32.f32"}
+{"idx":354,"name":"q_conv_predelta-32","ne":[128,16,15,1],"file":"00354_q_conv_predelta_32.f32"}
+{"idx":355,"name":"k_conv_predelta-32","ne":[128,16,15,1],"file":"00355_k_conv_predelta_32.f32"}
+{"idx":356,"name":"gate-32","ne":[32,15,1,1],"file":"00356_gate_32.f32"}
+{"idx":357,"name":"gate-32 (reshaped)","ne":[1,32,15,1],"file":"00357_gate_32__reshaped_.f32"}
+{"idx":358,"name":"z-32","ne":[4096,15,1,1],"file":"00358_z_32.f32"}
+{"idx":359,"name":"z-32 (view)","ne":[128,32,15,1],"file":"00359_z_32__view_.f32"}
+{"idx":360,"name":"beta_sigmoid-32","ne":[1,32,15,1],"file":"00360_beta_sigmoid_32.f32"}
+{"idx":361,"name":"final_output-32","ne":[4096,15,1,1],"file":"00361_final_output_32.f32"}
+{"idx":362,"name":"linear_attn_out-32","ne":[2048,15,1,1],"file":"00362_linear_attn_out_32.f32"}
+{"idx":363,"name":"hc_mixed-32","ne":[2048,15,1,1],"file":"00363_hc_mixed_32.f32"}
+{"idx":364,"name":"hc_mixed-32 (reshaped)","ne":[2048,1,15,1],"file":"00364_hc_mixed_32__reshaped_.f32"}
+{"idx":365,"name":"hc_mixed-33","ne":[2048,15,1,1],"file":"00365_hc_mixed_33.f32"}
+{"idx":366,"name":"v_conv_predelta-33","ne":[128,32,15,1],"file":"00366_v_conv_predelta_33.f32"}
+{"idx":367,"name":"q_conv_predelta-33","ne":[128,16,15,1],"file":"00367_q_conv_predelta_33.f32"}
+{"idx":368,"name":"k_conv_predelta-33","ne":[128,16,15,1],"file":"00368_k_conv_predelta_33.f32"}
+{"idx":369,"name":"gate-33","ne":[32,15,1,1],"file":"00369_gate_33.f32"}
+{"idx":370,"name":"gate-33 (reshaped)","ne":[1,32,15,1],"file":"00370_gate_33__reshaped_.f32"}
+{"idx":371,"name":"z-33","ne":[4096,15,1,1],"file":"00371_z_33.f32"}
+{"idx":372,"name":"z-33 (view)","ne":[128,32,15,1],"file":"00372_z_33__view_.f32"}
+{"idx":373,"name":"beta_sigmoid-33","ne":[1,32,15,1],"file":"00373_beta_sigmoid_33.f32"}
+{"idx":374,"name":"final_output-33","ne":[4096,15,1,1],"file":"00374_final_output_33.f32"}
+{"idx":375,"name":"linear_attn_out-33","ne":[2048,15,1,1],"file":"00375_linear_attn_out_33.f32"}
+{"idx":376,"name":"hc_mixed-33","ne":[2048,15,1,1],"file":"00376_hc_mixed_33.f32"}
+{"idx":377,"name":"hc_mixed-33 (reshaped)","ne":[2048,1,15,1],"file":"00377_hc_mixed_33__reshaped_.f32"}
+{"idx":378,"name":"hc_mixed-34","ne":[2048,15,1,1],"file":"00378_hc_mixed_34.f32"}
+{"idx":379,"name":"v_conv_predelta-34","ne":[128,32,15,1],"file":"00379_v_conv_predelta_34.f32"}
+{"idx":380,"name":"q_conv_predelta-34","ne":[128,16,15,1],"file":"00380_q_conv_predelta_34.f32"}
+{"idx":381,"name":"k_conv_predelta-34","ne":[128,16,15,1],"file":"00381_k_conv_predelta_34.f32"}
+{"idx":382,"name":"gate-34","ne":[32,15,1,1],"file":"00382_gate_34.f32"}
+{"idx":383,"name":"gate-34 (reshaped)","ne":[1,32,15,1],"file":"00383_gate_34__reshaped_.f32"}
+{"idx":384,"name":"z-34","ne":[4096,15,1,1],"file":"00384_z_34.f32"}
+{"idx":385,"name":"z-34 (view)","ne":[128,32,15,1],"file":"00385_z_34__view_.f32"}
+{"idx":386,"name":"beta_sigmoid-34","ne":[1,32,15,1],"file":"00386_beta_sigmoid_34.f32"}
+{"idx":387,"name":"final_output-34","ne":[4096,15,1,1],"file":"00387_final_output_34.f32"}
+{"idx":388,"name":"linear_attn_out-34","ne":[2048,15,1,1],"file":"00388_linear_attn_out_34.f32"}
+{"idx":389,"name":"hc_mixed-34","ne":[2048,15,1,1],"file":"00389_hc_mixed_34.f32"}
+{"idx":390,"name":"hc_mixed-34 (reshaped)","ne":[2048,1,15,1],"file":"00390_hc_mixed_34__reshaped_.f32"}
+{"idx":391,"name":"hc_mixed-35","ne":[2048,15,1,1],"file":"00391_hc_mixed_35.f32"}
+{"idx":392,"name":"gate_reshaped-35","ne":[4096,15,1,1],"file":"00392_gate_reshaped_35.f32"}
+{"idx":393,"name":"gate_sigmoid-35","ne":[4096,15,1,1],"file":"00393_gate_sigmoid_35.f32"}
+{"idx":394,"name":"hc_mixed-35","ne":[2048,15,1,1],"file":"00394_hc_mixed_35.f32"}
+{"idx":395,"name":"hc_mixed-35 (reshaped)","ne":[2048,1,15,1],"file":"00395_hc_mixed_35__reshaped_.f32"}
+{"idx":396,"name":"hc_mixed-36","ne":[2048,15,1,1],"file":"00396_hc_mixed_36.f32"}
+{"idx":397,"name":"v_conv_predelta-36","ne":[128,32,15,1],"file":"00397_v_conv_predelta_36.f32"}
+{"idx":398,"name":"q_conv_predelta-36","ne":[128,16,15,1],"file":"00398_q_conv_predelta_36.f32"}
+{"idx":399,"name":"k_conv_predelta-36","ne":[128,16,15,1],"file":"00399_k_conv_predelta_36.f32"}
+{"idx":400,"name":"gate-36","ne":[32,15,1,1],"file":"00400_gate_36.f32"}
+{"idx":401,"name":"gate-36 (reshaped)","ne":[1,32,15,1],"file":"00401_gate_36__reshaped_.f32"}
+{"idx":402,"name":"z-36","ne":[4096,15,1,1],"file":"00402_z_36.f32"}
+{"idx":403,"name":"z-36 (view)","ne":[128,32,15,1],"file":"00403_z_36__view_.f32"}
+{"idx":404,"name":"beta_sigmoid-36","ne":[1,32,15,1],"file":"00404_beta_sigmoid_36.f32"}
+{"idx":405,"name":"final_output-36","ne":[4096,15,1,1],"file":"00405_final_output_36.f32"}
+{"idx":406,"name":"linear_attn_out-36","ne":[2048,15,1,1],"file":"00406_linear_attn_out_36.f32"}
+{"idx":407,"name":"hc_mixed-36","ne":[2048,15,1,1],"file":"00407_hc_mixed_36.f32"}
+{"idx":408,"name":"hc_mixed-36 (reshaped)","ne":[2048,1,15,1],"file":"00408_hc_mixed_36__reshaped_.f32"}
+{"idx":409,"name":"hc_mixed-37","ne":[2048,15,1,1],"file":"00409_hc_mixed_37.f32"}
+{"idx":410,"name":"v_conv_predelta-37","ne":[128,32,15,1],"file":"00410_v_conv_predelta_37.f32"}
+{"idx":411,"name":"q_conv_predelta-37","ne":[128,16,15,1],"file":"00411_q_conv_predelta_37.f32"}
+{"idx":412,"name":"k_conv_predelta-37","ne":[128,16,15,1],"file":"00412_k_conv_predelta_37.f32"}
+{"idx":413,"name":"gate-37","ne":[32,15,1,1],"file":"00413_gate_37.f32"}
+{"idx":414,"name":"gate-37 (reshaped)","ne":[1,32,15,1],"file":"00414_gate_37__reshaped_.f32"}
+{"idx":415,"name":"z-37","ne":[4096,15,1,1],"file":"00415_z_37.f32"}
+{"idx":416,"name":"z-37 (view)","ne":[128,32,15,1],"file":"00416_z_37__view_.f32"}
+{"idx":417,"name":"beta_sigmoid-37","ne":[1,32,15,1],"file":"00417_beta_sigmoid_37.f32"}
+{"idx":418,"name":"final_output-37","ne":[4096,15,1,1],"file":"00418_final_output_37.f32"}
+{"idx":419,"name":"linear_attn_out-37","ne":[2048,15,1,1],"file":"00419_linear_attn_out_37.f32"}
+{"idx":420,"name":"hc_mixed-37","ne":[2048,15,1,1],"file":"00420_hc_mixed_37.f32"}
+{"idx":421,"name":"hc_mixed-37 (reshaped)","ne":[2048,1,15,1],"file":"00421_hc_mixed_37__reshaped_.f32"}
+{"idx":422,"name":"hc_mixed-38","ne":[2048,15,1,1],"file":"00422_hc_mixed_38.f32"}
+{"idx":423,"name":"v_conv_predelta-38","ne":[128,32,15,1],"file":"00423_v_conv_predelta_38.f32"}
+{"idx":424,"name":"q_conv_predelta-38","ne":[128,16,15,1],"file":"00424_q_conv_predelta_38.f32"}
+{"idx":425,"name":"k_conv_predelta-38","ne":[128,16,15,1],"file":"00425_k_conv_predelta_38.f32"}
+{"idx":426,"name":"gate-38","ne":[32,15,1,1],"file":"00426_gate_38.f32"}
+{"idx":427,"name":"gate-38 (reshaped)","ne":[1,32,15,1],"file":"00427_gate_38__reshaped_.f32"}
+{"idx":428,"name":"z-38","ne":[4096,15,1,1],"file":"00428_z_38.f32"}
+{"idx":429,"name":"z-38 (view)","ne":[128,32,15,1],"file":"00429_z_38__view_.f32"}
+{"idx":430,"name":"beta_sigmoid-38","ne":[1,32,15,1],"file":"00430_beta_sigmoid_38.f32"}
+{"idx":431,"name":"final_output-38","ne":[4096,15,1,1],"file":"00431_final_output_38.f32"}
+{"idx":432,"name":"linear_attn_out-38","ne":[2048,15,1,1],"file":"00432_linear_attn_out_38.f32"}
+{"idx":433,"name":"hc_mixed-38","ne":[2048,15,1,1],"file":"00433_hc_mixed_38.f32"}
+{"idx":434,"name":"hc_mixed-38 (reshaped)","ne":[2048,1,15,1],"file":"00434_hc_mixed_38__reshaped_.f32"}
+{"idx":435,"name":"hc_mixed-39","ne":[2048,15,1,1],"file":"00435_hc_mixed_39.f32"}
+{"idx":436,"name":"gate_reshaped-39","ne":[4096,15,1,1],"file":"00436_gate_reshaped_39.f32"}
+{"idx":437,"name":"gate_sigmoid-39","ne":[4096,15,1,1],"file":"00437_gate_sigmoid_39.f32"}
+{"idx":438,"name":"hc_mixed-39","ne":[2048,1,1,1],"file":"00438_hc_mixed_39.f32"}
+{"idx":439,"name":"hc_mixed-39 (reshaped)","ne":[2048,1,1,1],"file":"00439_hc_mixed_39__reshaped_.f32"}

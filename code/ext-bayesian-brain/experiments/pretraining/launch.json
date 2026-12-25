@@ -1,0 +1,19 @@
+{
+  "arguments": [
+    "-u",
+    "-B",
+    "-m",
+    "brain3.pretraining",
+    "train",
+    "--max-updates",
+    "0"
+  ],
+  "resumed_global_step": 304594,
+  "started_at": "2026-10-14T06:20:29.963209+08:00",
+  "same_position_depth_validation": true,
+  "policy": "foundation_validation_speed_v1",
+  "paired_block_validation": true,
+  "resume_cursor": 21976,
+  "pid": 37324,
+  "resume_reason": "independent_pretraining_evaluation_complete"
+}

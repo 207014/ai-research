@@ -1,0 +1,1227 @@
+{
+  "device": "privateuseone:0",
+  "scope": "source HC only",
+  "excluded": [],
+  "ffn_sites": [
+    {
+      "source_types": {
+        "blk.0.hc_ffn_down_inject.weight": "Q8_0",
+        "blk.0.hc_ffn_norm.weight": "F32",
+        "blk.0.hc_ffn_up.weight": "Q6_K"
+      },
+      "candidate_activation_q8_errors": {
+        "none": 0.37816405296325684,
+        "down": 0.38260602951049805,
+        "up": 0.23842859268188477,
+        "both": 0.10253500938415527
+      },
+      "best_candidate": "both",
+      "best_candidate_router_exact": 9,
+      "norm_input_max_error": 2.86102294921875e-06,
+      "gate_max_error": 0.37816405296325684,
+      "captured_norm_gate_mix_max_error": 1.1920928955078125e-07,
+      "captured_norm_gate_router_exact": 9,
+      "layer": 0,
+      "tokens": 9,
+      "control_error": 5.7220458984375e-06,
+      "mixed_error_to_dump": 0.07192695140838623,
+      "scatter_error_to_dump": 0.0009018778800964355,
+      "mode_update_error_to_dump": 0.00028355419635772705,
+      "compiled_router_exact": 9,
+      "uniform_router_exact": 0,
+      "uniform_shared_experts": 38
+    },
+    {
+      "source_types": {
+        "blk.1.hc_ffn_down_inject.weight": "Q8_0",
+        "blk.1.hc_ffn_norm.weight": "F32",
+        "blk.1.hc_ffn_up.weight": "Q6_K"
+      },
+      "candidate_activation_q8_errors": {
+        "none": 0.24060773849487305,
+        "down": 0.25504207611083984,
+        "up": 0.23176860809326172,
+        "both": 0.057188987731933594
+      },
+      "best_candidate": "both",
+      "best_candidate_router_exact": 9,
+      "norm_input_max_error": 1.33514404296875e-05,
+      "gate_max_error": 0.24060773849487305,
+      "captured_norm_gate_mix_max_error": 1.1920928955078125e-07,
+      "captured_norm_gate_router_exact": 9,
+      "layer": 1,
+      "tokens": 9,
+      "control_error": 6.67572021484375e-06,
+      "mixed_error_to_dump": 0.09835749864578247,
+      "scatter_error_to_dump": 0.00033205747604370117,
+      "mode_update_error_to_dump": 0.00014075636863708496,
+      "compiled_router_exact": 9,
+      "uniform_router_exact": 0,
+      "uniform_shared_experts": 33
+    },
+    {
+      "source_types": {
+        "blk.2.hc_ffn_down_inject.weight": "Q8_0",
+        "blk.2.hc_ffn_norm.weight": "F32",
+        "blk.2.hc_ffn_up.weight": "Q6_K"
+      },
+      "candidate_activation_q8_errors": {
+        "none": 0.19799470901489258,
+        "down": 0.16902971267700195,
+        "up": 0.1438964605331421,
+        "both": 0.2390608787536621
+      },
+      "best_candidate": "up",
+      "best_candidate_router_exact": 9,
+      "norm_input_max_error": 9.5367431640625e-06,
+      "gate_max_error": 0.19799470901489258,
+      "captured_norm_gate_mix_max_error": 1.1920928955078125e-07,
+      "captured_norm_gate_router_exact": 9,
+      "layer": 2,
+      "tokens": 9,
+      "control_error": 4.76837158203125e-06,
+      "mixed_error_to_dump": 0.040156155824661255,
+      "scatter_error_to_dump": 0.0009238570928573608,
+      "mode_update_error_to_dump": 0.0003374814987182617,
+      "compiled_router_exact": 8,
+      "uniform_router_exact": 0,
+      "uniform_shared_experts": 30
+    },
+    {
+      "source_types": {
+        "blk.3.hc_ffn_down_inject.weight": "Q8_0",
+        "blk.3.hc_ffn_norm.weight": "F32",
+        "blk.3.hc_ffn_up.weight": "Q6_K"
+      },
+      "candidate_activation_q8_errors": {
+        "none": 0.21848833560943604,
+        "down": 0.21034657955169678,
+        "up": 0.19856500625610352,
+        "both": 0.029982328414916992
+      },
+      "best_candidate": "both",
+      "best_candidate_router_exact": 9,
+      "norm_input_max_error": 6.67572021484375e-06,
+      "gate_max_error": 0.21848833560943604,
+      "captured_norm_gate_mix_max_error": 1.1920928955078125e-07,
+      "captured_norm_gate_router_exact": 9,
+      "layer": 3,
+      "tokens": 9,
+      "control_error": 3.5762786865234375e-06,
+      "mixed_error_to_dump": 0.046330928802490234,
+      "scatter_error_to_dump": 0.0002974569797515869,
+      "mode_update_error_to_dump": 0.00010640919208526611,
+      "compiled_router_exact": 9,
+      "uniform_router_exact": 0,
+      "uniform_shared_experts": 46
+    },
+    {
+      "source_types": {
+        "blk.4.hc_ffn_down_inject.weight": "Q8_0",
+        "blk.4.hc_ffn_norm.weight": "F32",
+        "blk.4.hc_ffn_up.weight": "Q6_K"
+      },
+      "candidate_activation_q8_errors": {
+        "none": 0.14775028824806213,
+        "down": 0.1464827060699463,
+        "up": 0.08737504482269287,
+        "both": 0.07732772827148438
+      },
+      "best_candidate": "both",
+      "best_candidate_router_exact": 9,
+      "norm_input_max_error": 7.62939453125e-06,
+      "gate_max_error": 0.14775028824806213,
+      "captured_norm_gate_mix_max_error": 1.1920928955078125e-07,
+      "captured_norm_gate_router_exact": 9,
+      "layer": 4,
+      "tokens": 9,
+      "control_error": 4.76837158203125e-06,
+      "mixed_error_to_dump": 0.06215503811836243,
+      "scatter_error_to_dump": 0.0004927664995193481,
+      "mode_update_error_to_dump": 0.0002551525831222534,
+      "compiled_router_exact": 9,
+      "uniform_router_exact": 0,
+      "uniform_shared_experts": 45
+    },
+    {
+      "source_types": {
+        "blk.5.hc_ffn_down_inject.weight": "Q8_0",
+        "blk.5.hc_ffn_norm.weight": "F32",
+        "blk.5.hc_ffn_up.weight": "Q6_K"
+      },
+      "candidate_activation_q8_errors": {
+        "none": 0.12143689393997192,
+        "down": 0.1313459873199463,
+        "up": 0.06574583053588867,
+        "both": 0.05492234230041504
+      },
+      "best_candidate": "both",
+      "best_candidate_router_exact": 9,
+      "norm_input_max_error": 7.62939453125e-06,
+      "gate_max_error": 0.12143689393997192,
+      "captured_norm_gate_mix_max_error": 1.1920928955078125e-07,
+      "captured_norm_gate_router_exact": 9,
+      "layer": 5,
+      "tokens": 9,
+      "control_error": 4.291534423828125e-06,
+      "mixed_error_to_dump": 0.031540632247924805,
+      "scatter_error_to_dump": 0.0004951953887939453,
+      "mode_update_error_to_dump": 0.000266343355178833,
+      "compiled_router_exact": 8,
+      "uniform_router_exact": 0,
+      "uniform_shared_experts": 36
+    },
+    {
+      "source_types": {
+        "blk.6.hc_ffn_down_inject.weight": "Q8_0",
+        "blk.6.hc_ffn_norm.weight": "F32",
+        "blk.6.hc_ffn_up.weight": "Q6_K"
+      },
+      "candidate_activation_q8_errors": {
+        "none": 0.23152142763137817,
+        "down": 0.23978036642074585,
+        "up": 0.1474851369857788,
+        "both": 0.06723463535308838
+      },
+      "best_candidate": "both",
+      "best_candidate_router_exact": 9,
+      "norm_input_max_error": 7.62939453125e-06,
+      "gate_max_error": 0.23152142763137817,
+      "captured_norm_gate_mix_max_error": 4.76837158203125e-07,
+      "captured_norm_gate_router_exact": 9,
+      "layer": 6,
+      "tokens": 9,
+      "control_error": 3.814697265625e-06,
+      "mixed_error_to_dump": 0.09806126356124878,
+      "scatter_error_to_dump": 0.00027706846594810486,
+      "mode_update_error_to_dump": 0.00014054030179977417,
+      "compiled_router_exact": 9,
+      "uniform_router_exact": 0,
+      "uniform_shared_experts": 45
+    },
+    {
+      "source_types": {
+        "blk.7.hc_ffn_down_inject.weight": "Q8_0",
+        "blk.7.hc_ffn_norm.weight": "F32",
+        "blk.7.hc_ffn_up.weight": "Q6_K"
+      },
+      "candidate_activation_q8_errors": {
+        "none": 0.2408376932144165,
+        "down": 0.2379857897758484,
+        "up": 0.09384298324584961,
+        "both": 0.06780505180358887
+      },
+      "best_candidate": "both",
+      "best_candidate_router_exact": 9,
+      "norm_input_max_error": 5.7220458984375e-06,
+      "gate_max_error": 0.2408376932144165,
+      "captured_norm_gate_mix_max_error": 2.384185791015625e-07,
+      "captured_norm_gate_router_exact": 9,
+      "layer": 7,
+      "tokens": 9,
+      "control_error": 4.291534423828125e-06,
+      "mixed_error_to_dump": 0.04859423637390137,
+      "scatter_error_to_dump": 0.0009853243827819824,
+      "mode_update_error_to_dump": 0.00045789778232574463,
+      "compiled_router_exact": 9,
+      "uniform_router_exact": 0,
+      "uniform_shared_experts": 45
+    },
+    {
+      "source_types": {
+        "blk.8.hc_ffn_down_inject.weight": "Q8_0",
+        "blk.8.hc_ffn_norm.weight": "F32",
+        "blk.8.hc_ffn_up.weight": "Q6_K"
+      },
+      "candidate_activation_q8_errors": {
+        "none": 0.19922852516174316,
+        "down": 0.19549846649169922,
+        "up": 0.0901942253112793,
+        "both": 0.10527706146240234
+      },
+      "best_candidate": "up",
+      "best_candidate_router_exact": 9,
+      "norm_input_max_error": 5.7220458984375e-06,
+      "gate_max_error": 0.19922852516174316,
+      "captured_norm_gate_mix_max_error": 1.1920928955078125e-07,
+      "captured_norm_gate_router_exact": 9,
+      "layer": 8,
+      "tokens": 9,
+      "control_error": 3.0994415283203125e-06,
+      "mixed_error_to_dump": 0.053607165813446045,
+      "scatter_error_to_dump": 0.00028228759765625,
+      "mode_update_error_to_dump": 0.00018780212849378586,
+      "compiled_router_exact": 7,
+      "uniform_router_exact": 0,
+      "uniform_shared_experts": 49
+    },
+    {
+      "source_types": {
+        "blk.9.hc_ffn_down_inject.weight": "Q8_0",
+        "blk.9.hc_ffn_norm.weight": "F32",
+        "blk.9.hc_ffn_up.weight": "Q6_K"
+      },
+      "candidate_activation_q8_errors": {
+        "none": 0.21699309349060059,
+        "down": 0.22220873832702637,
+        "up": 0.12650755047798157,
+        "both": 0.04942178726196289
+      },
+      "best_candidate": "both",
+      "best_candidate_router_exact": 9,
+      "norm_input_max_error": 2.384185791015625e-06,
+      "gate_max_error": 0.21699309349060059,
+      "captured_norm_gate_mix_max_error": 2.384185791015625e-07,
+      "captured_norm_gate_router_exact": 9,
+      "layer": 9,
+      "tokens": 9,
+      "control_error": 3.337860107421875e-06,
+      "mixed_error_to_dump": 0.0631975531578064,
+      "scatter_error_to_dump": 0.0023508071899414062,
+      "mode_update_error_to_dump": 0.0007652044296264648,
+      "compiled_router_exact": 9,
+      "uniform_router_exact": 0,
+      "uniform_shared_experts": 41
+    },
+    {
+      "source_types": {
+        "blk.10.hc_ffn_down_inject.weight": "Q8_0",
+        "blk.10.hc_ffn_norm.weight": "F32",
+        "blk.10.hc_ffn_up.weight": "Q6_K"
+      },
+      "candidate_activation_q8_errors": {
+        "none": 0.19116657972335815,
+        "down": 0.20110756158828735,
+        "up": 0.10764694213867188,
+        "both": 0.0503464937210083
+      },
+      "best_candidate": "both",
+      "best_candidate_router_exact": 9,
+      "norm_input_max_error": 3.814697265625e-06,
+      "gate_max_error": 0.19116657972335815,
+      "captured_norm_gate_mix_max_error": 4.76837158203125e-07,
+      "captured_norm_gate_router_exact": 9,
+      "layer": 10,
+      "tokens": 9,
+      "control_error": 3.814697265625e-06,
+      "mixed_error_to_dump": 0.19254040718078613,
+      "scatter_error_to_dump": 0.0015635490417480469,
+      "mode_update_error_to_dump": 0.00047719478607177734,
+      "compiled_router_exact": 9,
+      "uniform_router_exact": 0,
+      "uniform_shared_experts": 40
+    },
+    {
+      "source_types": {
+        "blk.11.hc_ffn_down_inject.weight": "Q8_0",
+        "blk.11.hc_ffn_norm.weight": "F32",
+        "blk.11.hc_ffn_up.weight": "Q6_K"
+      },
+      "candidate_activation_q8_errors": {
+        "none": 0.3117232918739319,
+        "down": 0.2969234585762024,
+        "up": 0.07695187628269196,
+        "both": 0.05592000484466553
+      },
+      "best_candidate": "both",
+      "best_candidate_router_exact": 9,
+      "norm_input_max_error": 7.62939453125e-06,
+      "gate_max_error": 0.3117232918739319,
+      "captured_norm_gate_mix_max_error": 1.4901161193847656e-07,
+      "captured_norm_gate_router_exact": 9,
+      "layer": 11,
+      "tokens": 9,
+      "control_error": 4.291534423828125e-06,
+      "mixed_error_to_dump": 0.13891085982322693,
+      "scatter_error_to_dump": 0.0003542900085449219,
+      "mode_update_error_to_dump": 0.00015988200902938843,
+      "compiled_router_exact": 9,
+      "uniform_router_exact": 0,
+      "uniform_shared_experts": 43
+    },
+    {
+      "source_types": {
+        "blk.12.hc_ffn_down_inject.weight": "Q8_0",
+        "blk.12.hc_ffn_norm.weight": "F32",
+        "blk.12.hc_ffn_up.weight": "Q6_K"
+      },
+      "candidate_activation_q8_errors": {
+        "none": 0.2440783828496933,
+        "down": 0.2555374503135681,
+        "up": 0.1378014087677002,
+        "both": 0.13227006793022156
+      },
+      "best_candidate": "both",
+      "best_candidate_router_exact": 9,
+      "norm_input_max_error": 3.814697265625e-06,
+      "gate_max_error": 0.2440783828496933,
+      "captured_norm_gate_mix_max_error": 1.1920928955078125e-07,
+      "captured_norm_gate_router_exact": 9,
+      "layer": 12,
+      "tokens": 9,
+      "control_error": 3.0994415283203125e-06,
+      "mixed_error_to_dump": 0.0931047797203064,
+      "scatter_error_to_dump": 0.000858306884765625,
+      "mode_update_error_to_dump": 0.0003762245178222656,
+      "compiled_router_exact": 8,
+      "uniform_router_exact": 0,
+      "uniform_shared_experts": 45
+    },
+    {
+      "source_types": {
+        "blk.13.hc_ffn_down_inject.weight": "Q8_0",
+        "blk.13.hc_ffn_norm.weight": "F32",
+        "blk.13.hc_ffn_up.weight": "Q6_K"
+      },
+      "candidate_activation_q8_errors": {
+        "none": 0.20401310920715332,
+        "down": 0.20883488655090332,
+        "up": 0.1396809220314026,
+        "both": 0.11666417121887207
+      },
+      "best_candidate": "both",
+      "best_candidate_router_exact": 8,
+      "norm_input_max_error": 5.7220458984375e-06,
+      "gate_max_error": 0.20401310920715332,
+      "captured_norm_gate_mix_max_error": 1.7881393432617188e-07,
+      "captured_norm_gate_router_exact": 9,
+      "layer": 13,
+      "tokens": 9,
+      "control_error": 3.814697265625e-06,
+      "mixed_error_to_dump": 0.1981631964445114,
+      "scatter_error_to_dump": 0.0009176731109619141,
+      "mode_update_error_to_dump": 0.00028139352798461914,
+      "compiled_router_exact": 9,
+      "uniform_router_exact": 0,
+      "uniform_shared_experts": 40
+    },
+    {
+      "source_types": {
+        "blk.14.hc_ffn_down_inject.weight": "Q8_0",
+        "blk.14.hc_ffn_norm.weight": "F32",
+        "blk.14.hc_ffn_up.weight": "Q6_K"
+      },
+      "candidate_activation_q8_errors": {
+        "none": 0.1369997262954712,
+        "down": 0.1321861743927002,
+        "up": 0.07824373245239258,
+        "both": 0.03940021991729736
+      },
+      "best_candidate": "both",
+      "best_candidate_router_exact": 9,
+      "norm_input_max_error": 5.7220458984375e-06,
+      "gate_max_error": 0.1369997262954712,
+      "captured_norm_gate_mix_max_error": 2.384185791015625e-07,
+      "captured_norm_gate_router_exact": 9,
+      "layer": 14,
+      "tokens": 9,
+      "control_error": 5.7220458984375e-06,
+      "mixed_error_to_dump": 0.057017162442207336,
+      "scatter_error_to_dump": 0.0005677193403244019,
+      "mode_update_error_to_dump": 0.0002716332674026489,
+      "compiled_router_exact": 9,
+      "uniform_router_exact": 0,
+      "uniform_shared_experts": 28
+    },
+    {
+      "source_types": {
+        "blk.15.hc_ffn_down_inject.weight": "Q8_0",
+        "blk.15.hc_ffn_norm.weight": "F32",
+        "blk.15.hc_ffn_up.weight": "Q6_K"
+      },
+      "candidate_activation_q8_errors": {
+        "none": 0.14289569854736328,
+        "down": 0.1421186923980713,
+        "up": 0.11229526996612549,
+        "both": 0.06599253416061401
+      },
+      "best_candidate": "both",
+      "best_candidate_router_exact": 9,
+      "norm_input_max_error": 1.52587890625e-05,
+      "gate_max_error": 0.14289569854736328,
+      "captured_norm_gate_mix_max_error": 1.7881393432617188e-07,
+      "captured_norm_gate_router_exact": 9,
+      "layer": 15,
+      "tokens": 9,
+      "control_error": 5.7220458984375e-06,
+      "mixed_error_to_dump": 0.09740954637527466,
+      "scatter_error_to_dump": 0.0004324018955230713,
+      "mode_update_error_to_dump": 0.00019968301057815552,
+      "compiled_router_exact": 7,
+      "uniform_router_exact": 0,
+      "uniform_shared_experts": 42
+    },
+    {
+      "source_types": {
+        "blk.16.hc_ffn_down_inject.weight": "Q8_0",
+        "blk.16.hc_ffn_norm.weight": "F32",
+        "blk.16.hc_ffn_up.weight": "Q6_K"
+      },
+      "candidate_activation_q8_errors": {
+        "none": 0.14199864864349365,
+        "down": 0.13886481523513794,
+        "up": 0.07635392248630524,
+        "both": 0.04202556610107422
+      },
+      "best_candidate": "both",
+      "best_candidate_router_exact": 9,
+      "norm_input_max_error": 1.1444091796875e-05,
+      "gate_max_error": 0.14199864864349365,
+      "captured_norm_gate_mix_max_error": 2.384185791015625e-07,
+      "captured_norm_gate_router_exact": 9,
+      "layer": 16,
+      "tokens": 9,
+      "control_error": 3.814697265625e-06,
+      "mixed_error_to_dump": 0.09953568875789642,
+      "scatter_error_to_dump": 0.00032889842987060547,
+      "mode_update_error_to_dump": 0.0001504272222518921,
+      "compiled_router_exact": 9,
+      "uniform_router_exact": 0,
+      "uniform_shared_experts": 45
+    },
+    {
+      "source_types": {
+        "blk.17.hc_ffn_down_inject.weight": "Q8_0",
+        "blk.17.hc_ffn_norm.weight": "F32",
+        "blk.17.hc_ffn_up.weight": "Q6_K"
+      },
+      "candidate_activation_q8_errors": {
+        "none": 0.20657461881637573,
+        "down": 0.19692182540893555,
+        "up": 0.1761455535888672,
+        "both": 0.17193603515625
+      },
+      "best_candidate": "both",
+      "best_candidate_router_exact": 9,
+      "norm_input_max_error": 5.7220458984375e-06,
+      "gate_max_error": 0.20657461881637573,
+      "captured_norm_gate_mix_max_error": 2.384185791015625e-07,
+      "captured_norm_gate_router_exact": 9,
+      "layer": 17,
+      "tokens": 9,
+      "control_error": 4.76837158203125e-06,
+      "mixed_error_to_dump": 0.22892946004867554,
+      "scatter_error_to_dump": 0.00023925304412841797,
+      "mode_update_error_to_dump": 8.20159912109375e-05,
+      "compiled_router_exact": 6,
+      "uniform_router_exact": 0,
+      "uniform_shared_experts": 51
+    },
+    {
+      "source_types": {
+        "blk.18.hc_ffn_down_inject.weight": "Q8_0",
+        "blk.18.hc_ffn_norm.weight": "F32",
+        "blk.18.hc_ffn_up.weight": "Q6_K"
+      },
+      "candidate_activation_q8_errors": {
+        "none": 0.24046695232391357,
+        "down": 0.2512122392654419,
+        "up": 0.08999872207641602,
+        "both": 0.07450604438781738
+      },
+      "best_candidate": "both",
+      "best_candidate_router_exact": 9,
+      "norm_input_max_error": 2.86102294921875e-06,
+      "gate_max_error": 0.24046695232391357,
+      "captured_norm_gate_mix_max_error": 2.384185791015625e-07,
+      "captured_norm_gate_router_exact": 9,
+      "layer": 18,
+      "tokens": 9,
+      "control_error": 3.814697265625e-06,
+      "mixed_error_to_dump": 0.0874183177947998,
+      "scatter_error_to_dump": 0.0015025138854980469,
+      "mode_update_error_to_dump": 0.000613093376159668,
+      "compiled_router_exact": 8,
+      "uniform_router_exact": 0,
+      "uniform_shared_experts": 34
+    },
+    {
+      "source_types": {
+        "blk.19.hc_ffn_down_inject.weight": "Q8_0",
+        "blk.19.hc_ffn_norm.weight": "F32",
+        "blk.19.hc_ffn_up.weight": "Q6_K"
+      },
+      "candidate_activation_q8_errors": {
+        "none": 0.17286968231201172,
+        "down": 0.1791667938232422,
+        "up": 0.11915671825408936,
+        "both": 0.0680992603302002
+      },
+      "best_candidate": "both",
+      "best_candidate_router_exact": 9,
+      "norm_input_max_error": 2.86102294921875e-06,
+      "gate_max_error": 0.17286968231201172,
+      "captured_norm_gate_mix_max_error": 2.384185791015625e-07,
+      "captured_norm_gate_router_exact": 9,
+      "layer": 19,
+      "tokens": 9,
+      "control_error": 3.814697265625e-06,
+      "mixed_error_to_dump": 0.11456537246704102,
+      "scatter_error_to_dump": 0.0006754398345947266,
+      "mode_update_error_to_dump": 0.00016967952251434326,
+      "compiled_router_exact": 9,
+      "uniform_router_exact": 0,
+      "uniform_shared_experts": 45
+    },
+    {
+      "source_types": {
+        "blk.20.hc_ffn_down_inject.weight": "Q8_0",
+        "blk.20.hc_ffn_norm.weight": "F32",
+        "blk.20.hc_ffn_up.weight": "Q6_K"
+      },
+      "candidate_activation_q8_errors": {
+        "none": 0.22209975123405457,
+        "down": 0.2196035087108612,
+        "up": 0.11206626892089844,
+        "both": 0.03349181264638901
+      },
+      "best_candidate": "both",
+      "best_candidate_router_exact": 9,
+      "norm_input_max_error": 3.814697265625e-06,
+      "gate_max_error": 0.22209975123405457,
+      "captured_norm_gate_mix_max_error": 2.384185791015625e-07,
+      "captured_norm_gate_router_exact": 9,
+      "layer": 20,
+      "tokens": 9,
+      "control_error": 3.814697265625e-06,
+      "mixed_error_to_dump": 0.14493227005004883,
+      "scatter_error_to_dump": 0.0008472204208374023,
+      "mode_update_error_to_dump": 0.00021722912788391113,
+      "compiled_router_exact": 8,
+      "uniform_router_exact": 0,
+      "uniform_shared_experts": 42
+    },
+    {
+      "source_types": {
+        "blk.21.hc_ffn_down_inject.weight": "Q8_0",
+        "blk.21.hc_ffn_norm.weight": "F32",
+        "blk.21.hc_ffn_up.weight": "Q6_K"
+      },
+      "candidate_activation_q8_errors": {
+        "none": 0.18681180477142334,
+        "down": 0.17224133014678955,
+        "up": 0.11530733108520508,
+        "both": 0.02245807647705078
+      },
+      "best_candidate": "both",
+      "best_candidate_router_exact": 9,
+      "norm_input_max_error": 3.814697265625e-06,
+      "gate_max_error": 0.18681180477142334,
+      "captured_norm_gate_mix_max_error": 2.384185791015625e-07,
+      "captured_norm_gate_router_exact": 9,
+      "layer": 21,
+      "tokens": 9,
+      "control_error": 3.814697265625e-06,
+      "mixed_error_to_dump": 0.07751321792602539,
+      "scatter_error_to_dump": 0.0030775070190429688,
+      "mode_update_error_to_dump": 0.001016855239868164,
+      "compiled_router_exact": 8,
+      "uniform_router_exact": 0,
+      "uniform_shared_experts": 44
+    },
+    {
+      "source_types": {
+        "blk.22.hc_ffn_down_inject.weight": "Q8_0",
+        "blk.22.hc_ffn_norm.weight": "F32",
+        "blk.22.hc_ffn_up.weight": "Q6_K"
+      },
+      "candidate_activation_q8_errors": {
+        "none": 0.3254603147506714,
+        "down": 0.32434868812561035,
+        "up": 0.18161439895629883,
+        "both": 0.04850688576698303
+      },
+      "best_candidate": "both",
+      "best_candidate_router_exact": 9,
+      "norm_input_max_error": 3.814697265625e-06,
+      "gate_max_error": 0.3254603147506714,
+      "captured_norm_gate_mix_max_error": 2.384185791015625e-07,
+      "captured_norm_gate_router_exact": 9,
+      "layer": 22,
+      "tokens": 9,
+      "control_error": 5.7220458984375e-06,
+      "mixed_error_to_dump": 0.2520846426486969,
+      "scatter_error_to_dump": 0.0009988248348236084,
+      "mode_update_error_to_dump": 0.0002783536911010742,
+      "compiled_router_exact": 6,
+      "uniform_router_exact": 0,
+      "uniform_shared_experts": 51
+    },
+    {
+      "source_types": {
+        "blk.23.hc_ffn_down_inject.weight": "Q8_0",
+        "blk.23.hc_ffn_norm.weight": "F32",
+        "blk.23.hc_ffn_up.weight": "Q6_K"
+      },
+      "candidate_activation_q8_errors": {
+        "none": 0.35748976469039917,
+        "down": 0.3557894825935364,
+        "up": 0.13640734553337097,
+        "both": 0.12993589043617249
+      },
+      "best_candidate": "both",
+      "best_candidate_router_exact": 9,
+      "norm_input_max_error": 3.814697265625e-06,
+      "gate_max_error": 0.35748976469039917,
+      "captured_norm_gate_mix_max_error": 2.980232238769531e-07,
+      "captured_norm_gate_router_exact": 9,
+      "layer": 23,
+      "tokens": 9,
+      "control_error": 3.814697265625e-06,
+      "mixed_error_to_dump": 0.7391617298126221,
+      "scatter_error_to_dump": 0.0008934736251831055,
+      "mode_update_error_to_dump": 0.0003028064966201782,
+      "compiled_router_exact": 9,
+      "uniform_router_exact": 0,
+      "uniform_shared_experts": 53
+    },
+    {
+      "source_types": {
+        "blk.24.hc_ffn_down_inject.weight": "Q8_0",
+        "blk.24.hc_ffn_norm.weight": "F32",
+        "blk.24.hc_ffn_up.weight": "Q6_K"
+      },
+      "candidate_activation_q8_errors": {
+        "none": 0.17220807075500488,
+        "down": 0.1657423973083496,
+        "up": 0.11161017417907715,
+        "both": 0.04972153902053833
+      },
+      "best_candidate": "both",
+      "best_candidate_router_exact": 9,
+      "norm_input_max_error": 7.62939453125e-06,
+      "gate_max_error": 0.17220807075500488,
+      "captured_norm_gate_mix_max_error": 2.384185791015625e-07,
+      "captured_norm_gate_router_exact": 9,
+      "layer": 24,
+      "tokens": 9,
+      "control_error": 3.814697265625e-06,
+      "mixed_error_to_dump": 0.13640671968460083,
+      "scatter_error_to_dump": 0.005827903747558594,
+      "mode_update_error_to_dump": 0.0016573667526245117,
+      "compiled_router_exact": 9,
+      "uniform_router_exact": 0,
+      "uniform_shared_experts": 48
+    },
+    {
+      "source_types": {
+        "blk.25.hc_ffn_down_inject.weight": "Q8_0",
+        "blk.25.hc_ffn_norm.weight": "F32",
+        "blk.25.hc_ffn_up.weight": "Q6_K"
+      },
+      "candidate_activation_q8_errors": {
+        "none": 0.16989636421203613,
+        "down": 0.16624820232391357,
+        "up": 0.09021496772766113,
+        "both": 0.052140235900878906
+      },
+      "best_candidate": "both",
+      "best_candidate_router_exact": 9,
+      "norm_input_max_error": 2.86102294921875e-06,
+      "gate_max_error": 0.16989636421203613,
+      "captured_norm_gate_mix_max_error": 2.384185791015625e-07,
+      "captured_norm_gate_router_exact": 9,
+      "layer": 25,
+      "tokens": 9,
+      "control_error": 4.76837158203125e-06,
+      "mixed_error_to_dump": 0.10340409725904465,
+      "scatter_error_to_dump": 0.0011420249938964844,
+      "mode_update_error_to_dump": 0.0004442930221557617,
+      "compiled_router_exact": 9,
+      "uniform_router_exact": 0,
+      "uniform_shared_experts": 34
+    },
+    {
+      "source_types": {
+        "blk.26.hc_ffn_down_inject.weight": "Q8_0",
+        "blk.26.hc_ffn_norm.weight": "F32",
+        "blk.26.hc_ffn_up.weight": "Q6_K"
+      },
+      "candidate_activation_q8_errors": {
+        "none": 0.25643444061279297,
+        "down": 0.2539936304092407,
+        "up": 0.2766284942626953,
+        "both": 0.04145510122179985
+      },
+      "best_candidate": "both",
+      "best_candidate_router_exact": 9,
+      "norm_input_max_error": 3.814697265625e-06,
+      "gate_max_error": 0.25643444061279297,
+      "captured_norm_gate_mix_max_error": 2.384185791015625e-07,
+      "captured_norm_gate_router_exact": 9,
+      "layer": 26,
+      "tokens": 9,
+      "control_error": 7.62939453125e-06,
+      "mixed_error_to_dump": 0.15972568094730377,
+      "scatter_error_to_dump": 0.0033445358276367188,
+      "mode_update_error_to_dump": 0.0013177692890167236,
+      "compiled_router_exact": 9,
+      "uniform_router_exact": 0,
+      "uniform_shared_experts": 35
+    },
+    {
+      "source_types": {
+        "blk.27.hc_ffn_down_inject.weight": "Q8_0",
+        "blk.27.hc_ffn_norm.weight": "F32",
+        "blk.27.hc_ffn_up.weight": "Q6_K"
+      },
+      "candidate_activation_q8_errors": {
+        "none": 0.15860700607299805,
+        "down": 0.15280628204345703,
+        "up": 0.10269463062286377,
+        "both": 0.052681684494018555
+      },
+      "best_candidate": "both",
+      "best_candidate_router_exact": 9,
+      "norm_input_max_error": 2.86102294921875e-06,
+      "gate_max_error": 0.15860700607299805,
+      "captured_norm_gate_mix_max_error": 2.384185791015625e-07,
+      "captured_norm_gate_router_exact": 9,
+      "layer": 27,
+      "tokens": 9,
+      "control_error": 4.9173831939697266e-06,
+      "mixed_error_to_dump": 0.1019744873046875,
+      "scatter_error_to_dump": 0.0008488595485687256,
+      "mode_update_error_to_dump": 0.00037416815757751465,
+      "compiled_router_exact": 9,
+      "uniform_router_exact": 0,
+      "uniform_shared_experts": 35
+    },
+    {
+      "source_types": {
+        "blk.28.hc_ffn_down_inject.weight": "Q8_0",
+        "blk.28.hc_ffn_norm.weight": "F32",
+        "blk.28.hc_ffn_up.weight": "Q6_K"
+      },
+      "candidate_activation_q8_errors": {
+        "none": 0.1240537166595459,
+        "down": 0.11435937881469727,
+        "up": 0.07887279987335205,
+        "both": 0.028759002685546875
+      },
+      "best_candidate": "both",
+      "best_candidate_router_exact": 9,
+      "norm_input_max_error": 1.9073486328125e-06,
+      "gate_max_error": 0.1240537166595459,
+      "captured_norm_gate_mix_max_error": 2.384185791015625e-07,
+      "captured_norm_gate_router_exact": 9,
+      "layer": 28,
+      "tokens": 9,
+      "control_error": 5.7220458984375e-06,
+      "mixed_error_to_dump": 0.06329938769340515,
+      "scatter_error_to_dump": 0.0014477372169494629,
+      "mode_update_error_to_dump": 0.0004957318305969238,
+      "compiled_router_exact": 9,
+      "uniform_router_exact": 0,
+      "uniform_shared_experts": 50
+    },
+    {
+      "source_types": {
+        "blk.29.hc_ffn_down_inject.weight": "Q8_0",
+        "blk.29.hc_ffn_norm.weight": "F32",
+        "blk.29.hc_ffn_up.weight": "Q6_K"
+      },
+      "candidate_activation_q8_errors": {
+        "none": 0.10893088579177856,
+        "down": 0.10585474967956543,
+        "up": 0.05786943435668945,
+        "both": 0.043966472148895264
+      },
+      "best_candidate": "both",
+      "best_candidate_router_exact": 9,
+      "norm_input_max_error": 2.86102294921875e-06,
+      "gate_max_error": 0.10893088579177856,
+      "captured_norm_gate_mix_max_error": 2.384185791015625e-07,
+      "captured_norm_gate_router_exact": 9,
+      "layer": 29,
+      "tokens": 9,
+      "control_error": 5.7220458984375e-06,
+      "mixed_error_to_dump": 0.055267333984375,
+      "scatter_error_to_dump": 0.002975940704345703,
+      "mode_update_error_to_dump": 0.001352846622467041,
+      "compiled_router_exact": 9,
+      "uniform_router_exact": 0,
+      "uniform_shared_experts": 41
+    },
+    {
+      "source_types": {
+        "blk.30.hc_ffn_down_inject.weight": "Q8_0",
+        "blk.30.hc_ffn_norm.weight": "F32",
+        "blk.30.hc_ffn_up.weight": "Q6_K"
+      },
+      "candidate_activation_q8_errors": {
+        "none": 0.11992102861404419,
+        "down": 0.11886924505233765,
+        "up": 0.07373952865600586,
+        "both": 0.05561351776123047
+      },
+      "best_candidate": "both",
+      "best_candidate_router_exact": 9,
+      "norm_input_max_error": 3.814697265625e-06,
+      "gate_max_error": 0.11992102861404419,
+      "captured_norm_gate_mix_max_error": 3.5762786865234375e-07,
+      "captured_norm_gate_router_exact": 9,
+      "layer": 30,
+      "tokens": 9,
+      "control_error": 5.245208740234375e-06,
+      "mixed_error_to_dump": 0.0838959738612175,
+      "scatter_error_to_dump": 0.0018502473831176758,
+      "mode_update_error_to_dump": 0.0008028745651245117,
+      "compiled_router_exact": 9,
+      "uniform_router_exact": 0,
+      "uniform_shared_experts": 37
+    },
+    {
+      "source_types": {
+        "blk.31.hc_ffn_down_inject.weight": "Q8_0",
+        "blk.31.hc_ffn_norm.weight": "F32",
+        "blk.31.hc_ffn_up.weight": "Q6_K"
+      },
+      "candidate_activation_q8_errors": {
+        "none": 0.17319822311401367,
+        "down": 0.16475152969360352,
+        "up": 0.13547325134277344,
+        "both": 0.058300018310546875
+      },
+      "best_candidate": "both",
+      "best_candidate_router_exact": 9,
+      "norm_input_max_error": 5.7220458984375e-06,
+      "gate_max_error": 0.17319822311401367,
+      "captured_norm_gate_mix_max_error": 2.384185791015625e-07,
+      "captured_norm_gate_router_exact": 9,
+      "layer": 31,
+      "tokens": 9,
+      "control_error": 5.9604644775390625e-06,
+      "mixed_error_to_dump": 0.07421624660491943,
+      "scatter_error_to_dump": 0.001559615135192871,
+      "mode_update_error_to_dump": 0.0005012452602386475,
+      "compiled_router_exact": 8,
+      "uniform_router_exact": 0,
+      "uniform_shared_experts": 37
+    },
+    {
+      "source_types": {
+        "blk.32.hc_ffn_down_inject.weight": "Q8_0",
+        "blk.32.hc_ffn_norm.weight": "F32",
+        "blk.32.hc_ffn_up.weight": "Q6_K"
+      },
+      "candidate_activation_q8_errors": {
+        "none": 0.18585336208343506,
+        "down": 0.18458831310272217,
+        "up": 0.09905165433883667,
+        "both": 0.08555111289024353
+      },
+      "best_candidate": "both",
+      "best_candidate_router_exact": 9,
+      "norm_input_max_error": 3.814697265625e-06,
+      "gate_max_error": 0.18585336208343506,
+      "captured_norm_gate_mix_max_error": 4.76837158203125e-07,
+      "captured_norm_gate_router_exact": 9,
+      "layer": 32,
+      "tokens": 9,
+      "control_error": 5.7220458984375e-06,
+      "mixed_error_to_dump": 0.1803574562072754,
+      "scatter_error_to_dump": 0.001082777976989746,
+      "mode_update_error_to_dump": 0.00040146708488464355,
+      "compiled_router_exact": 9,
+      "uniform_router_exact": 0,
+      "uniform_shared_experts": 45
+    },
+    {
+      "source_types": {
+        "blk.33.hc_ffn_down_inject.weight": "Q8_0",
+        "blk.33.hc_ffn_norm.weight": "F32",
+        "blk.33.hc_ffn_up.weight": "Q6_K"
+      },
+      "candidate_activation_q8_errors": {
+        "none": 0.17614150047302246,
+        "down": 0.17877626419067383,
+        "up": 0.11124664545059204,
+        "both": 0.042652249336242676
+      },
+      "best_candidate": "both",
+      "best_candidate_router_exact": 9,
+      "norm_input_max_error": 3.814697265625e-06,
+      "gate_max_error": 0.17614150047302246,
+      "captured_norm_gate_mix_max_error": 4.76837158203125e-07,
+      "captured_norm_gate_router_exact": 9,
+      "layer": 33,
+      "tokens": 9,
+      "control_error": 5.7220458984375e-06,
+      "mixed_error_to_dump": 0.09980607032775879,
+      "scatter_error_to_dump": 0.0019714832305908203,
+      "mode_update_error_to_dump": 0.0005156993865966797,
+      "compiled_router_exact": 9,
+      "uniform_router_exact": 0,
+      "uniform_shared_experts": 40
+    },
+    {
+      "source_types": {
+        "blk.34.hc_ffn_down_inject.weight": "Q8_0",
+        "blk.34.hc_ffn_norm.weight": "F32",
+        "blk.34.hc_ffn_up.weight": "Q6_K"
+      },
+      "candidate_activation_q8_errors": {
+        "none": 0.13364869356155396,
+        "down": 0.12470436096191406,
+        "up": 0.09852051734924316,
+        "both": 0.05063575506210327
+      },
+      "best_candidate": "both",
+      "best_candidate_router_exact": 9,
+      "norm_input_max_error": 3.814697265625e-06,
+      "gate_max_error": 0.13364869356155396,
+      "captured_norm_gate_mix_max_error": 4.76837158203125e-07,
+      "captured_norm_gate_router_exact": 9,
+      "layer": 34,
+      "tokens": 9,
+      "control_error": 6.67572021484375e-06,
+      "mixed_error_to_dump": 0.12503385543823242,
+      "scatter_error_to_dump": 0.005474090576171875,
+      "mode_update_error_to_dump": 0.0014643669128417969,
+      "compiled_router_exact": 9,
+      "uniform_router_exact": 0,
+      "uniform_shared_experts": 46
+    },
+    {
+      "source_types": {
+        "blk.35.hc_ffn_down_inject.weight": "Q8_0",
+        "blk.35.hc_ffn_norm.weight": "F32",
+        "blk.35.hc_ffn_up.weight": "Q6_K"
+      },
+      "candidate_activation_q8_errors": {
+        "none": 0.1417679786682129,
+        "down": 0.12990188598632812,
+        "up": 0.10730648040771484,
+        "both": 0.047440290451049805
+      },
+      "best_candidate": "both",
+      "best_candidate_router_exact": 8,
+      "norm_input_max_error": 5.7220458984375e-06,
+      "gate_max_error": 0.1417679786682129,
+      "captured_norm_gate_mix_max_error": 2.384185791015625e-07,
+      "captured_norm_gate_router_exact": 9,
+      "layer": 35,
+      "tokens": 9,
+      "control_error": 7.62939453125e-06,
+      "mixed_error_to_dump": 0.05548471957445145,
+      "scatter_error_to_dump": 0.007190227508544922,
+      "mode_update_error_to_dump": 0.0021283626556396484,
+      "compiled_router_exact": 9,
+      "uniform_router_exact": 0,
+      "uniform_shared_experts": 42
+    },
+    {
+      "source_types": {
+        "blk.36.hc_ffn_down_inject.weight": "Q8_0",
+        "blk.36.hc_ffn_norm.weight": "F32",
+        "blk.36.hc_ffn_up.weight": "Q6_K"
+      },
+      "candidate_activation_q8_errors": {
+        "none": 0.23606383800506592,
+        "down": 0.23663854598999023,
+        "up": 0.0964040756225586,
+        "both": 0.09424197673797607
+      },
+      "best_candidate": "both",
+      "best_candidate_router_exact": 9,
+      "norm_input_max_error": 7.62939453125e-06,
+      "gate_max_error": 0.23606383800506592,
+      "captured_norm_gate_mix_max_error": 4.76837158203125e-07,
+      "captured_norm_gate_router_exact": 9,
+      "layer": 36,
+      "tokens": 9,
+      "control_error": 5.7220458984375e-06,
+      "mixed_error_to_dump": 0.2617795467376709,
+      "scatter_error_to_dump": 0.0033524036407470703,
+      "mode_update_error_to_dump": 0.0011922121047973633,
+      "compiled_router_exact": 9,
+      "uniform_router_exact": 0,
+      "uniform_shared_experts": 39
+    },
+    {
+      "source_types": {
+        "blk.37.hc_ffn_down_inject.weight": "Q8_0",
+        "blk.37.hc_ffn_norm.weight": "F32",
+        "blk.37.hc_ffn_up.weight": "Q6_K"
+      },
+      "candidate_activation_q8_errors": {
+        "none": 0.17976093292236328,
+        "down": 0.17595982551574707,
+        "up": 0.09233927726745605,
+        "both": 0.0455244779586792
+      },
+      "best_candidate": "both",
+      "best_candidate_router_exact": 9,
+      "norm_input_max_error": 9.5367431640625e-06,
+      "gate_max_error": 0.17976093292236328,
+      "captured_norm_gate_mix_max_error": 4.76837158203125e-07,
+      "captured_norm_gate_router_exact": 9,
+      "layer": 37,
+      "tokens": 9,
+      "control_error": 7.62939453125e-06,
+      "mixed_error_to_dump": 0.07881772518157959,
+      "scatter_error_to_dump": 0.029352664947509766,
+      "mode_update_error_to_dump": 0.010789036750793457,
+      "compiled_router_exact": 8,
+      "uniform_router_exact": 0,
+      "uniform_shared_experts": 48
+    },
+    {
+      "source_types": {
+        "blk.38.hc_ffn_down_inject.weight": "Q8_0",
+        "blk.38.hc_ffn_norm.weight": "F32",
+        "blk.38.hc_ffn_up.weight": "Q6_K"
+      },
+      "candidate_activation_q8_errors": {
+        "none": 0.21018752455711365,
+        "down": 0.19834372401237488,
+        "up": 0.10460066795349121,
+        "both": 0.03408527374267578
+      },
+      "best_candidate": "both",
+      "best_candidate_router_exact": 9,
+      "norm_input_max_error": 3.814697265625e-06,
+      "gate_max_error": 0.21018752455711365,
+      "captured_norm_gate_mix_max_error": 4.76837158203125e-07,
+      "captured_norm_gate_router_exact": 9,
+      "layer": 38,
+      "tokens": 9,
+      "control_error": 5.7220458984375e-06,
+      "mixed_error_to_dump": 0.12476152181625366,
+      "scatter_error_to_dump": 0.0109100341796875,
+      "mode_update_error_to_dump": 0.004642486572265625,
+      "compiled_router_exact": 8,
+      "uniform_router_exact": 0,
+      "uniform_shared_experts": 50
+    },
+    {
+      "source_types": {
+        "blk.39.hc_ffn_down_inject.weight": "Q8_0",
+        "blk.39.hc_ffn_norm.weight": "F32",
+        "blk.39.hc_ffn_up.weight": "Q6_K"
+      },
+      "candidate_activation_q8_errors": {
+        "none": 1.9073486328125e-06,
+        "down": 0.03770041465759277,
+        "up": 0.16972702741622925,
+        "both": 0.15434062480926514
+      },
+      "best_candidate": "none",
+      "best_candidate_router_exact": 1,
+      "norm_input_max_error": 2.86102294921875e-06,
+      "gate_max_error": 1.9073486328125e-06,
+      "captured_norm_gate_mix_max_error": 2.384185791015625e-07,
+      "captured_norm_gate_router_exact": 1,
+      "layer": 39,
+      "tokens": 1,
+      "control_error": 1.9073486328125e-06,
+      "mixed_error_to_dump": 4.76837158203125e-07,
+      "scatter_error_to_dump": 1.9073486328125e-06,
+      "mode_update_error_to_dump": 9.5367431640625e-07,
+      "compiled_router_exact": 1,
+      "uniform_router_exact": 0,
+      "uniform_shared_experts": 5
+    }
+  ],
+  "head": [
+    {
+      "capture": "reverse_35b\\activations",
+      "manifest_sha256": "5cbf8de22694716772fe22dae5240afe78d478623f03f0296343f9499719a58a",
+      "head_gate_max_error": 9.5367431640625e-06,
+      "head_mixed_max_error": 3.814697265625e-06,
+      "logit_max_error": 1.049041748046875e-05,
+      "logit_rms_error": 1.2566339364639134e-06,
+      "reference_top1": 96732,
+      "compiled_top1": 96732,
+      "uniform_both_top1": 96732,
+      "uniform_controller_top1": 96732,
+      "uniform_payload_top1": 96732,
+      "uniform_both_logit_rms_delta": 1.116790533065796
+    },
+    {
+      "capture": "reverse_35b\\multitask\\math",
+      "manifest_sha256": "9686c21c9e15493dc2a6a1c336ac57f159ba9eb85025130cf9eb40d1ae8098e6",
+      "head_gate_max_error": 7.62939453125e-06,
+      "head_mixed_max_error": null,
+      "logit_max_error": 1.239776611328125e-05,
+      "logit_rms_error": 1.3043813851254527e-06,
+      "reference_top1": 22,
+      "compiled_top1": 22,
+      "uniform_both_top1": 22,
+      "uniform_controller_top1": 96370,
+      "uniform_payload_top1": 22,
+      "uniform_both_logit_rms_delta": 1.2030366659164429
+    },
+    {
+      "capture": "reverse_35b\\multitask\\code",
+      "manifest_sha256": "a969d7cbeccde24ef881aa15814c4361e745dac225a6c8cbb6bd6da1704cc6a6",
+      "head_gate_max_error": 4.291534423828125e-06,
+      "head_mixed_max_error": null,
+      "logit_max_error": 1.1444091796875e-05,
+      "logit_rms_error": 1.0490687145647826e-06,
+      "reference_top1": 33932,
+      "compiled_top1": 33932,
+      "uniform_both_top1": 33932,
+      "uniform_controller_top1": 33932,
+      "uniform_payload_top1": 33932,
+      "uniform_both_logit_rms_delta": 1.2039620876312256
+    },
+    {
+      "capture": "reverse_35b\\multitask\\dialogue",
+      "manifest_sha256": "bda7d563df6702e1db55123c0116794191b40f337cb2bbc0f2abed175e35a42f",
+      "head_gate_max_error": 1.71661376953125e-05,
+      "head_mixed_max_error": null,
+      "logit_max_error": 1.3828277587890625e-05,
+      "logit_rms_error": 1.512996732344618e-06,
+      "reference_top1": 98692,
+      "compiled_top1": 98692,
+      "uniform_both_top1": 98692,
+      "uniform_controller_top1": 98692,
+      "uniform_payload_top1": 98692,
+      "uniform_both_logit_rms_delta": 0.9909767508506775
+    },
+    {
+      "capture": "reverse_35b\\multitask\\fact",
+      "manifest_sha256": "bda7d563df6702e1db55123c0116794191b40f337cb2bbc0f2abed175e35a42f",
+      "head_gate_max_error": 1.33514404296875e-05,
+      "head_mixed_max_error": null,
+      "logit_max_error": 1.52587890625e-05,
+      "logit_rms_error": 1.7716679394652601e-06,
+      "reference_top1": 98116,
+      "compiled_top1": 98116,
+      "uniform_both_top1": 2062,
+      "uniform_controller_top1": 98116,
+      "uniform_payload_top1": 2062,
+      "uniform_both_logit_rms_delta": 1.0587819814682007
+    },
+    {
+      "capture": "reverse_35b\\multitask\\translate",
+      "manifest_sha256": "9686c21c9e15493dc2a6a1c336ac57f159ba9eb85025130cf9eb40d1ae8098e6",
+      "head_gate_max_error": 1.1444091796875e-05,
+      "head_mixed_max_error": null,
+      "logit_max_error": 1.4781951904296875e-05,
+      "logit_rms_error": 1.3977647768115276e-06,
+      "reference_top1": 99203,
+      "compiled_top1": 99203,
+      "uniform_both_top1": 99203,
+      "uniform_controller_top1": 99203,
+      "uniform_payload_top1": 2005,
+      "uniform_both_logit_rms_delta": 0.9015654921531677
+    },
+    {
+      "capture": "reverse_35b\\multitask\\reason",
+      "manifest_sha256": "460b4332936dd1a127ab1330ee9deef414e65175acbefa4013f6e19a5fe0058b",
+      "head_gate_max_error": 9.5367431640625e-06,
+      "head_mixed_max_error": null,
+      "logit_max_error": 1.049041748046875e-05,
+      "logit_rms_error": 1.2566339364639134e-06,
+      "reference_top1": 96732,
+      "compiled_top1": 96732,
+      "uniform_both_top1": 96732,
+      "uniform_controller_top1": 96732,
+      "uniform_payload_top1": 96732,
+      "uniform_both_logit_rms_delta": 1.116790533065796
+    }
+  ]
+}

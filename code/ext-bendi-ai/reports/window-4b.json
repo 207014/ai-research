@@ -1,0 +1,35 @@
+{
+  "date": "2026-10-03",
+  "model": "Qwen3-4B-Q6_K",
+  "binary": "llama-server (自建)",
+  "host_ram_free_gb_before": 18.7,
+  "runs": [
+    {
+      "ctx": 8192,
+      "mem_gb": null,
+      "needle": "PASS(既有生产)",
+      "note": "此前所有生产/gap 运行的配置"
+    },
+    {
+      "ctx": 16384,
+      "mem_gb": 8.89,
+      "needle": "PASS",
+      "prompt_tokens": 10161,
+      "prefill_ms": 82797.854,
+      "prefill_tps": 122.7,
+      "needle_at": "10K 真实 token 中部",
+      "wall_s": 83.1,
+      "note": "3.22GB WS + 5.67GB paged"
+    },
+    {
+      "ctx": 32768,
+      "mem_gb": 11.19,
+      "needle": "UNVERIFIED",
+      "prompt_tokens": null,
+      "note": "加载成功（3.24 WS + 7.95 paged）；整窗预填超 5 分钟客户端超时，针检未完成"
+    }
+  ],
+  "conclusion": "8192 不是模型天花板，是配置默认值。16384 已按 D8 口径验证（针检索 PASS，预填 122.7 t/s）。32768 能加载但整窗预填 >5min，交互不实用，未验证针检。",
+  "kv_cost": "16384→32768 内存增量 2.3GB（≈147KB/token，含计算缓冲），非纯 KV 值，仅供参考。",
+  "decision": "brains.yaml 生效窗口 8192 → 16384（配置改动零代码）；32768 不进生产（诚实标注未验证）。"
+}

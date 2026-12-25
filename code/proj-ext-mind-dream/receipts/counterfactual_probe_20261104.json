@@ -1,0 +1,70 @@
+{
+  "schema": 1,
+  "date": "2026-11-04",
+  "branch": "main",
+  "head": "4c13a8d55acf44b174ae43b9495b686bad4552fb",
+  "scope": "counterfactual-neighbour learning rule plus generic one-channel selection candidate, proposed as one future-certified rewrite on a 4975 copy; mask=1 transform diagnostic",
+  "source_sha256": {
+    "mind_seed/core.py": "0735fff76da46d9a062966b89d116e2a252ae3352319202506680e0697420c65",
+    "scripts/teach.py": "36da9d94d27b7c07f57886f2a9f85dca8f6b6d4cabd69e62e3a74cb25e8000ff",
+    "tests/test_life.py": "bbc0af022f7201c2aabbd163b55fa96e3ea2a37445123672ff3e6b35a1b55c4a"
+  },
+  "real_subject": {
+    "checkpoint": "work/character_subject/checkpoint_000000013251.json",
+    "checkpoint_sha256": "ac7b8ea68adaa01e672558df15f1f61d255ae0b66c4ecbfba9fc73441f24c867",
+    "step": 4975,
+    "sequence": 13256,
+    "rewrite_count": 2,
+    "abcd_ready": true,
+    "old_copy_rule_installed": true,
+    "counterfactual_neighbors": false,
+    "note": "Real subject untouched; the 11617 backup remains the pre-rule 4501 state."
+  },
+  "copy_probe": {
+    "start_step": 4975,
+    "start_sequence": 13256,
+    "end_step": 5007,
+    "end_sequence": 13367,
+    "mask": 1,
+    "course": {"K": 8, "segments": 4, "lessons": 32},
+    "joint_rewrite": {
+      "operations": "learning counterfactual_neighbors=true + selection one-channel neighbour rule",
+      "status": "NOT_IMPROVED",
+      "accepted": false
+    },
+    "result": {
+      "exact": 0,
+      "count": 32,
+      "exact_rate": 0.0,
+      "mean_bits": 7.0,
+      "mean_score": 0.75,
+      "outputs": "all four sources output the source; target source XOR 1"
+    },
+    "searches": [
+      {"step": 4975, "kind": "counterfactual+selection", "status": "NOT_IMPROVED"},
+      {"step": 4975, "kind": "selection", "status": "NOT_IMPROVED"},
+      {"step": 4983, "status": "NO_CERT"},
+      {"step": 4991, "status": "NOT_IMPROVED"},
+      {"step": 4999, "status": "NO_CERT"}
+    ],
+    "counterfactual_neighbors_after": false,
+    "selection_rule_after": true,
+    "old_copy_rule_remained": true,
+    "rewrite_count": 2,
+    "search_cursor": [792, 796],
+    "posterior": {"status": "VALID", "lower": "1", "upper": "1", "model_tail": "0"},
+    "real_subject_modified": false
+  },
+  "validation": {
+    "full_suite_passed": 125,
+    "counterfactual_unit_test": "partial feedback changes the neighbour action effects; exact feedback leaves them unchanged",
+    "source_unchanged_since": "4c13a8d55acf44b174ae43b9495b686bad4552fb"
+  },
+  "conclusion": "The counterfactual-neighbour learning rule plus the generic selection candidate was correctly rejected by the future certificate on the mask-1 transform course. Three generic attempts now fail: blind bit flip, model-predicted neighbour, and counterfactual-neighbour learning with a selection rule. The old hand-written copy rule remains and still scores 0.75 with zero exact. The certificate is not the problem; the next work is a deeper learning-rule or representation change (or a longer future horizon), not another local selection candidate.",
+  "boundaries": [
+    "The probe ran on a disposable copy; the real 4975 subject and its ABCD ready record were not modified.",
+    "The old hand-written copy rule remains in the real subject as history; it is not evidence of generic exploration.",
+    "The counterfactual rule is off by default in the Core and was not installed on the real subject.",
+    "No reward, curiosity term or manual exploration reset was added."
+  ]
+}

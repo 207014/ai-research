@@ -1,0 +1,549 @@
+{
+  "gate": "A124_actual_m3_finite_probe_infinite_tail_comparison_with_rigid_rotation",
+  "proof_status": "PASSED",
+  "scope": "THEORY \u00a7\u00a740.20,40.22,40.39,40.44 actual finite-probe m3+ tangent growth including global rigid rotation plus exact four-block quantitative infinite-tail resolvent prefactors; no finite-prefix Schur response and no final determinant",
+  "proof_arithmetic": "exact Fraction/SymPy rationals + outward Q(sqrt3) RI interval AD",
+  "force_shape": {
+    "shape_polynomial": "-2*t**2 + t + 43/16",
+    "critical_points": [
+      "1/4"
+    ],
+    "maximizer_t": "1/4",
+    "max_shape_squared": "45/16",
+    "max_shape_squared_is_45_over_16": true,
+    "sqrt5_upper": "2237/1000",
+    "sqrt5_upper_squared_gt_5": true,
+    "F0_upper": "60399/2500000",
+    "F0_upper_decimal": 0.0241596,
+    "F0_lt_1_over_40": true
+  },
+  "live_chamber": {
+    "R_A": "1/1024",
+    "sqrt2_upper_3_over_2_squared_gt_2": true,
+    "r_interval": [
+      "2045/2048",
+      "2051/2048"
+    ],
+    "w_A": "8998988769/68719476736",
+    "w_A_decimal": 0.13095252170751337,
+    "g_A": "38798967/41943040",
+    "g_A_decimal": 0.9250394582748414,
+    "w_A_lt_21_over_160": true,
+    "g_A_lt_1": true,
+    "inverse_rlo_lt_501_over_500": true,
+    "L_A": "30157358773/51464110080",
+    "L_A_matches_theory_fraction": true,
+    "L_A_lt_3_over_5": true,
+    "first_exit_upper": "-6808204369191587/823425761280000000",
+    "first_exit_upper_decimal": -0.008268145945067785,
+    "first_exit_stronger_than_theory_margin": true,
+    "velocity_upper": "109/160",
+    "velocity_upper_decimal": 0.68125,
+    "velocity_lt_7_over_10": true
+  },
+  "weighted_resource": {
+    "pair_HM": [
+      [
+        "-3",
+        "3/4"
+      ],
+      [
+        "3/4",
+        "-3/16"
+      ]
+    ],
+    "pair_weighted_symmetric": true,
+    "pair_weighted_negative_semidefinite": true,
+    "K6_7_weighted_incidence_lambda_max": "34",
+    "K6_7_lambda_max_is_34": true,
+    "sqrt34_upper_35_over_6_valid": true,
+    "env_material_position_bound": "294/5",
+    "env_material_position_bound_le_294_over_5": true,
+    "wheel_laplacian_lambda_max": "7",
+    "wheel_lambda_max_is_7": true,
+    "material_diffusion_position_bound": "5703448149/167772160",
+    "material_diffusion_position_bound_decimal": 33.99520009160042,
+    "material_diffusion_position_bound_lt_34": true
+  },
+  "active_work": {
+    "A_vector_norm_upper": "49/1920",
+    "rdot_vector_norm_upper": "7/5",
+    "delta_rdot_coefficients": [
+      "1685007/1250",
+      "13/125",
+      "24/25"
+    ],
+    "delta_A_coefficients": [
+      "50521/180000",
+      "49/1920",
+      "147/640"
+    ],
+    "active_work_coefficients": [
+      "50105041/1440000",
+      "2303/60000",
+      "5537/16000"
+    ],
+    "active_work_coefficients_decimal": [
+      34.79516736111111,
+      0.03838333333333333,
+      0.3460625
+    ],
+    "position_lt_35": true,
+    "resource_lt_13_over_250": true,
+    "probe_lt_9_over_20": true
+  },
+  "spin_chamber_interval_AD": {
+    "owner_denominator_interval": [
+      "7712329293757017282988526098325/20282409603651670423947251286016",
+      "8061566604252130341459294948611/20282409603651670423947251286016"
+    ],
+    "owner_denominator_lower_positive": true,
+    "regular_spin_operator_norm_upper": "644461645515213698404234366860718489802343883145/730750818665451459101842416358141509827966271488",
+    "regular_spin_operator_norm_lt_1": true,
+    "regular_spin_times_mechanical_norm_upper": "48560577505386864282401559750969563249892901952935/365375409332725729550921208179070754913983135744",
+    "regular_spin_times_mechanical_norm_lt_133": true,
+    "chamber_spin_row_norm_upper": "671952176450780740843334647331353040709141294215/730750818665451459101842416358141509827966271488",
+    "chamber_spin_row_norm_lt_26_over_25": true,
+    "row_difference_norm_upper": "58196842125784684603061019947225181973287511077/1461501637330902918203684832716283019655932542976",
+    "row_difference_norm_decimal": 0.03981989526338667,
+    "row_difference_lt_1_over_25": true,
+    "spin_row_lipschitz_frobenius_upper": "2172645898989677916499063299947636707524505986753/365375409332725729550921208179070754913983135744",
+    "spin_row_lipschitz_decimal": 5.9463385972184515,
+    "spin_row_lipschitz_lt_6": true
+  },
+  "three_block_comparison_intermediate": {
+    "status": "INTERMEDIATE_NOT_FINAL_AFTER_THEORY_40_22",
+    "sqrt2_upper_283_over_200_valid": true,
+    "commutator_factor": "283/1800",
+    "D_x_omega_bound_expression": "22018/125",
+    "D_x_omega_bound_decimal": 176.144,
+    "D_x_omega_lt_177": true,
+    "derived_Z_coefficients": [
+      "3115547/112500",
+      "47827/5625000",
+      "3679/46875"
+    ],
+    "derived_Z_coefficients_decimal": [
+      27.693751111111112,
+      0.008502577777777777,
+      0.07848533333333334
+    ],
+    "Z_X_lt_28": true,
+    "Z_Y_lt_9_over_1000": true,
+    "Z_Z_lt_33_over_400": true,
+    "comparison_matrix": [
+      [
+        "-33",
+        "13/250",
+        "12/25"
+      ],
+      [
+        "128",
+        "13/250",
+        "9/20"
+      ],
+      [
+        "28",
+        "9/1000",
+        "33/400"
+      ]
+    ],
+    "scale": [
+      "3/2",
+      "300",
+      "70"
+    ],
+    "C_times_scale": [
+      "-3/10",
+      "2391/10",
+      "2019/40"
+    ],
+    "C_times_scale_matches_theory": true,
+    "gamma": "4/5",
+    "row_margins": [
+      "3/2",
+      "9/10",
+      "221/40"
+    ],
+    "row_margins_match_theory": true,
+    "all_row_margins_strictly_positive": true,
+    "rho": "1",
+    "gamma_lt_rho": true,
+    "net_tail_decay": "1/5"
+  },
+  "corrected_rigid_rotation_closure": {
+    "translation_tangent_exactly_zero_reason": "pair central forces are exactly antisymmetric, so sum_i F_i=0 and sum_i delta F_i=0; preregistered initial Schur tangents have zero COM",
+    "torque_identity": "<F,Jx>=0",
+    "rigid_rotation_identity": "beta'=2<xi,JF>/||x||^2",
+    "sqrt6_lower_12_over_5_valid": true,
+    "sqrt6_upper_5_over_2_valid": true,
+    "inertia_lower_from_live_chamber": "150872089/26214400",
+    "inertia_lower_gt_23_over_4": true,
+    "xnorm_upper_from_live_chamber": "2561/1024",
+    "xnorm_upper_lt_2501_over_1000": true,
+    "beta_from_X_coefficient": "28/115",
+    "beta_from_X_coefficient_is_28_over_115": true,
+    "environment_beta_resource_coefficient": "367647/2500",
+    "environment_beta_resource_coefficient_lt_148": true,
+    "old_quotient_probe_X_coefficient": "3115547/112500",
+    "rigid_probe_extra_X_coefficient": "1981/51750",
+    "rigid_probe_extra_matches_1981_over_51750": true,
+    "corrected_probe_X_coefficient": "7972959/287500",
+    "corrected_probe_X_coefficient_matches_7972959_over_287500": true,
+    "corrected_probe_X_coefficient_lt_28": true,
+    "comparison_matrix": [
+      [
+        "-33",
+        "13/250",
+        "12/25",
+        "0"
+      ],
+      [
+        "128",
+        "13/250",
+        "9/20",
+        "148"
+      ],
+      [
+        "28",
+        "9/1000",
+        "33/400",
+        "0"
+      ],
+      [
+        "28/115",
+        "0",
+        "0",
+        "0"
+      ]
+    ],
+    "scale": [
+      "1",
+      "257",
+      "42",
+      "31/100"
+    ],
+    "C_times_scale": [
+      "131/250",
+      "25768/125",
+      "16889/500",
+      "28/115"
+    ],
+    "C_times_scale_matches_theory": true,
+    "gamma": "17/20",
+    "row_margins": [
+      "163/500",
+      "6153/500",
+      "961/500",
+      "921/46000"
+    ],
+    "row_margins_match_theory": true,
+    "all_row_margins_strictly_positive": true,
+    "rho": "1",
+    "gamma_lt_rho": true,
+    "strict_net_tail_decay": "3/20",
+    "strict_net_tail_decay_is_3_over_20": true
+  },
+  "quantitative_resolvent_prefactor": {
+    "comparison_matrix_C_rot": [
+      [
+        "-33",
+        "13/250",
+        "12/25",
+        "0"
+      ],
+      [
+        "128",
+        "13/250",
+        "9/20",
+        "148"
+      ],
+      [
+        "28",
+        "9/1000",
+        "33/400",
+        "0"
+      ],
+      [
+        "28/115",
+        "0",
+        "0",
+        "0"
+      ]
+    ],
+    "killed_tail_matrix_A": [
+      [
+        "-34",
+        "13/250",
+        "12/25",
+        "0"
+      ],
+      [
+        "128",
+        "-237/250",
+        "9/20",
+        "148"
+      ],
+      [
+        "28",
+        "9/1000",
+        "-367/400",
+        "0"
+      ],
+      [
+        "28/115",
+        "0",
+        "0",
+        "-1"
+      ]
+    ],
+    "positive_resolvent_minus_A_inverse": [
+      [
+        "1659335/14382878",
+        "598345/86297268",
+        "458505/7191439",
+        "22138765/21574317"
+      ],
+      [
+        "156306000/7191439",
+        "51045625/21574317",
+        "90118500/7191439",
+        "7554752500/21574317"
+      ],
+      [
+        "26852800/7191439",
+        "5065750/21574317",
+        "22714600/7191439",
+        "749731000/21574317"
+      ],
+      [
+        "202006/7191439",
+        "36421/21574317",
+        "111636/7191439",
+        "26964625/21574317"
+      ]
+    ],
+    "left_resolvent_identity_matches_exactly": true,
+    "right_resolvent_identity_matches_exactly": true,
+    "resolvent_entrywise_strictly_positive": true,
+    "forcing_derivation": {
+      "sqrt210_upper_15_valid": true,
+      "persistent_X_upper": "63/32",
+      "probe_amplitude_X_upper": "1225/317844",
+      "combined_X_upper": "5015843/2542752",
+      "combined_X_matches_theory_fraction": true,
+      "combined_X_lt_2": true,
+      "sqrt6_over_5_lt_1_over_2": true,
+      "persistent_maintenance_Y_upper": "1/2",
+      "probe_amplitude_maintenance_Y_upper": "200/238383",
+      "persistent_active_work_Y_upper": "1911/3200",
+      "probe_amplitude_active_work_Y_upper": "1715/635688",
+      "base_active_work_from_fixed_force_Y_upper": "49/480",
+      "combined_Y_upper": "917532493/762825600",
+      "combined_Y_matches_theory_fraction": true,
+      "combined_Y_lt_5_over_4": true,
+      "combined_Z_upper": "18453286397/57211920000",
+      "combined_Z_matches_theory_fraction": true,
+      "combined_Z_lt_1_over_3": true,
+      "rigid_B_direct_forcing_is_zero": true,
+      "accepted_f_H": [
+        "2",
+        "5/4",
+        "1/3",
+        "0"
+      ]
+    },
+    "accumulator_readout_derivation": {
+      "q_absolute_upper": "179/18",
+      "q_upper_matches_179_over_18": true,
+      "base_probe_D_absolute_upper": "1/9",
+      "base_probe_D_upper_is_1_over_9": true,
+      "k_sum": [
+        "0",
+        "27",
+        "0",
+        "0"
+      ],
+      "k_sum_matches_theory": true,
+      "k_diff": [
+        "0",
+        "27",
+        "14499/4",
+        "1611/4"
+      ],
+      "k_diff_matches_theory": true,
+      "A00_direct_w_raw_upper": "2140258/44145",
+      "A00_direct_w_raw_lt_60": true,
+      "A10_direct_w_raw_upper": "164080877/1765800",
+      "A10_direct_w_raw_lt_110": true,
+      "accepted_direct_w": [
+        "60",
+        "0",
+        "110",
+        "0"
+      ]
+    },
+    "quantitative_tail_rows": {
+      "k_sum_R": [
+        "4220262000/7191439",
+        "459410625/7191439",
+        "2433199500/7191439",
+        "67992772500/7191439"
+      ],
+      "k_sum_R_matches_theory": true,
+      "k_diff_R": [
+        "203272613433/14382878",
+        "26339970327/28765756",
+        "84812907249/7191439",
+        "3909901016625/28765756"
+      ],
+      "k_diff_R_matches_theory": true,
+      "k_sum_R_f_H": "39303415125/28765756",
+      "k_sum_R_f_H_matches_theory": true,
+      "k_diff_R_f_H": "3836397171891/115063024",
+      "k_diff_R_f_H_matches_theory": true,
+      "final_direct_w_coefficients_A00_A01_A10_A11": [
+        "41029360485/28765756",
+        "39303415125/28765756",
+        "3849054104531/115063024",
+        "3836397171891/115063024"
+      ],
+      "final_direct_w_coefficients_match_theory": true,
+      "tail_formula": "Tail_ab(T) <= k_ab R_tail z_T + [k_ab R_tail f_H + k_ab^w] w_T"
+    },
+    "quantitative_prefactor_is_trajectory_independent": true
+  },
+  "quotient_relative_phase": {
+    "canonical_Chat_norm_squared": "28/9",
+    "canonical_Chat_norm_lt_2": true,
+    "recomputed_rational_reference_row": [
+      "0",
+      "-2/3",
+      "0",
+      "4/3",
+      "-35130163933447628186236316643449/60847228810955011271841753858048",
+      "-1/3",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "35130163933447628186236316643449/60847228810955011271841753858048",
+      "-1/3"
+    ],
+    "recomputed_Chat_Jx_interval": [
+      "40564819207303340847894502572029/20282409603651670423947251286016",
+      "10141204801825835211973625643009/5070602400912917605986812821504"
+    ],
+    "reference_defect_recomputed_from_canonical_fixture": true,
+    "rational_reference_defect_upper": "1/5070602400912917605986812821504",
+    "rational_reference_defect_upper_lt_2_pow_minus_80": true,
+    "chamber_Chat_Jx_minus_2_upper": "9903520314283042199192993793/5070602400912917605986812821504",
+    "chamber_Chat_Jx_minus_2_lt_1_over_511": true,
+    "quotient_probe_Z_from_X": "10/63",
+    "quotient_probe_Z_from_K": "5/63",
+    "K_row_coefficients": {
+      "X": "278222474/4407375",
+      "X_matches_278222474_over_4407375": true,
+      "Y": "13/3125",
+      "Y_matches_13_over_3125": true,
+      "K_homogeneous_extra": "8/2625",
+      "K_homogeneous_extra_matches_8_over_2625": true,
+      "direct_w": "4/25",
+      "direct_w_matches_4_over_25": true
+    },
+    "killed_comparison_A_kappa": [
+      [
+        "-3562/105",
+        "13/250",
+        "4/105",
+        "0"
+      ],
+      [
+        "1793/14",
+        "-237/250",
+        "1/28",
+        "148"
+      ],
+      [
+        "278222474/4407375",
+        "13/3125",
+        "-2617/2625",
+        "0"
+      ],
+      [
+        "28/115",
+        "0",
+        "0",
+        "-1"
+      ]
+    ],
+    "forcing_f_kappa": [
+      "2",
+      "5/4",
+      "4/25",
+      "0"
+    ],
+    "scale": [
+      "1",
+      "535",
+      "146",
+      "11/20"
+    ],
+    "A_scale_plus_half_scale": [
+      "-22/525",
+      "-4374/175",
+      "-158728876/22036875",
+      "-29/920"
+    ],
+    "half_decay_margins_match_theory": true,
+    "all_half_decay_margins_strictly_negative": true,
+    "minus_A_determinant": "7759254021/367281250",
+    "minus_A_determinant_matches_theory": true,
+    "positive_resolvent_minus_A_inverse": [
+      [
+        "231377953/5172836014",
+        "19098625/7759254021",
+        "18594925/10345672028",
+        "2826596500/7759254021"
+      ],
+      [
+        "20305829300/2586418007",
+        "34615083500/23277762063",
+        "2741104375/7759254021",
+        "5123032358000/23277762063"
+      ],
+      [
+        "7410103895/2586418007",
+        "419154190/2586418007",
+        "5784985375/5172836014",
+        "62034820120/2586418007"
+      ],
+      [
+        "140838754/12932090035",
+        "4650100/7759254021",
+        "1131865/2586418007",
+        "8447468821/7759254021"
+      ]
+    ],
+    "left_resolvent_identity_matches_exactly": true,
+    "right_resolvent_identity_matches_exactly": true,
+    "resolvent_entrywise_strictly_positive": true,
+    "no_direct_B_to_K_term": true,
+    "homogeneous_killed_decay_lower": "1/2",
+    "trajectory_values_used": false
+  },
+  "conclusion": {
+    "homogeneous_growth_exponent_upper": "17/20",
+    "probe_survival_rate": "1",
+    "strict_net_exponential_tail_decay": "3/20",
+    "rigid_rotation_closed": true,
+    "quantitative_resolvent_tail_prefactor_closed": true,
+    "quotient_relative_phase_decay_lower": "1/2",
+    "finite_prefix_still_required": true,
+    "descriptor_box_strict_prefix_stopping_rule_is_next": true,
+    "final_schur_gate_passed_by_this_report": false
+  },
+  "passed": true
+}

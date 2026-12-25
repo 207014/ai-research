@@ -1,0 +1,25 @@
+{
+ "protocol": "CNO-L2-FINAL",
+ "version": 5,
+ "design": "traces OFF in both arms; memory channel is the only difference",
+ "results": {
+  "0.1": {
+   "memory": 0.5869275222580125,
+   "no_memory": 0.5865975693128589
+  },
+  "0.5": {
+   "memory": 0.5848177892145073,
+   "no_memory": 0.5848995995077501
+  }
+ },
+ "theory": {
+  "F_w4": 0.5509995010909378,
+  "perfect": 0.5004024235381879
+ },
+ "checks": {
+  "F1_eta01_memory_hits": false,
+  "F2_no_memory_at_window": false,
+  "F3_memory_beats_no_memory": false
+ },
+ "status": "FAIL"
+}

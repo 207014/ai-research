@@ -1,0 +1,100 @@
+{
+  "meta": {
+    "general.architecture": "qwen35",
+    "qwen35.block_count": 32,
+    "qwen35.embedding_length": 4096,
+    "tokenizer.ggml.model": "gpt2"
+  },
+  "tensors": [
+    {
+      "name": "output.weight",
+      "dims": [
+        4096,
+        248320
+      ],
+      "type": "Q8_K",
+      "offset": 0
+    },
+    {
+      "name": "token_embd.weight",
+      "dims": [
+        4096,
+        248320
+      ],
+      "type": "Q6_K",
+      "offset": 834371584
+    },
+    {
+      "name": "blk.3.attn_output.weight",
+      "dims": [
+        4096,
+        4096
+      ],
+      "type": "Q6_K",
+      "offset": 2027818240
+    },
+    {
+      "name": "blk.7.attn_output.weight",
+      "dims": [
+        4096,
+        4096
+      ],
+      "type": "Q6_K",
+      "offset": 2657181184
+    },
+    {
+      "name": "blk.11.attn_output.weight",
+      "dims": [
+        4096,
+        4096
+      ],
+      "type": "Q6_K",
+      "offset": 3279859456
+    },
+    {
+      "name": "blk.15.attn_output.weight",
+      "dims": [
+        4096,
+        4096
+      ],
+      "type": "Q6_K",
+      "offset": 3902537728
+    },
+    {
+      "name": "blk.19.attn_output.weight",
+      "dims": [
+        4096,
+        4096
+      ],
+      "type": "Q6_K",
+      "offset": 4531900672
+    },
+    {
+      "name": "blk.23.attn_output.weight",
+      "dims": [
+        4096,
+        4096
+      ],
+      "type": "Q6_K",
+      "offset": 5154021888
+    },
+    {
+      "name": "blk.27.attn_output.weight",
+      "dims": [
+        4096,
+        4096
+      ],
+      "type": "Q6_K",
+      "offset": 5776143104
+    },
+    {
+      "name": "blk.31.attn_output.weight",
+      "dims": [
+        4096,
+        4096
+      ],
+      "type": "Q6_K",
+      "offset": 6418875392
+    }
+  ]
+}

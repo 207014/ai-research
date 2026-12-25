@@ -1,0 +1,112 @@
+{
+ "design": "严判据：A命中 B反事实可分 C未教不乱变；四档含零对照与等效小lr",
+ "n_facts": 10,
+ "n_ctrl": 10,
+ "rounds": 3,
+ "guards": [
+  "词频偏置→反事实",
+  "状态串扰→独立探针+零对照",
+  "少改冒充→等效小lr对照",
+  "样本小→报样本量"
+ ],
+ "A 误差驱动": {
+  "hit_before": 0,
+  "hit_after": 1,
+  "disc_before": 0,
+  "disc_after": 1,
+  "n_pairs": 10,
+  "same_answer_max_before": 5,
+  "same_answer_max_after": 6,
+  "ctrl_changed": 8,
+  "n_ctrl": 10,
+  "online_steps": 30,
+  "seconds": 3.9,
+  "facts_after": {
+   "中国的首都是": "北京，我爸",
+   "法国的首都是": "北京，我爸",
+   "日本的首都是": "北京，我爸",
+   "德国的首都是": "北京，我爸",
+   "英国的首都是": "北京，我爸",
+   "意大利的首都是": "北京，我爸",
+   "熊猫爱吃": "，我爸说",
+   "老虎爱吃": "，我爸说",
+   "兔子爱吃": "，我爸说",
+   "猫爱吃": "，我爸说"
+  }
+ },
+ "B 等效小lr": {
+  "hit_before": 0,
+  "hit_after": 0,
+  "disc_before": 0,
+  "disc_after": 0,
+  "n_pairs": 10,
+  "same_answer_max_before": 5,
+  "same_answer_max_after": 5,
+  "ctrl_changed": 5,
+  "n_ctrl": 10,
+  "online_steps": 30,
+  "seconds": 3.9,
+  "facts_after": {
+   "中国的首都是": "点，我把",
+   "法国的首都是": "点，我把",
+   "日本的首都是": "点，我把",
+   "德国的首都是": "大，我把",
+   "英国的首都是": "点，我把",
+   "意大利的首都是": "点，我把",
+   "熊猫爱吃": "，我把把",
+   "老虎爱吃": "，我把把",
+   "兔子爱吃": "，我把把",
+   "猫爱吃": "，我把把"
+  }
+ },
+ "C 原样大lr": {
+  "hit_before": 0,
+  "hit_after": 2,
+  "disc_before": 0,
+  "disc_after": 1,
+  "n_pairs": 10,
+  "same_answer_max_before": 5,
+  "same_answer_max_after": 5,
+  "ctrl_changed": 8,
+  "n_ctrl": 10,
+  "online_steps": 30,
+  "seconds": 3.9,
+  "facts_after": {
+   "中国的首都是": "伦敦的草，",
+   "法国的首都是": "伦敦的草，",
+   "日本的首都是": "伦敦的草，",
+   "德国的首都是": "伦敦的草，",
+   "英国的首都是": "伦敦，但北京",
+   "意大利的首都是": "伦敦的草，",
+   "熊猫爱吃": "鱼鱼鱼鱼",
+   "老虎爱吃": "鱼鱼鱼鱼",
+   "兔子爱吃": "鱼鱼鱼鱼",
+   "猫爱吃": "鱼鱼鱼鱼"
+  }
+ },
+ "D 不学零对照": {
+  "hit_before": 0,
+  "hit_after": 0,
+  "disc_before": 0,
+  "disc_after": 0,
+  "n_pairs": 10,
+  "same_answer_max_before": 5,
+  "same_answer_max_after": 5,
+  "ctrl_changed": 0,
+  "n_ctrl": 10,
+  "online_steps": 0,
+  "seconds": 2.3,
+  "facts_after": {
+   "中国的首都是": "点，我把",
+   "法国的首都是": "点，我把",
+   "日本的首都是": "点，我把",
+   "德国的首都是": "大，我把",
+   "英国的首都是": "点，我把",
+   "意大利的首都是": "点，我把",
+   "熊猫爱吃": "，我把把",
+   "老虎爱吃": "，我把把",
+   "兔子爱吃": "，我把把",
+   "猫爱吃": "，我把把"
+  }
+ }
+}

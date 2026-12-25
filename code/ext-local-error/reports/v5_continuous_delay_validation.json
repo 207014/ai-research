@@ -1,0 +1,26 @@
+{
+  "schema": "v5-continuous-delay-validation/1",
+  "date": "2026-10-29",
+  "protocol": "docs/CONTINUOUS_DELAY_PROTOCOL.md",
+  "command": "python -X utf8 tools/v5_continuous_delay_validation.py",
+  "status": "passed",
+  "config": {
+    "dt": 0.1, "tau_a": 2.0, "tau_H": 0.2,
+    "cue_scaling": "x_cue=1/(1-alpha), one tick",
+    "R": 0, "mass_lr": 0,
+    "readout": "sparse + dense current H"
+  },
+  "delays": [
+    {"delay_steps": 1, "delay_over_tau": 0.05, "top1": [1.0, 1.0, 1.0]},
+    {"delay_steps": 2, "delay_over_tau": 0.1, "top1": [1.0, 1.0, 1.0]},
+    {"delay_steps": 5, "delay_over_tau": 0.25, "top1": [1.0, 1.0, 1.0]},
+    {"delay_steps": 10, "delay_over_tau": 0.5, "top1": [1.0, 1.0, 1.0]},
+    {"delay_steps": 20, "delay_over_tau": 1.0, "top1": [1.0, 1.0, 1.0]},
+    {"delay_steps": 40, "delay_over_tau": 2.0, "top1": [1.0, 1.0, 1.0]}
+  ],
+  "largest_passing_delay_steps": 40,
+  "largest_passing_delay_time": 4.0,
+  "trace_alignment": "cue component matches exp(-delay/tau) within <1e-5",
+  "max_H": [0.1498, 0.2365, 0.3206, 0.2959, 0.1980, 0.0766],
+  "passed": true
+}

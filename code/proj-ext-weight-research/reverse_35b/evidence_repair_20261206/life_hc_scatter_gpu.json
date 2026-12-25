@@ -1,0 +1,12 @@
+{
+  "device": "privateuseone:0",
+  "source_manifest_sha256": "5cbf8de22694716772fe22dae5240afe78d478623f03f0296343f9499719a58a",
+  "tokens": 352,
+  "payload_rank": 64,
+  "native_delta_max_error": 0.4995364844799042,
+  "native_update_max_error": 0.4995364546775818,
+  "source_projected_update_max_error": 0.49953633546829224,
+  "source_reference_update_max_error": 0.0015568733215332031,
+  "assembled_chart_inputs": true,
+  "native_full_model_verified": false
+}

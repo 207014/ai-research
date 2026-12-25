@@ -1,0 +1,322 @@
+{
+  "schema": 1,
+  "date": "2026-11-07",
+  "baseline_head": "a021a84",
+  "branch": "main",
+  "scope": "Single-core growth engineering, bounded isolated continuation and targeted final closure; no formal-subject training or budget grant",
+  "production_source_manifest": {
+    "mind_seed/__init__.py": {
+      "bytes": 1277,
+      "sha256": "ee8286d24817ecb5874a8bd410a57df6fff91e98e9bb309f4653f7fe6bbe6a8b"
+    },
+    "mind_seed/checkpoint.py": {
+      "bytes": 24048,
+      "sha256": "ac238098eb49a24ecc6c88ef5dfe1f98e9825519ef00998996d36103a2eda6c9"
+    },
+    "mind_seed/cli.py": {
+      "bytes": 18463,
+      "sha256": "96baf3e70b7f8f6cf7b3ea8b8e2a93b12d1336c96915189d973c6af56d5e1912"
+    },
+    "mind_seed/core.py": {
+      "bytes": 111951,
+      "sha256": "7a257d2101ae3d78b97ed9c6fbafe192dc669b4ac1e95758ab30b28245eabc41"
+    },
+    "mind_seed/experience.py": {
+      "bytes": 84137,
+      "sha256": "b7dcadf8596e30c4ea32437195aaa27e02abd2090454d749609e95106fa4ce39"
+    },
+    "mind_seed/future.py": {
+      "bytes": 62799,
+      "sha256": "e357b5e2d731a572aabe1cc6b74524a6fb7e98fe48fc7a28c60cc27b9b3c1a83"
+    },
+    "mind_seed/gate.py": {
+      "bytes": 50238,
+      "sha256": "2ab7efbce7b5016a84dd5f7a48b303af994281e50f0f3bcb032123462fad2e4e"
+    },
+    "mind_seed/machine.py": {
+      "bytes": 25985,
+      "sha256": "0ba8b223d2b570eeb4c67a1c04f7162e0bc3e8b1470129d1c200048cc2ea02ff"
+    },
+    "mind_seed/organ.py": {
+      "bytes": 19866,
+      "sha256": "f6a160a610bfbb9e162ececa5c58a176d7d4e14dd53c5153c9d3d2c7faa23d0d"
+    },
+    "mind_seed/runtime.py": {
+      "bytes": 182469,
+      "sha256": "a6dd5edf560a4aba1fecf26981a66f16f8b8c2d4705e93485816f14530b6db16"
+    },
+    "mind_seed/schema.py": {
+      "bytes": 6043,
+      "sha256": "49de15cff0dbd01d812a4c8c6b3d07a0dbf3f602c2716a1df9a841743ed9c5c2"
+    },
+    "scripts/teach.py": {
+      "bytes": 197807,
+      "sha256": "042883b6a9c69f7ae54a1e4c652614711fa300cf7750cdc2489436b959fbd99f"
+    }
+  },
+  "validation": {
+    "reused_distinct_latest_passed": 298,
+    "unchanged_matrix_not_repeated": 41,
+    "closure_first": {
+      "passed": 2,
+      "failed": 2,
+      "exit_code": 1,
+      "pytest_seconds": 0.38,
+      "wrapper_seconds": 0.9311561000067741
+    },
+    "closure_repair": {
+      "passed": 2,
+      "failed": 0,
+      "exit_code": 0,
+      "pytest_seconds": 0.22,
+      "wrapper_seconds": 0.8393802000209689
+    },
+    "new_distinct_tests": 3,
+    "repeated_existing_tests": 1,
+    "combined_distinct_latest_passed": 301,
+    "unresolved": [],
+    "scope": "Staged affected engineering checks; not one full-suite rerun. Earlier unchanged-path evidence reused. Two faulty new fixture inputs corrected; production source unchanged between the two closure runs."
+  },
+  "formal": {
+    "operation": "CheckpointStore.latest read only; no SeedRuntime restore/save",
+    "source_state_sha256": "18559b1fc525255fe46c0df9f39c3d08fa24a810910c20b9f633398c2b0965b2",
+    "current_state_sha256": "18559b1fc525255fe46c0df9f39c3d08fa24a810910c20b9f633398c2b0965b2",
+    "exact_state_equal": true,
+    "metadata_equal": true,
+    "step": 5488,
+    "nodes": 16,
+    "rewrite_count": 2,
+    "remaining_budget": "6585345129/655360",
+    "scope": "Full reconstructed durable state and latest metadata; not a recursive hash of all historical files"
+  },
+  "isolated_course": {
+    "args": {
+      "phase": "C1",
+      "max_interactions": 8,
+      "run_id": "open-growth-isolated-001",
+      "resource_limit": "256",
+      "grant": 0,
+      "trial_feedbacks": 4
+    },
+    "status": "completed",
+    "completed": 8,
+    "spent": "43865827/1310720",
+    "wall_seconds": 128.70328949997202,
+    "wall_seconds_per_feedback": 16.087911187496502,
+    "timing_scope": "whole run_presence_curriculum including restore, authorization and persistence",
+    "before": {
+      "state_digest": "82866bcec596cc82cbd789a9caa9a9647260fc4000eb55e66bedb16e98366581",
+      "step": 5488,
+      "nodes": 16,
+      "rewrite_count": 2,
+      "search_cursor": 874,
+      "remaining_budget": "6584853609/655360",
+      "updates": 860,
+      "experience_bytes": 262141,
+      "experience_budget": 524267,
+      "growth_state": {},
+      "growth_trial": null
+    },
+    "after": {
+      "state_digest": "b1657dcaea16c839596de9703fd1d4bdd59b3c463e1ec3f5fa4051bce3a2afef",
+      "step": 5496,
+      "nodes": 16,
+      "rewrite_count": 4,
+      "search_cursor": 877,
+      "remaining_budget": "13125841391/1310720",
+      "updates": 945,
+      "experience_bytes": 306836,
+      "experience_budget": 524267,
+      "growth_state": {
+        "accepted": 1,
+        "attempts": 1,
+        "categories": {
+          "learning_program": {
+            "accepted": 1,
+            "attempts": 1,
+            "cost": 13.509159088134766,
+            "delta": 0.04773032085781059
+          }
+        },
+        "recent": [
+          {
+            "accepted": true,
+            "after": -2.501024280854314,
+            "before": -2.5487546017121248,
+            "category": "learning_program",
+            "cost": 13.509159088134766,
+            "cursor": 875,
+            "reason": "TRIAL_RETAINED",
+            "step": 5493
+          }
+        ]
+      },
+      "growth_trial": {
+        "baseline_loss": "262631847245198283/10000000000000000000",
+        "cost": "1586995/131072",
+        "expected_feedbacks": 4,
+        "feedbacks": 1,
+        "samples": 2,
+        "source": "fixed_grammar",
+        "start_step": 5495,
+        "trial_loss": "262631847245198283/10000000000000000000"
+      }
+    },
+    "events": {
+      "goal": 1,
+      "prior": 1,
+      "input.accepted": 8,
+      "observation": 5,
+      "action.result": 8,
+      "evaluation": 8,
+      "growth": 4,
+      "clock": 3
+    },
+    "growth": [
+      {
+        "accepted": false,
+        "certified": false,
+        "cost": "2754913/262144",
+        "evidence_kind": "uncertified-live-trial",
+        "expected_feedbacks": 4,
+        "feedbacks": 0,
+        "operations_digest": "bcde84d0ac74b8863bcccb98acd93daa3f26904ce8c2e9492ab57e253140fb2d",
+        "source": "short_code_enumeration",
+        "start_step": 5489,
+        "status": "TRIAL_STARTED"
+      },
+      {
+        "accepted": true,
+        "baseline_loss": "5097509203424249883/2000000000000000000",
+        "certified": false,
+        "cost": "3541345/262144",
+        "evidence_kind": "same-experience-prediction-loss",
+        "expected_feedbacks": 4,
+        "feedbacks": 4,
+        "neutral": false,
+        "observed_improvement": true,
+        "operations_digest": "bcde84d0ac74b8863bcccb98acd93daa3f26904ce8c2e9492ab57e253140fb2d",
+        "samples": 8,
+        "source": "short_code_enumeration",
+        "start_step": 5489,
+        "status": "TRIAL_RETAINED",
+        "trial_loss": "6252560702135784901/2500000000000000000"
+      },
+      {
+        "accepted": false,
+        "certified": false,
+        "cost": "1/4",
+        "operations_digest": null,
+        "source": null,
+        "status": "NO_CANDIDATE"
+      },
+      {
+        "accepted": false,
+        "certified": false,
+        "cost": "1488691/131072",
+        "evidence_kind": "uncertified-live-trial",
+        "expected_feedbacks": 4,
+        "feedbacks": 0,
+        "operations_digest": "ee85df51b1e11df3dab6fd07de60d67613a08416c7a59567f98114e9d3fa7a3f",
+        "source": "fixed_grammar",
+        "start_step": 5495,
+        "status": "TRIAL_STARTED"
+      }
+    ],
+    "correct": 4,
+    "mean_score": 0.0,
+    "new_grants": 0
+  },
+  "training_source_digest": "5616931900f7ae940f40c4b29b96b0a76de66f647494bf9d92407012cd8dc968",
+  "production_files_changed_after_isolated_training": [
+    "mind_seed/core.py",
+    "mind_seed/runtime.py"
+  ],
+  "evidence": {
+    "work/open_growth/20261107/acceptance_scope.json": {
+      "bytes": 59058,
+      "sha256": "322ec310d16a61b81ca2f3963d5b0e1da45564301423f65f2acca742ba59a186"
+    },
+    "work/open_growth/20261107/strict_remaining.txt": {
+      "bytes": 1344,
+      "sha256": "eb1147e07da31d47299960ce383dfe38f5a3bc4dd7252796b4cbfd1a03d71a94"
+    },
+    "work/open_growth/20261107/strict_remaining_exit.json": {
+      "bytes": 63,
+      "sha256": "d9d7434e10e87360338b5a2773dd31f04aa811aed0b05ead696de63304d12eec"
+    },
+    "work/open_growth/20261107/formal_source_meta.json": {
+      "bytes": 778,
+      "sha256": "d8f99c733f09d4c23c7f4837a728eeebde44a02f4e8b32202d3ee271ef6bbe20"
+    },
+    "work/open_growth/20261107/formal_final_read.json": {
+      "bytes": 961,
+      "sha256": "c019d8a60b3027312f5be3ba1f71729f88c0e52eb1088e6790aecfe73103d5e0"
+    },
+    "work/open_growth/20261107/isolated_install.json": {
+      "bytes": 311,
+      "sha256": "8435426a353f7b8d708c366126629eff77560fdb34b04badc333958dc5cf796e"
+    },
+    "work/open_growth/20261107/life_cli.json": {
+      "bytes": 798,
+      "sha256": "a35fb059942641dbf672f666dd899f1bf783cb2dbbf56b28f61cc98090d33a39"
+    },
+    "work/open_growth/20261107/continuation_run.json": {
+      "bytes": 7690,
+      "sha256": "ca46c30418b78693ca79200d3d9cf8b73a1bf037e895feda2814e9b83263941f"
+    },
+    "work/open_growth/20261107/continuation_source_manifest.json": {
+      "bytes": 1853,
+      "sha256": "72109f15884ab9393ab0552b7247845a801ae3700c9b309d8d5d681a0371067b"
+    },
+    "work/open_growth/20261107/continuation_failure.json": {
+      "bytes": 1132,
+      "sha256": "621016bb58016cc78feb09964de8f006caaa0773bb4277d29ea9136196e96937"
+    },
+    "work/open_growth/20261107/continuation_unsubmitted_request.json": {
+      "bytes": 57992,
+      "sha256": "11c69df60242ad52ec9a1fdbce442360d748bf3602990edefba9ca3cdcf971c1"
+    },
+    "work/open_growth/20261107/continuation_before_failed_auth.json": {
+      "bytes": 980,
+      "sha256": "24e69f97da48758d14c00f0769e09fbc53950ed4aea16e544e0e12ee19d303c1"
+    },
+    "work/open_growth/20261107/continuation_authorization_rebase.json": {
+      "bytes": 1242,
+      "sha256": "e04a1f19fd0c93018233d9ce18f2130d3a168f5bb0c26aa4e58ceaefa5fea003"
+    },
+    "work/open_growth/20261107/closure_acceptance.json": {
+      "bytes": 3105,
+      "sha256": "4cd43d580a29b6295df83b9722181fcfbb9e6c6d18f802cf796d4735dc516596"
+    },
+    "work/open_growth/20261107/closure_acceptance.txt": {
+      "bytes": 1328,
+      "sha256": "2ee44c908f96601c0fd35535a3b296c0f02b3ed384ebd4b89af713e0c5609dfd"
+    },
+    "work/open_growth/20261107/closure_repair.json": {
+      "bytes": 2507,
+      "sha256": "55f987435a1cce2e0dc6397e1fcf0081ae423646ba45b712e1fa3cec619f68c8"
+    },
+    "work/open_growth/20261107/closure_repair.txt": {
+      "bytes": 100,
+      "sha256": "fb258ce7d2aaf2e6f0f3280fe504bf669acf620389b388abea829b68a1c3237a"
+    },
+    "work/open_growth/20261107/final_integrity.json": {
+      "bytes": 10036,
+      "sha256": "d72c67afdf02d816eacdb27218651f4b31d8b99229f8aa63bc511c3442070adc"
+    },
+    "work/open_growth/20261107/report.md": {
+      "bytes": 6737,
+      "sha256": "51016a6f13ef08a201beb609cc3deb2c7de5e4af45f4a65a744ec4f8b51b6301"
+    }
+  },
+  "limits": [
+    "The 8-feedback continuation used its saved pre-closure source; no final-source retraining.",
+    "16 nodes before and after; no observed add_node in this window.",
+    "4/8 correct and mean score 0 do not meet C1 target.",
+    "One retained finite learning-program trial and one unresolved active trial are not two final acceptances or strict certification.",
+    "865280 -> 1690 fixed multiplications is a static calculation, not end-to-end timing.",
+    "Unbounded raw-symbol deepcopy and compaction metering costs remain.",
+    "Source exploration=0 was not silently changed."
+  ]
+}

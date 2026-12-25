@@ -1,0 +1,13 @@
+{
+  "date": "2026-10-04_morning8",
+  "what": "经验批量导入：MBPP 974 → 973 verified → 生产库（35→1009 facts，0.9MB）",
+  "pipeline": "github raw 拉取 → 参考解逐个过自家 runner（8 worker，973/974）→ 同沉淀形状入库（kind=lesson, VERIFIED, task_id=mbpp-N）→ 源 JSON 存 scratch 可重载",
+  "precision_at_scale": "老陷阱 4/5 严格 top3；第 5 个（bool）在任务味查询下落第 4（2.23 vs 2.24），前面是含同一修法的 fencing 解法——功能等价覆盖；特异性查询下排第一（2.95 vs 1.95）。结论：千量级精度守住。",
+  "production_regression": "fencing 在 1009 条库上首轮过；去重生效（同解不再入库）；归纳自动触发（schema id=9）。",
+  "gate_strategy": "代码未动、评测语料未动 → gap 重跑无意义，改跑生产回归（已过）。",
+  "honest_limits": [
+    "MBPP 是通用短题，与 CNI-X 领域弱相关：补的是\"广度\"不是\"深度\"。",
+    "973 全进无筛选（除过闸外）；低质/重复条目未做二次清洗。",
+    "几千可达，几万需未验证的爬取＝违背 verdict 纪律，不做。"
+  ]
+}

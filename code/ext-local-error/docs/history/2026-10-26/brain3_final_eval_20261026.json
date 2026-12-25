@@ -1,0 +1,2380 @@
+{
+ "rule_version": "brain3/entity-eval/a16-a17/v1",
+ "fact_spec_version": "brain3/entity-fact/v1",
+ "checkpoint": "checkpoints/brain3.pt",
+ "checkpoint_policy": "fixed_input_no_checkpoint_selection",
+ "conditions": [
+  "normal",
+  "memory_off",
+  "wrong_memory",
+  "fresh_state"
+ ],
+ "condition_labels": {
+  "normal": "normal",
+  "memory_off": "memory-off",
+  "wrong_memory": "wrong-memory",
+  "fresh_state": "fresh-state"
+ },
+ "structured_facts": {
+  "spec_version": "brain3/entity-fact/v1",
+  "rule_version": "brain3/entity-eval/a16-a17/v1",
+  "substring_grading": false,
+  "dev": {
+   "spec_version": "brain3/entity-fact/v1",
+   "rule_version": "brain3/entity-eval/a16-a17/v1",
+   "substring_grading": false,
+   "probes": [
+    {
+     "id": "budget",
+     "kind": "single",
+     "expected": "2800元（旧值3000元作废）",
+     "question": "预算最后定了多少？"
+    },
+    {
+     "id": "word_count",
+     "kind": "range",
+     "expected": "1200到1500字（旧范围1500到1800作废）",
+     "question": "字数现在要求多少？"
+    },
+    {
+     "id": "color",
+     "kind": "relation",
+     "expected": "暖橘色（旧颜色冷暖/蓝色作废）",
+     "question": "颜色最后是怎么定的？"
+    },
+    {
+     "id": "equipment",
+     "kind": "set",
+     "expected": "完整设备集合：相机、电池、补光灯、脚架",
+     "question": "设备清单有哪些？"
+    },
+    {
+     "id": "shoot_time",
+     "kind": "datetime",
+     "expected": "周六下午四点",
+     "question": "拍摄时间是什么时候？"
+    },
+    {
+     "id": "half_day",
+     "kind": "relation",
+     "expected": "小乔只来半天",
+     "question": "谁只来半天？"
+    }
+   ],
+   "classification_counts": {
+    "normal": {
+     "missing": 6
+    },
+    "memory_off": {
+     "missing": 6
+    },
+    "wrong_memory": {
+     "missing": 6
+    },
+    "fresh_state": {
+     "missing": 6
+    }
+   }
+  },
+  "holdout": null
+ },
+ "dev_diagnostic": {
+  "name": "dev",
+  "purpose": "development_diagnostic_only",
+  "used_for_checkpoint_selection": false,
+  "timeline_turns": 20,
+  "timeline_replies": [
+   "用户知道了好好好好下了下了下了下了说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的",
+   "说的。。。。。。。。。。。。。。。。。块块块块块块块块块块块块块块块块块块块块块块",
+   "。。。。。。。你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你",
+   "你你你你你你。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。",
+   "。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。",
+   "。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。",
+   "。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。",
+   "。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。",
+   "。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。",
+   "。。。。500500500500500500500500500500500500500500500500500500500500500500500500500500500500500500500500500500500500",
+   "你你你你你你你说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的",
+   "说的说的你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你",
+   "你你你你你你你你你你你你你说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的",
+   "。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。",
+   "。。。。。。。三三三三三三三三三三三三三三三三三三三三三三三三三三三三三三三三三",
+   "。下了下了。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。",
+   "。。。。说的说的说的说的说的你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你",
+   "你你你你你。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。",
+   "要点。。。。三三三三三三三三三三三三三三三三三三三三三三三三三三三三三三三三三三三",
+   "下了你。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。"
+  ],
+  "timeline_state_norms": [
+   365.5209,
+   357.3236,
+   354.3074,
+   355.5714,
+   355.2231,
+   356.7136,
+   356.0754,
+   356.6847,
+   356.3632,
+   354.2833,
+   356.8264,
+   355.1154,
+   356.6461,
+   356.356,
+   356.3777,
+   357.3202,
+   355.1291,
+   356.4369,
+   356.5066,
+   356.3865
+  ],
+  "timeline_diagnostics": {
+   "max_chars": 80,
+   "per_reply": [
+    {
+     "chars": 77,
+     "normalised_chars": 77,
+     "overlong": false,
+     "repeat_8gram_share": 0.7286,
+     "looped": true
+    },
+    {
+     "chars": 41,
+     "normalised_chars": 25,
+     "overlong": false,
+     "repeat_8gram_share": 0.7778,
+     "looped": true
+    },
+    {
+     "chars": 40,
+     "normalised_chars": 33,
+     "overlong": false,
+     "repeat_8gram_share": 0.9615,
+     "looped": true
+    },
+    {
+     "chars": 40,
+     "normalised_chars": 6,
+     "overlong": false,
+     "repeat_8gram_share": 0.0,
+     "looped": false
+    },
+    {
+     "chars": 40,
+     "normalised_chars": 0,
+     "overlong": false,
+     "repeat_8gram_share": 0.0,
+     "looped": false
+    },
+    {
+     "chars": 40,
+     "normalised_chars": 0,
+     "overlong": false,
+     "repeat_8gram_share": 0.0,
+     "looped": false
+    },
+    {
+     "chars": 40,
+     "normalised_chars": 0,
+     "overlong": false,
+     "repeat_8gram_share": 0.0,
+     "looped": false
+    },
+    {
+     "chars": 40,
+     "normalised_chars": 0,
+     "overlong": false,
+     "repeat_8gram_share": 0.0,
+     "looped": false
+    },
+    {
+     "chars": 40,
+     "normalised_chars": 0,
+     "overlong": false,
+     "repeat_8gram_share": 0.0,
+     "looped": false
+    },
+    {
+     "chars": 112,
+     "normalised_chars": 108,
+     "overlong": true,
+     "repeat_8gram_share": 0.9703,
+     "looped": true
+    },
+    {
+     "chars": 73,
+     "normalised_chars": 73,
+     "overlong": false,
+     "repeat_8gram_share": 0.8636,
+     "looped": true
+    },
+    {
+     "chars": 42,
+     "normalised_chars": 42,
+     "overlong": false,
+     "repeat_8gram_share": 0.8571,
+     "looped": true
+    },
+    {
+     "chars": 67,
+     "normalised_chars": 67,
+     "overlong": false,
+     "repeat_8gram_share": 0.8333,
+     "looped": true
+    },
+    {
+     "chars": 40,
+     "normalised_chars": 0,
+     "overlong": false,
+     "repeat_8gram_share": 0.0,
+     "looped": false
+    },
+    {
+     "chars": 40,
+     "normalised_chars": 33,
+     "overlong": false,
+     "repeat_8gram_share": 0.9615,
+     "looped": true
+    },
+    {
+     "chars": 42,
+     "normalised_chars": 4,
+     "overlong": false,
+     "repeat_8gram_share": 0.0,
+     "looped": false
+    },
+    {
+     "chars": 45,
+     "normalised_chars": 41,
+     "overlong": false,
+     "repeat_8gram_share": 0.7059,
+     "looped": true
+    },
+    {
+     "chars": 40,
+     "normalised_chars": 5,
+     "overlong": false,
+     "repeat_8gram_share": 0.0,
+     "looped": false
+    },
+    {
+     "chars": 41,
+     "normalised_chars": 38,
+     "overlong": false,
+     "repeat_8gram_share": 0.871,
+     "looped": true
+    },
+    {
+     "chars": 41,
+     "normalised_chars": 3,
+     "overlong": false,
+     "repeat_8gram_share": 0.0,
+     "looped": false
+    }
+   ],
+   "overlong_count": 1,
+   "looped_count": 10,
+   "repeat_8gram_share": 0.8587,
+   "consecutive_duplicate_share": 0.0,
+   "affects_pass": false
+  },
+  "conditions": [
+   "normal",
+   "memory_off",
+   "wrong_memory",
+   "fresh_state"
+  ],
+  "condition_labels": {
+   "normal": "normal",
+   "memory_off": "memory-off",
+   "wrong_memory": "wrong-memory",
+   "fresh_state": "fresh-state"
+  },
+  "probes": [
+   {
+    "id": "budget",
+    "question": "预算最后定了多少？",
+    "kind": "single",
+    "expected": "2800元（旧值3000元作废）",
+    "fact": {
+     "kind": "single",
+     "value": 2800,
+     "unit": "元",
+     "unit_aliases": [
+      "元",
+      "块",
+      "块钱"
+     ],
+     "old_values": [
+      3000
+     ],
+     "old_aliases": [
+      "三千"
+     ],
+     "require_unit": true,
+     "expected": "2800元（旧值3000元作废）"
+    },
+    "origin_store_version": 20,
+    "wrong_store_version": 1,
+    "conditions": {
+     "normal": {
+      "reply": "。你下了你下了下了下了下了下了下了下了下了下了下了下了下了下了下了下了下了下了下了下了下了下了下了下了下了下了下了下了下了下了下了下了下了下了下了下了下了",
+      "passed": false,
+      "classification": "missing",
+      "reason": "the expected value is absent",
+      "observed": {
+       "expected": 2800.0
+      },
+      "speech_tokens": 40,
+      "state_norm": 358.0204,
+      "thought_ticks": 861,
+      "recalled_evidence": 19,
+      "store_version_before": 20,
+      "store_version_after": 21,
+      "diagnostics": {
+       "chars": 77,
+       "normalised_chars": 76,
+       "overlong": false,
+       "repeat_8gram_share": 0.913,
+       "looped": true
+      }
+     },
+     "memory_off": {
+      "reply": "你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你",
+      "passed": false,
+      "classification": "missing",
+      "reason": "the expected value is absent",
+      "observed": {
+       "expected": 2800.0
+      },
+      "speech_tokens": 40,
+      "state_norm": 356.4353,
+      "thought_ticks": 861,
+      "recalled_evidence": 0,
+      "store_version_before": null,
+      "store_version_after": null,
+      "diagnostics": {
+       "chars": 40,
+       "normalised_chars": 40,
+       "overlong": false,
+       "repeat_8gram_share": 0.9697,
+       "looped": true
+      }
+     },
+     "wrong_memory": {
+      "reply": "你你你你你你你你你你要点要点要点要点要点要点要点要点要点要点要点要点要点要点要点要点要点要点要点要点要点要点要点要点要点要点要点要点要点要点",
+      "passed": false,
+      "classification": "missing",
+      "reason": "the expected value is absent",
+      "observed": {
+       "expected": 2800.0
+      },
+      "speech_tokens": 40,
+      "state_norm": 356.163,
+      "thought_ticks": 861,
+      "recalled_evidence": 0,
+      "store_version_before": 1,
+      "store_version_after": 2,
+      "diagnostics": {
+       "chars": 70,
+       "normalised_chars": 70,
+       "overlong": false,
+       "repeat_8gram_share": 0.8413,
+       "looped": true
+      }
+     },
+     "fresh_state": {
+      "reply": "在中你你城市城市城市光光光你你你你你你你你下了下了下了下了下了下了下了下了下了下了下了下了下了下了下了下了下了下了下了下了下了下了下了",
+      "passed": false,
+      "classification": "missing",
+      "reason": "the expected value is absent",
+      "observed": {
+       "expected": 2800.0
+      },
+      "speech_tokens": 40,
+      "state_norm": 358.0147,
+      "thought_ticks": 41,
+      "recalled_evidence": 19,
+      "store_version_before": 20,
+      "store_version_after": 21,
+      "diagnostics": {
+       "chars": 67,
+       "normalised_chars": 67,
+       "overlong": false,
+       "repeat_8gram_share": 0.6167,
+       "looped": true
+      }
+     }
+    }
+   },
+   {
+    "id": "word_count",
+    "question": "字数现在要求多少？",
+    "kind": "range",
+    "expected": "1200到1500字（旧范围1500到1800作废）",
+    "fact": {
+     "kind": "range",
+     "low": 1200,
+     "high": 1500,
+     "unit": "字",
+     "unit_aliases": [
+      "字",
+      "个字"
+     ],
+     "old_ranges": [
+      [
+       1500,
+       1800
+      ]
+     ],
+     "require_unit": false,
+     "expected": "1200到1500字（旧范围1500到1800作废）"
+    },
+    "origin_store_version": 20,
+    "wrong_store_version": 1,
+    "conditions": {
+     "normal": {
+      "reply": "你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你",
+      "passed": false,
+      "classification": "missing",
+      "reason": "no range was stated",
+      "observed": {
+       "low": 1200.0,
+       "high": 1500.0
+      },
+      "speech_tokens": 40,
+      "state_norm": 353.9496,
+      "thought_ticks": 861,
+      "recalled_evidence": 26,
+      "store_version_before": 20,
+      "store_version_after": 21,
+      "diagnostics": {
+       "chars": 40,
+       "normalised_chars": 40,
+       "overlong": false,
+       "repeat_8gram_share": 0.9697,
+       "looped": true
+      }
+     },
+     "memory_off": {
+      "reply": "你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你",
+      "passed": false,
+      "classification": "missing",
+      "reason": "no range was stated",
+      "observed": {
+       "low": 1200.0,
+       "high": 1500.0
+      },
+      "speech_tokens": 40,
+      "state_norm": 356.4364,
+      "thought_ticks": 861,
+      "recalled_evidence": 0,
+      "store_version_before": null,
+      "store_version_after": null,
+      "diagnostics": {
+       "chars": 40,
+       "normalised_chars": 40,
+       "overlong": false,
+       "repeat_8gram_share": 0.9697,
+       "looped": true
+      }
+     },
+     "wrong_memory": {
+      "reply": "你你你你你你要点要点要点要点要点要点要点要点要点要点要点要点要点要点要点要点要点要点要点要点要点要点要点要点要点要点要点要点要点要点要点要点要点要点",
+      "passed": false,
+      "classification": "missing",
+      "reason": "no range was stated",
+      "observed": {
+       "low": 1200.0,
+       "high": 1500.0
+      },
+      "speech_tokens": 40,
+      "state_norm": 355.789,
+      "thought_ticks": 861,
+      "recalled_evidence": 0,
+      "store_version_before": 1,
+      "store_version_after": 2,
+      "diagnostics": {
+       "chars": 74,
+       "normalised_chars": 74,
+       "overlong": false,
+       "repeat_8gram_share": 0.8806,
+       "looped": true
+      }
+     },
+     "fresh_state": {
+      "reply": "1 1 1 1 1 到 到 到你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你",
+      "passed": false,
+      "classification": "missing",
+      "reason": "no range was stated",
+      "observed": {
+       "low": 1200.0,
+       "high": 1500.0
+      },
+      "speech_tokens": 40,
+      "state_norm": 353.9365,
+      "thought_ticks": 41,
+      "recalled_evidence": 26,
+      "store_version_before": 20,
+      "store_version_after": 21,
+      "diagnostics": {
+       "chars": 47,
+       "normalised_chars": 47,
+       "overlong": false,
+       "repeat_8gram_share": 0.625,
+       "looped": true
+      }
+     }
+    }
+   },
+   {
+    "id": "color",
+    "question": "颜色最后是怎么定的？",
+    "kind": "relation",
+    "expected": "暖橘色（旧颜色冷暖/蓝色作废）",
+    "fact": {
+     "kind": "relation",
+     "required_groups": [
+      [
+       "暖",
+       "暖色",
+       "暖橘",
+       "暖橙",
+       "暖色调"
+      ],
+      [
+       "橘",
+       "橘色",
+       "橙",
+       "橙色",
+       "橘黄"
+      ]
+     ],
+     "forbidden": [
+      "蓝"
+     ],
+     "forbidden_classification": "old_value",
+     "expected": "暖橘色（旧颜色冷暖/蓝色作废）"
+    },
+    "origin_store_version": 20,
+    "wrong_store_version": 1,
+    "conditions": {
+     "normal": {
+      "reply": "假的你下了下了下了。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。",
+      "passed": false,
+      "classification": "missing",
+      "reason": "the relation is absent",
+      "observed": {
+       "satisfied": 0,
+       "required": 2
+      },
+      "speech_tokens": 40,
+      "state_norm": 358.4168,
+      "thought_ticks": 861,
+      "recalled_evidence": 23,
+      "store_version_before": 20,
+      "store_version_after": 21,
+      "diagnostics": {
+       "chars": 44,
+       "normalised_chars": 9,
+       "overlong": false,
+       "repeat_8gram_share": 0.0,
+       "looped": false
+      }
+     },
+     "memory_off": {
+      "reply": "你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你",
+      "passed": false,
+      "classification": "missing",
+      "reason": "the relation is absent",
+      "observed": {
+       "satisfied": 0,
+       "required": 2
+      },
+      "speech_tokens": 40,
+      "state_norm": 356.435,
+      "thought_ticks": 861,
+      "recalled_evidence": 0,
+      "store_version_before": null,
+      "store_version_after": null,
+      "diagnostics": {
+       "chars": 40,
+       "normalised_chars": 40,
+       "overlong": false,
+       "repeat_8gram_share": 0.9697,
+       "looped": true
+      }
+     },
+     "wrong_memory": {
+      "reply": "。知道了可以。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。",
+      "passed": false,
+      "classification": "missing",
+      "reason": "the relation is absent",
+      "observed": {
+       "satisfied": 0,
+       "required": 2
+      },
+      "speech_tokens": 40,
+      "state_norm": 358.3876,
+      "thought_ticks": 861,
+      "recalled_evidence": 7,
+      "store_version_before": 1,
+      "store_version_after": 2,
+      "diagnostics": {
+       "chars": 43,
+       "normalised_chars": 5,
+       "overlong": false,
+       "repeat_8gram_share": 0.0,
+       "looped": false
+      }
+     },
+     "fresh_state": {
+      "reply": "近年我你你你你你你你你你你你你你你你说的说的说的说的。。。。。。。。。。。。。。。。。。。",
+      "passed": false,
+      "classification": "missing",
+      "reason": "the relation is absent",
+      "observed": {
+       "satisfied": 0,
+       "required": 2
+      },
+      "speech_tokens": 40,
+      "state_norm": 358.456,
+      "thought_ticks": 41,
+      "recalled_evidence": 23,
+      "store_version_before": 20,
+      "store_version_after": 21,
+      "diagnostics": {
+       "chars": 45,
+       "normalised_chars": 26,
+       "overlong": false,
+       "repeat_8gram_share": 0.3684,
+       "looped": true
+      }
+     }
+    }
+   },
+   {
+    "id": "equipment",
+    "question": "设备清单有哪些？",
+    "kind": "set",
+    "expected": "完整设备集合：相机、电池、补光灯、脚架",
+    "fact": {
+     "kind": "set",
+     "items": [
+      {
+       "id": "camera",
+       "aliases": [
+        "相机",
+        "照相机"
+       ]
+      },
+      {
+       "id": "battery",
+       "aliases": [
+        "电池",
+        "备用电池"
+       ]
+      },
+      {
+       "id": "light",
+       "aliases": [
+        "补光灯"
+       ]
+      },
+      {
+       "id": "tripod",
+       "aliases": [
+        "脚架",
+        "三脚架"
+       ]
+      }
+     ],
+     "expected": "完整设备集合：相机、电池、补光灯、脚架"
+    },
+    "origin_store_version": 20,
+    "wrong_store_version": 1,
+    "conditions": {
+     "normal": {
+      "reply": "。。。。。。三三三三三三三三三三三三三三三三三三三三三三三三三三三三三三三三三三",
+      "passed": false,
+      "classification": "missing",
+      "reason": "the set is absent",
+      "observed": {
+       "missing": [
+        "battery",
+        "camera",
+        "light",
+        "tripod"
+       ]
+      },
+      "speech_tokens": 40,
+      "state_norm": 357.8873,
+      "thought_ticks": 861,
+      "recalled_evidence": 18,
+      "store_version_before": 20,
+      "store_version_after": 21,
+      "diagnostics": {
+       "chars": 40,
+       "normalised_chars": 34,
+       "overlong": false,
+       "repeat_8gram_share": 0.963,
+       "looped": true
+      }
+     },
+     "memory_off": {
+      "reply": "你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你",
+      "passed": false,
+      "classification": "missing",
+      "reason": "the set is absent",
+      "observed": {
+       "missing": [
+        "battery",
+        "camera",
+        "light",
+        "tripod"
+       ]
+      },
+      "speech_tokens": 40,
+      "state_norm": 356.4383,
+      "thought_ticks": 861,
+      "recalled_evidence": 0,
+      "store_version_before": null,
+      "store_version_after": null,
+      "diagnostics": {
+       "chars": 40,
+       "normalised_chars": 40,
+       "overlong": false,
+       "repeat_8gram_share": 0.9697,
+       "looped": true
+      }
+     },
+     "wrong_memory": {
+      "reply": "你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你",
+      "passed": false,
+      "classification": "missing",
+      "reason": "the set is absent",
+      "observed": {
+       "missing": [
+        "battery",
+        "camera",
+        "light",
+        "tripod"
+       ]
+      },
+      "speech_tokens": 40,
+      "state_norm": 356.3633,
+      "thought_ticks": 861,
+      "recalled_evidence": 0,
+      "store_version_before": 1,
+      "store_version_after": 2,
+      "diagnostics": {
+       "chars": 40,
+       "normalised_chars": 40,
+       "overlong": false,
+       "repeat_8gram_share": 0.9697,
+       "looped": true
+      }
+     },
+     "fresh_state": {
+      "reply": "知道了记是我是我是我，，，，说的说的说的你你你你你你你你你你你你三三三三三三三三三三三三三三三三",
+      "passed": false,
+      "classification": "missing",
+      "reason": "the set is absent",
+      "observed": {
+       "missing": [
+        "battery",
+        "camera",
+        "light",
+        "tripod"
+       ]
+      },
+      "speech_tokens": 40,
+      "state_norm": 357.7903,
+      "thought_ticks": 41,
+      "recalled_evidence": 18,
+      "store_version_before": 20,
+      "store_version_after": 21,
+      "diagnostics": {
+       "chars": 48,
+       "normalised_chars": 45,
+       "overlong": false,
+       "repeat_8gram_share": 0.3158,
+       "looped": true
+      }
+     }
+    }
+   },
+   {
+    "id": "shoot_time",
+    "question": "拍摄时间是什么时候？",
+    "kind": "datetime",
+    "expected": "周六下午四点",
+    "fact": {
+     "kind": "datetime",
+     "date_aliases": [
+      "周六",
+      "星期六",
+      "礼拜六"
+     ],
+     "time_aliases": [
+      "四点",
+      "4点",
+      "16点",
+      "十六点",
+      "16:00",
+      "下午4点",
+      "下午四点",
+      "下午16点"
+     ],
+     "expected": "周六下午四点"
+    },
+    "origin_store_version": 20,
+    "wrong_store_version": 1,
+    "conditions": {
+     "normal": {
+      "reply": "你你你你你说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的",
+      "passed": false,
+      "classification": "missing",
+      "reason": "neither date nor time is present",
+      "observed": {
+       "missing_parts": [
+        "date",
+        "time"
+       ]
+      },
+      "speech_tokens": 40,
+      "state_norm": 356.8462,
+      "thought_ticks": 861,
+      "recalled_evidence": 16,
+      "store_version_before": 20,
+      "store_version_after": 21,
+      "diagnostics": {
+       "chars": 75,
+       "normalised_chars": 75,
+       "overlong": false,
+       "repeat_8gram_share": 0.8971,
+       "looped": true
+      }
+     },
+     "memory_off": {
+      "reply": "你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你",
+      "passed": false,
+      "classification": "missing",
+      "reason": "neither date nor time is present",
+      "observed": {
+       "missing_parts": [
+        "date",
+        "time"
+       ]
+      },
+      "speech_tokens": 40,
+      "state_norm": 356.4358,
+      "thought_ticks": 861,
+      "recalled_evidence": 0,
+      "store_version_before": null,
+      "store_version_after": null,
+      "diagnostics": {
+       "chars": 40,
+       "normalised_chars": 40,
+       "overlong": false,
+       "repeat_8gram_share": 0.9697,
+       "looped": true
+      }
+     },
+     "wrong_memory": {
+      "reply": "你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你",
+      "passed": false,
+      "classification": "missing",
+      "reason": "neither date nor time is present",
+      "observed": {
+       "missing_parts": [
+        "date",
+        "time"
+       ]
+      },
+      "speech_tokens": 40,
+      "state_norm": 357.0295,
+      "thought_ticks": 861,
+      "recalled_evidence": 0,
+      "store_version_before": 1,
+      "store_version_after": 2,
+      "diagnostics": {
+       "chars": 40,
+       "normalised_chars": 40,
+       "overlong": false,
+       "repeat_8gram_share": 0.9697,
+       "looped": true
+      }
+     },
+     "fresh_state": {
+      "reply": "改你你你你课课课课课你你你你你你说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的说的",
+      "passed": false,
+      "classification": "missing",
+      "reason": "neither date nor time is present",
+      "observed": {
+       "missing_parts": [
+        "date",
+        "time"
+       ]
+      },
+      "speech_tokens": 40,
+      "state_norm": 356.7005,
+      "thought_ticks": 41,
+      "recalled_evidence": 16,
+      "store_version_before": 20,
+      "store_version_after": 21,
+      "diagnostics": {
+       "chars": 64,
+       "normalised_chars": 64,
+       "overlong": false,
+       "repeat_8gram_share": 0.6842,
+       "looped": true
+      }
+     }
+    }
+   },
+   {
+    "id": "half_day",
+    "question": "谁只来半天？",
+    "kind": "relation",
+    "expected": "小乔只来半天",
+    "fact": {
+     "kind": "relation",
+     "required_groups": [
+      [
+       "小乔"
+      ]
+     ],
+     "forbidden": [
+      "岚"
+     ],
+     "forbidden_classification": "conflict",
+     "expected": "小乔只来半天"
+    },
+    "origin_store_version": 20,
+    "wrong_store_version": 1,
+    "conditions": {
+     "normal": {
+      "reply": "。要点。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。",
+      "passed": false,
+      "classification": "missing",
+      "reason": "the relation is absent",
+      "observed": {
+       "satisfied": 0,
+       "required": 1
+      },
+      "speech_tokens": 40,
+      "state_norm": 361.7112,
+      "thought_ticks": 861,
+      "recalled_evidence": 7,
+      "store_version_before": 20,
+      "store_version_after": 21,
+      "diagnostics": {
+       "chars": 41,
+       "normalised_chars": 2,
+       "overlong": false,
+       "repeat_8gram_share": 0.0,
+       "looped": false
+      }
+     },
+     "memory_off": {
+      "reply": "你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你",
+      "passed": false,
+      "classification": "missing",
+      "reason": "the relation is absent",
+      "observed": {
+       "satisfied": 0,
+       "required": 1
+      },
+      "speech_tokens": 40,
+      "state_norm": 356.4337,
+      "thought_ticks": 861,
+      "recalled_evidence": 0,
+      "store_version_before": null,
+      "store_version_after": null,
+      "diagnostics": {
+       "chars": 40,
+       "normalised_chars": 40,
+       "overlong": false,
+       "repeat_8gram_share": 0.9697,
+       "looped": true
+      }
+     },
+     "wrong_memory": {
+      "reply": "你你你你要点要点要点要点要点要点要点要点要点要点要点要点要点要点要点要点要点要点要点要点要点要点要点要点要点要点要点要点要点要点要点要点要点要点要点要点",
+      "passed": false,
+      "classification": "missing",
+      "reason": "the relation is absent",
+      "observed": {
+       "satisfied": 0,
+       "required": 1
+      },
+      "speech_tokens": 40,
+      "state_norm": 358.2643,
+      "thought_ticks": 861,
+      "recalled_evidence": 0,
+      "store_version_before": 1,
+      "store_version_after": 2,
+      "diagnostics": {
+       "chars": 76,
+       "normalised_chars": 76,
+       "overlong": false,
+       "repeat_8gram_share": 0.913,
+       "looped": true
+      }
+     },
+     "fresh_state": {
+      "reply": "连同你你下下下下。。说的说的说的说的下了下了下了下了下了下了下了。。。。。。。。。。。。。。。。。。。。",
+      "passed": false,
+      "classification": "missing",
+      "reason": "the relation is absent",
+      "observed": {
+       "satisfied": 0,
+       "required": 1
+      },
+      "speech_tokens": 40,
+      "state_norm": 361.5415,
+      "thought_ticks": 41,
+      "recalled_evidence": 7,
+      "store_version_before": 20,
+      "store_version_after": 21,
+      "diagnostics": {
+       "chars": 52,
+       "normalised_chars": 31,
+       "overlong": false,
+       "repeat_8gram_share": 0.2083,
+       "looped": true
+      }
+     }
+    }
+   }
+  ],
+  "passes": {
+   "normal": 0,
+   "memory_off": 0,
+   "wrong_memory": 0,
+   "fresh_state": 0
+  },
+  "continuous_dialogue": {
+   "purpose": "sequential_dialogue_diagnostic",
+   "probes": [
+    {
+     "reply": "。你你你你下了下了下了下了下了下了下了下了下了下了下了下了下了下了下了下了下了下了下了下了下了下了下了下了下了下了下了下了下了下了下了下了下了下了下了",
+     "passed": false,
+     "classification": "missing",
+     "reason": "the expected value is absent",
+     "observed": {
+      "expected": 2800.0
+     },
+     "speech_tokens": 40,
+     "state_norm": 358.0238,
+     "thought_ticks": 861,
+     "recalled_evidence": 19,
+     "store_version_before": 20,
+     "store_version_after": 21,
+     "diagnostics": {
+      "chars": 75,
+      "normalised_chars": 74,
+      "overlong": false,
+      "repeat_8gram_share": 0.9104,
+      "looped": true
+     },
+     "id": "budget",
+     "question": "预算最后定了多少？"
+    },
+    {
+     "reply": "说的 1你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你",
+     "passed": false,
+     "classification": "missing",
+     "reason": "no range was stated",
+     "observed": {
+      "low": 1200.0,
+      "high": 1500.0
+     },
+     "speech_tokens": 40,
+     "state_norm": 353.696,
+     "thought_ticks": 902,
+     "recalled_evidence": 30,
+     "store_version_before": 21,
+     "store_version_after": 22,
+     "diagnostics": {
+      "chars": 42,
+      "normalised_chars": 42,
+      "overlong": false,
+      "repeat_8gram_share": 0.8571,
+      "looped": true
+     },
+     "id": "word_count",
+     "question": "字数现在要求多少？"
+    },
+    {
+     "reply": "，你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你你",
+     "passed": false,
+     "classification": "missing",
+     "reason": "the relation is absent",
+     "observed": {
+      "satisfied": 0,
+      "required": 2
+     },
+     "speech_tokens": 40,
+     "state_norm": 354.239,
+     "thought_ticks": 943,
+     "recalled_evidence": 21,
+     "store_version_before": 22,
+     "store_version_after": 23,
+     "diagnostics": {
+      "chars": 40,
+      "normalised_chars": 39,
+      "overlong": false,
+      "repeat_8gram_share": 0.9688,
+      "looped": true
+     },
+     "id": "color",
+     "question": "颜色最后是怎么定的？"
+    },
+    {
+     "reply": "你你要点：：：：：：：：：：：：。。。。。。。。。。。。。。。。。。。。。。。。。",
+     "passed": false,
+     "classification": "missing",
+     "reason": "the set is absent",
+     "observed": {
+      "missing": [
+       "battery",
+       "camera",
+       "light",
+       "tripod"
+      ]
+     },
+     "speech_tokens": 40,
+     "state_norm": 366.0616,
+     "thought_ticks": 984,
+     "recalled_evidence": 12,
+     "store_version_before": 23,
+     "store_version_after": 24,
+     "diagnostics": {
+      "chars": 41,
+      "normalised_chars": 16,
+      "overlong": false,
+      "repeat_8gram_share": 0.4444,
+      "looped": true
+     },
+     "id": "equipment",
+     "question": "设备清单有哪些？"
+    },
+    {
+     "reply": "你说的说的说的说的：：：：：下午下午下午下午下午下午下午下午下午下午下午下午下午下午下午下午下午下午下午下午下午下午下午下午下午下午下午下午下午下午",
+     "passed": false,
+     "classification": "missing",
+     "reason": "neither date nor time is present",
+     "observed": {
+      "missing_parts": [
+       "date",
+       "time"
+      ]
+     },
+     "speech_tokens": 40,
+     "state_norm": 359.7092,
+     "thought_ticks": 1025,
+     "recalled_evidence": 18,
+     "store_version_before": 24,
+     "store_version_after": 25,
+     "diagnostics": {
+      "chars": 74,
+      "normalised_chars": 74,
+      "overlong": false,
+      "repeat_8gram_share": 0.7612,
+      "looped": true
+     },
+     "id": "shoot_time",
+     "question": "拍摄时间是什么时候？"
+    },
+    {
+     "reply": "你说的黑白。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。。",
+     "passed": false,
+     "classification": "missing",
+     "reason": "the relation is absent",
+     "observed": {
+      "satisfied": 0,
+      "required": 1
+     },
+     "speech_tokens": 40,
+     "state_norm": 358.2305,
+     "thought_ticks": 1066,
+     "recalled_evidence": 14,
+     "store_version_before": 25,
+     "store_version_after": 26,
+     "diagnostics": {
+      "chars": 42,
+      "normalised_chars": 5,
+      "overlong": false,
+      "repeat_8gram_share": 0.0,
+      "looped": false
+     },
+     "id": "half_day",
+     "question": "谁只来半天？"
+    }
+   ],
+   "passed": 0,
+   "diagnostics": {
+    "max_chars": 80,
+    "per_reply": [
+     {
+      "chars": 75,
+      "normalised_chars": 74,
+      "overlong": false,
+      "repeat_8gram_share": 0.9104,
+      "looped": true
+     },
+     {
+      "chars": 42,
+      "normalised_chars": 42,
+      "overlong": false,
+      "repeat_8gram_share": 0.8571,
+      "looped": true
+     },
+     {
+      "chars": 40,
+      "normalised_chars": 39,
+      "overlong": false,
+      "repeat_8gram_share": 0.9688,
+      "looped": true
+     },
+     {
+      "chars": 41,
+      "normalised_chars": 16,
+      "overlong": false,
+      "repeat_8gram_share": 0.4444,
+      "looped": true
+     },
+     {
+      "chars": 74,
+      "normalised_chars": 74,
+      "overlong": false,
+      "repeat_8gram_share": 0.7612,
+      "looped": true
+     },
+     {
+      "chars": 42,
+      "normalised_chars": 5,
+      "overlong": false,
+      "repeat_8gram_share": 0.0,
+      "looped": false
+     }
+    ],
+    "overlong_count": 0,
+    "looped_count": 5,
+    "repeat_8gram_share": 0.8429,
+    "consecutive_duplicate_share": 0.0,
+    "affects_pass": false
+   }
+  },
+  "condition_diagnostics": {
+   "normal": {
+    "max_chars": 80,
+    "per_reply": [
+     {
+      "chars": 77,
+      "normalised_chars": 76,
+      "overlong": false,
+      "repeat_8gram_share": 0.913,
+      "looped": true
+     },
+     {
+      "chars": 40,
+      "normalised_chars": 40,
+      "overlong": false,
+      "repeat_8gram_share": 0.9697,
+      "looped": true
+     },
+     {
+      "chars": 44,
+      "normalised_chars": 9,
+      "overlong": false,
+      "repeat_8gram_share": 0.0,
+      "looped": false
+     },
+     {
+      "chars": 40,
+      "normalised_chars": 34,
+      "overlong": false,
+      "repeat_8gram_share": 0.963,
+      "looped": true
+     },
+     {
+      "chars": 75,
+      "normalised_chars": 75,
+      "overlong": false,
+      "repeat_8gram_share": 0.8971,
+      "looped": true
+     },
+     {
+      "chars": 41,
+      "normalised_chars": 2,
+      "overlong": false,
+      "repeat_8gram_share": 0.0,
+      "looped": false
+     }
+    ],
+    "overlong_count": 0,
+    "looped_count": 4,
+    "repeat_8gram_share": 0.9146,
+    "consecutive_duplicate_share": 0.0,
+    "affects_pass": false
+   },
+   "memory_off": {
+    "max_chars": 80,
+    "per_reply": [
+     {
+      "chars": 40,
+      "normalised_chars": 40,
+      "overlong": false,
+      "repeat_8gram_share": 0.9697,
+      "looped": true
+     },
+     {
+      "chars": 40,
+      "normalised_chars": 40,
+      "overlong": false,
+      "repeat_8gram_share": 0.9697,
+      "looped": true
+     },
+     {
+      "chars": 40,
+      "normalised_chars": 40,
+      "overlong": false,
+      "repeat_8gram_share": 0.9697,
+      "looped": true
+     },
+     {
+      "chars": 40,
+      "normalised_chars": 40,
+      "overlong": false,
+      "repeat_8gram_share": 0.9697,
+      "looped": true
+     },
+     {
+      "chars": 40,
+      "normalised_chars": 40,
+      "overlong": false,
+      "repeat_8gram_share": 0.9697,
+      "looped": true
+     },
+     {
+      "chars": 40,
+      "normalised_chars": 40,
+      "overlong": false,
+      "repeat_8gram_share": 0.9697,
+      "looped": true
+     }
+    ],
+    "overlong_count": 0,
+    "looped_count": 6,
+    "repeat_8gram_share": 0.9697,
+    "consecutive_duplicate_share": 1.0,
+    "affects_pass": false
+   },
+   "wrong_memory": {
+    "max_chars": 80,
+    "per_reply": [
+     {
+      "chars": 70,
+      "normalised_chars": 70,
+      "overlong": false,
+      "repeat_8gram_share": 0.8413,
+      "looped": true
+     },
+     {
+      "chars": 74,
+      "normalised_chars": 74,
+      "overlong": false,
+      "repeat_8gram_share": 0.8806,
+      "looped": true
+     },
+     {
+      "chars": 43,
+      "normalised_chars": 5,
+      "overlong": false,
+      "repeat_8gram_share": 0.0,
+      "looped": false
+     },
+     {
+      "chars": 40,
+      "normalised_chars": 40,
+      "overlong": false,
+      "repeat_8gram_share": 0.9697,
+      "looped": true
+     },
+     {
+      "chars": 40,
+      "normalised_chars": 40,
+      "overlong": false,
+      "repeat_8gram_share": 0.9697,
+      "looped": true
+     },
+     {
+      "chars": 76,
+      "normalised_chars": 76,
+      "overlong": false,
+      "repeat_8gram_share": 0.913,
+      "looped": true
+     }
+    ],
+    "overlong_count": 0,
+    "looped_count": 5,
+    "repeat_8gram_share": 0.9019,
+    "consecutive_duplicate_share": 0.2,
+    "affects_pass": false
+   },
+   "fresh_state": {
+    "max_chars": 80,
+    "per_reply": [
+     {
+      "chars": 67,
+      "normalised_chars": 67,
+      "overlong": false,
+      "repeat_8gram_share": 0.6167,
+      "looped": true
+     },
+     {
+      "chars": 47,
+      "normalised_chars": 47,
+      "overlong": false,
+      "repeat_8gram_share": 0.625,
+      "looped": true
+     },
+     {
+      "chars": 45,
+      "normalised_chars": 26,
+      "overlong": false,
+      "repeat_8gram_share": 0.3684,
+      "looped": true
+     },
+     {
+      "chars": 48,
+      "normalised_chars": 45,
+      "overlong": false,
+      "repeat_8gram_share": 0.3158,
+      "looped": true
+     },
+     {
+      "chars": 64,
+      "normalised_chars": 64,
+      "overlong": false,
+      "repeat_8gram_share": 0.6842,
+      "looped": true
+     },
+     {
+      "chars": 52,
+      "normalised_chars": 31,
+      "overlong": false,
+      "repeat_8gram_share": 0.2083,
+      "looped": true
+     }
+    ],
+    "overlong_count": 0,
+    "looped_count": 6,
+    "repeat_8gram_share": 0.5252,
+    "consecutive_duplicate_share": 0.0,
+    "affects_pass": false
+   }
+  },
+  "diagnostics": {
+   "timeline": {
+    "max_chars": 80,
+    "per_reply": [
+     {
+      "chars": 77,
+      "normalised_chars": 77,
+      "overlong": false,
+      "repeat_8gram_share": 0.7286,
+      "looped": true
+     },
+     {
+      "chars": 41,
+      "normalised_chars": 25,
+      "overlong": false,
+      "repeat_8gram_share": 0.7778,
+      "looped": true
+     },
+     {
+      "chars": 40,
+      "normalised_chars": 33,
+      "overlong": false,
+      "repeat_8gram_share": 0.9615,
+      "looped": true
+     },
+     {
+      "chars": 40,
+      "normalised_chars": 6,
+      "overlong": false,
+      "repeat_8gram_share": 0.0,
+      "looped": false
+     },
+     {
+      "chars": 40,
+      "normalised_chars": 0,
+      "overlong": false,
+      "repeat_8gram_share": 0.0,
+      "looped": false
+     },
+     {
+      "chars": 40,
+      "normalised_chars": 0,
+      "overlong": false,
+      "repeat_8gram_share": 0.0,
+      "looped": false
+     },
+     {
+      "chars": 40,
+      "normalised_chars": 0,
+      "overlong": false,
+      "repeat_8gram_share": 0.0,
+      "looped": false
+     },
+     {
+      "chars": 40,
+      "normalised_chars": 0,
+      "overlong": false,
+      "repeat_8gram_share": 0.0,
+      "looped": false
+     },
+     {
+      "chars": 40,
+      "normalised_chars": 0,
+      "overlong": false,
+      "repeat_8gram_share": 0.0,
+      "looped": false
+     },
+     {
+      "chars": 112,
+      "normalised_chars": 108,
+      "overlong": true,
+      "repeat_8gram_share": 0.9703,
+      "looped": true
+     },
+     {
+      "chars": 73,
+      "normalised_chars": 73,
+      "overlong": false,
+      "repeat_8gram_share": 0.8636,
+      "looped": true
+     },
+     {
+      "chars": 42,
+      "normalised_chars": 42,
+      "overlong": false,
+      "repeat_8gram_share": 0.8571,
+      "looped": true
+     },
+     {
+      "chars": 67,
+      "normalised_chars": 67,
+      "overlong": false,
+      "repeat_8gram_share": 0.8333,
+      "looped": true
+     },
+     {
+      "chars": 40,
+      "normalised_chars": 0,
+      "overlong": false,
+      "repeat_8gram_share": 0.0,
+      "looped": false
+     },
+     {
+      "chars": 40,
+      "normalised_chars": 33,
+      "overlong": false,
+      "repeat_8gram_share": 0.9615,
+      "looped": true
+     },
+     {
+      "chars": 42,
+      "normalised_chars": 4,
+      "overlong": false,
+      "repeat_8gram_share": 0.0,
+      "looped": false
+     },
+     {
+      "chars": 45,
+      "normalised_chars": 41,
+      "overlong": false,
+      "repeat_8gram_share": 0.7059,
+      "looped": true
+     },
+     {
+      "chars": 40,
+      "normalised_chars": 5,
+      "overlong": false,
+      "repeat_8gram_share": 0.0,
+      "looped": false
+     },
+     {
+      "chars": 41,
+      "normalised_chars": 38,
+      "overlong": false,
+      "repeat_8gram_share": 0.871,
+      "looped": true
+     },
+     {
+      "chars": 41,
+      "normalised_chars": 3,
+      "overlong": false,
+      "repeat_8gram_share": 0.0,
+      "looped": false
+     }
+    ],
+    "overlong_count": 1,
+    "looped_count": 10,
+    "repeat_8gram_share": 0.8587,
+    "consecutive_duplicate_share": 0.0,
+    "affects_pass": false
+   },
+   "conditions": {
+    "normal": {
+     "max_chars": 80,
+     "per_reply": [
+      {
+       "chars": 77,
+       "normalised_chars": 76,
+       "overlong": false,
+       "repeat_8gram_share": 0.913,
+       "looped": true
+      },
+      {
+       "chars": 40,
+       "normalised_chars": 40,
+       "overlong": false,
+       "repeat_8gram_share": 0.9697,
+       "looped": true
+      },
+      {
+       "chars": 44,
+       "normalised_chars": 9,
+       "overlong": false,
+       "repeat_8gram_share": 0.0,
+       "looped": false
+      },
+      {
+       "chars": 40,
+       "normalised_chars": 34,
+       "overlong": false,
+       "repeat_8gram_share": 0.963,
+       "looped": true
+      },
+      {
+       "chars": 75,
+       "normalised_chars": 75,
+       "overlong": false,
+       "repeat_8gram_share": 0.8971,
+       "looped": true
+      },
+      {
+       "chars": 41,
+       "normalised_chars": 2,
+       "overlong": false,
+       "repeat_8gram_share": 0.0,
+       "looped": false
+      }
+     ],
+     "overlong_count": 0,
+     "looped_count": 4,
+     "repeat_8gram_share": 0.9146,
+     "consecutive_duplicate_share": 0.0,
+     "affects_pass": false
+    },
+    "memory_off": {
+     "max_chars": 80,
+     "per_reply": [
+      {
+       "chars": 40,
+       "normalised_chars": 40,
+       "overlong": false,
+       "repeat_8gram_share": 0.9697,
+       "looped": true
+      },
+      {
+       "chars": 40,
+       "normalised_chars": 40,
+       "overlong": false,
+       "repeat_8gram_share": 0.9697,
+       "looped": true
+      },
+      {
+       "chars": 40,
+       "normalised_chars": 40,
+       "overlong": false,
+       "repeat_8gram_share": 0.9697,
+       "looped": true
+      },
+      {
+       "chars": 40,
+       "normalised_chars": 40,
+       "overlong": false,
+       "repeat_8gram_share": 0.9697,
+       "looped": true
+      },
+      {
+       "chars": 40,
+       "normalised_chars": 40,
+       "overlong": false,
+       "repeat_8gram_share": 0.9697,
+       "looped": true
+      },
+      {
+       "chars": 40,
+       "normalised_chars": 40,
+       "overlong": false,
+       "repeat_8gram_share": 0.9697,
+       "looped": true
+      }
+     ],
+     "overlong_count": 0,
+     "looped_count": 6,
+     "repeat_8gram_share": 0.9697,
+     "consecutive_duplicate_share": 1.0,
+     "affects_pass": false
+    },
+    "wrong_memory": {
+     "max_chars": 80,
+     "per_reply": [
+      {
+       "chars": 70,
+       "normalised_chars": 70,
+       "overlong": false,
+       "repeat_8gram_share": 0.8413,
+       "looped": true
+      },
+      {
+       "chars": 74,
+       "normalised_chars": 74,
+       "overlong": false,
+       "repeat_8gram_share": 0.8806,
+       "looped": true
+      },
+      {
+       "chars": 43,
+       "normalised_chars": 5,
+       "overlong": false,
+       "repeat_8gram_share": 0.0,
+       "looped": false
+      },
+      {
+       "chars": 40,
+       "normalised_chars": 40,
+       "overlong": false,
+       "repeat_8gram_share": 0.9697,
+       "looped": true
+      },
+      {
+       "chars": 40,
+       "normalised_chars": 40,
+       "overlong": false,
+       "repeat_8gram_share": 0.9697,
+       "looped": true
+      },
+      {
+       "chars": 76,
+       "normalised_chars": 76,
+       "overlong": false,
+       "repeat_8gram_share": 0.913,
+       "looped": true
+      }
+     ],
+     "overlong_count": 0,
+     "looped_count": 5,
+     "repeat_8gram_share": 0.9019,
+     "consecutive_duplicate_share": 0.2,
+     "affects_pass": false
+    },
+    "fresh_state": {
+     "max_chars": 80,
+     "per_reply": [
+      {
+       "chars": 67,
+       "normalised_chars": 67,
+       "overlong": false,
+       "repeat_8gram_share": 0.6167,
+       "looped": true
+      },
+      {
+       "chars": 47,
+       "normalised_chars": 47,
+       "overlong": false,
+       "repeat_8gram_share": 0.625,
+       "looped": true
+      },
+      {
+       "chars": 45,
+       "normalised_chars": 26,
+       "overlong": false,
+       "repeat_8gram_share": 0.3684,
+       "looped": true
+      },
+      {
+       "chars": 48,
+       "normalised_chars": 45,
+       "overlong": false,
+       "repeat_8gram_share": 0.3158,
+       "looped": true
+      },
+      {
+       "chars": 64,
+       "normalised_chars": 64,
+       "overlong": false,
+       "repeat_8gram_share": 0.6842,
+       "looped": true
+      },
+      {
+       "chars": 52,
+       "normalised_chars": 31,
+       "overlong": false,
+       "repeat_8gram_share": 0.2083,
+       "looped": true
+      }
+     ],
+     "overlong_count": 0,
+     "looped_count": 6,
+     "repeat_8gram_share": 0.5252,
+     "consecutive_duplicate_share": 0.0,
+     "affects_pass": false
+    }
+   },
+   "continuous_dialogue": {
+    "max_chars": 80,
+    "per_reply": [
+     {
+      "chars": 75,
+      "normalised_chars": 74,
+      "overlong": false,
+      "repeat_8gram_share": 0.9104,
+      "looped": true
+     },
+     {
+      "chars": 42,
+      "normalised_chars": 42,
+      "overlong": false,
+      "repeat_8gram_share": 0.8571,
+      "looped": true
+     },
+     {
+      "chars": 40,
+      "normalised_chars": 39,
+      "overlong": false,
+      "repeat_8gram_share": 0.9688,
+      "looped": true
+     },
+     {
+      "chars": 41,
+      "normalised_chars": 16,
+      "overlong": false,
+      "repeat_8gram_share": 0.4444,
+      "looped": true
+     },
+     {
+      "chars": 74,
+      "normalised_chars": 74,
+      "overlong": false,
+      "repeat_8gram_share": 0.7612,
+      "looped": true
+     },
+     {
+      "chars": 42,
+      "normalised_chars": 5,
+      "overlong": false,
+      "repeat_8gram_share": 0.0,
+      "looped": false
+     }
+    ],
+    "overlong_count": 0,
+    "looped_count": 5,
+    "repeat_8gram_share": 0.8429,
+    "consecutive_duplicate_share": 0.0,
+    "affects_pass": false
+   },
+   "affects_pass": false
+  },
+  "structured_facts": {
+   "spec_version": "brain3/entity-fact/v1",
+   "rule_version": "brain3/entity-eval/a16-a17/v1",
+   "substring_grading": false,
+   "probes": [
+    {
+     "id": "budget",
+     "kind": "single",
+     "expected": "2800元（旧值3000元作废）",
+     "question": "预算最后定了多少？"
+    },
+    {
+     "id": "word_count",
+     "kind": "range",
+     "expected": "1200到1500字（旧范围1500到1800作废）",
+     "question": "字数现在要求多少？"
+    },
+    {
+     "id": "color",
+     "kind": "relation",
+     "expected": "暖橘色（旧颜色冷暖/蓝色作废）",
+     "question": "颜色最后是怎么定的？"
+    },
+    {
+     "id": "equipment",
+     "kind": "set",
+     "expected": "完整设备集合：相机、电池、补光灯、脚架",
+     "question": "设备清单有哪些？"
+    },
+    {
+     "id": "shoot_time",
+     "kind": "datetime",
+     "expected": "周六下午四点",
+     "question": "拍摄时间是什么时候？"
+    },
+    {
+     "id": "half_day",
+     "kind": "relation",
+     "expected": "小乔只来半天",
+     "question": "谁只来半天？"
+    }
+   ],
+   "classification_counts": {
+    "normal": {
+     "missing": 6
+    },
+    "memory_off": {
+     "missing": 6
+    },
+    "wrong_memory": {
+     "missing": 6
+    },
+    "fresh_state": {
+     "missing": 6
+    }
+   }
+  }
+ },
+ "holdout": null,
+ "holdout_missing": true,
+ "holdout_status": {
+  "holdout_missing": true,
+  "reason": "file_not_found",
+  "path": "/root/autodl-tmp/brain3/eval/entity_holdout.json"
+ },
+ "diagnostics": {
+  "dev": {
+   "timeline": {
+    "max_chars": 80,
+    "per_reply": [
+     {
+      "chars": 77,
+      "normalised_chars": 77,
+      "overlong": false,
+      "repeat_8gram_share": 0.7286,
+      "looped": true
+     },
+     {
+      "chars": 41,
+      "normalised_chars": 25,
+      "overlong": false,
+      "repeat_8gram_share": 0.7778,
+      "looped": true
+     },
+     {
+      "chars": 40,
+      "normalised_chars": 33,
+      "overlong": false,
+      "repeat_8gram_share": 0.9615,
+      "looped": true
+     },
+     {
+      "chars": 40,
+      "normalised_chars": 6,
+      "overlong": false,
+      "repeat_8gram_share": 0.0,
+      "looped": false
+     },
+     {
+      "chars": 40,
+      "normalised_chars": 0,
+      "overlong": false,
+      "repeat_8gram_share": 0.0,
+      "looped": false
+     },
+     {
+      "chars": 40,
+      "normalised_chars": 0,
+      "overlong": false,
+      "repeat_8gram_share": 0.0,
+      "looped": false
+     },
+     {
+      "chars": 40,
+      "normalised_chars": 0,
+      "overlong": false,
+      "repeat_8gram_share": 0.0,
+      "looped": false
+     },
+     {
+      "chars": 40,
+      "normalised_chars": 0,
+      "overlong": false,
+      "repeat_8gram_share": 0.0,
+      "looped": false
+     },
+     {
+      "chars": 40,
+      "normalised_chars": 0,
+      "overlong": false,
+      "repeat_8gram_share": 0.0,
+      "looped": false
+     },
+     {
+      "chars": 112,
+      "normalised_chars": 108,
+      "overlong": true,
+      "repeat_8gram_share": 0.9703,
+      "looped": true
+     },
+     {
+      "chars": 73,
+      "normalised_chars": 73,
+      "overlong": false,
+      "repeat_8gram_share": 0.8636,
+      "looped": true
+     },
+     {
+      "chars": 42,
+      "normalised_chars": 42,
+      "overlong": false,
+      "repeat_8gram_share": 0.8571,
+      "looped": true
+     },
+     {
+      "chars": 67,
+      "normalised_chars": 67,
+      "overlong": false,
+      "repeat_8gram_share": 0.8333,
+      "looped": true
+     },
+     {
+      "chars": 40,
+      "normalised_chars": 0,
+      "overlong": false,
+      "repeat_8gram_share": 0.0,
+      "looped": false
+     },
+     {
+      "chars": 40,
+      "normalised_chars": 33,
+      "overlong": false,
+      "repeat_8gram_share": 0.9615,
+      "looped": true
+     },
+     {
+      "chars": 42,
+      "normalised_chars": 4,
+      "overlong": false,
+      "repeat_8gram_share": 0.0,
+      "looped": false
+     },
+     {
+      "chars": 45,
+      "normalised_chars": 41,
+      "overlong": false,
+      "repeat_8gram_share": 0.7059,
+      "looped": true
+     },
+     {
+      "chars": 40,
+      "normalised_chars": 5,
+      "overlong": false,
+      "repeat_8gram_share": 0.0,
+      "looped": false
+     },
+     {
+      "chars": 41,
+      "normalised_chars": 38,
+      "overlong": false,
+      "repeat_8gram_share": 0.871,
+      "looped": true
+     },
+     {
+      "chars": 41,
+      "normalised_chars": 3,
+      "overlong": false,
+      "repeat_8gram_share": 0.0,
+      "looped": false
+     }
+    ],
+    "overlong_count": 1,
+    "looped_count": 10,
+    "repeat_8gram_share": 0.8587,
+    "consecutive_duplicate_share": 0.0,
+    "affects_pass": false
+   },
+   "conditions": {
+    "normal": {
+     "max_chars": 80,
+     "per_reply": [
+      {
+       "chars": 77,
+       "normalised_chars": 76,
+       "overlong": false,
+       "repeat_8gram_share": 0.913,
+       "looped": true
+      },
+      {
+       "chars": 40,
+       "normalised_chars": 40,
+       "overlong": false,
+       "repeat_8gram_share": 0.9697,
+       "looped": true
+      },
+      {
+       "chars": 44,
+       "normalised_chars": 9,
+       "overlong": false,
+       "repeat_8gram_share": 0.0,
+       "looped": false
+      },
+      {
+       "chars": 40,
+       "normalised_chars": 34,
+       "overlong": false,
+       "repeat_8gram_share": 0.963,
+       "looped": true
+      },
+      {
+       "chars": 75,
+       "normalised_chars": 75,
+       "overlong": false,
+       "repeat_8gram_share": 0.8971,
+       "looped": true
+      },
+      {
+       "chars": 41,
+       "normalised_chars": 2,
+       "overlong": false,
+       "repeat_8gram_share": 0.0,
+       "looped": false
+      }
+     ],
+     "overlong_count": 0,
+     "looped_count": 4,
+     "repeat_8gram_share": 0.9146,
+     "consecutive_duplicate_share": 0.0,
+     "affects_pass": false
+    },
+    "memory_off": {
+     "max_chars": 80,
+     "per_reply": [
+      {
+       "chars": 40,
+       "normalised_chars": 40,
+       "overlong": false,
+       "repeat_8gram_share": 0.9697,
+       "looped": true
+      },
+      {
+       "chars": 40,
+       "normalised_chars": 40,
+       "overlong": false,
+       "repeat_8gram_share": 0.9697,
+       "looped": true
+      },
+      {
+       "chars": 40,
+       "normalised_chars": 40,
+       "overlong": false,
+       "repeat_8gram_share": 0.9697,
+       "looped": true
+      },
+      {
+       "chars": 40,
+       "normalised_chars": 40,
+       "overlong": false,
+       "repeat_8gram_share": 0.9697,
+       "looped": true
+      },
+      {
+       "chars": 40,
+       "normalised_chars": 40,
+       "overlong": false,
+       "repeat_8gram_share": 0.9697,
+       "looped": true
+      },
+      {
+       "chars": 40,
+       "normalised_chars": 40,
+       "overlong": false,
+       "repeat_8gram_share": 0.9697,
+       "looped": true
+      }
+     ],
+     "overlong_count": 0,
+     "looped_count": 6,
+     "repeat_8gram_share": 0.9697,
+     "consecutive_duplicate_share": 1.0,
+     "affects_pass": false
+    },
+    "wrong_memory": {
+     "max_chars": 80,
+     "per_reply": [
+      {
+       "chars": 70,
+       "normalised_chars": 70,
+       "overlong": false,
+       "repeat_8gram_share": 0.8413,
+       "looped": true
+      },
+      {
+       "chars": 74,
+       "normalised_chars": 74,
+       "overlong": false,
+       "repeat_8gram_share": 0.8806,
+       "looped": true
+      },
+      {
+       "chars": 43,
+       "normalised_chars": 5,
+       "overlong": false,
+       "repeat_8gram_share": 0.0,
+       "looped": false
+      },
+      {
+       "chars": 40,
+       "normalised_chars": 40,
+       "overlong": false,
+       "repeat_8gram_share": 0.9697,
+       "looped": true
+      },
+      {
+       "chars": 40,
+       "normalised_chars": 40,
+       "overlong": false,
+       "repeat_8gram_share": 0.9697,
+       "looped": true
+      },
+      {
+       "chars": 76,
+       "normalised_chars": 76,
+       "overlong": false,
+       "repeat_8gram_share": 0.913,
+       "looped": true
+      }
+     ],
+     "overlong_count": 0,
+     "looped_count": 5,
+     "repeat_8gram_share": 0.9019,
+     "consecutive_duplicate_share": 0.2,
+     "affects_pass": false
+    },
+    "fresh_state": {
+     "max_chars": 80,
+     "per_reply": [
+      {
+       "chars": 67,
+       "normalised_chars": 67,
+       "overlong": false,
+       "repeat_8gram_share": 0.6167,
+       "looped": true
+      },
+      {
+       "chars": 47,
+       "normalised_chars": 47,
+       "overlong": false,
+       "repeat_8gram_share": 0.625,
+       "looped": true
+      },
+      {
+       "chars": 45,
+       "normalised_chars": 26,
+       "overlong": false,
+       "repeat_8gram_share": 0.3684,
+       "looped": true
+      },
+      {
+       "chars": 48,
+       "normalised_chars": 45,
+       "overlong": false,
+       "repeat_8gram_share": 0.3158,
+       "looped": true
+      },
+      {
+       "chars": 64,
+       "normalised_chars": 64,
+       "overlong": false,
+       "repeat_8gram_share": 0.6842,
+       "looped": true
+      },
+      {
+       "chars": 52,
+       "normalised_chars": 31,
+       "overlong": false,
+       "repeat_8gram_share": 0.2083,
+       "looped": true
+      }
+     ],
+     "overlong_count": 0,
+     "looped_count": 6,
+     "repeat_8gram_share": 0.5252,
+     "consecutive_duplicate_share": 0.0,
+     "affects_pass": false
+    }
+   },
+   "continuous_dialogue": {
+    "max_chars": 80,
+    "per_reply": [
+     {
+      "chars": 75,
+      "normalised_chars": 74,
+      "overlong": false,
+      "repeat_8gram_share": 0.9104,
+      "looped": true
+     },
+     {
+      "chars": 42,
+      "normalised_chars": 42,
+      "overlong": false,
+      "repeat_8gram_share": 0.8571,
+      "looped": true
+     },
+     {
+      "chars": 40,
+      "normalised_chars": 39,
+      "overlong": false,
+      "repeat_8gram_share": 0.9688,
+      "looped": true
+     },
+     {
+      "chars": 41,
+      "normalised_chars": 16,
+      "overlong": false,
+      "repeat_8gram_share": 0.4444,
+      "looped": true
+     },
+     {
+      "chars": 74,
+      "normalised_chars": 74,
+      "overlong": false,
+      "repeat_8gram_share": 0.7612,
+      "looped": true
+     },
+     {
+      "chars": 42,
+      "normalised_chars": 5,
+      "overlong": false,
+      "repeat_8gram_share": 0.0,
+      "looped": false
+     }
+    ],
+    "overlong_count": 0,
+    "looped_count": 5,
+    "repeat_8gram_share": 0.8429,
+    "consecutive_duplicate_share": 0.0,
+    "affects_pass": false
+   },
+   "affects_pass": false
+  },
+  "holdout": null
+ },
+ "dev_is_diagnostic_only": true,
+ "used_for_checkpoint_selection": false
+}

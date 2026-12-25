@@ -1,0 +1,427 @@
+{
+ "scope": "59号：专家功能分解编译入稀疏结构（低秩主部→PKM稀疏格 top-k + 残差小稠密窄链）施工与验收",
+ "route": "SVD top-r 主部→格(键=输入方向,值=主部输出) + 残差尾因子窄链；前向=格读+残差；无运行时掩码；无格专家稠密fallback",
+ "ref_35b_top1": 0.5039,
+ "baseline_floor": 0.496,
+ "engine": "resident OpenCL",
+ "selftest": {
+  "r448_k32_s16.0": {
+   "rank": 448,
+   "k": 32,
+   "sharp": 16.0,
+   "rel_vs_numpy": 1.7898962876900267e-07,
+   "pass": true
+  },
+  "k8": {
+   "rank": 448,
+   "k": 8,
+   "sharp": 16.0,
+   "rel_vs_numpy": 1.76e-07,
+   "pass": true
+  },
+  "k16": {
+   "rank": 448,
+   "k": 16,
+   "sharp": 16.0,
+   "rel_vs_numpy": 1.79e-07,
+   "pass": true
+  },
+  "k64": {
+   "rank": 448,
+   "k": 64,
+   "sharp": 16.0,
+   "rel_vs_numpy": 1.78e-07,
+   "pass": true
+  }
+ },
+ "elapsed_s": 732.4,
+ "private_gib": [
+  4.958,
+  2.893
+ ],
+ "construction_note": "施工完成：9506格全建(2425s)；引擎selftest rel1.8e-7(k8/16/32/64)；staging竞态已修(残差因子持久环形源)；pfT行表上界128+host守卫；VRAM10.16GiB；回归165过(156原+9新)；torch侧Sparse59ExpertStore默认关逐位=旧库。整链验收：能力失败(top1 0.1617)/省算力未兑现(慢26-49%)，如实报。",
+ "decomp_probe": {
+  "scope": "59号先算清：专家分解(主部→稀疏格+残差小稠密)expert级保真，半拟合留出+全层LOO，真实路由输入",
+  "layers": [
+   0,
+   10,
+   20,
+   30,
+   39
+  ],
+  "n_experts": 40,
+  "note": "混合=格读主部+SwiGLU(残差因子)闭式无拟合；纯低秩=58对照；int8地板~1.5%(56号)；A2=全层3575键最大覆盖",
+  "per_layer": {
+   "0": {
+    "n_exp": 8,
+    "hybrid_r448_k32_s16_rel": 0.857345
+   },
+   "10": {
+    "n_exp": 8,
+    "hybrid_r448_k32_s16_rel": 0.995863
+   },
+   "20": {
+    "n_exp": 8,
+    "hybrid_r448_k32_s16_rel": 1.003631
+   },
+   "30": {
+    "n_exp": 8,
+    "hybrid_r448_k32_s16_rel": 0.962405
+   },
+   "39": {
+    "n_exp": 8,
+    "hybrid_r448_k32_s16_rel": 0.936444
+   }
+  },
+  "hybrid_output_rel_weighted": {
+   "r128_k8_s16.0": 0.943571,
+   "r128_k8_s64.0": 0.959494,
+   "r128_k32_s16.0": 0.938195,
+   "r128_k32_s64.0": 0.956475,
+   "r128_k64_s16.0": 0.937829,
+   "r128_k64_s64.0": 0.955987,
+   "r256_k8_s16.0": 0.972146,
+   "r256_k8_s64.0": 1.013226,
+   "r256_k32_s16.0": 0.955663,
+   "r256_k32_s64.0": 1.004917,
+   "r256_k64_s16.0": 0.953703,
+   "r256_k64_s64.0": 1.003497,
+   "r384_k8_s16.0": 0.977557,
+   "r384_k8_s64.0": 1.043265,
+   "r384_k32_s16.0": 0.948549,
+   "r384_k32_s64.0": 1.029687,
+   "r384_k64_s16.0": 0.944243,
+   "r384_k64_s64.0": 1.027271,
+   "r448_k8_s16.0": 0.97705,
+   "r448_k8_s64.0": 1.051601,
+   "r448_k32_s16.0": 0.944092,
+   "r448_k32_s64.0": 1.035982,
+   "r448_k64_s16.0": 0.93923,
+   "r448_k64_s64.0": 1.033206
+  },
+  "hybrid_fulllayer_keys_r448_rel": {
+   "k8_s16.0": 0.701428,
+   "k8_s64.0": 0.765234,
+   "k32_s16.0": 0.69544,
+   "k32_s64.0": 0.763643
+  },
+  "pure_lowrank_output_rel": {
+   "128": 0.889425,
+   "256": 0.684799,
+   "384": 0.431312,
+   "448": 0.280982
+  },
+  "taylor_residual_output_rel": {
+   "128": 0.622052,
+   "256": 0.322904,
+   "384": 0.120946,
+   "448": 0.050425
+  },
+  "residual_swiglu_vs_true_resid_rel": {
+   "128": 0.949339,
+   "256": 0.990579,
+   "384": 0.998716,
+   "448": 0.999831
+  },
+  "grid_read_principal_rel_mean": {
+   "r128_k8_s16.0": 0.956028,
+   "r128_k8_s64.0": 1.038596,
+   "r128_k32_s16.0": 0.929006,
+   "r128_k32_s64.0": 1.023775,
+   "r128_k64_s16.0": 0.926356,
+   "r128_k64_s64.0": 1.021752,
+   "r256_k8_s16.0": 0.977147,
+   "r256_k8_s64.0": 1.061365,
+   "r256_k32_s16.0": 0.947185,
+   "r256_k32_s64.0": 1.046016,
+   "r256_k64_s16.0": 0.94379,
+   "r256_k64_s64.0": 1.043868,
+   "r384_k8_s16.0": 0.986755,
+   "r384_k8_s64.0": 1.071478,
+   "r384_k32_s16.0": 0.954446,
+   "r384_k32_s64.0": 1.055776,
+   "r384_k64_s16.0": 0.950515,
+   "r384_k64_s64.0": 1.053545,
+   "r448_k8_s16.0": 0.98962,
+   "r448_k8_s64.0": 1.074758,
+   "r448_k32_s16.0": 0.957253,
+   "r448_k32_s64.0": 1.058833,
+   "r448_k64_s16.0": 0.953264,
+   "r448_k64_s64.0": 1.056569
+  },
+  "grid_read_principal_cos_mean": {
+   "r128_k8_s16.0": 0.359652,
+   "r128_k8_s64.0": 0.33629,
+   "r128_k32_s16.0": 0.365947,
+   "r128_k32_s64.0": 0.341415,
+   "r128_k64_s16.0": 0.364245,
+   "r128_k64_s64.0": 0.342052,
+   "r256_k8_s16.0": 0.315423,
+   "r256_k8_s64.0": 0.293896,
+   "r256_k32_s16.0": 0.321574,
+   "r256_k32_s64.0": 0.298357,
+   "r256_k64_s16.0": 0.320465,
+   "r256_k64_s64.0": 0.298996,
+   "r384_k8_s16.0": 0.294339,
+   "r384_k8_s64.0": 0.275971,
+   "r384_k32_s16.0": 0.300084,
+   "r384_k32_s64.0": 0.27972,
+   "r384_k64_s16.0": 0.299231,
+   "r384_k64_s64.0": 0.280303,
+   "r448_k8_s16.0": 0.287544,
+   "r448_k8_s64.0": 0.270415,
+   "r448_k32_s16.0": 0.292046,
+   "r448_k32_s64.0": 0.273803,
+   "r448_k64_s16.0": 0.29112,
+   "r448_k64_s64.0": 0.274349
+  },
+  "grid_fulllayer_r448_cos_mean": {
+   "k8_s16.0": 0.708768,
+   "k8_s64.0": 0.676529,
+   "k32_s16.0": 0.711805,
+   "k32_s64.0": 0.677675
+  },
+  "grid_fulllayer_r448_rel_mean": {
+   "k8_s16.0": 0.592147,
+   "k8_s64.0": 0.65272,
+   "k32_s16.0": 0.588284,
+   "k32_s64.0": 0.651232
+  },
+  "linear_topk_capture_rel_free_matching": {
+   "64": 0.849052,
+   "128": 0.661926,
+   "256": 0.344357,
+   "384": 0.118383,
+   "448": 0.041832
+  },
+  "mac_account": {
+   "dense_per_expert": 3145728,
+   "principal_narrow_chain": "7680*r",
+   "residual_narrow_chain": "7680*(512-r)",
+   "principal_plus_residual": "7680*512=3932160 恒定 > dense 3145728（与r无关，+25%）",
+   "grid_read": "匹配(全键N*2048 int8 或乘积键~7680)+k*2048值读",
+   "break_even_r_principal_only": 410,
+   "note": "精确SVD分解主部+残差窄链MAC恒定3.93M>稠密3.145M⇒不省；省只能靠格替主部计算，格保真由A/A2定"
+  },
+  "elapsed_s": 352.3
+ },
+ "exact_principal_plus_resid_probe": {
+  "scope": "精确主部(非格读)+残差SwiGLU expert级保真（隔离残差近似误差）",
+  "n_experts": 40,
+  "exact_principal_plus_resid_swiglu_rel": {
+   "128": 0.844366,
+   "256": 0.678347,
+   "384": 0.430759,
+   "448": 0.280934,
+   "480": 0.190267,
+   "496": 0.1305
+  },
+  "note": "若此值≫int8地板1.5% ⇒ 残差SwiGLU丢一阶交叉项是硬伤，格读再准也救不回；分解路线保真失败根因在此而非格",
+  "elapsed_s": 92.8
+ },
+ "mac_account_calculated": {
+  "dense_per_expert": 3145728,
+  "residual_narrow_chain_r448": 491520,
+  "grid_match_token_wtd_392keys": 803635,
+  "grid_read_k32": 65536,
+  "sp59_total_per_expert": 1360691,
+  "sp59_vs_dense_ratio": 0.433,
+  "note": "r448混合MAC≈0.43x稠密(理论省57%FFN)，但保真由探针定；精确主部+残差SwiGLU rel0.28≫地板1.5%⇒残差近似丢一阶交叉项是硬伤"
+ },
+ "regression": {
+  "passed": 165,
+  "deselected": 3,
+  "note": "156原+9新test_sparse59=165全过(244s)；含默认关逐位/旧库不动/内核vs numpy(k8/16/32/64)/默认引擎不变/格读+残差前向",
+  "seconds": 244.4
+ },
+ "grid_full_vs_principal_control": {
+  "grid_read_full_output_cos_fit_keys_no_leak": 0.3234,
+  "grid_read_principal_cos_fit_keys_no_leak": 0.3236,
+  "note": "半拟合留出无自匹配泄漏；全输出vs主部同键同k32s16；主部若更可稀疏承载应cos更高",
+  "elapsed_s": 28.1
+ },
+ "minimax_absorption": {
+  "MSA2_VSA_dynamic_block": "2612.11484 MSA2/Ascend-H3 VSA动态块选择=只算相关块。我们对应物=格读top-k(架构本性)+线性top-k奇异方向捕获(探针C,匹配免费上界)。实测k448 rel0.042仍>地板1.5%⇒本专家无安全可跳过方向,动态选块也省不动(与56/58同墙)。",
+  "MFlashKV_ssd_offload": "MFlashKV KV offload SSD不损延迟。我们对应物=int8 mmap专家LRU(已有,56号resident 78ms)。59格因子更小(0.5MiB/专家 vs 3MiB)上传流量降,但格匹配算力是瓶颈非带宽⇒offload不是对治。",
+  "layer_prune_quant": "Ascend-H3层剪枝+量化(能力不变前提)。56号已验恒零通道0.014%/58号尾1权重8.66%⇒无安全可剪单元;int8已是源量化地板。不重复施工。",
+  "F2Edit_edit_region": "F2Edit只算编辑区域=动态条件计算实例。本模型专家贡献稠密(56/58),无可隔离编辑区域⇒不适用。",
+  "conclusion": "MiniMax手段真共通=权重级稀疏结构+offload;但本35B专家稠密(无恒零通道/无轻权专家/无低秩主部可稀疏承载),动态/静态省算力前提均不成立。吸收数学,不搬训练流程。"
+ },
+ "r448_k32_s16.0": {
+  "top1": {
+   "top1": 0.1617,
+   "n": 903,
+   "per": [
+    {
+     "id": "heldout_dialogue_0",
+     "top1": 0.1471
+    },
+    {
+     "id": "heldout_dialogue_1",
+     "top1": 0.2157
+    },
+    {
+     "id": "heldout_knowledge_0",
+     "top1": 0.1517
+    },
+    {
+     "id": "heldout_knowledge_1",
+     "top1": 0.1858
+    },
+    {
+     "id": "heldout_reasoning_0",
+     "top1": 0.1875
+    },
+    {
+     "id": "heldout_reasoning_1",
+     "top1": 0.1176
+    },
+    {
+     "id": "heldout_code_0",
+     "top1": 0.1667
+    },
+    {
+     "id": "heldout_instruction_0",
+     "top1": 0.0687
+    },
+    {
+     "id": "heldout_continuation_0",
+     "top1": 0.1556
+    },
+    {
+     "id": "heldout_continuation_1",
+     "top1": 0.2138
+    }
+   ],
+   "pass_floor": false
+  },
+  "grid_miss": 40623,
+  "grid_hit": 0,
+  "dense_fallback_miss": 200,
+  "grid_seconds_total": 138.9,
+  "generation": [
+   {
+    "id": "heldout_dialogue_0",
+    "prefix": "用户：我家猫最近不爱吃饭。\n助手：先看看有没有换粮或者环境变化，猫对气味很敏感。\n用户：那要不要马上送医院？",
+    "continuation": "\n助手：我是不是真的想躺下，脑子停不下来。\n用户：我是不是真的脑子停不下来。"
+   },
+   {
+    "id": "heldout_dialogue_1",
+    "prefix": "ing.\n助手：注意 though 的咬舌音，cold 和 hiking 之间可以稍作停顿。\n用户：能再慢速示范一遍吗？",
+    "continuation": "\n助手：那我想看看，那我想看看，那我想看看，那我想看看，那"
+   },
+   {
+    "id": "heldout_knowledge_0",
+    "prefix": "或间接的影响程度。商品价格的波动主要是受市场供应和需求等基本因素的影响,即任何减少供应或增加消费的经济因素,将\n请回答：",
+    "continuation": "文中把现货价格分析分成哪两个流派？\n文中把现货价格分析分成哪两个流派？\n文中把"
+   },
+   {
+    "id": "heldout_knowledge_1",
+    "prefix": "子帮他清洗棺木。原壤噔噔地敲击着棺木道：“我很久未唱歌抒怀了。”唱道：“斑白的狸猫之首，牵着你柔软的手。”孔子\n请回答：",
+    "continuation": "原壤是什么时期哪国人？孔子对他的态度如何？\n材料：故1 《李记·檀弓下"
+   },
+   {
+    "id": "heldout_reasoning_0",
+    "prefix": "一个水池单开进水管四小时注满，单开出水管六小时放完，两管同开几小时注满？请分步推理。",
+    "continuation": "\n\n好的，请分步推理。\n\n好的，请分步推理。\n\n好的，请分步推理。"
+   }
+  ],
+  "fallback_decode_per_step": 2.1,
+  "step_ms": {
+   "mean": 230.74,
+   "median": 191.4,
+   "expert_miss_per_step": 6.9
+  },
+  "dense_top1_rerun": {
+   "top1": 0.4961,
+   "n": 903
+  },
+  "parity_vs_dense": {
+   "logits_rel_max": 1.0478569269180298,
+   "logits_rel_per_text": [
+    0.988684,
+    1.01672351,
+    0.90464216,
+    0.90886694,
+    0.80201107,
+    0.78507775,
+    0.64226073,
+    0.89567292,
+    1.04785693,
+    0.91468263
+   ],
+   "argmax_agree": 0.233297
+  },
+  "dense_step_ms_same_session": {
+   "mean": 255.16,
+   "median": 245.28,
+   "expert_miss_per_step": 17.2
+  }
+ },
+ "speed_warm_same_protocol": {
+  "sp59_r448_k32": {
+   "mean": 272.53,
+   "median": 260.03,
+   "expert_miss_per_step": 7.0
+  },
+  "dense_LRU2600": {
+   "mean": 287.99,
+   "median": 275.43,
+   "expert_miss_per_step": 16.5
+  },
+  "dense_LRU2600_double_prefill": {
+   "mean": 358.73,
+   "median": 342.03,
+   "expert_miss_per_step": 16.5
+  }
+ },
+ "speed_conclusion": {
+  "sp59_fresh_ms": 230.74,
+  "sp59_warm_ms": 272.53,
+  "dense_same_session_cold_ms": 287.99,
+  "dense_56_warm_historical_ms": 78.33,
+  "task_baseline_54_ms": 183.2,
+  "note": "同会话同协议 sp59 272.5 vs dense 288.0（都LRU冷，miss 7 vs 16.5/step）；对任务基线183ms慢26-49%。格匹配(N×2048)+top-k串行argmax+残差链+fallback固定开销 > MAC节省。不省反慢，如实报。",
+  "mac_theoretical": "r448混合MAC 0.43x稠密(理论省57%FFN≈17.5%step)，但保真失败(能力塌)⇒理论省无意义；实测不省。"
+ },
+ "capability_conclusion": {
+  "top1": 0.1617,
+  "floor": 0.496,
+  "dense_rerun": 0.4961,
+  "ref_35b": 0.5039,
+  "pass": false,
+  "generation": "复读/重复主导(那我想看看×4/好的请分步推理×3)，不通顺",
+  "parity_logits_rel_max": 1.0479,
+  "argmax_agree": 0.2333,
+  "note": "能力不变硬验收失败。top1 0.1617≪地板0.496；生成复读；logits rel 1.05/argmax agree 23%。与探针保真失败一致(混合rel0.70经40层递归+离散路由放大)。"
+ },
+ "sources": {
+  "decomp_probe": "D:/研究/tmp/sparse59_work/decomp_probe.json (40专家半拟合留出+全层LOO)",
+  "exact_hybrid": "D:/研究/tmp/sparse59_work/exact_hybrid.json (精确主部+残差SwiGLU)",
+  "grid_control": "D:/研究/tmp/sparse59_work/grid_full_control.json (格读全输出vs主部无泄漏对照)",
+  "grids": "D:/研究/tmp/sparse59_work/grids/ (9506格, meta_r448.json)",
+  "engine": "D:/研究/tmp/sparse59_work/sparse59_resident_verify.py",
+  "kernels": "D:/研究/life/life/gpu/kernels_sparse59_moe.cl",
+  "store": "D:/研究/life/life/model/moe.py Sparse59ExpertStore + sparse59_forward",
+  "tests": "D:/研究/life/tests/test_sparse59.py (6项)",
+  "doc": "D:/研究/59-专家编译入稀疏结构-验收-v0.1.md",
+  "accept_log": "D:/研究/tmp/sparse59_work/accept_all.log"
+ },
+ "discipline": {
+  "gpu": "验收/生成/测速全resident OpenCL；CPU<=4仅离线探针与host辅助",
+  "no_35b": "不跑35B源引擎；数据=arch52 expert_assoc真实转储",
+  "memory": "系统保底2.5GiB守卫；峰值私有4.96GiB；VRAM 10.16GiB<13.59",
+  "default_off": "rank=None逐位=旧库；不装引擎=旧ResidentEngine（测试覆盖）",
+  "no_copy": "SVD分解+编译进格+窄链，非load state_dict",
+  "honest": "能力失败/省算力未兑现如实报；进展(施工完成)与验收(能力失败)分开"
+ },
+ "grid_build": {
+  "rank": 448,
+  "resid_rank": 64,
+  "n_grids": 9506,
+  "elapsed_s": 2425.0,
+  "disk_gib": 8.8,
+  "method": "Gram eigh top-r SVD；主部→格(键=真实路由输入L2归一int8,值=主部SwiGLU输出int8行量化)；残差尾因子(rank64)int8窄链(RASP格式)",
+  "coverage": "assoc转储9506 (L,e)；held-out路由到未覆盖专家走稠密fallback(decode 2.1/8专家)"
+ }
+}

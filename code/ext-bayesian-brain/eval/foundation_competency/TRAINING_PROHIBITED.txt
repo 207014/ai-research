@@ -1,0 +1,2 @@
+This directory is a frozen evaluation instrument.
+It is held out by construction and must never enter training or corpus building.

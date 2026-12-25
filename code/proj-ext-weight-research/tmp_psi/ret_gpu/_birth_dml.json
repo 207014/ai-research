@@ -1,0 +1,43 @@
+{
+ "birth_tendency_dml": {
+  "我去商店": 0.0010078668128699064,
+  "我饿了": 0.01276713889092207,
+  "天冷了": 0.01128906849771738
+ },
+ "birth_heldout_dml": {
+  "top1_acc": 0.5373,
+  "n_pred": 134,
+  "per_text": [
+   {
+    "id": "heldout_dialogue_0",
+    "top1": "12/34",
+    "acc": 0.3529
+   },
+   {
+    "id": "heldout_dialogue_1",
+    "top1": "27/51",
+    "acc": 0.5294
+   },
+   {
+    "id": "heldout_reasoning_0",
+    "top1": "21/32",
+    "acc": 0.6562
+   },
+   {
+    "id": "heldout_reasoning_1",
+    "top1": "12/17",
+    "acc": 0.7059
+   }
+  ],
+  "generations": [
+   {
+    "id": "heldout_dialogue_0",
+    "continuation": "\n助手：如果精神差、持续不吃饭超过一天，或者伴随呕吐、腹泻、流"
+   },
+   {
+    "id": "heldout_dialogue_1",
+    "continuation": "\n助手：Though the weather was cold, we went hiking. 注意 though 的咬舌"
+   }
+  ]
+ }
+}

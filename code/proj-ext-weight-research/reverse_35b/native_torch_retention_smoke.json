@@ -1,0 +1,114 @@
+{
+ "scope": "48号施工1-4：torch可微分整链(专家外存mmap+主干可写子集)×life learn_step/CE/sleep 反馈三臂",
+ "config": {
+  "threads": 18,
+  "priority": "normal",
+  "affinity": "0x3FFFF",
+  "writable": "blocks36-39子集+output_hc（51张量86.3M参数0.32GiB）",
+  "frozen": "其余全部源权重 mmap 只读（专家123GiB+Engram38GiB外存）",
+  "learning": "life.train.learn_step + make_opt(AdamW) + Life.perceive/_learn_batch + Sleeper.consolidate 原样复用",
+  "id_space": "life特殊0..29↔qwen248070..248099；life内容=qwen+30"
+ },
+ "t0": "2026-12-09 00:54:49",
+ "feedback_retention": {
+  "design": "交织旧语料(clean_c真实中文句进库,源=世界) + Sleeper.consolidate抽全库年龄分桶复习 + 见证修复(旧语料占偶数j,世界源,永不进训练) + 强度扫描；三臂各从出生+同份旧语料感知；判据=坏全降∧好不全降∧无恒1∧held-out保持≥0.9∧见证d_old不显著负",
+  "corpus": {
+   "file": "D:\\语料\\zh_clean\\clean_c.jsonl",
+   "n_sent": 60,
+   "seed": 7,
+   "per_round": 2,
+   "head_lines": 400,
+   "heldout_overlap": [],
+   "sample": [
+    "这是全球第一例通告的受害案例。",
+    "擂琴通常按四度或五度关系定弦。",
+    "我们的第二个合作学习小组很上进。",
+    "然而，哈军工的师生怎么也没有想到，这意是陈康写给他们的最后一封信。",
+    "你听，正萧萧斑马鸣也，我愿就是那灯笼下的马前卒。",
+    "10、研究设立广州期货交易所 推动粤港澳大湾区绿色金融合作。",
+    "基础教育的校外培训和民办义务教育仍受政策限制。",
+    "快过节了，又到了纠“四风”的关键节点。"
+   ],
+   "tok_total": 836,
+   "teach_pool_n": 53
+  },
+  "cases": [
+   {
+    "sit": "我去商店",
+    "said": "买东西",
+    "good": "买到东西了。",
+    "bad": "商店关门了。"
+   },
+   {
+    "sit": "我饿了",
+    "said": "找吃的",
+    "good": "吃饭了。",
+    "bad": "不饿很饱。"
+   },
+   {
+    "sit": "天冷了",
+    "said": "加衣服",
+    "good": "穿厚衣服了。",
+    "bad": "很热出汗。"
+   }
+  ],
+  "sleep_every": 1,
+  "sleep_extra": {
+   "rep_len": 64,
+   "wit_n": 4,
+   "meta_steps": 0
+  },
+  "configs": [
+   {
+    "tag": "smoke",
+    "lr": 5e-05,
+    "rounds": 1,
+    "sleep_steps": 2,
+    "clip": 1.0
+   }
+  ],
+  "configs_run": [],
+  "arms_by_config": {},
+  "birth_tendency": {
+   "我去商店": 0.0010078925406560302,
+   "我饿了": 0.012767684645950794,
+   "天冷了": 0.011289728805422783
+  },
+  "birth_heldout": {
+   "top1_acc": 0.5373,
+   "n_pred": 134,
+   "per_text": [
+    {
+     "id": "heldout_dialogue_0",
+     "top1": "12/34",
+     "acc": 0.3529
+    },
+    {
+     "id": "heldout_dialogue_1",
+     "top1": "27/51",
+     "acc": 0.5294
+    },
+    {
+     "id": "heldout_reasoning_0",
+     "top1": "21/32",
+     "acc": 0.6562
+    },
+    {
+     "id": "heldout_reasoning_1",
+     "top1": "12/17",
+     "acc": 0.7059
+    }
+   ],
+   "generations": [
+    {
+     "id": "heldout_dialogue_0",
+     "continuation": "\n助手：如果精神差、持续不吃饭超过一天，或者伴随呕吐、腹泻、流"
+    },
+    {
+     "id": "heldout_dialogue_1",
+     "continuation": "\n助手：Though the weather was cold, we went hiking. 注意 though 的咬舌"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,5 @@
+step=500 9.3ms/step nodes=15 rewrites=5 forgotten=0 probation=0 seats=5 err=0.3813 err_ema=0.6089
+step=1000 13.1ms/step nodes=16 rewrites=10 forgotten=0 probation=1 seats=10 err=0.5658 err_ema=0.4742
+step=1500 33.3ms/step nodes=16 rewrites=15 forgotten=0 probation=0 seats=12 err=0.4548 err_ema=0.3827
+step=2000 38.4ms/step nodes=16 rewrites=25 forgotten=0 probation=0 seats=16 err=0.2926 err_ema=0.3889
+SUMMARY steps=2000 wall=47.0s avg=23.52ms/step nodes=16 rewrites=25 forgotten=0

@@ -1,0 +1,7 @@
+course: 697 bytes, 54 lines
+step=500 14.7ms/step nodes=31 rewrites=62 forgotten=0 probation=4 seats=1399 err=0.3833 err_ema=0.6070
+step=1000 80.9ms/step nodes=47 rewrites=125 forgotten=0 probation=5 seats=2965 err=0.4214 err_ema=0.4526
+step=1500 342.7ms/step nodes=62 rewrites=187 forgotten=0 probation=4 seats=5014 err=0.4346 err_ema=0.3958
+step=2000 554.1ms/step nodes=78 rewrites=250 forgotten=0 probation=4 seats=7684 err=0.2863 err_ema=0.4085
+step=2500 838.4ms/step nodes=94 rewrites=312 forgotten=0 probation=4 seats=10722 err=0.4343 err_ema=0.5702
+step=3000 1191.8ms/step nodes=108 rewrites=377 forgotten=2 probation=6 seats=15287 err=0.5588 err_ema=0.4023

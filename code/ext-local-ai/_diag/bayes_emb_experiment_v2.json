@@ -1,0 +1,30 @@
+{
+  "hand": {
+    "name": "手工坐标 [1,a,b]（复刻他们）",
+    "dim": 3,
+    "macro_pct": 7.719298245614034,
+    "overall_pct": 6.666666666666667,
+    "mae": 3.1555555555555572
+  },
+  "pos": {
+    "name": "阳性对照 [1,a,b,a*b]",
+    "dim": 4,
+    "macro_pct": 100.0,
+    "overall_pct": 100.0,
+    "mae": 1.2242441374239359e-15
+  },
+  "emb": {
+    "name": "797M 隐藏嵌入 1920 维",
+    "dim": 1920,
+    "macro_pct": 10.0,
+    "overall_pct": 3.3333333333333335,
+    "mae": 4.340373048129403
+  },
+  "baseline_always0": {
+    "macro_pct": 20.0,
+    "overall_pct": 63.33333333333333
+  },
+  "baseline_uniform": {
+    "macro_pct": 20.0
+  }
+}

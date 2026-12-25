@@ -1,0 +1,27 @@
+{
+  "date": "2026-10-03",
+  "task": "task4 哈希链（CNI-X §6：创世/链接/单写追加/全链校验/防篡改）；canonical 以 frozen 依赖提供，只考链逻辑",
+  "runA": {
+    "verdict": "FAILED",
+    "rounds": 4,
+    "hints": 4,
+    "cause": "UnboundLocalError：在 dict 字面量里引用正在构造的自己",
+    "note": "模型听话用了依赖，结构全对，差一处经典小错；4 轮未修"
+  },
+  "lesson_added": {
+    "id": 3,
+    "kind": "dict 字面量自引用陷阱（先建后赋值）",
+    "from": "本次真实失败"
+  },
+  "runB": {
+    "verdict": "VERIFIED",
+    "rounds": 4,
+    "hint_used": 4,
+    "persisted": [
+      4
+    ],
+    "note": "第 4 轮过；模型绕开了陷阱（内联新 dict 传 canonical 而非引用 event_record）——用的是教训的原则，不只是字面"
+  },
+  "pattern": "第二次复现 task2 模式：无专属教训 FAILED(4) → 写入真教训 → VERIFIED。生产记忆翻转率目前 2/2。",
+  "honest_scope": "教训仍是人工写的；自动归纳未在生产跑。task1 canonical 仍是天花板（结构性超纲）。"
+}

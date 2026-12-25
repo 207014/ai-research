@@ -1,0 +1,7 @@
+# Psi-lang reverse-compiled translation circuit (opus-mt-en-zh champion)
+circuit TranslationAlign:
+    encoder = 6L self-attention (encode source)
+    decoder = 6L self-attn + cross-attn
+    cross_attention = alignment(target_pos -> source_pos)  # the translation circuit
+    # function: map source language sequence to target via learned alignment
+    # extracted from real champion model, 78M params

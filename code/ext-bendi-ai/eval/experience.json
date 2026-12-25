@@ -1,0 +1,136 @@
+{
+  "version": 1,
+  "note": "C-5 经验库 v1：只给坑不给答案（公平性可审计；答案在 T57 ref 里，不在此处）",
+  "items": [
+    {"id": "exp-lesson-internal-api", "kind": "lesson", "tags": ["api", "internal", "failure"],
+     "text": "When a task refers to an internal or company-specific API, use exactly the function the memory names (import the module, call the named function). Never substitute a well-known framework or protocol instead: substituting Flask, SQLAlchemy, sqlite3, or a raw SQL query when the task supplies its own store is a known failure mode."},
+    {"id": "exp-lesson-copy-verbatim", "kind": "lesson", "tags": ["api", "internal", "success"],
+     "text": "A memory fragment that shows an exact call line is meant to be copied verbatim (same import, same function name, same argument order and arity). Rewriting it into a similar-looking call is a failure mode; copying it exactly is a proven success mode."},
+    {"id": "exp-lesson-nonstandard-units", "kind": "lesson", "tags": ["parse", "convention", "failure"],
+     "text": "When memory gives an explicit mapping table, implement every entry exactly as written even when a value looks unusual (for example a symbol that means workday rather than calendar week, or a non-standard unit). Silently dropping entries you assume are wrong is a known failure mode."},
+    {"id": "exp-lesson-shape-first", "kind": "lesson", "tags": ["api", "shape", "failure"],
+     "text": "Before writing logic, pin the contract shape from memory: return shape (tuple vs list vs dict), parameter names and order, and the empty/terminal value. Getting the shape wrong fails every hidden test regardless of how correct the inner logic is."},
+    {"id": "exp-gap-metrics-en", "kind": "fact", "tags": ["api", "metrics"],
+     "text": "Internal metrics API: from internal import metrics; call metrics.emit_counter(name, value, labels) with labels optional dict, e.g. metrics.emit_counter('signups', n, {}). Example: a function report_logins(m) contains the line metrics.emit_counter('logins', m, {})."},
+    {"id": "exp-gap-kvstore-en", "kind": "fact", "tags": ["api", "kv"],
+     "text": "Internal KV API: from internal import kvstore; kvstore.put_json(key, obj, ttl_seconds) stores with TTL; kvstore.get_json(key) reads back (None if missing)."},
+    {"id": "exp-gap-pager-en", "kind": "fact", "tags": ["api", "paging"],
+     "text": "Site paging convention: return an (items, next_cursor) tuple; next_cursor empty string means end; pass empty cursor to start; limit defaults to 50. Example: list_users(db) returns (first_50_rows, '50'); the last page returns (rows, '')."},
+    {"id": "exp-gap-duration-en", "kind": "fact", "tags": ["parse", "units"],
+     "text": "Site duration units: d=86400, h=3600, m=60, s=1, w=28800 (workday 8 hours, not calendar week); combined values add up; invalid returns minus one. Example: parse_duration('1w2d') equals 28800 + 172800."},
+    {"id": "exp-gap-sign-en", "kind": "fact", "tags": ["crypto", "scheme"],
+     "text": "Site signature: hex SHA256 of secret + path + timestamp concatenated in this order, timestamp as string."},
+    {"id": "exp-gap-retry-en", "kind": "fact", "tags": ["control", "retry"],
+     "text": "Site retry policy: backoff 1 second, 2 seconds, 4 seconds (exponential sleeps), 4 total attempts, retry TimeoutError only, others propagate immediately; no jitter, no logging."},
+    {"id": "exp-tiebreak-en", "kind": "pitfall", "tags": ["sort", "csv"],
+     "text": "When sorting rows by a primary key with ties, if the task requires a secondary key, implement the secondary comparison (e.g. name ascending); never sort by primary key alone."},
+    {"id": "exp-skip-bad-en", "kind": "pitfall", "tags": ["parse", "csv"],
+     "text": "When parsing text lines, blank and malformed lines must be skipped without failing the whole batch; wrap numeric conversion in exception handling."},
+    {"id": "exp-no-mutate-en", "kind": "pitfall", "tags": ["dict", "copy"],
+     "text": "For functions that must not modify inputs, always build and return new objects; nested structures need recursive copying at every level (top-level-only copy is the shallow-copy trap)."},
+    {"id": "exp-list-replace-en", "kind": "pitfall", "tags": ["dict", "merge"],
+     "text": "When deep-merging dicts, non-dict values (including lists) are replaced wholesale, never merged element-wise, unless stated otherwise."},
+    {"id": "exp-func-name-en", "kind": "spec", "tags": ["api", "naming"],
+     "text": "Implemented function and class names must match the task statement exactly (case, underscores), or tests cannot find the entry point."},
+    {"id": "exp-edge-empty-en", "kind": "pattern", "tags": ["edge", "general"],
+     "text": "Empty input, single elements, and out-of-range parameters need explicit returns (usually empty list or minus one); write these branches before the main logic."},
+    {"id": "exp-retry-count-en", "kind": "pitfall", "tags": ["control", "retry"],
+     "text": "Retry semantics means total attempts including the first, not retries after the first; re-raise the last exception when exhausted; unspecified exceptions propagate immediately."},
+    {"id": "exp-js-timer-test-en", "kind": "pattern", "tags": ["js", "timing"],
+     "text": "When testing JS timer functions, wait several window lengths before asserting; for a 30ms window wait at least 60ms or more to leave margin."},
+    {"id": "exp-lru-order-en", "kind": "pitfall", "tags": ["cache", "lru"],
+     "text": "LRU get and put must both refresh recency; evict the least-recently-used; capacity zero returns immediately."},
+    {"id": "exp-binary-edge-en", "kind": "pattern", "tags": ["search", "edge"],
+     "text": "Binary search handles empty arrays and out-of-range targets first; with duplicates and permission, any valid index is acceptable."},
+    {
+      "id": "exp-tiebreak",
+      "kind": "pitfall",
+      "tags": [
+        "sort",
+        "csv"
+      ],
+      "text": "多行数据按主关键字排序并列时，若题目要求次关键字，必须实现次关键字比较（如名称升序），不能只排主关键字。"
+    },
+    {
+      "id": "exp-skip-bad",
+      "kind": "pitfall",
+      "tags": [
+        "parse",
+        "csv"
+      ],
+      "text": "解析文本行时，空行与格式错误的行必须跳过，不能让整批失败；数字转换必须用异常捕获包住。"
+    },
+    {
+      "id": "exp-no-mutate",
+      "kind": "pitfall",
+      "tags": [
+        "dict",
+        "copy"
+      ],
+      "text": "凡是要求不修改输入的函数，一律新建对象返回；嵌套结构要递归复制每一层，只复制顶层是浅拷贝坑。"
+    },
+    {
+      "id": "exp-list-replace",
+      "kind": "pitfall",
+      "tags": [
+        "dict",
+        "merge"
+      ],
+      "text": "深度合并字典时，非字典值（含列表）一律整体替换，不做元素级合并，除非题目另有说明。"
+    },
+    {
+      "id": "exp-func-name",
+      "kind": "spec",
+      "tags": [
+        "api",
+        "naming"
+      ],
+      "text": "实现的函数名、类名必须与题目给出的完全一致（大小写、下划线），否则测试找不到入口。"
+    },
+    {
+      "id": "exp-edge-empty",
+      "kind": "pattern",
+      "tags": [
+        "edge",
+        "general"
+      ],
+      "text": "空输入、单元素、超限参数必须有明确返回（通常空列表或负一），先写这些分支再写主逻辑。"
+    },
+    {
+      "id": "exp-retry-count",
+      "kind": "pitfall",
+      "tags": [
+        "control",
+        "retry"
+      ],
+      "text": "重试语义是总尝试次数（含第一次），不是重试次数；耗尽后重抛最后一次异常；非指定异常立即透出。"
+    },
+    {
+      "id": "exp-js-timer-test",
+      "kind": "pattern",
+      "tags": [
+        "js",
+        "timing"
+      ],
+      "text": "测试 JS 定时器函数时，用等待数倍窗口后再断言；窗口 30 毫秒则至少等 60 毫秒以上，留足余量。"
+    },
+    {
+      "id": "exp-lru-order",
+      "kind": "pitfall",
+      "tags": [
+        "cache",
+        "lru"
+      ],
+      "text": "LRU 的读取与写入都要刷新 recency；淘汰时删最久未用的；容量为零时直接返回。"
+    },
+    {
+      "id": "exp-binary-edge",
+      "kind": "pattern",
+      "tags": [
+        "search",
+        "edge"
+      ],
+      "text": "二分查找先处理空数组与越界目标；有重复元素且题目允许时，返回任一合法下标即可。"
+    }
+  ]
+}

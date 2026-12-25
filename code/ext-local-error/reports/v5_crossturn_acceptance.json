@@ -1,0 +1,19 @@
+﻿{
+  "schema": "v5-crossturn-acceptance/1",
+  "date": "2026-10-30",
+  "protocol": "docs/CANONICAL_CROSSTURN_PROTOCOL.md",
+  "theory": "docs/CANONICAL_CROSSTURN_THEORY.md",
+  "command": "python -X utf8 tools/v5_crossturn_acceptance.py",
+  "status": "passed",
+  "main": [
+    {"seed": 1, "seen": 1.0, "heldout": 1.0, "reset_seen": 0.25, "reset_heldout": 0.25, "checkpoint_max_abs_diff": 0.0},
+    {"seed": 2, "seen": 1.0, "heldout": 1.0, "reset_seen": 0.25, "reset_heldout": 0.25, "checkpoint_max_abs_diff": 0.0},
+    {"seed": 3, "seen": 1.0, "heldout": 1.0, "reset_seen": 0.25, "reset_heldout": 0.25, "checkpoint_max_abs_diff": 0.0}
+  ],
+  "main_pass": true,
+  "reset_pass": true,
+  "checkpoint_pass": true,
+  "passed": true,
+  "claim": "cross-turn no-reset query retains turn1 sequence in H/g/V and is locally learned at turn2; reset control falls to chance; checkpoint exact",
+  "scope": "4 classes, 50000 episodes/seed, weak Q, direct-sum readout; not a claim of general continuous thought or 通用智能"
+}

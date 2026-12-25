@@ -1,0 +1,12 @@
+{
+  "device": "privateuseone:0",
+  "target": "life S1 GDN dynamic activation-matched compile, H=8 dk=dv=64",
+  "train_tokens": 221,
+  "heldout_tokens": 15,
+  "q_cos": 0.7149760888214539,
+  "k_cos": 0.6338951268349883,
+  "v_cos": 0.6733077172209522,
+  "compiled_gdn_output_cos": 0.9171494354390097,
+  "oracle_compressed_gdn_output_cos": 0.8922698389220904,
+  "note": "Dynamic activation trajectories from long3/long4 fit the target life state; output read is fit on train and held out on long2. This is a compressed source-space primitive test, not a life checkpoint or capability result."
+}

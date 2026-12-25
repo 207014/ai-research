@@ -1,0 +1,160 @@
+{
+  "gate": "A124_HEX7_D6_runtime_symmetry_projector_identity",
+  "scope": "single algebraic D6 interior witness; read-only Jacobian/group identity only; no lifetime-credit feedback result, trajectory, morphology, division, learning, training, or scan",
+  "dimensions": {
+    "fast_state": 28,
+    "structure": 21,
+    "closed_real": 49
+  },
+  "expected_sector_ranks": {
+    "fast": [
+      6,
+      5,
+      4,
+      4,
+      4,
+      5
+    ],
+    "structure": [
+      4,
+      3,
+      4,
+      3,
+      4,
+      3
+    ],
+    "closed_m0_m1_m2_m3": [
+      10,
+      8,
+      8,
+      7
+    ]
+  },
+  "errors": {
+    "group": {
+      "Tz_orthogonal": 1.1102230246251565e-16,
+      "Ts_orthogonal": 2.220446049250313e-16,
+      "Th_orthogonal": 0.0,
+      "Tz_order_6": 4.440892098500626e-16,
+      "Ts_order_6": 5.816501542125895e-16,
+      "Th_order_6": 0.0,
+      "Kz_square": 0.0,
+      "Ks_square": 4.440892098500626e-16,
+      "Kh_square": 0.0,
+      "Kz_Tz_Kz_equals_Tz_inverse": 3.3306690738754696e-16,
+      "Ks_Ts_Ks_equals_Ts_inverse": 4.718447854656915e-16,
+      "Kh_Th_Kh_equals_Th_inverse": 0.0
+    },
+    "base_invariance": {
+      "rotation_state_invariance": 1.1102230246251565e-16,
+      "rotation_structure_invariance": 3.469446951953614e-18,
+      "reflection_state_invariance": 0.0,
+      "reflection_structure_invariance": 8.673617379884035e-19
+    },
+    "rotation_jacobians": {
+      "Fz": 2.842170943040401e-14,
+      "FS": 1.3097162243624894e-15,
+      "FP": 1.3097162243624894e-15,
+      "hz": 7.216449660063518e-16,
+      "hS": 1.3097162243624894e-15,
+      "hP": 1.3097162243624894e-15,
+      "principal_Q": 4.440892098500626e-16
+    },
+    "reflection_jacobians": {
+      "Fz": 2.92300905702092e-15,
+      "FS": 1.3877787807814457e-17,
+      "FP": 1.3877787807814457e-17,
+      "hz": 5.551115123125783e-17,
+      "hS": 1.3552527156068805e-20,
+      "hP": 1.3552527156068805e-20,
+      "principal_Q": 0.0
+    },
+    "projector_max": 1.2286928593048963e-15,
+    "projector_orthogonality_max": 5.43029717149338e-16,
+    "reflection_projector_max": 5.834950656172774e-16,
+    "trace_rank_max": 2.6645352591003757e-15,
+    "derived_roundoff_bound": 4.175854041940856e-09,
+    "scale_used": 286.9625046880862
+  },
+  "projector_rows": [
+    {
+      "m": 0,
+      "trace_fast_real": 6.000000000000001,
+      "trace_fast_imag": 0.0,
+      "expected_fast_rank": 6,
+      "trace_structure_real": 3.9999999999999982,
+      "trace_structure_imag": 0.0,
+      "expected_structure_rank": 4,
+      "fast_idempotence_error": 5.551115123125783e-17,
+      "structure_idempotence_error": 1.1102230246251565e-16
+    },
+    {
+      "m": 1,
+      "trace_fast_real": 5.0,
+      "trace_fast_imag": -1.6653345369377348e-16,
+      "expected_fast_rank": 5,
+      "trace_structure_real": 2.999999999999999,
+      "trace_structure_imag": -1.7578531223231644e-16,
+      "expected_structure_rank": 3,
+      "fast_idempotence_error": 1.7868306756270866e-16,
+      "structure_idempotence_error": 9.717204604668222e-17
+    },
+    {
+      "m": 2,
+      "trace_fast_real": 3.9999999999999982,
+      "trace_fast_imag": -1.6653345369377348e-16,
+      "expected_fast_rank": 4,
+      "trace_structure_real": 3.9999999999999987,
+      "trace_structure_imag": 0.0,
+      "expected_structure_rank": 4,
+      "fast_idempotence_error": 1.8503717077085938e-16,
+      "structure_idempotence_error": 2.0311991348239457e-16
+    },
+    {
+      "m": 3,
+      "trace_fast_real": 3.9999999999999982,
+      "trace_fast_imag": -1.1331077795295955e-15,
+      "expected_fast_rank": 4,
+      "trace_structure_real": 2.999999999999999,
+      "trace_structure_imag": -1.8369701987210267e-16,
+      "expected_structure_rank": 3,
+      "fast_idempotence_error": 3.572918131907427e-16,
+      "structure_idempotence_error": 2.5895071967616546e-16
+    },
+    {
+      "m": 4,
+      "trace_fast_real": 3.9999999999999973,
+      "trace_fast_imag": -2.5905203907920316e-16,
+      "expected_fast_rank": 4,
+      "trace_structure_real": 3.9999999999999987,
+      "trace_structure_imag": 3.700743415417188e-16,
+      "expected_structure_rank": 4,
+      "fast_idempotence_error": 3.034835247339112e-16,
+      "structure_idempotence_error": 3.828078755018819e-16
+    },
+    {
+      "m": 5,
+      "trace_fast_real": 5.0,
+      "trace_fast_imag": -2.405483220021173e-16,
+      "expected_fast_rank": 5,
+      "trace_structure_real": 2.999999999999999,
+      "trace_structure_imag": -1.0824674490095276e-15,
+      "expected_structure_rank": 3,
+      "fast_idempotence_error": 5.430297171493381e-16,
+      "structure_idempotence_error": 3.761913587664911e-16
+    }
+  ],
+  "checks": {
+    "group_rotation_reflection_identities_roundoff_only": true,
+    "D6_witness_invariant_under_rotation_and_reflection": true,
+    "full_runtime_rotation_jacobians_intertwine": true,
+    "full_runtime_reflection_jacobians_intertwine": true,
+    "principal_transaction_intertwines": true,
+    "fourier_projectors_idempotent_hermitian_partition": true,
+    "fourier_projectors_mutually_orthogonal": true,
+    "reflection_maps_m_to_6_minus_m": true,
+    "projector_traces_match_preregistered_sector_ranks": true,
+    "closed_real_dimension_check_49": true
+  },
+  "passed": true
+}

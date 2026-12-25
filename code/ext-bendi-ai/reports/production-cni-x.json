@@ -1,0 +1,44 @@
+{
+  "date": "2026-10-03",
+  "project": "CNI-X (D:/智能涌现) 原型任务，全部产物落在 C:/scratch/cni-x-proto，未动该项目文件夹一行",
+  "brain": "Qwen3-4B-Q6_K，-c 16384（新窗口），enable_thinking=false，无思考回退，4 轮上限",
+  "runs": [
+    {
+      "task": "task1 canonical 编码（CNI-X 设计总图 §6 事件哈希的 canonical 合同）",
+      "gate": "C:/scratch/cni-x-proto/tests/test_canonical.py",
+      "verdict": "FAILED",
+      "rounds": 4,
+      "hint_used": 0,
+      "persisted": [],
+      "diagnosis": "TypeError: Object of type bytes is not JSON serializable",
+      "note": "修复报错摘要后（模型每轮都看到确切诊断）仍 4 轮不收敛 → 判定为该 4B 的天花板读数，与 C-5 的 pager/duration 同性质。真码真错，非空转。"
+    },
+    {
+      "task": "task2 单写者 fencing（CNI-X P1-01 合同）",
+      "gate": "C:/scratch/cni-x-proto/tests/test_fencing.py",
+      "run": "A 无教训",
+      "verdict": "FAILED",
+      "rounds": 4,
+      "hint_used": 0,
+      "diagnosis": "AssertionError: bad epoch must raise: (True, i, 2, j)",
+      "note": "代码逻辑全对，只差 Python 陷阱 isinstance(True, int) is True；报错已明确给出 True 这个值，4 轮未修（C-5 同型失败：提示在眼前不照做）。"
+    },
+    {
+      "task": "task2 单写者 fencing",
+      "run": "B 注入教训后（同库同题，仅多一条 lesson）",
+      "verdict": "VERIFIED",
+      "rounds": 1,
+      "hint_used": 1,
+      "persisted": [
+        2
+      ],
+      "note": "模型首轮即写入 isinstance(v, bool) 检查，与教训逐字对应；自动沉淀回写 lesson id=2。"
+    }
+  ],
+  "loop_bugs_fixed_this_round": [
+    "报错摘要取错位置：原 raw[:400] 是 traceback 开头（文件路径/assert 行），诊断在末尾被截掉 → error_digest 异常行优先",
+    "轮数双源：agent.MAX_ROUNDS 与 do_task --max-rounds default=3 重复定义（铁律 2/13）→ CLI 默认 None，唯一定义在 agent"
+  ],
+  "honest_scope": "本轮证明的是「检索→注入→照做→过闸」这条链在生产任务上成立；教训是人工写入的（非自动归纳）。自动环节只验证了下游（VERIFIED 后自动沉淀 id=2）。自动归纳（govern.induce）仍未在真实数据上跑过。",
+  "window": "16384 生效（针检 PASS@10161 真实 token，预填 122.7 t/s，占用 8.9GB）；32768 能加载但整窗预填 >5min，判不实用。"
+}

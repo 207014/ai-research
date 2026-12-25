@@ -1,0 +1,23 @@
+{
+  "receipt": {
+    "kind": "closed_design_r3",
+    "date": "2026-11-04",
+    "source_commit_before": "de99461",
+    "plan": "docs/THEORY_ALIGNMENT_PLAN.md section 9",
+    "real_subject_untouched": true,
+    "change": {
+      "widening": "future.approximation_widening reads truncated_mass from an experience snapshot and returns H*m (capped at 1); merge_count is reported but widens nothing",
+      "action_bounds": "after support normalisation the interval is widened to [max(0,L-w), min(1,U+w)] with w = sum(mass * H * m) / Zlo, and the result carries an approximation record",
+      "certified_action": "adds an approximate flag; if any candidate model carries merge_count > 0 the result is INCOMPLETE with reason APPROXIMATE_MODEL, because merge error has no proven bound and an owner-authorized epsilon cannot substitute for one"
+    },
+    "checks": {
+      "arithmetic": {"1/10 x 3": "3/10", "merge 7": "widening 0, merged 7", "1/2 x 4": "1 (capped)", "no snapshot": "0"},
+      "tests": "tests/test_future.py 11 passed"
+    },
+    "scope": "the widening is a proof about truncation of a frozen snapshot only; it makes no claim about a model that was merged during learning, which is why merged models refuse certification instead",
+    "not_claimed": [
+      "merge fidelity to the unmerged model",
+      "optimality relative to an untruncated or unmerged model"
+    ]
+  }
+}

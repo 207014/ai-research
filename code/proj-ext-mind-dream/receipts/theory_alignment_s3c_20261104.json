@@ -1,0 +1,30 @@
+{
+  "receipt": {
+    "kind": "theory_alignment_s3c",
+    "date": "2026-11-04",
+    "source_commit_before": "ab6aff8",
+    "plan": "docs/THEORY_ALIGNMENT_PLAN.md",
+    "label": "conservative finite compaction policy; explicitly NOT a complete implementation of eq. (9)",
+    "why_not_complete": [
+      "one-step predictive similarity within 0.01 does not imply equality under every future intervention; distributions can diverge after several steps",
+      "the theory's eq. (9) quantifies over all future action sequences; this check is finite and local"
+    ],
+    "change": {
+      "merge": "contexts within 0.01 of each other in the same view share one statistic; the bound is recorded as merge_bound in the model and in future snapshots so value intervals can carry the uncertainty",
+      "context_eviction": "only contexts within 0.01 of their view aggregate may be evicted, ordered by decision value",
+      "program_eviction": "only programs with exactly zero mass; low weight is not treated as no future value",
+      "refusal": "when nothing qualifies, compaction refuses and reports; the runtime rolls the observation back and reports PARTIAL_MEMORY_BUDGET_EXCEEDED",
+      "resource_answer": "raise the Core's own budget share, use a storage organ, keep input pending, or pause learning; never delete to make a test pass"
+    },
+    "checks": {
+      "mixed_data": {"removed": ["z"], "kept": ["x", "y"], "refused": 1},
+      "all_distinctive": {"removed": [], "refused": 1},
+      "tests": "tests/test_experience.py 6 passed"
+    },
+    "real_subject_untouched": true,
+    "remaining_heuristics": [
+      "_refresh_programs still prunes by buffer likelihood; not re-derived from the theory",
+      "merge_bound is recorded but future value intervals do not yet widen by it"
+    ]
+  }
+}

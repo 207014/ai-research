@@ -1,0 +1,112 @@
+{
+  "question": "Does removing an output-head direction causally reduce the behaviour it encodes?",
+  "method": "Project the direction out of the final hidden state, recompute logits with the locally validated output head (1e-7), compare probability mass on that direction's top tokens.",
+  "directions": {
+    "0": {
+      "top_tokens": [
+        "**âĢĵ",
+        "ĠâĢĵ**",
+        "Ġ**.**",
+        "Ġ.**",
+        "Ġ-**",
+        ".âĢĵ"
+      ],
+      "mean_drop_ratio": -2197.880167594501,
+      "mean_kl": 4.057063390837158,
+      "prompts": [
+        {
+          "prompt": "请列出三个优点，用加粗标题。",
+          "target_mass_full": 1.6279788188631322e-06,
+          "target_mass_ablated": 0.00037518453720923503,
+          "drop_ratio": -229.46033084830793,
+          "kl": 3.1693109934318935
+        },
+        {
+          "prompt": "What are the benefits of exercise? Use bold headings.",
+          "target_mass_full": 1.434770227467454e-07,
+          "target_mass_ablated": 0.0007218893148728124,
+          "drop_ratio": -5030.393187932509,
+          "kl": 4.6338630569169466
+        },
+        {
+          "prompt": "解释一下光合作用，分点说明。",
+          "target_mass_full": 2.6224977266554377e-08,
+          "target_mass_ablated": 3.500475831116313e-05,
+          "drop_ratio": -1333.7869840026863,
+          "kl": 4.368016122162632
+        }
+      ]
+    },
+    "1": {
+      "top_tokens": [
+        "ï¼Į",
+        "ãĢģ",
+        "ï¼Ī",
+        "åľ¨",
+        "çļĦ",
+        "ä¸į"
+      ],
+      "mean_drop_ratio": -4.601148266035307,
+      "mean_kl": 0.20753034343072527,
+      "prompts": [
+        {
+          "prompt": "请列出三个优点，用加粗标题。",
+          "target_mass_full": 0.00819434276630364,
+          "target_mass_ablated": 0.06960509068220441,
+          "drop_ratio": -7.49428595645656,
+          "kl": 0.4625965594630323
+        },
+        {
+          "prompt": "What are the benefits of exercise? Use bold headings.",
+          "target_mass_full": 6.513806021485618e-06,
+          "target_mass_ablated": 2.0688940603410165e-05,
+          "drop_ratio": -2.176167748190265,
+          "kl": 0.024335788618343956
+        },
+        {
+          "prompt": "解释一下光合作用，分点说明。",
+          "target_mass_full": 0.0005102947863303963,
+          "target_mass_ablated": 0.0026193385932725367,
+          "drop_ratio": -4.132991093459096,
+          "kl": 0.13565868221079952
+        }
+      ]
+    },
+    "8": {
+      "top_tokens": [
+        "ĠWhat",
+        "ĠCalculate",
+        "ĠSimpl",
+        "ĠRear",
+        "ĠWhich",
+        "ĠCollect"
+      ],
+      "mean_drop_ratio": -0.09930149111099296,
+      "mean_kl": 0.003347856212224137,
+      "prompts": [
+        {
+          "prompt": "请列出三个优点，用加粗标题。",
+          "target_mass_full": 5.630351391436547e-05,
+          "target_mass_ablated": 0.00010314365867150556,
+          "drop_ratio": -0.8319222283067689,
+          "kl": 0.007427073252589407
+        },
+        {
+          "prompt": "What are the benefits of exercise? Use bold headings.",
+          "target_mass_full": 0.0026299742569158564,
+          "target_mass_ablated": 0.000905265422424059,
+          "drop_ratio": 0.6557892458287199,
+          "kl": 0.0025574927007713452
+        },
+        {
+          "prompt": "解释一下光合作用，分点说明。",
+          "target_mass_full": 3.5008843007600453e-07,
+          "target_mass_ablated": 3.927192201374215e-07,
+          "drop_ratio": -0.12177149085492989,
+          "kl": 5.9002683311658255e-05
+        }
+      ]
+    }
+  },
+  "note": "A large drop on the direction's own tokens with a small overall KL means the direction controls that specific behaviour rather than degrading the model generally."
+}

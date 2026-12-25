@@ -1,0 +1,9 @@
+{
+  "archive": "delivery\\2026-10-26\\brain3_final_20261026_v2.tar.gz",
+  "member": "./replay/train_blocks.npy",
+  "bytes": 20237713536,
+  "sha256": "cb67be03b4e7f5b7cb4e58048a1ce2dfdec1e11be0db93ef7e244f00204cc178",
+  "destination": "D:\\贝叶斯大脑\\corpus_batches\\foundation_fourdomain_clean_20261019\\train_blocks.npy",
+  "checkpoint_written": false,
+  "elapsed_seconds": 210.6
+}

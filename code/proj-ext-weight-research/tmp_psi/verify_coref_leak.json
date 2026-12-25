@@ -1,0 +1,28 @@
+{
+ "n_vocab": 32284,
+ "n_subjects": 6,
+ "n_pronouns": 3,
+ "subject_signal_raw": [
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  1.0
+ ],
+ "pronoun_signal_raw": [
+  1.0,
+  1.0,
+  1.0
+ ],
+ "k_nonzero_frac": 1.0,
+ "q_nonzero_frac": 1.0,
+ "k_abs_median_raw": 0.1475209182762093,
+ "q_abs_median_raw": 0.0952892223241439,
+ "k_median_signed_raw": 0.012369410360883105,
+ "q_median_signed_raw": 0.0060391512917177224,
+ "k_abs_median_cos": 0.05986734552121559,
+ "q_abs_median_cos": 0.05970652816038768,
+ "k_median_signed_cos": 0.00505530483586689,
+ "q_median_signed_cos": 0.003919348989076707
+}

@@ -1,0 +1,39 @@
+{
+ "design": "按内容切基：K=8 情境簇，每簇每层自己的512基，真几何装 life FFN",
+ "K": 8,
+ "layers": [
+  0,
+  9,
+  19,
+  29,
+  39
+ ],
+ "cluster_sizes": [
+  11,
+  10,
+  7,
+  14,
+  20,
+  11,
+  26,
+  12
+ ],
+ "fit_dump": "activations_long3",
+ "held_dump": "activations_long4",
+ "fit_mean_cos_per_layer": {
+  "L0": 1.0,
+  "L9": 1.0,
+  "L19": 1.0,
+  "L29": 1.0,
+  "L39": 1.0
+ },
+ "fit_overall": 1.0,
+ "held_mean_cos_per_layer": {
+  "L0": 1.0,
+  "L9": 1.0,
+  "L19": 1.0,
+  "L29": 1.0,
+  "L39": 1.0
+ },
+ "held_overall": 1.0
+}

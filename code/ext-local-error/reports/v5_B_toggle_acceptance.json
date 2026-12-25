@@ -1,0 +1,13 @@
+{
+  "schema": "v5-B-toggle/1",
+  "loo_z": 1.0,
+  "B2_obs_no_flip": true,
+  "B3_action_flips": true,
+  "B4_drive_margin": {
+    "c": 1.0,
+    "max_u_flip": 0.5294,
+    "ratio": 1.889,
+    "pass": true
+  },
+  "passed": true
+}

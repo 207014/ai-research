@@ -1,0 +1,25 @@
+{
+  "date": "2026-10-04_night",
+  "batch": "夜间 grinding：6 道新闸自检全绿 → 2 道监督验证 → 4 道无人值守（带 caps＋incremental 落盘＋跑完自杀服务）",
+  "validation": {
+    "allowlist": "VERIFIED r1",
+    "batch": "FAILED(闸缺path) → 修闸统一 → VERIFIED r1（模型本来是对的）"
+  },
+  "night": {
+    "causal": "VERIFIED r1",
+    "ranges": "VERIFIED r1",
+    "seqgap": "VERIFIED r4",
+    "leases": "FAILED r4（自创dict语义，无视给定签名）→ 写\"按签名实现\"教训 → VERIFIED r1"
+  },
+  "lesson_flip_rate": "4/4（fencing/chain/blob/leases：写真教训→翻转；其中 blob 另需修闸）",
+  "auto_induce_fired": [
+    "task8 后 schema id=2",
+    "本轮 leases 后 schema id=5（Validate input types...）"
+  ],
+  "gate_bugs_fixed": "全部 10 个测试闸审计＋补齐 sys.path（此前逐个踩了 3 次：anchor/blob/batch）",
+  "honest_notes": [
+    "task1 canonical 仍是唯一天花板（富记忆 4 教训＋确切诊断＋4 轮，纹丝不动）。",
+    "leases 首跑失败有一半是\"题面签名被无视\"——教训将其纠正，但属\"阅读理解\"类失败，非推理失败。",
+    "夜间任务全部偏中小难度（4B 包络内）；包络外的题（如 canonical 级）夜间跑也是浪费电。"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "SLC-CONTENT-WAKE-V1",
+  "frozenBeforeImplementation": false,
+  "date": "2026-11-28",
+  "freezeStatus": "Initial design was frozen before implementation; independent audit required complexity, bound, source and read-only corrections. This amended protocol is frozen before the authority run, not claimed as strict pre-implementation registration.",
+  "auditAmendment": {
+    "preservedDraft": "slc_content_wake_preregistration_draft1.json",
+    "preservedDraftSha256": "7eb2d8f58e3fa9b923546ce9670740063d4681203b9e38877d8bb0d755822a0a",
+    "corrections": ["Expected O(log m_c+k) arbitrary-bound query", "0<=E<=N bound validation", "committed-prefix rebuild and sum bucket lengths=N", "Replay forbidden in exact store", "Pretrain positive and QueryReadOnly tests", "post-filter may return fewer than k"]
+  },
+  "purpose": "Add an exact literal context index and causal top-k wake query to SLC v5; not semantic retrieval, state-similarity retrieval, prediction integration, or continual-learning capability.",
+  "index": {
+    "key": "exact 16-byte context array",
+    "value": "append-only global event ordinals in increasing order",
+    "storage": "in-memory HashMap rebuilt deterministically from the committed exact prefix on load; no new checkpoint schema or sidecar",
+    "complexity": "amortized expected O(1) insertion; O(N) load rebuild and O(N) extra space; arbitrary-bound wake expected O(log m_c+k) via binary partition",
+    "query": "wake(context,k,E) returns at most k matching ordinals strictly below E, newest first; E must satisfy 0<=E<=event_count",
+    "empty": "no match, k=0, or E=0 returns an empty vector; E>event_count is rejected",
+    "postFilter": "source filtering after top-k may return fewer than k; no promise of k after filtering"
+  },
+  "causality": {
+    "snapshot": "E is a decision-time fully indexed exact prefix length; ordinals are contiguous from zero",
+    "future": "ordinals >= E are never returned; appending o>=E leaves the same E query unchanged",
+    "source": "exact sources are Pretrain/World/SelfOutput/Idle; Replay clones are transient and record() rejects them",
+    "rebuild": "load validates/truncates the checkpoint committed prefix before rebuilding [0,N_committed); resume does not duplicate buckets",
+    "invariant": "sum_c |I(c)| = event_count",
+    "noLearning": "wake results do not update model parameters, gate, cursor, exact history, index, or fingerprint"
+  },
+  "tests": {
+    "ExactMatch": "only identical 16-byte contexts share a bucket",
+    "TopKOrder": "returns newest k ordinals in decreasing order",
+    "Bounds": "E=0, E=N, k>m_c and E>N rejection are covered",
+    "FutureBound": "appending records at or after E does not change the same-E result",
+    "CheckpointRebuild": "save/load rebuilds identical buckets, sum=N and wake results",
+    "InterleavedSources": "Pretrain/World/Idle/SelfOutput records with the same context are indexed",
+    "ReplayRejected": "a Replay clone cannot enter exact history or the content index",
+    "QueryReadOnly": "query leaves fingerprint, cursors, parameters and index unchanged",
+    "TailRecovery": "uncommitted exact/index tails are excluded after load truncation",
+    "ExistingRegression": "all 18 SLC v5 tests remain PASS"
+  },
+  "smoke": {
+    "ticks": 1000,
+    "seed": 13,
+    "expectedEvents": 30000,
+    "expectedUpdates": 117,
+    "expectedReplayUpdates": 116,
+    "directResumeEquivalence": "fingerprint and checkpoint SHA must match within the same new build; equality to the old v5 hash is not required",
+    "reported": "content_index_entries and a causal wake probe count at the final window boundary"
+  },
+  "gates": {
+    "Unit": "all new and existing tests PASS",
+    "Causality": "bounds, future, replay rejection, read-only and checkpoint-rebuild tests PASS",
+    "Smoke": "1000-tick direct/resume equivalence and 117/116 update counts remain PASS",
+    "Boundary": "documentation states literal exact matching only, no semantic/state similarity, no prediction integration, no G2/G7 or 通用智能 claim",
+    "Overall": "Unit and Causality and Smoke and Boundary must all PASS"
+  },
+  "boundary": "Exact literal content-addressing only. It does not prove semantic candidate generation, continuous-state similarity, integrated retrieval-augmented prediction, old-task retention, G2/G7, digital life, or 通用智能."
+}

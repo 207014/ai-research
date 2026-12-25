@@ -1,0 +1,32 @@
+{
+  "gate": "A124_D4_symmetric_affine_zero_state_spatial_onset",
+  "scope": "strict theorem certificate only; no mixed response, morphology, division, learning, training, or parameter scan",
+  "frozen_controls": {
+    "probe_mean_lifetime": "1",
+    "horizon_T": "20",
+    "proof_step_h": "1/100"
+  },
+  "checkpoint_step": 225,
+  "checkpoint_time_decimal": "2.25000000",
+  "contrast": "g_C-g_R",
+  "finite_prefix": {
+    "centre_decimal": "0.688734512903857346",
+    "radius_decimal": "0.515018969214877750",
+    "lower_decimal": "0.173715543688979595"
+  },
+  "infinite_tail_resolvent_bound": {
+    "shifted_state_centre_decimal": "-0.063383920093957433",
+    "shifted_state_radius_decimal": "0.135199998623647998",
+    "mechanical_C_bound_decimal": "0.025951013958626488",
+    "mechanical_R_bound_decimal": "0.030511285365963237",
+    "maintenance_C_bound_decimal": "0.065725704269491052",
+    "maintenance_R_bound_decimal": "0.082589684056108455",
+    "shifted_bracket_lower_decimal": "-0.403361606367794667",
+    "exp_minus_t_upper_decimal": "0.105399224561864336",
+    "future_lower_decimal": "-0.042514000529193517"
+  },
+  "full_infinite_lifetime_contrast_lower_decimal": "0.131201543159786077",
+  "e_gradS_second_derivative_lower_decimal": "0.000004590358647335",
+  "nonuniform_affine_zero_state_onset_proved": true,
+  "status": "passed"
+}

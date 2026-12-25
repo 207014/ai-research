@@ -1,0 +1,37 @@
+{
+  "receipt": {
+    "kind": "unified_memory_formation_v1",
+    "date": "2026-11-04",
+    "source_commit_before": "8abee91",
+    "scope": "formation joins eviction in the same Core-owned memory-organization rule: which view classes and how many program seeds are formed is now decided by rules['memory']",
+    "design": "docs/MEMORY_ORGANIZATION_DESIGN.md",
+    "real_subject_untouched": true,
+    "mechanism": {
+      "rule_name": "memory",
+      "new_outputs": ["w.singles", "w.pairs", "w.seed"],
+      "semantics": {
+        "singles": "strength for single-feature views; <=0 forms none; scales the pre-normalization weight",
+        "pairs": "strength for feature-pair views; <=0 forms none; scales the pre-normalization weight",
+        "seed": "program-seed count = max_programs * min(1, seed), at least 1; <=0 forms none and skips refresh"
+      },
+      "defaults": {"singles": 1.0, "pairs": 1.0, "seed": 1.0},
+      "rewrite_path": "same rule rewrite and certificate",
+      "accounting_unchanged": "forgetting still settled by _forget_view_key/_forget_program"
+    },
+    "impact_check": {
+      "method": "one targeted check on 300 bytes, not a test-suite run",
+      "default_identical_bytes": true,
+      "default_counts": {"singles": 14, "pairs": 26, "programs": 20},
+      "pairs_zero": {"singles": 14, "pairs": 0, "programs": 20},
+      "singles_zero": {"singles": 0, "pairs": 40, "programs": 20},
+      "seed_zero": {"singles": 14, "pairs": 26, "programs": 0}
+    },
+    "not_done": [
+      "per-pair selection inside a class (feature pairs are still all-or-none)",
+      "expression grammar of program seeds",
+      "memory retrieval: aggregation order and smoothing",
+      "memory record object model still fixed",
+      "no certificate-accepted organization rewrite yet"
+    ]
+  }
+}

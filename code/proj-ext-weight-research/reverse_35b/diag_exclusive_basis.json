@@ -1,0 +1,143 @@
+{
+ "n_tokens": 27,
+ "shared_basis_experts": 53,
+ "rows": [
+  {
+   "i": 0,
+   "shared_cos": 0.6128,
+   "excl_cos": 0.6363
+  },
+  {
+   "i": 1,
+   "shared_cos": 0.4562,
+   "excl_cos": 0.4972
+  },
+  {
+   "i": 2,
+   "shared_cos": 0.3113,
+   "excl_cos": 0.3266
+  },
+  {
+   "i": 3,
+   "shared_cos": 0.4475,
+   "excl_cos": 0.4636
+  },
+  {
+   "i": 4,
+   "shared_cos": 0.2827,
+   "excl_cos": 0.4084
+  },
+  {
+   "i": 5,
+   "shared_cos": 0.4576,
+   "excl_cos": 0.486
+  },
+  {
+   "i": 6,
+   "shared_cos": 0.4495,
+   "excl_cos": 0.4823
+  },
+  {
+   "i": 7,
+   "shared_cos": 0.3748,
+   "excl_cos": 0.388
+  },
+  {
+   "i": 8,
+   "shared_cos": 0.3868,
+   "excl_cos": 0.384
+  },
+  {
+   "i": 9,
+   "shared_cos": 0.3441,
+   "excl_cos": 0.3817
+  },
+  {
+   "i": 10,
+   "shared_cos": 0.501,
+   "excl_cos": 0.5341
+  },
+  {
+   "i": 11,
+   "shared_cos": 0.4771,
+   "excl_cos": 0.4912
+  },
+  {
+   "i": 12,
+   "shared_cos": 0.4055,
+   "excl_cos": 0.4128
+  },
+  {
+   "i": 13,
+   "shared_cos": 0.4989,
+   "excl_cos": 0.4816
+  },
+  {
+   "i": 14,
+   "shared_cos": 0.3971,
+   "excl_cos": 0.4244
+  },
+  {
+   "i": 15,
+   "shared_cos": 0.4891,
+   "excl_cos": 0.5101
+  },
+  {
+   "i": 16,
+   "shared_cos": 0.344,
+   "excl_cos": 0.3823
+  },
+  {
+   "i": 17,
+   "shared_cos": 0.3193,
+   "excl_cos": 0.374
+  },
+  {
+   "i": 18,
+   "shared_cos": 0.3604,
+   "excl_cos": 0.4096
+  },
+  {
+   "i": 19,
+   "shared_cos": 0.3248,
+   "excl_cos": 0.3777
+  },
+  {
+   "i": 20,
+   "shared_cos": 0.4988,
+   "excl_cos": 0.5184
+  },
+  {
+   "i": 21,
+   "shared_cos": 0.3961,
+   "excl_cos": 0.4384
+  },
+  {
+   "i": 22,
+   "shared_cos": 0.4949,
+   "excl_cos": 0.5611
+  },
+  {
+   "i": 23,
+   "shared_cos": 0.3963,
+   "excl_cos": 0.4196
+  },
+  {
+   "i": 24,
+   "shared_cos": 0.2933,
+   "excl_cos": 0.3427
+  },
+  {
+   "i": 25,
+   "shared_cos": 0.39,
+   "excl_cos": 0.4428
+  },
+  {
+   "i": 26,
+   "shared_cos": 0.3728,
+   "excl_cos": 0.471
+  }
+ ],
+ "shared_mean": 0.4105,
+ "excl_mean": 0.4461
+}

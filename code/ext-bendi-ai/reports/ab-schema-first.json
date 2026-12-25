@@ -1,0 +1,84 @@
+{
+  "date": "2026-10-03",
+  "question": "图式先行（L2 active 注入）对小模型真实干活有没有用",
+  "design": "同一 server session；3 题 × 2 臂；每臂每题用全新空 L3（隔离污染）；唯一变量 = --l2 是否给",
+  "schema_injected": {
+    "id": 1,
+    "status": "active",
+    "confidence": 0.8,
+    "title": "精准复现记忆中的接口细节",
+    "body": "在实现前，必须准确还原记忆中的接口形状、参数顺序与空值处理，确保与记忆中的调用完全一致，避免因细节偏差导致失败。",
+    "proof_injected": "臂 on 每轮 schema_ids=[1]，且单测证明 prompt 含 Approach (L2) 块且排在 Hints 之前"
+  },
+  "rows": [
+    {
+      "arm": "off",
+      "task": "canonical",
+      "verdict": "FAILED",
+      "rounds": 4,
+      "hint_used": 0,
+      "schema_ids": []
+    },
+    {
+      "arm": "off",
+      "task": "fencing",
+      "verdict": "FAILED",
+      "rounds": 4,
+      "hint_used": 0,
+      "schema_ids": []
+    },
+    {
+      "arm": "off",
+      "task": "append_event",
+      "verdict": "VERIFIED",
+      "rounds": 2,
+      "hint_used": 0,
+      "schema_ids": []
+    },
+    {
+      "arm": "on",
+      "task": "canonical",
+      "verdict": "FAILED",
+      "rounds": 4,
+      "hint_used": 0,
+      "schema_ids": [
+        1
+      ]
+    },
+    {
+      "arm": "on",
+      "task": "fencing",
+      "verdict": "FAILED",
+      "rounds": 4,
+      "hint_used": 0,
+      "schema_ids": [
+        1
+      ]
+    },
+    {
+      "arm": "on",
+      "task": "append_event",
+      "verdict": "VERIFIED",
+      "rounds": 2,
+      "hint_used": 0,
+      "schema_ids": [
+        1
+      ]
+    }
+  ],
+  "summary": {
+    "off": "1/3  (r4,r4,r2)",
+    "on": "1/3  (r4,r4,r2)"
+  },
+  "verdict": "零差异：注入证明成立，但结果与轮数完全一致。图式既没帮忙也没添乱（中性/惰性）。",
+  "interpretation": [
+    "通用抽象规则对 4B 无效：它能被读懂，但翻译不成具体修法（fencing 缺的是 bool 边界写法，canonical 缺的是 bytes 不可再序列化——两句\"先钉接口形状\"都指不到）。",
+    "对照上一轮：翻转结果的是一条任务专属教训（bool 陷阱）。再次印证——小模型场景下记忆的价值取决于\"命中确切坑\"，与条数/抽象度无关。",
+    "另注：本 A/B 两臂 L3 都是空的，故 fencing 无法靠 L3 教训翻盘，与早前\"注教训→首轮过\"不矛盾（那是 L3 的功劳，不是 L2）。"
+  ],
+  "disposal": "按三档处置（涨留/持平默认关/跌撤）：判持平 → 代码保留、默认保持关闭（schema_db 不给即不注入）。不撤，因为无伤害且属 D3 设计件；等\"图式带任务亲和性\"（按 task_kind/相关性选）再复测。",
+  "honest_limits": [
+    "n=3 题、每臂各 1 次；图式只有 1 条且偏泛。",
+    "canonical/fencing 是已知天花板题，两臂同跪不构成区分度。"
+  ]
+}

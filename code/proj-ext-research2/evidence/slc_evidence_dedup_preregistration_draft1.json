@@ -1,0 +1,47 @@
+{
+  "id": "SLC-EVIDENCE-DEDUP-V1",
+  "frozenBeforeImplementation": true,
+  "date": "2026-11-28",
+  "purpose": "Add exact duplicate-evidence accounting without deleting history or changing learning weights; not semantic deduplication, evidence reliability, retention, or capability.",
+  "key": "full 24-byte encoded exact record including source",
+  "index": {
+    "value": "first ordinal, latest ordinal, occurrence count",
+    "storage": "in-memory HashMap rebuilt from committed exact prefix; no checkpoint schema or sidecar",
+    "insert": "every exact record is appended and indexed; duplicate keys update latest/count but never remove prior ordinals",
+    "rebuild": "O(N) after commit-prefix validation/truncation; sum counts equals event_count",
+    "query": "duplicate_stats(record) is read-only; unknown key returns zeros"
+  },
+  "invariants": {
+    "historyPreserved": "event_count and exact bytes are unchanged by dedup bookkeeping",
+    "sourceSensitive": "identical payload with different source is a different key",
+    "noReplay": "Replay clones remain forbidden from exact history",
+    "causalPrefix": "only committed ordinals [0,N) are indexed; uncommitted tails are excluded",
+    "resume": "save/load rebuilds identical first/latest/count and unique-key count"
+  },
+  "tests": {
+    "DuplicateCount": "same record twice gives first=0 latest=1 count=2 and event_count=2",
+    "SourceSensitive": "same context/target/action/outcome with World vs Idle yields two keys",
+    "Unknown": "unknown record returns zeros",
+    "CheckpointRebuild": "resume preserves stats and sum counts=N",
+    "TailRecovery": "uncommitted duplicate tail is excluded",
+    "QueryReadOnly": "stats query leaves fingerprint, cursors, parameters and indexes unchanged",
+    "ExistingRegression": "all 19 SLC tests remain PASS"
+  },
+  "smoke": {
+    "ticks": 1000,
+    "seed": 13,
+    "expectedEvents": 30000,
+    "expectedUpdates": 117,
+    "expectedReplayUpdates": 116,
+    "directResumeEquivalence": "fingerprint/checkpoint SHA and training metrics remain identical within the new build",
+    "reported": "unique_evidence_keys and duplicate_record_count"
+  },
+  "gates": {
+    "Unit": "all new and existing tests PASS",
+    "Invariant": "history/source/resume/tail/read-only tests PASS",
+    "Smoke": "1000-tick direct/resume equivalence and 117/116 counts remain PASS",
+    "Boundary": "documentation states exact bookkeeping only, no deletion, learning-weight change, semantic reliability, retention or 通用智能 claim",
+    "Overall": "Unit and Invariant and Smoke and Boundary must all PASS"
+  },
+  "boundary": "Exact duplicate accounting only. It does not prove semantic near-duplicate detection, source reliability, evidence correction, old-task retention, continual learning, G2/G7, digital life, or 通用智能."
+}

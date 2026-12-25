@@ -1,0 +1,59 @@
+{
+  "gate": "A124 §31.9 validated one-sided mixed-jet formula acceptance",
+  "scope": "formula identity only; compression-side analytic autograd, no finite difference, no lifetime coupling result",
+  "point_interval_exact": true,
+  "surplus_resource_rate_max_abs_error": 2.168404344971009e-19,
+  "pair_errors": [
+    {
+      "H": "C",
+      "P": "PC",
+      "max_abs_error": 3.3306690738754696e-16
+    },
+    {
+      "H": "C",
+      "P": "PR",
+      "max_abs_error": 6.071532165918825e-18
+    },
+    {
+      "H": "C",
+      "P": "PT",
+      "max_abs_error": 0.0
+    },
+    {
+      "H": "R",
+      "P": "PC",
+      "max_abs_error": 2.42861286636753e-17
+    },
+    {
+      "H": "R",
+      "P": "PR",
+      "max_abs_error": 1.6653345369377348e-16
+    },
+    {
+      "H": "R",
+      "P": "PT",
+      "max_abs_error": 8.326672684688674e-17
+    },
+    {
+      "H": "T",
+      "P": "PC",
+      "max_abs_error": 0.0
+    },
+    {
+      "H": "T",
+      "P": "PR",
+      "max_abs_error": 8.326672684688674e-17
+    },
+    {
+      "H": "T",
+      "P": "PT",
+      "max_abs_error": 0.0
+    }
+  ],
+  "max_pair_error": 3.3306690738754696e-16,
+  "checks": {
+    "operating_surplus_equals_material_resource_rate": true,
+    "all_nine_compression_side_mixed_forcings_match_autograd": true
+  },
+  "passed": true
+}

@@ -1,0 +1,31 @@
+{
+  "question": "Does the write-law capacity result hold inside life's own FFN module on the GPU?",
+  "device": "privateuseone:0",
+  "module": "life.model.model.FFN(d=512, h=1536) preceded by RMSNorm, weights set by the write law",
+  "keys": "source residual states at layer 38, PCA to 512",
+  "records": [
+    {
+      "N": 256,
+      "exact_key_accuracy": 0.99609375,
+      "noisy_key_accuracy": 0.9375
+    },
+    {
+      "N": 512,
+      "exact_key_accuracy": 0.9921875,
+      "noisy_key_accuracy": 0.9453125
+    },
+    {
+      "N": 1024,
+      "exact_key_accuracy": 0.9921875,
+      "noisy_key_accuracy": 0.89453125
+    },
+    {
+      "N": 1536,
+      "exact_key_accuracy": 1.0,
+      "noisy_key_accuracy": 0.875
+    }
+  ],
+  "numpy_reference_d512": "exact 0.977-0.996, noisy 0.879-0.957 (contextual_key_capacity_curve.json)",
+  "ffn_3d_vs_2d_max_abs_gap": 0.0,
+  "note": "If 3d_vs_2d gap is not ~0, life's block path (which passes [B,T,D]) would not reproduce this result on DirectML and the 2D measurement above would not transfer to life blocks."
+}

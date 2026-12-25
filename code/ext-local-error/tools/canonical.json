@@ -1,0 +1,44 @@
+﻿{
+    "name":  "canonical_memory_probe",
+    "level":  "memory_probe",
+    "claim":  "conductance can serve as the sequence memory channel; not evidence that the R!=0 canonical model requires conductance",
+    "model":  {
+                  "dt":  0.1,
+                  "tau_hidden":  0.1,
+                  "tau_conductance":  0.5,
+                  "W_c_scale":  14.0,
+                  "Q_scale":  1,
+                  "max_weight":  200.0,
+                  "recurrent_init":  0.0,
+                  "input_trace":  false,
+                  "binding_trace":  false,
+                  "sparse_readout":  false,
+                  "fixed_readout":  false,
+                  "per_cell_gain":  false,
+                  "context_readout":  true,
+                  "output_loss":  "ce",
+                  "ensemble_loss":  false,
+                  "mass_lr":  0.0,
+                  "split_rate":  0.0,
+                  "lr_state":  0.01,
+                  "lr_pred":  0.01,
+                  "direct_sum_readout":  true
+              },
+    "task":  {
+                 "input_dim":  4,
+                 "output_dim":  4,
+                 "n_cells":  16,
+                 "n_cells_init":  16,
+                 "state_dim":  4,
+                 "train_pairs":  8,
+                 "heldout_pairs":  4,
+                 "seeds":  [
+                               1,
+                               2,
+                               3
+                           ],
+                 "train_episodes":  50000,
+                 "threshold":  0.80,
+                 "ablation_drop":  0.20
+             }
+}

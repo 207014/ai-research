@@ -1,0 +1,28 @@
+Original subject: 17 files recorded
+Replica byte-identical at start: False {'journal\\transaction_0000000000008833.json': '277727283c6a06dd8a30dfc48bfbce223f2146e9504517f541831f1776fd5eef', 'journal\\transaction_0000000000008834.json': 'c0a1e486ed668c298d1ae3147c973bb098cfa46d39ee03e3deab8977ace932c5', 'journal\\transaction_0000000000008835.json': '619a0d7c3443c1a5d9e5698c63aee040ef376840af624490bc773e9d8ada768b', 'journal\\transaction_0000000000008836.json': 'cb72ea5a648d6ec73bf9abc2f7008456ca9dbd54124dddb7cf0205cdff9ab78c', 'journal\\transaction_0000000000008837.json': '65724e67b7c13aa77a32d054d87f9dff9a1198057e780d034d73b992e68c8098', 'journal\\transaction_0000000000008838.json': '13814e1cc6b3036c9a079124a119bca90c30b324186852fb150d181b56717080', 'journal\\transaction_0000000000008839.json': '3ef26674363b3ac430fdf1a9edd613f2dadba0126f4c2c52a054c78c4df327c2', 'journal\\transaction_0000000000008840.json': '02b16284c888f1d841d7d144a88a31042724dbf2b994ff7ffb83fad293c8ceab', 'journal\\transaction_0000000000008841.json': '50c268e7fe9944c7b59ba649415c7d1e7940bebdaf23e68dc6e7633f8dc71ecb', 'journal\\transaction_0000000000008842.json': 'fa8747ab63026b070ab75b1435255d5c8f3d73c8830380234644605912f3fac9', 'journal\\transaction_0000000000008843.json': 'c6adc78c6b225ab3facdd90a5b576e01908f4c831746d652447fc7431a273474', 'journal\\transaction_0000000000008844.json': '31ea83c35d34819cee2ec7c0600fd85fcad16f58703afb2ee418cc2d4e1950ae', 'journal\\transaction_0000000000008845.json': '7122c0f1a447bc181cee4a59948919ce6c0bc646d80e7ffef62a2162e377138a', 'training_progress.json': '56c1dd0d654864f37c3447804e7b2b2d7729ff9dd6f51a1e873b8ea35cf969c3'}
+
+=== Phase 1: Restore and run 8 lessons ===
+Restored: step=4973, seq=13251, seg_evals=0, fp=26840d6a683c
+Traceback (most recent call last):
+  File "D:\幻梦\work\acceptance_replica_20261105\run_acceptance.py", line 317, in <module>
+    r = main()
+  File "D:\幻梦\work\acceptance_replica_20261105\run_acceptance.py", line 162, in main
+    result_1 = run(REPLICA, lessons=8, budget=0)
+  File "D:\幻梦\scripts\teach.py", line 448, in run
+    raise RuntimeError("External outcome is unknown; action will not be replayed")
+RuntimeError: External outcome is unknown; action will not be replayed
+Original subject: 17 files recorded
+Replica byte-identical at start: True {}
+
+=== Phase 1: Restore and run 8 lessons ===
+Restored: step=4975, seq=13256, seg_evals=2, fp=112340c66000
+{"kind": "teaching_start", "step": 4975, "sequence": 13256, "core_digest": "9cb374d0f5ace135574912a12bd53ceffc6aa27c10c1e607c9f415f3c59f20d6", "search_cursor": 792, "rewrite_count": 2, "stage": "ABCD"}
+{"kind": "teaching_complete", "step": 4975, "sequence": 13256, "core_digest": "9cb374d0f5ace135574912a12bd53ceffc6aa27c10c1e607c9f415f3c59f20d6", "remaining_budget": "2760676373/131072", "checkpoint": "checkpoint_000000013251.json", "journal": "journal", "search_cursor": 792, "rewrite_count": 2, "nodes": 16, "edges": 32, "exploration": 0.0, "statistics": {"count": 0, "exact": 0, "exact_rate": 0, "mean_bits": 0, "absent_rate": 0, "normal_choice": {"count": 0, "exact": 0, "exact_rate": 0, "mean_bits": 0, "absent_rate": 0}, "exploration": {"count": 0, "exact": 0, "exact_rate": 0, "mean_bits": 0, "absent_rate": 0}, "core_controlled": {"count": 0, "exact": 0, "exact_rate": 0, "mean_bits": 0, "absent_rate": 0}}, "stop_reason": "interrupted_or_error", "posterior": [{"lower": "0", "upper": "0", "model_tail": "0", "status": "MODEL_CLASS_FALSIFIED"}]}
+Traceback (most recent call last):
+  File "D:\幻梦\work\acceptance_replica_20261105\run_acceptance.py", line 317, in <module>
+    r = main()
+  File "D:\幻梦\work\acceptance_replica_20261105\run_acceptance.py", line 162, in main
+    result_1 = run(REPLICA, lessons=8, budget=0)
+  File "D:\幻梦\scripts\teach.py", line 568, in run
+    raise RuntimeError("Course model excluded real evidence; do not hide this by reauthorizing")
+RuntimeError: Course model excluded real evidence; do not hide this by reauthorizing

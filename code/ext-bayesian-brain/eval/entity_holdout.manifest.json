@@ -1,0 +1,30 @@
+{
+  "schema": "brain3-entity-holdout-freeze/1",
+  "holdout_sha256": "ff6867843148c04ce4d5c861ed167fefb3114ff03aeb664114951bef170bf029",
+  "tokenizer_sha256": "e2a9ac67158c020a30e07fd889f37255f1238366a7acd88aa4c34cf04aa3da7d",
+  "training_data_sha256": {
+    "tasks": "fc39ff128e9e1ac1229e3c997d511fd695940b915973a91d2fd89ff736d8d155",
+    "memory_rows": "c85a9ce7af6074c96800e6ff2f961765ff7a5ff087e843b65be8326d1556dcaf",
+    "replay_blocks": "cb67be03b4e7f5b7cb4e58048a1ce2dfdec1e11be0db93ef7e244f00204cc178"
+  },
+  "frozen_at": "2026-10-26T17:13:55.966002+08:00",
+  "training_prohibited": true,
+  "checkpoint_selection": false,
+  "author": "memory_schema_review",
+  "probe_count": 24,
+  "timeline_events": 36,
+  "sessions": 6,
+  "isolation_review": {
+    "exact_long_matches_ge_8_chars": 0,
+    "short_numeric_fragment_exceptions_recorded": true,
+    "semantic_independence_not_proven_by_hash": true
+  },
+  "purpose": "independent frozen holdout for final acceptance; never checkpoint selection",
+  "previous_declared_frozen_at": "2026-10-26T15:30:00+08:00",
+  "timestamp_note": "Re-attested unchanged holdout bytes before training; prior time was manually entered, not a measured creation time.",
+  "semantic_review": {
+    "human_independent_review": false,
+    "automatic_scope": "typed_structure_and_literal_necessary_conditions",
+    "grader_rule_version": "brain3/entity-eval/a16-a17/v2"
+  }
+}

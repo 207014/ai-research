@@ -1,0 +1,570 @@
+{
+  "schema": "seed-rule-contract-verification/1",
+  "source": "C:\\Users\\Yangx\\Desktop\\幻.txt",
+  "source_sha256": "40d6912405d0616db2f1fd429ef2cdd32146800cbf651c2814ac6cb134fcbacb",
+  "spec_sha256": "94b42f3a64dd343ff759ba5dfd52638f7efa5f5f5e55d8b165f88a12d7af3c1f",
+  "script_sha256": "f65832e690439d4eb5bfd211a9fa2c15194078af4858a23c371085b7c7b087f6",
+  "git_head_at_verification": "1e96d4eeafce415b6b1b7b60b7fdd9eda768a02c",
+  "python": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+  "core_source_sha256_unchanged": {
+    "mind_seed\\__init__.py": "43eab26ab82052619c88bcba24d6f215b39d5a8f02d6ae43e0a7705f8c4e33e5",
+    "mind_seed\\checkpoint.py": "53011226a4497d419ce96427253354ba4d85b0c4ebba985fafe80ec0fc2ff939",
+    "mind_seed\\cli.py": "5b468621f185d28985ce457b0da95e523611497b1a274708de51cf5f42238ab1",
+    "mind_seed\\core.py": "4131f3042509cd763f7f6cfc28a6d36433dda044987de8f1f0bf4dc3a3e8efd5",
+    "mind_seed\\gate.py": "581de6c9ff25fd7052580b4c17aac709f1ae0389c08a9b5080c138cccb787073",
+    "mind_seed\\machine.py": "488f00718d7d7f0c5c260299da1ab3182be3871463a99327654da737bbf03190",
+    "mind_seed\\organ.py": "a8b5623d23ac5ae781ab8ce001a7602aa6986bbf920183bf27c39b58d7e2b4fa",
+    "mind_seed\\runtime.py": "b58d301f42ec9c7767363e24babba720850977389449e6d92a1a1ae5a17bb71c",
+    "mind_seed\\schema.py": "ffbe2b18426d73a8c24fc8553ad6e448b532743983e6892e76ca47123bd94cc7"
+  },
+  "arithmetic": "exact rational coefficients and arbitrary-precision integers",
+  "groups": {
+    "symbolic_algebra": {
+      "certificates": [
+        {
+          "name": "strict_rewrite_same_context",
+          "scope": "conditional polynomial consequence for arbitrary real variable values",
+          "assumptions": [
+            {
+              "polynomial": {
+                "J_new": "1",
+                "L_new": "-1"
+              },
+              "relation": ">= 0"
+            },
+            {
+              "polynomial": {
+                "L_new": "1",
+                "U_old": "-1"
+              },
+              "relation": "> 0"
+            },
+            {
+              "polynomial": {
+                "J_old": "-1",
+                "U_old": "1"
+              },
+              "relation": ">= 0"
+            }
+          ],
+          "conclusion": {
+            "polynomial": {
+              "J_new": "1",
+              "J_old": "-1"
+            },
+            "relation": "> 0"
+          },
+          "all_coefficients_match": true
+        },
+        {
+          "name": "epsilon_near_optimality_for_every_certified_competitor",
+          "scope": "conditional polynomial consequence for arbitrary real variable values",
+          "assumptions": [
+            {
+              "polynomial": {
+                "J_x": "-1",
+                "U_x": "1"
+              },
+              "relation": ">= 0"
+            },
+            {
+              "polynomial": {
+                "L_x": "1",
+                "U_x": "-1",
+                "epsilon": "1"
+              },
+              "relation": ">= 0"
+            },
+            {
+              "polynomial": {
+                "L_selected": "1",
+                "L_x": "-1"
+              },
+              "relation": ">= 0"
+            },
+            {
+              "polynomial": {
+                "J_selected": "1",
+                "L_selected": "-1"
+              },
+              "relation": ">= 0"
+            }
+          ],
+          "conclusion": {
+            "polynomial": {
+              "J_selected": "1",
+              "J_x": "-1",
+              "epsilon": "1"
+            },
+            "relation": ">= 0"
+          },
+          "all_coefficients_match": true
+        },
+        {
+          "name": "anytime_gap_delta_equals_Umax_minus_Lselected",
+          "scope": "conditional polynomial consequence for arbitrary real variable values",
+          "assumptions": [
+            {
+              "polynomial": {
+                "J_x": "-1",
+                "U_max": "1"
+              },
+              "relation": ">= 0"
+            },
+            {
+              "polynomial": {
+                "J_selected": "1",
+                "L_selected": "-1"
+              },
+              "relation": ">= 0"
+            }
+          ],
+          "conclusion": {
+            "polynomial": {
+              "J_selected": "1",
+              "J_x": "-1",
+              "L_selected": "-1",
+              "U_max": "1"
+            },
+            "relation": ">= 0"
+          },
+          "all_coefficients_match": true
+        },
+        {
+          "name": "risk_bound_at_same_state_after_plan_switch",
+          "scope": "conditional polynomial consequence for arbitrary real variable values",
+          "assumptions": [
+            {
+              "polynomial": {
+                "B_new": "1",
+                "E_new": "-1"
+              },
+              "relation": ">= 0"
+            },
+            {
+              "polynomial": {
+                "B_new": "-1",
+                "B_old": "1"
+              },
+              "relation": ">= 0"
+            }
+          ],
+          "conclusion": {
+            "polynomial": {
+              "B_old": "1",
+              "E_new": "-1"
+            },
+            "relation": ">= 0"
+          },
+          "all_coefficients_match": true
+        },
+        {
+          "name": "bayesian_lower_ratio_cross_multiplication",
+          "scope": "conditional polynomial consequence for arbitrary real variable values",
+          "assumptions": [
+            {
+              "polynomial": {
+                "A": "1",
+                "A_low": "-1"
+              },
+              "relation": ">= 0"
+            },
+            {
+              "polynomial": {
+                "Z_high": "1"
+              },
+              "relation": "> 0"
+            },
+            {
+              "polynomial": {
+                "A_low": "1"
+              },
+              "relation": ">= 0"
+            },
+            {
+              "polynomial": {
+                "Z": "-1",
+                "Z_high": "1"
+              },
+              "relation": ">= 0"
+            },
+            {
+              "polynomial": {
+                "Z": "1"
+              },
+              "relation": "> 0"
+            }
+          ],
+          "conclusion": {
+            "polynomial": {
+              "A*Z_high": "1",
+              "A_low*Z": "-1"
+            },
+            "relation": ">= 0"
+          },
+          "all_coefficients_match": true,
+          "ratio_consequence": "A/Z >= A_low/Z_high"
+        },
+        {
+          "name": "bayesian_upper_ratio_cross_multiplication",
+          "scope": "conditional polynomial consequence for arbitrary real variable values",
+          "assumptions": [
+            {
+              "polynomial": {
+                "A": "-1",
+                "A_high": "1"
+              },
+              "relation": ">= 0"
+            },
+            {
+              "polynomial": {
+                "Z": "1"
+              },
+              "relation": "> 0"
+            },
+            {
+              "polynomial": {
+                "A": "1"
+              },
+              "relation": ">= 0"
+            },
+            {
+              "polynomial": {
+                "Z": "1",
+                "Z_low": "-1"
+              },
+              "relation": ">= 0"
+            },
+            {
+              "polynomial": {
+                "Z_low": "1"
+              },
+              "relation": "> 0"
+            }
+          ],
+          "conclusion": {
+            "polynomial": {
+              "A*Z_low": "-1",
+              "A_high*Z": "1"
+            },
+            "relation": ">= 0"
+          },
+          "all_coefficients_match": true,
+          "ratio_consequence": "A/Z <= A_high/Z_low"
+        }
+      ],
+      "invalid_proof_mutations_rejected": 3
+    },
+    "learning_and_evidence": {
+      "events": [
+        1,
+        1,
+        0
+      ],
+      "posterior_rows": [
+        [
+          "1/4",
+          "3/4"
+        ],
+        [
+          "1/10",
+          "9/10"
+        ],
+        [
+          "1/4",
+          "3/4"
+        ]
+      ],
+      "next_one_probabilities": [
+        "5/8",
+        "7/10",
+        "5/8"
+      ],
+      "prior_prefix_lengths": 32,
+      "finite_forgetting_inclusions": 10,
+      "claim": "exact finite example of experience changing one persistent predictor",
+      "not_claimed": "each observation strictly improves general intelligence"
+    },
+    "conditional_action_learning": {
+      "domain": "state/action in {-1,+1}; deterministic teacher feedback in {-1,+1}",
+      "features": [
+        "1",
+        "state",
+        "action",
+        "state*action"
+      ],
+      "feature_gram": [
+        [
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4
+        ]
+      ],
+      "symbolic_update_identities": 16,
+      "update": "theta_i <- theta_i + (observed-predicted)*feature_i/4",
+      "complete_teacher_functions": 16,
+      "feedback_orders_per_function": 24,
+      "complete_domain_cases": 384,
+      "closed_loop_context_orders_per_function": 6,
+      "closed_loop_cases": 96,
+      "closed_loop_definition": "two presentations of each state, actual chosen actions only, zero initial coefficients, ties choose -1",
+      "all_closed_loop_final_actions_optimal": true,
+      "joint_kernel_encoding_checks": 1364,
+      "witnesses": [
+        {
+          "truth": [
+            -1,
+            1,
+            1,
+            -1
+          ],
+          "trajectory": [
+            {
+              "state": -1,
+              "action": -1,
+              "feedback": -1
+            },
+            {
+              "state": 1,
+              "action": -1,
+              "feedback": 1
+            },
+            {
+              "state": -1,
+              "action": 1,
+              "feedback": 1
+            },
+            {
+              "state": 1,
+              "action": -1,
+              "feedback": 1
+            }
+          ],
+          "learned_actions": [
+            1,
+            -1
+          ],
+          "coefficients": [
+            "1/4",
+            "1/4",
+            "1/4",
+            "-3/4"
+          ]
+        },
+        {
+          "truth": [
+            1,
+            -1,
+            -1,
+            1
+          ],
+          "trajectory": [
+            {
+              "state": -1,
+              "action": -1,
+              "feedback": 1
+            },
+            {
+              "state": 1,
+              "action": -1,
+              "feedback": -1
+            },
+            {
+              "state": -1,
+              "action": -1,
+              "feedback": 1
+            },
+            {
+              "state": 1,
+              "action": 1,
+              "feedback": 1
+            }
+          ],
+          "learned_actions": [
+            -1,
+            1
+          ],
+          "coefficients": [
+            "1/4",
+            "-1/4",
+            "1/4",
+            "3/4"
+          ]
+        }
+      ],
+      "reversed_feedback": {
+        "arrival": [
+          [
+            "command.2",
+            1
+          ],
+          [
+            "command.1",
+            -1
+          ]
+        ],
+        "bound_by_command_id": [
+          -1,
+          1
+        ],
+        "mistakenly_bound_by_arrival_order": [
+          1,
+          -1
+        ]
+      }
+    },
+    "conditional_graph_gradient": {
+      "preactivation": {
+        "A*a": "1",
+        "J*a*x": "1",
+        "O*o": "1",
+        "P*x": "1",
+        "b": "1"
+      },
+      "exact_partial_derivatives": {
+        "b": {
+          "1": "1"
+        },
+        "P": {
+          "x": "1"
+        },
+        "x": {
+          "J*a": "1",
+          "P": "1"
+        },
+        "O": {
+          "o": "1"
+        },
+        "o": {
+          "O": "1"
+        },
+        "A": {
+          "a": "1"
+        },
+        "a": {
+          "A": "1",
+          "J*x": "1"
+        },
+        "J": {
+          "a*x": "1"
+        }
+      },
+      "identities": 8,
+      "extension": "linearity over the finite nodes/actions/results of the current core",
+      "chain_rule": "delta=(actual-tanh(z))*(1-tanh(z)^2); gradient steps use the same actual context"
+    },
+    "trajectory_goal": {
+      "world_definition": "hidden sign m in {-1,+1}; feedback=m*state*action; state sequence=(-1,+1)",
+      "world_weights": [
+        "1/2",
+        "1/2"
+      ],
+      "actions": [
+        -1,
+        0,
+        1
+      ],
+      "authorized_goal": "(feedback_1+feedback_2+2)/4",
+      "complete_feedback_policies": 81,
+      "best_goal_value": "3/4",
+      "wait_first_goal_value": "1/2",
+      "information_value_from_same_goal": "1/4",
+      "joint_action_witness": {
+        "coordinate_choice": [
+          -1,
+          -1
+        ],
+        "coordinate_score": 0,
+        "joint_choice": [
+          1,
+          1
+        ],
+        "joint_score": 1
+      }
+    },
+    "finite_compute_reference": {
+      "completed_finite_programs": 7,
+      "all_split_resume_points": 35,
+      "fuel_or_memory_bound_cases": 24,
+      "invalid_table_rejected": true,
+      "scope": "bounded reference interpreter instances; not proof of the future runtime"
+    },
+    "persistent_candidate_search": {
+      "all_binary_codes_lengths_0_to_9": 1023,
+      "resumed_prefix_items": 107,
+      "claim": "finite cursor/order recovery; not an infinite liveness proof"
+    },
+    "context_and_state_carry": {
+      "finite_guard_context_cases": 240,
+      "admissible_cases": 20,
+      "unsafe_separate_check_commit_witness": [
+        {
+          "operation": "check",
+          "certificate_version": 0,
+          "active_version": 0
+        },
+        {
+          "operation": "new_event",
+          "active_version": 1
+        },
+        {
+          "operation": "unsafe_commit_without_revalidation",
+          "certificate_version": 0
+        }
+      ],
+      "claim": "specification model, not verification of the current runtime"
+    },
+    "external_recovery": {
+      "specified_protocol": {
+        "states": 13,
+        "transitions": 19,
+        "violation": null
+      },
+      "blind_retry_counterexample": [
+        "prepare_durable_intent",
+        "execute_once",
+        "crash",
+        "unsafe_blind_retry",
+        "execute_once"
+      ],
+      "assumptions": [
+        "durable intent precedes the effect",
+        "at most one command id is in flight",
+        "authoritative queries report truth and cover any still-running effect",
+        "unknown outcomes stop rather than retry"
+      ],
+      "not_claimed": "exactly-once physical execution under arbitrary device failure"
+    }
+  },
+  "all_passed": true,
+  "evidence_scope": [
+    "conditional polynomial implications checked by coefficient identities",
+    "finite exact examples and complete finite protocol state exploration"
+  ],
+  "not_claimed": [
+    "current core implements this specification",
+    "all infinite probability and universal-computation theorems were mechanically proved",
+    "a Lean, Coq, or Isabelle kernel accepted the whole theory",
+    "通用智能, practical convergence, or guaranteed improvement before a deadline"
+  ],
+  "elapsed_seconds": 0.8997240000171587
+}

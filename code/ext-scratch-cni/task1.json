@@ -1,0 +1,21 @@
+{
+  "task_id": "task-3a2a251ce4b3",
+  "verdict": "VERIFIED",
+  "rounds": 3,
+  "hint_used": 3,
+  "evidence": "[verify=VERIFIED] VERIFIED: canonical matches CNI-X contract\n",
+  "code": "import datetime\nimport json\nimport math\n\ndef _norm(o):\n    if isinstance(o, dict):\n        return {k: _norm(v) for k, v in o.items()}\n    elif isinstance(o, (list, tuple)):\n        return [_norm(item) for item in o]\n    elif isinstance(o, datetime.datetime):\n        utc_dt = o.astimezone(datetime.timezone.utc)\n        return utc_dt.strftime(\"%Y-%m-%dT%H:%M:%SZ\")\n    elif isinstance(o, float):\n        if not math.isfinite(o):\n            raise ValueError(\"Float is not finite\")\n        return o\n    elif isinstance(o, (int, str, bool, type(None))):\n        return o\n    else:\n        raise ValueError(f\"Unsupported type: {type(o)}\")\n\ndef canonical(obj):\n    return json.dumps(_norm(obj), sort_keys=True, separators=( ',', ':' ), ensure_ascii=False).encode('utf-8')",
+  "records": [
+    "3ab2145d99684d1fabc66eb05080ee58",
+    "ed3aaa6c3ed0426c91c66d2cce673d08",
+    "34a3827d68774008914815e0d535bf7d"
+  ],
+  "persisted": [
+    27
+  ],
+  "fell_back": false,
+  "schema_ids": [
+    1
+  ],
+  "trial_ids": []
+}

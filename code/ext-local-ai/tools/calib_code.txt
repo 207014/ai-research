@@ -1,0 +1,16 @@
+def add(a, b): return a + b
+class UserService: def get(self, uid): return self.db.query(uid)
+SELECT id, name FROM users WHERE active = 1 ORDER BY created_at DESC LIMIT 20;
+async function fetchUser(id) { const r = await fetch('/api/users/' + id); return r.json(); }
+const [state, setState] = React.useState({ loading: true, data: null });
+import { useEffect, useMemo } from 'react';
+git rebase --interactive HEAD~3
+docker compose up -d --build
+@app.route('/login', methods=['POST']) def login(): ...
+try { JSON.parse(payload) } catch (e) { logger.error(e) }
+if err != nil { return fmt.Errorf('load config: %w', err) }
+CREATE INDEX idx_users_email ON users (email);
+docker logs -f --tail 100 api-gateway
+export default function App() { return <RouterProvider router={router} />; }
+type User = { id: string; name: string; roles: string[] }
+await prisma.user.update({ where: { id }, data: { name } });

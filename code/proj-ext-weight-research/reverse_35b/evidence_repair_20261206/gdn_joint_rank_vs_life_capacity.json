@@ -1,0 +1,42 @@
+{
+  "question": "Can all source GDN heads jointly fit in the total capacity of life's five G blocks without loss?",
+  "life_total_dims": 2560,
+  "train_tokens": 221,
+  "heldout_tokens": 15,
+  "joint": {
+    "q": {
+      "columns": 2048,
+      "samples": 221,
+      "sample_limited": true,
+      "rank_99": 95,
+      "rank_999": 179,
+      "rank_9999": 211,
+      "numerical_rank": 221,
+      "heldout_residual_relative_l2_at_life_total": 0.10715653793454685
+    },
+    "k": {
+      "columns": 2048,
+      "samples": 221,
+      "sample_limited": true,
+      "rank_99": 159,
+      "rank_999": 207,
+      "rank_9999": 219,
+      "numerical_rank": 221,
+      "heldout_residual_relative_l2_at_life_total": 0.2208011987080371
+    },
+    "v": {
+      "columns": 4096,
+      "samples": 221,
+      "sample_limited": true,
+      "rank_99": 108,
+      "rank_999": 183,
+      "rank_9999": 212,
+      "numerical_rank": 221,
+      "heldout_residual_relative_l2_at_life_total": 0.11290207020289306
+    }
+  },
+  "sample_limited": true,
+  "heldout_covered_by_training_span": false,
+  "lossless_within_life_total": null,
+  "note": "Joint rank across all heads of one source layer, measured on real dynamic trajectories. With fewer samples than columns the rank is capped by the sample count, and the held-out residual shows whether the training span covers new inputs; in that case no capacity verdict is licensed. life's five G blocks are sequential, so even a passing rank is an upper bound, not a construction."
+}

@@ -1,0 +1,29 @@
+{
+  "schema": "v5-hetero-state-precheck/1",
+  "date": "2026-10-30",
+  "status": "passed",
+  "params": {
+    "N": 16,
+    "logR_mean": 0.7884573603642703,
+    "logR_sigma": 0.6,
+    "logtau_mean": -1.8971199848858813,
+    "logtau_sigma": 0.7,
+    "sampling": "stratified_quantile"
+  },
+  "counts": {
+    "slow_R_gt_2": 9,
+    "fast_tau_lt_0.1": 4
+  },
+  "slow_persistence_100": {
+    "pos_min": 0.18503716588020325,
+    "neg_max": -0.18503716588020325,
+    "sign_preserved": true
+  },
+  "fast_loo_o": 1.0,
+  "checkpoint": {
+    "beta_diff": 0.0,
+    "tau_diff": 0.0,
+    "R_diff": 0.0
+  },
+  "no_training": true
+}

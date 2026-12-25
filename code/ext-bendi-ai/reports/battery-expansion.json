@@ -1,0 +1,8 @@
+{
+  "date": "2026-10-04_morning7",
+  "what": "经验扩库：7通用陷阱＋1嵌套方法入生产库，电池版本化",
+  "delivery": "英文探针 7/8 进 top3；miss 的 id=28 是中文条（exp-edge-empty 无 -en 后缀），英文探针零交集——探针类别错，非送达失败；中文条注定进不了英文 prompt（ASCII 过滤已知局限），无害（不注入即无噪音）。",
+  "regression": "fencing 重跑 VERIFIED r1（库 27→35 条无伤害）；归纳自动触发 schema id=8；试用位带上新图式 id=7。",
+  "battery": "eval/prod-lessons.json：18 条手工教训全量（10 旧＋7 语料＋1 嵌套），可重载。",
+  "rule_reaffirmed": "教训射程：单行√局部√骨架√叶子△全局×；中文教训对英文任务射程为零。"
+}

@@ -1,0 +1,56 @@
+{
+  "gate": "A124_spatial_resource_formula_acceptance",
+  "scope": "formula identities only; no morphology, division, learning, or time integration",
+  "dtype": "torch.float64",
+  "tolerance": 2e-12,
+  "local_transport": {
+    "environment_flux_antisymmetry_error": 0.0,
+    "environment_diffusion_sum_error": 1.1102230246251565e-16,
+    "environment_material_exchange_conservation_error": 5.551115123125783e-17,
+    "material_flux_antisymmetry_error": 0.0,
+    "material_diffusion_sum_error": 0.0,
+    "full_transport_conservation_residual": 1.6653345369377348e-16,
+    "far_environment_kernel": 0.0,
+    "far_environment_flux": 0.0,
+    "nonlocal_environment_edge_rejected": true
+  },
+  "nonnegative_boundaries": {
+    "zero_source_inventory_rate": 0.0,
+    "environment_node_at_zero_rate": 0.9442387815039957,
+    "material_unit_at_zero_rate": 0.5645976878628509
+  },
+  "one_node_loss_theorem": {
+    "I": 1.2000000000000002,
+    "K": 2.25,
+    "lambda": 0.25,
+    "expected_capture": 1.08,
+    "measured_capture": 1.08,
+    "capture_error": 0.0,
+    "expected_loss": 0.12000000000000002,
+    "measured_loss": 0.12000000000000002,
+    "loss_error": 0.0,
+    "environment_stationarity_error": 8.326672684688674e-17
+  },
+  "zero_loss_theorem": {
+    "captures_for_different_K": [
+      1.2000000000000002,
+      1.2000000000000002
+    ],
+    "errors_vs_input": [
+      0.0,
+      0.0
+    ],
+    "independence_error": 0.0
+  },
+  "grid_refinement": {
+    "coarse_exchange": 2.3224319999999996,
+    "refined_exchange": 2.3224319999999996,
+    "exchange_error": 0.0
+  },
+  "credit_identity": {
+    "internal_redistribution_norm": 0.1282974543784872,
+    "local_surplus_matches_internal_transport_error": 0.0,
+    "internal_redistribution_global_sum_error": 0.0
+  },
+  "passed": true
+}

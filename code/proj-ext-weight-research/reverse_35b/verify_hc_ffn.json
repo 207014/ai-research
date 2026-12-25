@@ -1,0 +1,57 @@
+[
+ {
+  "primitive": "HC_Mix",
+  "layer": 0,
+  "rel_l2": 0.010143133057400985
+ },
+ {
+  "primitive": "MoE_Expert",
+  "layer": 0,
+  "rel_l2": 0.00825323300433099,
+  "note": "top8 逐专家 down@swiglu 加权求和；隔离路由"
+ },
+ {
+  "primitive": "HC_Mix",
+  "layer": 10,
+  "rel_l2": 0.003922362295486747
+ },
+ {
+  "primitive": "MoE_Expert",
+  "layer": 10,
+  "rel_l2": 0.008636246339176566,
+  "note": "top8 逐专家 down@swiglu 加权求和；隔离路由"
+ },
+ {
+  "primitive": "HC_Mix",
+  "layer": 20,
+  "rel_l2": 0.0036807635791452423
+ },
+ {
+  "primitive": "MoE_Expert",
+  "layer": 20,
+  "rel_l2": 0.008742698236401794,
+  "note": "top8 逐专家 down@swiglu 加权求和；隔离路由"
+ },
+ {
+  "primitive": "HC_Mix",
+  "layer": 30,
+  "rel_l2": 0.004733468733359796
+ },
+ {
+  "primitive": "MoE_Expert",
+  "layer": 30,
+  "rel_l2": 0.009543399870308382,
+  "note": "top8 逐专家 down@swiglu 加权求和；隔离路由"
+ },
+ {
+  "primitive": "HC_Mix",
+  "layer": 38,
+  "rel_l2": 0.003630184669627233
+ },
+ {
+  "primitive": "MoE_Expert",
+  "layer": 38,
+  "rel_l2": 0.008454902481719262,
+  "note": "top8 逐专家 down@swiglu 加权求和；隔离路由"
+ }
+]

@@ -1,0 +1,32 @@
+{
+  "date": "2026-10-03",
+  "batch": "CNI-X P0-03 第二批：重放/锚点/blob（难度递增）",
+  "task5_replay": {
+    "verdict": "VERIFIED",
+    "rounds": 1,
+    "hints": 1,
+    "persisted": 6,
+    "note": "首轮过；frozen canonical 依赖被照用"
+  },
+  "task6_anchor": {
+    "verdict": "FAILED→VERIFIED",
+    "rounds": "4 then 2",
+    "note": "首跑栽在我的闸 bug（test_anchor.py 缺 sys.path 引导，三闸不一致）→ 修闸统一 → 重跑 VERIFIED r2，沉淀 id=7。模型逻辑本身是对的。"
+  },
+  "task7_blob": {
+    "verdict": "FAILED→FAILED→VERIFIED",
+    "rounds": "4, 4, 2",
+    "fail1": "模型 bug×2（NamedTemporaryFile 用 dirpath；文件名随机串而非哈希）",
+    "lesson": "id=8（blob 双陷阱：dir 参数名＋内容寻址命名），来自真实失败",
+    "fail2": "我的闸 bug（test_blob.py 头部拼接错乱；后整体重写解决）",
+    "final": "VERIFIED r2，hints=2，沉淀 id=9"
+  },
+  "lesson_flip_rate": "3/3（fencing/task4/task7：无专属教训 FAIL → 写真教训 → VERIFIED）",
+  "gate_bugs_found": 2,
+  "production_db": {
+    "facts": 9,
+    "shown": 157,
+    "adopted": 22
+  },
+  "honest_note": "task6 的翻转归功于修闸不是教训；task7 翻转是教训＋修闸共同作用。task1 canonical 仍是唯一天花板。"
+}

@@ -1,0 +1,31 @@
+你是一个前端/后端工程师助手。下面是项目里的一个文件，请把它改成使用 TypeScript 严格类型。
+直接输出修改后的完整文件，不要解释。
+
+// src/services/userService.ts
+export class UserService {
+  constructor(db) { this.db = db }
+
+  async getUser(id) {
+    const row = await this.db.query('SELECT id, name, email FROM users WHERE id = ?', [id])
+    if (!row) return null
+    return { id: row.id, name: row.name, email: row.email }
+  }
+
+  async listUsers(page) {
+    const offset = (page - 1) * 20
+    const rows = await this.db.query('SELECT id, name FROM users ORDER BY id LIMIT 20 OFFSET ?', [offset])
+    return rows.map(r => ({ id: r.id, name: r.name }))
+  }
+
+  async updateUser(id, patch) {
+    const keys = Object.keys(patch)
+    const sets = keys.map(k => k + ' = ?').join(', ')
+    await this.db.query('UPDATE users SET ' + sets + ' WHERE id = ?', [...keys.map(k => patch[k]), id])
+    return this.getUser(id)
+  }
+
+  async deleteUser(id) {
+    await this.db.query('DELETE FROM users WHERE id = ?', [id])
+    return true
+  }
+}

@@ -1,0 +1,33 @@
+{
+ "model": "Helsinki-NLP/opus-mt-en-zh",
+ "params_M": 77.943296,
+ "enc_layers": 6,
+ "dec_layers": 6,
+ "heads": 8,
+ "d_model": 512,
+ "src_toks": [
+  "¨xThe",
+  "¨xcat",
+  "¨xsat",
+  "¨xon",
+  "¨xthe",
+  "¨xmat",
+  "¨x",
+  ".",
+  "</s>"
+ ],
+ "tgt_toks": [
+  "<pad>",
+  "¨x",
+  "Ã¨",
+  "×øÔÚ",
+  "µæ",
+  "×Ó",
+  "ÉÏ",
+  "</s>"
+ ],
+ "alignment_shape": [
+  1,
+  9
+ ]
+}

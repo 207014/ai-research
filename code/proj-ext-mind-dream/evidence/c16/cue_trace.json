@@ -1,0 +1,221 @@
+{
+  "scope": "frozen diagnostic; same nuisance, time, text and fixed actions; only early cue changes; predicted margins not counterfactual outcomes",
+  "step": 130640,
+  "checkpoint": {
+    "path": "D:\\通用智能\u5e7b\u68a6\\work\\c16\\subject_130640.json",
+    "sha256": "b316f1d02d376a427ba0a66d8e8b6a7dbc636c013aaa01c334368a4f1bbfa210",
+    "bytes": 1188088167
+  },
+  "pairs": 16,
+  "phases": [
+    "cue",
+    "noise1",
+    "noise2",
+    "query"
+  ],
+  "median_state_linf": [
+    0.05152696017694414,
+    0.022032988697968325,
+    0.007340667067890494,
+    0.008390132132257797
+  ],
+  "query_sign_flips": 0,
+  "margins_range": [
+    0.0025545304643003613,
+    0.0029593834991758555
+  ],
+  "rows": [
+    {
+      "block": "diagnostic_after_course:91018:3",
+      "instruction": 1,
+      "state_linf_by_phase": [
+        0.05152696017694414,
+        0.014972552173563525,
+        0.007998122214057157,
+        0.009461426748597554
+      ],
+      "margin_minus": 0.002665021601823553,
+      "margin_plus": 0.0026678242693554816
+    },
+    {
+      "block": "diagnostic_after_course:91018:4",
+      "instruction": -1,
+      "state_linf_by_phase": [
+        0.05152696017694414,
+        0.035851785214108256,
+        0.015771840435217732,
+        0.017727815469629732
+      ],
+      "margin_minus": 0.0026478841748980714,
+      "margin_plus": 0.002652433589652739
+    },
+    {
+      "block": "diagnostic_after_course:91018:7",
+      "instruction": -1,
+      "state_linf_by_phase": [
+        0.05152696017694414,
+        0.012049375123694528,
+        0.0057067516564333065,
+        0.00645429742037712
+      ],
+      "margin_minus": 0.0025742602489848276,
+      "margin_plus": 0.002576404420819231
+    },
+    {
+      "block": "diagnostic_after_course:91018:2",
+      "instruction": 1,
+      "state_linf_by_phase": [
+        0.05152696017694414,
+        0.028032605618806383,
+        0.013946160446583256,
+        0.016488353913862067
+      ],
+      "margin_minus": 0.002818650904341198,
+      "margin_plus": 0.002822619550813893
+    },
+    {
+      "block": "diagnostic_after_course:91018:1",
+      "instruction": -1,
+      "state_linf_by_phase": [
+        0.05152696017694414,
+        0.021562335721664883,
+        0.006312737028611015,
+        0.007745288524052846
+      ],
+      "margin_minus": 0.0026992491670356916,
+      "margin_plus": 0.0027018497803245195
+    },
+    {
+      "block": "diagnostic_after_course:91018:7",
+      "instruction": 1,
+      "state_linf_by_phase": [
+        0.05152696017694414,
+        0.012049375123694528,
+        0.0057067516564333065,
+        0.006952755923711598
+      ],
+      "margin_minus": 0.002695800042317592,
+      "margin_plus": 0.0026983711378175262
+    },
+    {
+      "block": "diagnostic_after_course:91018:3",
+      "instruction": -1,
+      "state_linf_by_phase": [
+        0.05152696017694414,
+        0.014972552173563525,
+        0.007998122214057157,
+        0.008727909764292663
+      ],
+      "margin_minus": 0.0025545304643003613,
+      "margin_plus": 0.0025569097083426723
+    },
+    {
+      "block": "diagnostic_after_course:91018:6",
+      "instruction": -1,
+      "state_linf_by_phase": [
+        0.05152696017694414,
+        0.01798984545373561,
+        0.003935379652611148,
+        0.004825421496380197
+      ],
+      "margin_minus": 0.0027692374365516984,
+      "margin_plus": 0.002770942427128456
+    },
+    {
+      "block": "diagnostic_after_course:91018:6",
+      "instruction": 1,
+      "state_linf_by_phase": [
+        0.05152696017694414,
+        0.01798984545373561,
+        0.003935379652611148,
+        0.0047434506720889225
+      ],
+      "margin_minus": 0.0029207761281073684,
+      "margin_plus": 0.002922458441329344
+    },
+    {
+      "block": "diagnostic_after_course:91018:4",
+      "instruction": 1,
+      "state_linf_by_phase": [
+        0.05152696017694414,
+        0.035851785214108256,
+        0.015771840435217732,
+        0.01864912810629065
+      ],
+      "margin_minus": 0.0027878414916887723,
+      "margin_plus": 0.0027927216977115046
+    },
+    {
+      "block": "diagnostic_after_course:91018:1",
+      "instruction": 1,
+      "state_linf_by_phase": [
+        0.05152696017694414,
+        0.021562335721664883,
+        0.006312737028611015,
+        0.007854380123790028
+      ],
+      "margin_minus": 0.002848290932201021,
+      "margin_plus": 0.0028510289901911984
+    },
+    {
+      "block": "diagnostic_after_course:91018:0",
+      "instruction": -1,
+      "state_linf_by_phase": [
+        0.05152696017694414,
+        0.04382706497639488,
+        0.011304499993383565,
+        0.013481176476701648
+      ],
+      "margin_minus": 0.0028045973374734093,
+      "margin_plus": 0.002807563882397196
+    },
+    {
+      "block": "diagnostic_after_course:91018:5",
+      "instruction": 1,
+      "state_linf_by_phase": [
+        0.05152696017694414,
+        0.022503641674271768,
+        0.006683211921723831,
+        0.00805235450022293
+      ],
+      "margin_minus": 0.002828759345409937,
+      "margin_plus": 0.002831370759788822
+    },
+    {
+      "block": "diagnostic_after_course:91018:0",
+      "instruction": 1,
+      "state_linf_by_phase": [
+        0.05152696017694414,
+        0.04382706497639488,
+        0.011304499993383565,
+        0.01346714938244202
+      ],
+      "margin_minus": 0.00295649554338901,
+      "margin_plus": 0.0029593834991758555
+    },
+    {
+      "block": "diagnostic_after_course:91018:5",
+      "instruction": -1,
+      "state_linf_by_phase": [
+        0.05152696017694414,
+        0.022503641674271768,
+        0.006683211921723831,
+        0.008018465916598105
+      ],
+      "margin_minus": 0.0026846376487296986,
+      "margin_plus": 0.0026871088930595505
+    },
+    {
+      "block": "diagnostic_after_course:91018:2",
+      "instruction": -1,
+      "state_linf_by_phase": [
+        0.05152696017694414,
+        0.028032605618806383,
+        0.013946160446583256,
+        0.015348418763340421
+      ],
+      "margin_minus": 0.0026719037669830914,
+      "margin_plus": 0.0026756328412299163
+    }
+  ]
+}

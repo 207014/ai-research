@@ -1,0 +1,27 @@
+{
+  "gate": "A124_HEX7_kappa3_objective_corotation_strict_identity",
+  "scope": "identity/enclosure acceptance only; no kappa3 sign conclusion, morphology run, division, learning, training, or parameter scan",
+  "errors": {
+    "spin_enclosure_error": 9.815822137728763e-17,
+    "orientation_tensor_enclosure_error": 1.3877787807814457e-17,
+    "orientation_fast_forcing_outside_interval": 1.1203027437642579e-16,
+    "orientation_runtime_resource_abs": 1.1203027437642579e-16,
+    "orientation_trace_abs": 0.0,
+    "runtime_roundoff_bound": 7.275957614183426e-12
+  },
+  "derived": {
+    "spin_operator_norm_upper_decimal": 0.8819171036881969,
+    "spin_operator_norm_upper_exact_numerator": 644461645515213698404234366860718489802343883145,
+    "spin_operator_norm_upper_exact_denominator": 730750818665451459101842416358141509827966271488
+  },
+  "checks": {
+    "strict_spin_intervals_enclose_runtime_first_spin": true,
+    "strict_orientation_tensor_encloses_runtime_commutator": true,
+    "orientation_commutator_trace_free": true,
+    "strict_orientation_fast_forcing_matches_runtime": true,
+    "orientation_has_no_direct_resource_forcing": true,
+    "derived_spin_operator_norm_below_one": true,
+    "extended_checkpoint_exact_roundtrip": true
+  },
+  "passed": true
+}

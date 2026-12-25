@@ -1,0 +1,11 @@
+{
+  "schema": "v5-dual-register-delta-e/1",
+  "samples": 500,
+  "e_cond": 0.0,
+  "e_marg": 0.6286584783792496,
+  "e_marg_world": 0.6365141682948128,
+  "delta_e": 0.6286584783792496,
+  "delta_ratio": 0.9876582638582765,
+  "sanity": true,
+  "passed": true
+}

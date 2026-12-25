@@ -1,0 +1,47 @@
+{
+  "schema": "v5-reachability-acceptance/1",
+  "date": "2026-10-30",
+  "protocol": "docs/CANONICAL_REACHABILITY_PROTOCOL.md",
+  "config": "tools/canonical.json",
+  "command": "python -X utf8 tools/v5_reachability_acceptance.py",
+  "status": "failed_overall_wc_equal",
+  "main": [
+    {"seed": 1, "seen": 1.0, "heldout": 1.0},
+    {"seed": 2, "seen": 1.0, "heldout": 1.0},
+    {"seed": 3, "seen": 1.0, "heldout": 1.0}
+  ],
+  "main_pass": true,
+  "ablations": {
+    "no_cond_trace": {
+      "heldout": [0.25, 0.0, 0.25],
+      "drop": [0.75, 1.0, 0.75],
+      "pass_2of3": true
+    },
+    "wc_zero": {
+      "heldout": [0.25, 0.25, 0.25],
+      "drop": [0.75, 0.75, 0.75],
+      "pass_2of3": true
+    },
+    "wc_equal": {
+      "heldout": [1.0, 1.0, 1.0],
+      "drop": [0.0, 0.0, 0.0],
+      "pass_2of3": false
+    },
+    "trace_only": {
+      "heldout": [0.5, 0.5, 0.75],
+      "drop": [0.5, 0.5, 0.25],
+      "pass_2of3": true
+    }
+  },
+  "passed": false,
+  "interpretation": {
+    "main_learned": true,
+    "conductance_necessary": true,
+    "trace_alone_insufficient": true,
+    "wc_heterogeneity_necessary": false,
+    "overall": "main and three ablations pass; W_c column-equalization does not drop. Overall pre-registered acceptance fails.",
+    "no_tuning": true,
+    "no_rerun": true
+  },
+  "next": "do not claim W_c heterogeneity necessity; either accept boundary or design a task where H dimensions must differ"
+}

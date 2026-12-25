@@ -1,0 +1,39 @@
+{
+  "schema": "v5-neuron-trace-validation/1",
+  "date": "2026-10-29",
+  "protocol": "docs/NEURON_TRACE_READOUT_VALIDATION_PROTOCOL.md",
+  "command": "python -X utf8 tools/v5_neuron_trace_validation.py",
+  "status": "passed",
+  "design": {
+    "structure": "z_t = [sparse_code(h_t), P * vec(eW_t,eR_t)]",
+    "isolation": "R=0, lr_input=0, lr_recurrent=0; only readout learns",
+    "task": "t1 cue, t2 zero, t3 zero; output cue",
+    "train_episodes": 5000,
+    "eval_episodes": 128
+  },
+  "results": [
+    {"seed": 1, "on_top1": 0.875, "off_top1": 0.125,
+     "on_coverage": 1.0, "on_readout_norm_p99": 0.2532628491520882,
+     "on_trace_norm_mean": 0.012947612091408869, "all_pass": true},
+    {"seed": 2, "on_top1": 1.0, "off_top1": 0.125,
+     "on_coverage": 1.0, "on_readout_norm_p99": 0.27826474845409394,
+     "on_trace_norm_mean": 0.012283016607506188, "all_pass": true},
+    {"seed": 3, "on_top1": 0.875, "off_top1": 0.125,
+     "on_coverage": 1.0, "on_readout_norm_p99": 0.25554118484252653,
+     "on_trace_norm_mean": 0.012790589902214917, "all_pass": true}
+  ],
+  "pass_count": 3,
+  "passed": true,
+  "checks": {
+    "on_top1_ge_0.80": true,
+    "off_top1_le_0.25": true,
+    "coverage_ge_0.90": true,
+    "readout_norm_p99_lt_10": true
+  },
+  "interpretation": {
+    "proves": "资格迹投影可以把第 1 步 cue 带到第 3 步输出；关闭资格迹时无 cue 通路",
+    "does_not_prove": "隐藏层突触调制的延迟信用（本验证冻结了 W/R 学习）",
+    "no_tuning": true,
+    "no_rerun": true
+  }
+}

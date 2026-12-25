@@ -1,0 +1,50 @@
+{
+  "question": "How many dimensions does an instruction-induced behaviour shift occupy?",
+  "role": "Measuring instrument only. The solution is to write directions into life's weights and verify with life's own forward pass; prompts are not the deliverable.",
+  "probe_layer": 38,
+  "alignment": {
+    "best_offset": 17,
+    "relative_l2_at_best": 0.6014932614080842,
+    "next_best_offsets": [
+      [
+        16,
+        0.8796427373209816
+      ],
+      [
+        15,
+        0.960888805666788
+      ],
+      [
+        14,
+        0.9728726991120912
+      ]
+    ]
+  },
+  "residual_shift": {
+    "relative_l2_vs_raw": 0.6014932614080842,
+    "constant_direction_energy_share": 0.07863985551668533,
+    "samples": 470,
+    "columns": 8192,
+    "sample_limited": true,
+    "rank_99": 421,
+    "rank_999": 464,
+    "rank_9999": 470,
+    "energy_share_top_1": 0.09578166040776445,
+    "energy_share_top_10": 0.3028711998798317,
+    "energy_share_top_50": 0.5600420355694115,
+    "energy_share_top_100": 0.7028717134527043
+  },
+  "logit_shift": {
+    "samples": 256,
+    "columns": 248320,
+    "sample_limited": true,
+    "rank_99": 239,
+    "rank_999": 254,
+    "rank_9999": 256,
+    "energy_share_top_1": 0.11161735446108743,
+    "energy_share_top_10": 0.3211898309913463,
+    "energy_share_top_50": 0.5947445030117229,
+    "energy_share_top_100": 0.774972125500503
+  },
+  "note": "Ranks are capped by the sample count, so read the energy shares rather than the rank. A large constant_direction_energy_share means one fixed direction explains most of the shift, which is the cheapest case to write into weights."
+}

@@ -1,0 +1,160 @@
+{"idx":0,"name":"hc_mixed-0","ne":[2048,110,1,1],"file":"00000_hc_mixed_0.f32"}
+{"idx":1,"name":"attn_output-0","ne":[128,32,110,1],"file":"00001_attn_output_0.f32"}
+{"idx":2,"name":"hc_mixed-0","ne":[2048,110,1,1],"file":"00002_hc_mixed_0.f32"}
+{"idx":3,"name":"hc_mixed-0 (reshaped)","ne":[2048,1,110,1],"file":"00003_hc_mixed_0__reshaped_.f32"}
+{"idx":4,"name":"hc_mixed-1","ne":[2048,110,1,1],"file":"00004_hc_mixed_1.f32"}
+{"idx":5,"name":"attn_output-1","ne":[128,32,110,1],"file":"00005_attn_output_1.f32"}
+{"idx":6,"name":"hc_mixed-1","ne":[2048,110,1,1],"file":"00006_hc_mixed_1.f32"}
+{"idx":7,"name":"hc_mixed-1 (reshaped)","ne":[2048,1,110,1],"file":"00007_hc_mixed_1__reshaped_.f32"}
+{"idx":8,"name":"hc_mixed-2","ne":[2048,110,1,1],"file":"00008_hc_mixed_2.f32"}
+{"idx":9,"name":"attn_output-2","ne":[128,32,110,1],"file":"00009_attn_output_2.f32"}
+{"idx":10,"name":"hc_mixed-2","ne":[2048,110,1,1],"file":"00010_hc_mixed_2.f32"}
+{"idx":11,"name":"hc_mixed-2 (reshaped)","ne":[2048,1,110,1],"file":"00011_hc_mixed_2__reshaped_.f32"}
+{"idx":12,"name":"hc_mixed-3","ne":[2048,110,1,1],"file":"00012_hc_mixed_3.f32"}
+{"idx":13,"name":"attn_output-3","ne":[2048,110,1,1],"file":"00013_attn_output_3.f32"}
+{"idx":14,"name":"hc_mixed-3","ne":[2048,110,1,1],"file":"00014_hc_mixed_3.f32"}
+{"idx":15,"name":"hc_mixed-3 (reshaped)","ne":[2048,1,110,1],"file":"00015_hc_mixed_3__reshaped_.f32"}
+{"idx":16,"name":"hc_mixed-4","ne":[2048,110,1,1],"file":"00016_hc_mixed_4.f32"}
+{"idx":17,"name":"attn_output-4","ne":[128,32,110,1],"file":"00017_attn_output_4.f32"}
+{"idx":18,"name":"hc_mixed-4","ne":[2048,110,1,1],"file":"00018_hc_mixed_4.f32"}
+{"idx":19,"name":"hc_mixed-4 (reshaped)","ne":[2048,1,110,1],"file":"00019_hc_mixed_4__reshaped_.f32"}
+{"idx":20,"name":"hc_mixed-5","ne":[2048,110,1,1],"file":"00020_hc_mixed_5.f32"}
+{"idx":21,"name":"attn_output-5","ne":[128,32,110,1],"file":"00021_attn_output_5.f32"}
+{"idx":22,"name":"hc_mixed-5","ne":[2048,110,1,1],"file":"00022_hc_mixed_5.f32"}
+{"idx":23,"name":"hc_mixed-5 (reshaped)","ne":[2048,1,110,1],"file":"00023_hc_mixed_5__reshaped_.f32"}
+{"idx":24,"name":"hc_mixed-6","ne":[2048,110,1,1],"file":"00024_hc_mixed_6.f32"}
+{"idx":25,"name":"attn_output-6","ne":[128,32,110,1],"file":"00025_attn_output_6.f32"}
+{"idx":26,"name":"hc_mixed-6","ne":[2048,110,1,1],"file":"00026_hc_mixed_6.f32"}
+{"idx":27,"name":"hc_mixed-6 (reshaped)","ne":[2048,1,110,1],"file":"00027_hc_mixed_6__reshaped_.f32"}
+{"idx":28,"name":"hc_mixed-7","ne":[2048,110,1,1],"file":"00028_hc_mixed_7.f32"}
+{"idx":29,"name":"attn_output-7","ne":[2048,110,1,1],"file":"00029_attn_output_7.f32"}
+{"idx":30,"name":"hc_mixed-7","ne":[2048,110,1,1],"file":"00030_hc_mixed_7.f32"}
+{"idx":31,"name":"hc_mixed-7 (reshaped)","ne":[2048,1,110,1],"file":"00031_hc_mixed_7__reshaped_.f32"}
+{"idx":32,"name":"hc_mixed-8","ne":[2048,110,1,1],"file":"00032_hc_mixed_8.f32"}
+{"idx":33,"name":"attn_output-8","ne":[128,32,110,1],"file":"00033_attn_output_8.f32"}
+{"idx":34,"name":"hc_mixed-8","ne":[2048,110,1,1],"file":"00034_hc_mixed_8.f32"}
+{"idx":35,"name":"hc_mixed-8 (reshaped)","ne":[2048,1,110,1],"file":"00035_hc_mixed_8__reshaped_.f32"}
+{"idx":36,"name":"hc_mixed-9","ne":[2048,110,1,1],"file":"00036_hc_mixed_9.f32"}
+{"idx":37,"name":"attn_output-9","ne":[128,32,110,1],"file":"00037_attn_output_9.f32"}
+{"idx":38,"name":"hc_mixed-9","ne":[2048,110,1,1],"file":"00038_hc_mixed_9.f32"}
+{"idx":39,"name":"hc_mixed-9 (reshaped)","ne":[2048,1,110,1],"file":"00039_hc_mixed_9__reshaped_.f32"}
+{"idx":40,"name":"hc_mixed-10","ne":[2048,110,1,1],"file":"00040_hc_mixed_10.f32"}
+{"idx":41,"name":"attn_output-10","ne":[128,32,110,1],"file":"00041_attn_output_10.f32"}
+{"idx":42,"name":"hc_mixed-10","ne":[2048,110,1,1],"file":"00042_hc_mixed_10.f32"}
+{"idx":43,"name":"hc_mixed-10 (reshaped)","ne":[2048,1,110,1],"file":"00043_hc_mixed_10__reshaped_.f32"}
+{"idx":44,"name":"hc_mixed-11","ne":[2048,110,1,1],"file":"00044_hc_mixed_11.f32"}
+{"idx":45,"name":"attn_output-11","ne":[2048,110,1,1],"file":"00045_attn_output_11.f32"}
+{"idx":46,"name":"hc_mixed-11","ne":[2048,110,1,1],"file":"00046_hc_mixed_11.f32"}
+{"idx":47,"name":"hc_mixed-11 (reshaped)","ne":[2048,1,110,1],"file":"00047_hc_mixed_11__reshaped_.f32"}
+{"idx":48,"name":"hc_mixed-12","ne":[2048,110,1,1],"file":"00048_hc_mixed_12.f32"}
+{"idx":49,"name":"attn_output-12","ne":[128,32,110,1],"file":"00049_attn_output_12.f32"}
+{"idx":50,"name":"hc_mixed-12","ne":[2048,110,1,1],"file":"00050_hc_mixed_12.f32"}
+{"idx":51,"name":"hc_mixed-12 (reshaped)","ne":[2048,1,110,1],"file":"00051_hc_mixed_12__reshaped_.f32"}
+{"idx":52,"name":"hc_mixed-13","ne":[2048,110,1,1],"file":"00052_hc_mixed_13.f32"}
+{"idx":53,"name":"attn_output-13","ne":[128,32,110,1],"file":"00053_attn_output_13.f32"}
+{"idx":54,"name":"hc_mixed-13","ne":[2048,110,1,1],"file":"00054_hc_mixed_13.f32"}
+{"idx":55,"name":"hc_mixed-13 (reshaped)","ne":[2048,1,110,1],"file":"00055_hc_mixed_13__reshaped_.f32"}
+{"idx":56,"name":"hc_mixed-14","ne":[2048,110,1,1],"file":"00056_hc_mixed_14.f32"}
+{"idx":57,"name":"attn_output-14","ne":[128,32,110,1],"file":"00057_attn_output_14.f32"}
+{"idx":58,"name":"hc_mixed-14","ne":[2048,110,1,1],"file":"00058_hc_mixed_14.f32"}
+{"idx":59,"name":"hc_mixed-14 (reshaped)","ne":[2048,1,110,1],"file":"00059_hc_mixed_14__reshaped_.f32"}
+{"idx":60,"name":"hc_mixed-15","ne":[2048,110,1,1],"file":"00060_hc_mixed_15.f32"}
+{"idx":61,"name":"attn_output-15","ne":[2048,110,1,1],"file":"00061_attn_output_15.f32"}
+{"idx":62,"name":"hc_mixed-15","ne":[2048,110,1,1],"file":"00062_hc_mixed_15.f32"}
+{"idx":63,"name":"hc_mixed-15 (reshaped)","ne":[2048,1,110,1],"file":"00063_hc_mixed_15__reshaped_.f32"}
+{"idx":64,"name":"hc_mixed-16","ne":[2048,110,1,1],"file":"00064_hc_mixed_16.f32"}
+{"idx":65,"name":"attn_output-16","ne":[128,32,110,1],"file":"00065_attn_output_16.f32"}
+{"idx":66,"name":"hc_mixed-16","ne":[2048,110,1,1],"file":"00066_hc_mixed_16.f32"}
+{"idx":67,"name":"hc_mixed-16 (reshaped)","ne":[2048,1,110,1],"file":"00067_hc_mixed_16__reshaped_.f32"}
+{"idx":68,"name":"hc_mixed-17","ne":[2048,110,1,1],"file":"00068_hc_mixed_17.f32"}
+{"idx":69,"name":"attn_output-17","ne":[128,32,110,1],"file":"00069_attn_output_17.f32"}
+{"idx":70,"name":"hc_mixed-17","ne":[2048,110,1,1],"file":"00070_hc_mixed_17.f32"}
+{"idx":71,"name":"hc_mixed-17 (reshaped)","ne":[2048,1,110,1],"file":"00071_hc_mixed_17__reshaped_.f32"}
+{"idx":72,"name":"hc_mixed-18","ne":[2048,110,1,1],"file":"00072_hc_mixed_18.f32"}
+{"idx":73,"name":"attn_output-18","ne":[128,32,110,1],"file":"00073_attn_output_18.f32"}
+{"idx":74,"name":"hc_mixed-18","ne":[2048,110,1,1],"file":"00074_hc_mixed_18.f32"}
+{"idx":75,"name":"hc_mixed-18 (reshaped)","ne":[2048,1,110,1],"file":"00075_hc_mixed_18__reshaped_.f32"}
+{"idx":76,"name":"hc_mixed-19","ne":[2048,110,1,1],"file":"00076_hc_mixed_19.f32"}
+{"idx":77,"name":"attn_output-19","ne":[2048,110,1,1],"file":"00077_attn_output_19.f32"}
+{"idx":78,"name":"hc_mixed-19","ne":[2048,110,1,1],"file":"00078_hc_mixed_19.f32"}
+{"idx":79,"name":"hc_mixed-19 (reshaped)","ne":[2048,1,110,1],"file":"00079_hc_mixed_19__reshaped_.f32"}
+{"idx":80,"name":"hc_mixed-20","ne":[2048,110,1,1],"file":"00080_hc_mixed_20.f32"}
+{"idx":81,"name":"attn_output-20","ne":[128,32,110,1],"file":"00081_attn_output_20.f32"}
+{"idx":82,"name":"hc_mixed-20","ne":[2048,110,1,1],"file":"00082_hc_mixed_20.f32"}
+{"idx":83,"name":"hc_mixed-20 (reshaped)","ne":[2048,1,110,1],"file":"00083_hc_mixed_20__reshaped_.f32"}
+{"idx":84,"name":"hc_mixed-21","ne":[2048,110,1,1],"file":"00084_hc_mixed_21.f32"}
+{"idx":85,"name":"attn_output-21","ne":[128,32,110,1],"file":"00085_attn_output_21.f32"}
+{"idx":86,"name":"hc_mixed-21","ne":[2048,110,1,1],"file":"00086_hc_mixed_21.f32"}
+{"idx":87,"name":"hc_mixed-21 (reshaped)","ne":[2048,1,110,1],"file":"00087_hc_mixed_21__reshaped_.f32"}
+{"idx":88,"name":"hc_mixed-22","ne":[2048,110,1,1],"file":"00088_hc_mixed_22.f32"}
+{"idx":89,"name":"attn_output-22","ne":[128,32,110,1],"file":"00089_attn_output_22.f32"}
+{"idx":90,"name":"hc_mixed-22","ne":[2048,110,1,1],"file":"00090_hc_mixed_22.f32"}
+{"idx":91,"name":"hc_mixed-22 (reshaped)","ne":[2048,1,110,1],"file":"00091_hc_mixed_22__reshaped_.f32"}
+{"idx":92,"name":"hc_mixed-23","ne":[2048,110,1,1],"file":"00092_hc_mixed_23.f32"}
+{"idx":93,"name":"attn_output-23","ne":[2048,110,1,1],"file":"00093_attn_output_23.f32"}
+{"idx":94,"name":"hc_mixed-23","ne":[2048,110,1,1],"file":"00094_hc_mixed_23.f32"}
+{"idx":95,"name":"hc_mixed-23 (reshaped)","ne":[2048,1,110,1],"file":"00095_hc_mixed_23__reshaped_.f32"}
+{"idx":96,"name":"hc_mixed-24","ne":[2048,110,1,1],"file":"00096_hc_mixed_24.f32"}
+{"idx":97,"name":"attn_output-24","ne":[128,32,110,1],"file":"00097_attn_output_24.f32"}
+{"idx":98,"name":"hc_mixed-24","ne":[2048,110,1,1],"file":"00098_hc_mixed_24.f32"}
+{"idx":99,"name":"hc_mixed-24 (reshaped)","ne":[2048,1,110,1],"file":"00099_hc_mixed_24__reshaped_.f32"}
+{"idx":100,"name":"hc_mixed-25","ne":[2048,110,1,1],"file":"00100_hc_mixed_25.f32"}
+{"idx":101,"name":"attn_output-25","ne":[128,32,110,1],"file":"00101_attn_output_25.f32"}
+{"idx":102,"name":"hc_mixed-25","ne":[2048,110,1,1],"file":"00102_hc_mixed_25.f32"}
+{"idx":103,"name":"hc_mixed-25 (reshaped)","ne":[2048,1,110,1],"file":"00103_hc_mixed_25__reshaped_.f32"}
+{"idx":104,"name":"hc_mixed-26","ne":[2048,110,1,1],"file":"00104_hc_mixed_26.f32"}
+{"idx":105,"name":"attn_output-26","ne":[128,32,110,1],"file":"00105_attn_output_26.f32"}
+{"idx":106,"name":"hc_mixed-26","ne":[2048,110,1,1],"file":"00106_hc_mixed_26.f32"}
+{"idx":107,"name":"hc_mixed-26 (reshaped)","ne":[2048,1,110,1],"file":"00107_hc_mixed_26__reshaped_.f32"}
+{"idx":108,"name":"hc_mixed-27","ne":[2048,110,1,1],"file":"00108_hc_mixed_27.f32"}
+{"idx":109,"name":"attn_output-27","ne":[2048,110,1,1],"file":"00109_attn_output_27.f32"}
+{"idx":110,"name":"hc_mixed-27","ne":[2048,110,1,1],"file":"00110_hc_mixed_27.f32"}
+{"idx":111,"name":"hc_mixed-27 (reshaped)","ne":[2048,1,110,1],"file":"00111_hc_mixed_27__reshaped_.f32"}
+{"idx":112,"name":"hc_mixed-28","ne":[2048,110,1,1],"file":"00112_hc_mixed_28.f32"}
+{"idx":113,"name":"attn_output-28","ne":[128,32,110,1],"file":"00113_attn_output_28.f32"}
+{"idx":114,"name":"hc_mixed-28","ne":[2048,110,1,1],"file":"00114_hc_mixed_28.f32"}
+{"idx":115,"name":"hc_mixed-28 (reshaped)","ne":[2048,1,110,1],"file":"00115_hc_mixed_28__reshaped_.f32"}
+{"idx":116,"name":"hc_mixed-29","ne":[2048,110,1,1],"file":"00116_hc_mixed_29.f32"}
+{"idx":117,"name":"attn_output-29","ne":[128,32,110,1],"file":"00117_attn_output_29.f32"}
+{"idx":118,"name":"hc_mixed-29","ne":[2048,110,1,1],"file":"00118_hc_mixed_29.f32"}
+{"idx":119,"name":"hc_mixed-29 (reshaped)","ne":[2048,1,110,1],"file":"00119_hc_mixed_29__reshaped_.f32"}
+{"idx":120,"name":"hc_mixed-30","ne":[2048,110,1,1],"file":"00120_hc_mixed_30.f32"}
+{"idx":121,"name":"attn_output-30","ne":[128,32,110,1],"file":"00121_attn_output_30.f32"}
+{"idx":122,"name":"hc_mixed-30","ne":[2048,110,1,1],"file":"00122_hc_mixed_30.f32"}
+{"idx":123,"name":"hc_mixed-30 (reshaped)","ne":[2048,1,110,1],"file":"00123_hc_mixed_30__reshaped_.f32"}
+{"idx":124,"name":"hc_mixed-31","ne":[2048,110,1,1],"file":"00124_hc_mixed_31.f32"}
+{"idx":125,"name":"attn_output-31","ne":[2048,110,1,1],"file":"00125_attn_output_31.f32"}
+{"idx":126,"name":"hc_mixed-31","ne":[2048,110,1,1],"file":"00126_hc_mixed_31.f32"}
+{"idx":127,"name":"hc_mixed-31 (reshaped)","ne":[2048,1,110,1],"file":"00127_hc_mixed_31__reshaped_.f32"}
+{"idx":128,"name":"hc_mixed-32","ne":[2048,110,1,1],"file":"00128_hc_mixed_32.f32"}
+{"idx":129,"name":"attn_output-32","ne":[128,32,110,1],"file":"00129_attn_output_32.f32"}
+{"idx":130,"name":"hc_mixed-32","ne":[2048,110,1,1],"file":"00130_hc_mixed_32.f32"}
+{"idx":131,"name":"hc_mixed-32 (reshaped)","ne":[2048,1,110,1],"file":"00131_hc_mixed_32__reshaped_.f32"}
+{"idx":132,"name":"hc_mixed-33","ne":[2048,110,1,1],"file":"00132_hc_mixed_33.f32"}
+{"idx":133,"name":"attn_output-33","ne":[128,32,110,1],"file":"00133_attn_output_33.f32"}
+{"idx":134,"name":"hc_mixed-33","ne":[2048,110,1,1],"file":"00134_hc_mixed_33.f32"}
+{"idx":135,"name":"hc_mixed-33 (reshaped)","ne":[2048,1,110,1],"file":"00135_hc_mixed_33__reshaped_.f32"}
+{"idx":136,"name":"hc_mixed-34","ne":[2048,110,1,1],"file":"00136_hc_mixed_34.f32"}
+{"idx":137,"name":"attn_output-34","ne":[128,32,110,1],"file":"00137_attn_output_34.f32"}
+{"idx":138,"name":"hc_mixed-34","ne":[2048,110,1,1],"file":"00138_hc_mixed_34.f32"}
+{"idx":139,"name":"hc_mixed-34 (reshaped)","ne":[2048,1,110,1],"file":"00139_hc_mixed_34__reshaped_.f32"}
+{"idx":140,"name":"hc_mixed-35","ne":[2048,110,1,1],"file":"00140_hc_mixed_35.f32"}
+{"idx":141,"name":"attn_output-35","ne":[2048,110,1,1],"file":"00141_attn_output_35.f32"}
+{"idx":142,"name":"hc_mixed-35","ne":[2048,110,1,1],"file":"00142_hc_mixed_35.f32"}
+{"idx":143,"name":"hc_mixed-35 (reshaped)","ne":[2048,1,110,1],"file":"00143_hc_mixed_35__reshaped_.f32"}
+{"idx":144,"name":"hc_mixed-36","ne":[2048,110,1,1],"file":"00144_hc_mixed_36.f32"}
+{"idx":145,"name":"attn_output-36","ne":[128,32,110,1],"file":"00145_attn_output_36.f32"}
+{"idx":146,"name":"hc_mixed-36","ne":[2048,110,1,1],"file":"00146_hc_mixed_36.f32"}
+{"idx":147,"name":"hc_mixed-36 (reshaped)","ne":[2048,1,110,1],"file":"00147_hc_mixed_36__reshaped_.f32"}
+{"idx":148,"name":"hc_mixed-37","ne":[2048,110,1,1],"file":"00148_hc_mixed_37.f32"}
+{"idx":149,"name":"attn_output-37","ne":[128,32,110,1],"file":"00149_attn_output_37.f32"}
+{"idx":150,"name":"hc_mixed-37","ne":[2048,110,1,1],"file":"00150_hc_mixed_37.f32"}
+{"idx":151,"name":"hc_mixed-37 (reshaped)","ne":[2048,1,110,1],"file":"00151_hc_mixed_37__reshaped_.f32"}
+{"idx":152,"name":"hc_mixed-38","ne":[2048,110,1,1],"file":"00152_hc_mixed_38.f32"}
+{"idx":153,"name":"attn_output-38","ne":[128,32,110,1],"file":"00153_attn_output_38.f32"}
+{"idx":154,"name":"hc_mixed-38","ne":[2048,110,1,1],"file":"00154_hc_mixed_38.f32"}
+{"idx":155,"name":"hc_mixed-38 (reshaped)","ne":[2048,1,110,1],"file":"00155_hc_mixed_38__reshaped_.f32"}
+{"idx":156,"name":"hc_mixed-39","ne":[2048,110,1,1],"file":"00156_hc_mixed_39.f32"}
+{"idx":157,"name":"attn_output-39","ne":[2048,110,1,1],"file":"00157_attn_output_39.f32"}
+{"idx":158,"name":"hc_mixed-39","ne":[2048,1,1,1],"file":"00158_hc_mixed_39.f32"}
+{"idx":159,"name":"hc_mixed-39 (reshaped)","ne":[2048,1,1,1],"file":"00159_hc_mixed_39__reshaped_.f32"}

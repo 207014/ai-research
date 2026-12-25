@@ -1,0 +1,24 @@
+{
+  "gate": "A124_objective_mixed_corotation_identity",
+  "scope": "THEORY §39.4/§39.7 derivative identity only; no kappa_3 sign or morphology result",
+  "compression_witness_radius": 0.99658203125,
+  "errors": {
+    "mixed_S_transport_vs_OmegaX_H": 3.469446951953614e-18,
+    "mixed_P_transport_vs_OmegaY_P": 1.103631422054167e-18,
+    "H3R_first_spin_zero": 1.3156029238980203e-16,
+    "H3R_UP_channel_zero": 1.421955898974459e-17,
+    "US_trace_zero": 0.0,
+    "UP_trace_zero": 0.0,
+    "US_norm_nonzero": 0.04078983107609864,
+    "derived_roundoff_bound": 1.4551915228366852e-11
+  },
+  "checks": {
+    "DHD_P_Sdot_equals_commutator_OmegaX_H": true,
+    "DHD_P_Pdot_equals_commutator_OmegaY_P": true,
+    "H3R_first_spin_is_exactly_zero_up_to_roundoff": true,
+    "pre_registered_H3R_has_no_UP_channel": true,
+    "objective_mixed_transport_has_zero_trace": true,
+    "probe_induced_US_channel_is_nonzero": true
+  },
+  "passed": true
+}

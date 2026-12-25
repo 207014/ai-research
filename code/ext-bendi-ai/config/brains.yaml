@@ -1,0 +1,20 @@
+# brains.yaml -- Brain registry. 2026-10: local llama models retired (quality too low).
+# Only the online strong model is used.
+
+brains:
+  - name: deepseek-teacher
+    kind: openai-compatible-api
+    endpoint: https://opencode.ai/zen/go/v1
+    api_key_env: OPENCODE_GO_API_KEY
+    api_model: deepseek-v4.1-flash
+    capabilities:
+      max_context: 1048576
+      structured_output: false
+      interruptible: false
+    sampling_recommended:
+      temperature: 0.0
+      max_tokens: 4096
+      reasoning_effort: low  # default; -deep model id raises to high
+    fallback_to: null
+
+current: deepseek-teacher

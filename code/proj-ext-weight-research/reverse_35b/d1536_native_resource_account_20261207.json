@@ -1,0 +1,456 @@
+{
+  "schema": "psi-native-resource-account/v1",
+  "source_sha256": {
+    "model.py": "75f13413b5f10f0a25dd5c96bd41010578df30d533f693726f0240eed38e3e5f",
+    "config.py": "70a084cabba786b47ce6a9e981c899cd6985c6755ac87da840f771a1231b8855",
+    "gdn.py": "52b66d4d4b396a13fcaf5d6c29779f8cdf8de25c4c519652400df3638c9fe212",
+    "attn.py": "133a8ad5fada30cdf7539208fba7e9ed836c50f63da09e265e91e15e13534542",
+    "memory.py": "a64ebc61cd2abcb71d1f9972eb7f0fb37ca9d1c326fa5cf1163da65d181c24c5",
+    "lib.py": "9daa7b5b64c5493d76ad6909a62089b88a41d4012671a246ffbe109221b87d9b"
+  },
+  "cases": {
+    "archived_d1536_probe_config": {
+      "config": {
+        "vocab_size": 32284,
+        "d": 1536,
+        "pattern": "GGGAGGGA",
+        "heads": 8,
+        "dk": 64,
+        "dv": 64,
+        "ffn": 4608,
+        "conv_k": 4,
+        "chunk": 8,
+        "hl_base": 4.0,
+        "window_max": 128,
+        "window_train": [
+          64,
+          128,
+          256
+        ],
+        "n_sink": 1,
+        "card_dim": 256,
+        "card_q": 32.0,
+        "k_ret": 2,
+        "ret_rounds": 2,
+        "cand_m": 64,
+        "n_ident": 2,
+        "ev_fetch_cap": 16,
+        "unit_cap": 64,
+        "min_gap": 8,
+        "fan": 8,
+        "n_levels": 3,
+        "age_buckets": 24,
+        "sal_buckets": 8,
+        "gumbel_tau": 1.0,
+        "pkm_layers": [],
+        "pkm_sub": 64,
+        "pkm_heads": 2,
+        "pkm_k": 4,
+        "pkm_dq": 128,
+        "pkm_lr_mult": 4.0,
+        "pkm_explore": 0.1
+      },
+      "allocation_device": "meta",
+      "numerical_model_executed": false,
+      "parameter_count": 271159912,
+      "parameter_groups": {
+        "pos_w": 1,
+        "emb": 49588224,
+        "mem_values": 6291456,
+        "blocks.0": 25199712,
+        "blocks.1": 25199712,
+        "blocks.2": 25199712,
+        "blocks.3": 29103618,
+        "blocks.4": 25199712,
+        "blocks.5": 25199712,
+        "blocks.6": 25199712,
+        "blocks.7": 29103618,
+        "fnorm": 1536,
+        "ret_norm": 1536,
+        "wq_ret": 393216,
+        "wc_ret": 393216,
+        "wq_res": 65536,
+        "age_b": 24,
+        "sal_b": 8,
+        "lvl_b": 3,
+        "pq": 99840,
+        "mem_kv": 4919808
+      },
+      "registered_buffers_bytes": 161912,
+      "parameter_bytes_fp32": 1084639648,
+      "shared_pkm_value_parameters": 6291456,
+      "shared_pkm_value_bytes_fp32": 25165824,
+      "dense_adamw_fp32_weight_grad_two_moments_bytes": 4338558592,
+      "optimizer_scope": "All parameters trainable and dense fp32 states; excludes activations, temporaries, allocator and library. Sparse optimizers/frozen parameters require a separate count.",
+      "layers": [
+        {
+          "layer": 0,
+          "kind": "G",
+          "ffn": "SwiGLU",
+          "mac_terms": {
+            "qkv": 2359296,
+            "beta_and_decay_projection": 24576,
+            "output_gate_projection": 786432,
+            "output_projection": 786432,
+            "depthwise_conv": 6144,
+            "delta_contract_update_read": 98304,
+            "dense_swiglu": 21233664
+          },
+          "mac": 25294848
+        },
+        {
+          "layer": 1,
+          "kind": "G",
+          "ffn": "SwiGLU",
+          "mac_terms": {
+            "qkv": 2359296,
+            "beta_and_decay_projection": 24576,
+            "output_gate_projection": 786432,
+            "output_projection": 786432,
+            "depthwise_conv": 6144,
+            "delta_contract_update_read": 98304,
+            "dense_swiglu": 21233664
+          },
+          "mac": 25294848
+        },
+        {
+          "layer": 2,
+          "kind": "G",
+          "ffn": "SwiGLU",
+          "mac_terms": {
+            "qkv": 2359296,
+            "beta_and_decay_projection": 24576,
+            "output_gate_projection": 786432,
+            "output_projection": 786432,
+            "depthwise_conv": 6144,
+            "delta_contract_update_read": 98304,
+            "dense_swiglu": 21233664
+          },
+          "mac": 25294848
+        },
+        {
+          "layer": 3,
+          "kind": "A",
+          "ffn": "SwiGLU",
+          "mac_terms": {
+            "swa_projections": 3145728,
+            "swa_score_and_read": 132096,
+            "dense_swiglu": 21233664
+          },
+          "mac": 24511488
+        },
+        {
+          "layer": 4,
+          "kind": "G",
+          "ffn": "SwiGLU",
+          "mac_terms": {
+            "qkv": 2359296,
+            "beta_and_decay_projection": 24576,
+            "output_gate_projection": 786432,
+            "output_projection": 786432,
+            "depthwise_conv": 6144,
+            "delta_contract_update_read": 98304,
+            "dense_swiglu": 21233664
+          },
+          "mac": 25294848
+        },
+        {
+          "layer": 5,
+          "kind": "G",
+          "ffn": "SwiGLU",
+          "mac_terms": {
+            "qkv": 2359296,
+            "beta_and_decay_projection": 24576,
+            "output_gate_projection": 786432,
+            "output_projection": 786432,
+            "depthwise_conv": 6144,
+            "delta_contract_update_read": 98304,
+            "dense_swiglu": 21233664
+          },
+          "mac": 25294848
+        },
+        {
+          "layer": 6,
+          "kind": "G",
+          "ffn": "SwiGLU",
+          "mac_terms": {
+            "qkv": 2359296,
+            "beta_and_decay_projection": 24576,
+            "output_gate_projection": 786432,
+            "output_projection": 786432,
+            "depthwise_conv": 6144,
+            "delta_contract_update_read": 98304,
+            "dense_swiglu": 21233664
+          },
+          "mac": 25294848
+        },
+        {
+          "layer": 7,
+          "kind": "A",
+          "ffn": "SwiGLU",
+          "mac_terms": {
+            "swa_projections": 3145728,
+            "swa_score_and_read": 132096,
+            "dense_swiglu": 21233664
+          },
+          "mac": 24511488
+        }
+      ],
+      "logit_head_mac": 49588224,
+      "no_library_steady_token_mac": 250380288,
+      "mac_scope": "Batch-one token, saturated SWA window, no cross-memory plan. One multiply-accumulate counts as one MAC (about two FLOPs); excludes norm, nonlinearities, softmax/topk, indexing, copy, runtime overhead and retrieval events. Not a speed measurement.",
+      "variable_memory_work": {
+        "cross_layers": 2,
+        "slots_per_query_with_identity": 22,
+        "cross_projection_mac_per_token_per_A_layer": 4718592,
+        "cross_score_value_mac_per_attended_token_per_A_layer": 3072,
+        "shared_memkv_mac_per_plan_content_row_per_forward_call": 4718592,
+        "card_mac_per_stored_unit": 393216,
+        "query_mac_per_queried_unit": 393216,
+        "library_candidate_score_mac_per_query_per_round_per_eligible_card": 256,
+        "remark": "Retrieved row counts, padded plan sizes, identity and library size are runtime inputs; these costs cannot be hidden in a fixed token MAC total."
+      },
+      "batch_one_state": {
+        "gdn_S_and_conv_bytes_fp32": 897024,
+        "swa_KV_bytes_fp32": 1040384,
+        "swa_position_bytes_int64": 2032,
+        "pending_unit_hbuf_bytes_fp32_upper": 393216,
+        "excluded": "Episodic library, identity/cache, retrieval carry/plan, activations, allocator and host metadata."
+      },
+      "library_content_storage": {
+        "TorchLibrary_bytes_per_content_token_fp32": 6144,
+        "million_content_tokens_fp32_bytes": 6144000000,
+        "scope": "Content rows only, excluding cards/metadata/duplication; numerical int8 quantization in TorchLibrary keeps floating tensor storage."
+      },
+      "source_compute_ratio": null
+    },
+    "full_memory_d1536_budget_scenario_not_selected_checkpoint": {
+      "config": {
+        "vocab_size": 32284,
+        "d": 1536,
+        "pattern": "GGGAGGGA",
+        "heads": 8,
+        "dk": 64,
+        "dv": 64,
+        "ffn": 4608,
+        "conv_k": 4,
+        "chunk": 8,
+        "hl_base": 4.0,
+        "window_max": 512,
+        "window_train": [
+          64,
+          128,
+          256
+        ],
+        "n_sink": 1,
+        "card_dim": 256,
+        "card_q": 32.0,
+        "k_ret": 2,
+        "ret_rounds": 2,
+        "cand_m": 64,
+        "n_ident": 2,
+        "ev_fetch_cap": 16,
+        "unit_cap": 64,
+        "min_gap": 8,
+        "fan": 8,
+        "n_levels": 3,
+        "age_buckets": 24,
+        "sal_buckets": 8,
+        "gumbel_tau": 1.0,
+        "pkm_layers": [
+          2,
+          5
+        ],
+        "pkm_sub": 512,
+        "pkm_heads": 2,
+        "pkm_k": 32,
+        "pkm_dq": 128,
+        "pkm_lr_mult": 4.0,
+        "pkm_explore": 0.1
+      },
+      "allocation_device": "meta",
+      "numerical_model_executed": false,
+      "parameter_count": 635546348,
+      "parameter_groups": {
+        "pos_w": 1,
+        "emb": 49588224,
+        "mem_values": 402653184,
+        "blocks.0": 25199712,
+        "blocks.1": 25199712,
+        "blocks.2": 9212066,
+        "blocks.3": 29103618,
+        "blocks.4": 25199712,
+        "blocks.5": 9212066,
+        "blocks.6": 25199712,
+        "blocks.7": 29103618,
+        "fnorm": 1536,
+        "ret_norm": 1536,
+        "wq_ret": 393216,
+        "wc_ret": 393216,
+        "wq_res": 65536,
+        "age_b": 24,
+        "sal_b": 8,
+        "lvl_b": 3,
+        "pq": 99840,
+        "mem_kv": 4919808
+      },
+      "registered_buffers_bytes": 2226296,
+      "parameter_bytes_fp32": 2542185392,
+      "shared_pkm_value_parameters": 402653184,
+      "shared_pkm_value_bytes_fp32": 1610612736,
+      "dense_adamw_fp32_weight_grad_two_moments_bytes": 10168741568,
+      "optimizer_scope": "All parameters trainable and dense fp32 states; excludes activations, temporaries, allocator and library. Sparse optimizers/frozen parameters require a separate count.",
+      "layers": [
+        {
+          "layer": 0,
+          "kind": "G",
+          "ffn": "SwiGLU",
+          "mac_terms": {
+            "qkv": 2359296,
+            "beta_and_decay_projection": 24576,
+            "output_gate_projection": 786432,
+            "output_projection": 786432,
+            "depthwise_conv": 6144,
+            "delta_contract_update_read": 98304,
+            "dense_swiglu": 21233664
+          },
+          "mac": 25294848
+        },
+        {
+          "layer": 1,
+          "kind": "G",
+          "ffn": "SwiGLU",
+          "mac_terms": {
+            "qkv": 2359296,
+            "beta_and_decay_projection": 24576,
+            "output_gate_projection": 786432,
+            "output_projection": 786432,
+            "depthwise_conv": 6144,
+            "delta_contract_update_read": 98304,
+            "dense_swiglu": 21233664
+          },
+          "mac": 25294848
+        },
+        {
+          "layer": 2,
+          "kind": "G",
+          "ffn": "PKM",
+          "mac_terms": {
+            "qkv": 2359296,
+            "beta_and_decay_projection": 24576,
+            "output_gate_projection": 786432,
+            "output_projection": 786432,
+            "depthwise_conv": 6144,
+            "delta_contract_update_read": 98304,
+            "pkm_query": 393216,
+            "pkm_half_key_scores": 131072,
+            "pkm_room_projection": 3072,
+            "pkm_value_and_room_reduce": 101376,
+            "pkm_gate_and_output_projection": 4718592
+          },
+          "mac": 9408512
+        },
+        {
+          "layer": 3,
+          "kind": "A",
+          "ffn": "SwiGLU",
+          "mac_terms": {
+            "swa_projections": 3145728,
+            "swa_score_and_read": 525312,
+            "dense_swiglu": 21233664
+          },
+          "mac": 24904704
+        },
+        {
+          "layer": 4,
+          "kind": "G",
+          "ffn": "SwiGLU",
+          "mac_terms": {
+            "qkv": 2359296,
+            "beta_and_decay_projection": 24576,
+            "output_gate_projection": 786432,
+            "output_projection": 786432,
+            "depthwise_conv": 6144,
+            "delta_contract_update_read": 98304,
+            "dense_swiglu": 21233664
+          },
+          "mac": 25294848
+        },
+        {
+          "layer": 5,
+          "kind": "G",
+          "ffn": "PKM",
+          "mac_terms": {
+            "qkv": 2359296,
+            "beta_and_decay_projection": 24576,
+            "output_gate_projection": 786432,
+            "output_projection": 786432,
+            "depthwise_conv": 6144,
+            "delta_contract_update_read": 98304,
+            "pkm_query": 393216,
+            "pkm_half_key_scores": 131072,
+            "pkm_room_projection": 3072,
+            "pkm_value_and_room_reduce": 101376,
+            "pkm_gate_and_output_projection": 4718592
+          },
+          "mac": 9408512
+        },
+        {
+          "layer": 6,
+          "kind": "G",
+          "ffn": "SwiGLU",
+          "mac_terms": {
+            "qkv": 2359296,
+            "beta_and_decay_projection": 24576,
+            "output_gate_projection": 786432,
+            "output_projection": 786432,
+            "depthwise_conv": 6144,
+            "delta_contract_update_read": 98304,
+            "dense_swiglu": 21233664
+          },
+          "mac": 25294848
+        },
+        {
+          "layer": 7,
+          "kind": "A",
+          "ffn": "SwiGLU",
+          "mac_terms": {
+            "swa_projections": 3145728,
+            "swa_score_and_read": 525312,
+            "dense_swiglu": 21233664
+          },
+          "mac": 24904704
+        }
+      ],
+      "logit_head_mac": 49588224,
+      "no_library_steady_token_mac": 219394048,
+      "mac_scope": "Batch-one token, saturated SWA window, no cross-memory plan. One multiply-accumulate counts as one MAC (about two FLOPs); excludes norm, nonlinearities, softmax/topk, indexing, copy, runtime overhead and retrieval events. Not a speed measurement.",
+      "variable_memory_work": {
+        "cross_layers": 2,
+        "slots_per_query_with_identity": 22,
+        "cross_projection_mac_per_token_per_A_layer": 4718592,
+        "cross_score_value_mac_per_attended_token_per_A_layer": 3072,
+        "shared_memkv_mac_per_plan_content_row_per_forward_call": 4718592,
+        "card_mac_per_stored_unit": 393216,
+        "query_mac_per_queried_unit": 393216,
+        "library_candidate_score_mac_per_query_per_round_per_eligible_card": 256,
+        "remark": "Retrieved row counts, padded plan sizes, identity and library size are runtime inputs; these costs cannot be hidden in a fixed token MAC total."
+      },
+      "batch_one_state": {
+        "gdn_S_and_conv_bytes_fp32": 897024,
+        "swa_KV_bytes_fp32": 4186112,
+        "swa_position_bytes_int64": 8176,
+        "pending_unit_hbuf_bytes_fp32_upper": 393216,
+        "excluded": "Episodic library, identity/cache, retrieval carry/plan, activations, allocator and host metadata."
+      },
+      "library_content_storage": {
+        "TorchLibrary_bytes_per_content_token_fp32": 6144,
+        "million_content_tokens_fp32_bytes": 6144000000,
+        "scope": "Content rows only, excluding cards/metadata/duplication; numerical int8 quantization in TorchLibrary keeps floating tensor storage."
+      },
+      "source_compute_ratio": null
+    }
+  },
+  "checkpoint_modified": false,
+  "training_started": false
+}

@@ -1,0 +1,24 @@
+﻿{
+  "schema": "v5-disjoint-retention-acceptance/2",
+  "date": "2026-10-30",
+  "protocol": "docs/CANONICAL_DISJOINT_RETENTION_PROTOCOL.md",
+  "status": "failed_protocol_invalid",
+  "main": [
+    {"seed": 1, "a_after_turn1": 1.0, "b_after_turn2": 0.0, "a_after_b": 1.0, "a_held": 1.0, "b_held": 0.0, "reset_a": 0.25, "checkpoint_max_abs_diff": 9.5367431640625e-07},
+    {"seed": 2, "a_after_turn1": 1.0, "b_after_turn2": 0.0, "a_after_b": 1.0, "a_held": 1.0, "b_held": 0.0, "reset_a": 0.25, "checkpoint_max_abs_diff": 0.0},
+    {"seed": 3, "a_after_turn1": 1.0, "b_after_turn2": 0.0, "a_after_b": 1.0, "a_held": 1.0, "b_held": 0.0, "reset_a": 0.25, "checkpoint_max_abs_diff": 5.7220458984375e-06}
+  ],
+  "main_pass": false,
+  "reset_pass": true,
+  "checkpoint_pass": false,
+  "passed": false,
+  "diagnosis": {
+    "b_zero": "B trained after A state; B eval reset. B reset=0.0, B after A=0.25.",
+    "b_alone": "B-only reset training: 1000=0.75, 2000=1.0; representation is fine",
+    "checkpoint": "tensor diffs=0, orig vs loaded=0.0; 5.7e-6 came from forward-before-save test bug, not checkpoint",
+    "root": "protocol/state test logic, not catastrophic forgetting",
+    "no_tuning": true,
+    "no_rerun": true
+  },
+  "next": "reset before each rule turn; B-only precheck; reverse-order control; fixed pre-forward checkpoint test"
+}

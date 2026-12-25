@@ -1,0 +1,36 @@
+*** Begin Patch
+*** Update File: exact-runtime-prototype/vulkan_device_local_cross_dispatch_sync_probe.cpp
+@@
+             layer_router_payloads.push_back(std::move(binding));
+         }
++        std::vector<uint32_t> full_layer_ids;
++        for(int i=1;i<argc;++i) {
++            if(std::string(argv[i])!="--layer-full") continue;
++            if(i+1>=argc) throw std::runtime_error("--layer-full requires a layer");
++            size_t consumed=0;
++            const unsigned long parsed=std::stoul(argv[i+1],&consumed,10);
++            if(consumed!=std::strlen(argv[i+1]) || parsed>69ul)
++                throw std::runtime_error("--layer-full layer outside [0,69]");
++            full_layer_ids.push_back(static_cast<uint32_t>(parsed));
++        }
+@@
+         for(size_t i=0;i<attention_tail_payloads.size();++i) {
+@@
+                 throw std::runtime_error("attention-tail layers must be one contiguous chain starting at layer 2");
+         }
++        if(full_layer_ids.size()>1u)
++            throw std::runtime_error("--layer-full accepts exactly one bounded layer");
++        const bool full_layer_bound=!full_layer_ids.empty();
++        const uint32_t full_layer_id=full_layer_bound ? full_layer_ids.front() : UINT32_MAX;
++        if(full_layer_bound) {
++            if(std::find_if(attention_tail_payloads.begin(),attention_tail_payloads.end(),[&](const auto& p){ return p.layer_idx==full_layer_id; })==attention_tail_payloads.end())
++                throw std::runtime_error("--layer-full requires matching attention payloads");
++            if(std::find_if(layer_router_payloads.begin(),layer_router_payloads.end(),[&](const auto& p){ return p.layer_idx==full_layer_id; })==layer_router_payloads.end())
++                throw std::runtime_error("--layer-full requires matching router payload");
++            const LayerConfigV1& full_config=layer_table.layers.at(full_layer_id);
++            if(full_config.mlp_kind!="routed_moe" || full_config.experts!=384u || full_config.top_k!=8u)
++                throw std::runtime_error("--layer-full requires a routed 384-expert layer");
++            if(full_layer_id<2u || full_layer_id!=attention_tail_payloads.back().layer_idx)
++                throw std::runtime_error("bounded full-layer gate must close the final requested SWA layer");
++        }
+*** End Patch

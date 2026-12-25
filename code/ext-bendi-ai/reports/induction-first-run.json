@@ -1,0 +1,23 @@
+{
+  "date": "2026-10-03",
+  "what": "自动归纳（govern.induce）首次在真实语料上跑通",
+  "input": {
+    "db": "corpus2.db",
+    "episodes": "4 条 kind=lesson 的 VERIFIED 经验",
+    "min_episodes": 3,
+    "brain": "Qwen3-4B（关思考，16K）"
+  },
+  "output": {
+    "schema_id": 1,
+    "created": true,
+    "status": "candidate",
+    "task_kind": "code",
+    "confidence": 0.5,
+    "title": "精准复现记忆中的接口细节",
+    "body": "在实现前，必须准确还原记忆中的接口形状、参数顺序与空值处理，确保与记忆中的调用完全一致，避免因细节偏差导致失败。"
+  },
+  "verdict": "机制成立：提案→解析→merge去重→candidate 隔离全链跑通；产出是真抽象（跨4条英文源语料综合成中文规则），不是抄原文。",
+  "isolation_proof": "top_schemas 默认（active）返回 0 条 → 候选不进注入，行为零改动。",
+  "gap_found": "L2 目前没有任何消费方：全仓引用只有 govern（合并/审计）和 reset（归档），检索/注入链完全不读图式。即\"图式先行\"（D3§4）设计了但没建——归纳出的规则存下来就躺着。",
+  "bug_fixed": "tools/exp_load.py 原先把所有语料一律写成 kind=\"exp\"，丢掉原始类型（lesson/fact/pitfall/pattern/spec），导致归纳（只读 kind=lesson）看不见语料 → 已修为原样保留源 kind（铁律5：类型是源的属性）。"
+}

@@ -1,0 +1,108 @@
+{
+ "scope": "整步驻留 OpenCL 引擎：int8权重直传+状态留卡+专家LRU，对拍int8同源参照",
+ "engine": {
+  "expert_slots": 2600,
+  "kv_cap": 4096,
+  "init_s": 10.7
+ },
+ "t0": "2026-12-09 03:00:16",
+ "gate": {
+  "gates": [
+   {
+    "input": "feedback_T16",
+    "T": 16,
+    "rel": 7.892122565845205e-07,
+    "top1_all_match": true,
+    "seconds": 10.38
+   },
+   {
+    "input": "cases_T50",
+    "T": 50,
+    "rel": 7.347926509127272e-07,
+    "top1_all_match": true,
+    "seconds": 7.36
+   },
+   {
+    "input": "probe_我去商店",
+    "T": 8,
+    "rel": 7.885354458934447e-07,
+    "top1_all_match": true
+   },
+   {
+    "input": "probe_我饿了",
+    "T": 9,
+    "rel": 7.733766383348689e-07,
+    "top1_all_match": true
+   },
+   {
+    "input": "probe_天冷了",
+    "T": 9,
+    "rel": 7.413191435899273e-07,
+    "top1_all_match": true
+   },
+   {
+    "input": "incremental_vs_prefill_last",
+    "rel": 7.200631417456727e-07
+   },
+   {
+    "input": "decode_steps_vs_prefill",
+    "rel": 8.249902175607994e-07,
+    "top1_all_match": true
+   }
+  ],
+  "max_rel": 8.249902175607994e-07,
+  "threshold": 0.001,
+  "pass": true,
+  "top1_all": true
+ },
+ "bench": {
+  "prefill_T50_cold_s": 4.698,
+  "prefill_cold_expert_miss": 875,
+  "prefill_T50_warm_s": 12.756,
+  "prefill_note": "prefill 唯一 (L,e) 专家数实测 875（< slot 容量 2600），全 miss 只发生在冷 LRU。cold/warm 差异主因 OS 页缓存与 retention 正验进程的磁盘/RAM 竞争，波动大（cold 0.65–15.4s，warm 0.52–12.8s 多次实测）。稳态 decode step 才是可靠指标。",
+  "step_ms_mean": 173.34,
+  "step_ms_median": 163.08,
+  "step_ms_p90": 247.62,
+  "step_expert_miss_per_step": 25.0,
+  "step_expert_hit_per_step": 295.0,
+  "n_steps": 40,
+  "tokens_per_s": 5.77,
+  "cpu18_ref": {
+   "prefill_T16_s": 29.3,
+   "prefill_T50_s": 27.5,
+   "source": "native_torch_feedback.json gate (int8, 18线程, 含mmap反量化)"
+  },
+  "private_gib_workset_gib": [
+   11.55,
+   1.702
+  ],
+  "memory_note": "PrivateUsage 含 AMD OpenCL 为 device buffer 在 host 的 1:1 reserve（clCreateBuffer 4GiB => PrivateUsage +4GiB，WorkingSet 不增，实测）。物理 RAM 占用看 WorkingSet。",
+  "vram_gib": 10.96,
+  "expert_upload_mib_total": 38357.2,
+  "variance_note": "retention 正验（native_torch.py --stage retention，18线程，~21GB workset）同机在跑，磁盘 IO 与页缓存竞争使 prefill/step 绝对值波动；step median 152–180ms 多次实测稳定。"
+ },
+ "done_at": "2026-12-09 03:01:28",
+ "architecture": {
+  "weight_path": "int8 mmap 直传卡上（char4），GEMV fp32 点积后乘行 scale；主干 2.85GiB 常驻",
+  "expert_path": "30.75GiB int8 专家 > 显存 => 2600 slot LRU（7.6GiB）；miss 时 host ReadFile 整行（NVMe ~1ms/MiB，比 mmap 4KB 页 fault 快 4x）-> 64 槽环形 staging -> 非阻塞上传",
+  "state_resident": "GDN S[30,32,128,128] 60MiB + conv hist[30,3,8192] + attn KT/VT 转置 [10,2,256,4096] 160MiB + PLE hist[9,8192]；全部 cl buffer 不逐拍回传",
+  "step_path": "decode T=1 整步 ~1196 kernel 链式 enqueue（预置 arg 4.3us/kernel），每层仅 1 次 blocking idx read（路由必需），只回传 logits[248320]",
+  "prefill_path": "T<=64 分块：gemm_i8 批量 + gdn_seq 顺序递推 + attn_*_pf 因果掩码 + moe_*_pf 按专家分组（gather/gate_up/silu/down/scatter）",
+  "ple": "n-gram 整数哈希 host 查 Engram mmap（16行x128/token），emb 上传；其余 PLE 投影/门/膨胀卷积全卡上",
+  "new_kernels": "kernels_resident.cl 43 个（gemv_i8/gemm_i8/hc_norm/hc_up/hc_mix_fin/hc_combine/gdn_conv/gdn_qknorm/gdn_beta_eg/gdn_step/gdn_seq/gdn_normgate/attn_qnorm_rope/attn_knorm_rope/kv_append/attn_scores/attn_probs/attn_av/attn_*_pf/moe_route/moe_gate_up/moe_down/moe_*_pf/ple_gate/ple_gated/ple_conv/out_lo/out_fin/emb_i8/hc_init/dot2048/...）；复用 kernels.cl/kernels_ext.cl 已验算子（atomic_add_f 等）",
+  "tests": "tests/test_gpu_resident.py 14 项逐内核对齐（numpy 参照）全过；与现有 14 项 GPU 测试合跑 28 过"
+ },
+ "bottleneck_analysis": {
+  "gpu_busy_per_step_ms": 12.8,
+  "gpu_span_per_step_ms": 50.0,
+  "kernel_count": 1196,
+  "finding": "GPU 纯执行只 ~13ms/step；wall 163ms 主因：(1) 每层 blocking idx read 的 pipeline drain（AMD 驱动同步 ~0.5ms/次 x40）+ kernel 间 launch gap；(2) 专家 miss host ReadFile ~3ms/个 x25/step ≈ 75ms。已把每层 blocking write 改非阻塞+持久环形源（省 ~40ms）。进一步需消除每层路由读回（全卡上 slot 选择）或专家全常驻（显存不够）。",
+  "vs_dml": "DML 逐算子 .cpu() sync 实测 gemv 0.226ms/silu 0.175ms/add 0.146ms，整步 ~1185 op 估算 ~196ms（与 resident 同量级但 DML 无状态驻留、每 op 往返）；resident 优势在状态留卡+链式 enqueue+int8 直读"
+ },
+ "honest_caveats": {
+  "step_target": "step 163ms median vs CPU18 prefill 吞吐 0.55s/token => 3.4x；vs CPU4 decode step 7.6s（retention 同机）=> 46x。显著快于 CPU 但未达 <50ms 理想（专家 IO + 每层同步限）。",
+  "memory": "VRAM 10.96GiB（13.59 上限内）。host PrivateUsage 11.55GiB 超任务 8GB 字面值，但其中 ~10.96GiB 是 AMD OpenCL device buffer 的 host reserve（实测 clCreateBuffer 1:1 计入 PrivateUsage，WorkingSet 不增）；物理 RAM WorkingSet 1.7–4.1GiB 达标。若严格按 PrivateUsage<8GB 需减 slot 到 1400（step 退化 479ms）。",
+  "prefill_variance": "prefill 绝对值受 retention 同机磁盘/RAM 竞争波动大，不作可靠对比；稳态 step median 稳定。",
+  "not_run": "未跑 35B 源引擎；未中断 retention 正验；未编辑 life/gpu 现有文件（只新增 kernels_resident.cl + tests/test_gpu_resident.py）。"
+ }
+}

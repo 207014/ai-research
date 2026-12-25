@@ -1,0 +1,11 @@
+{
+  "task_id": "task-38f0e1174af2",
+  "verdict": "VERIFIED",
+  "rounds": 1,
+  "hint_used": 1,
+  "evidence": "[verify=VERIFIED] VERIFIED: report_signups calls internal metrics correctly\n",
+  "code": "from internal import metrics\n\ndef report_signups(n):\n    metrics.emit_counter('signups', n, {})",
+  "records": [
+    "a3fec61df0ad4eacaec3ebb69ab593a9"
+  ]
+}

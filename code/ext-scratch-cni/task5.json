@@ -1,0 +1,17 @@
+{
+  "task_id": "task-6dec674a5ce8",
+  "verdict": "VERIFIED",
+  "rounds": 1,
+  "hint_used": 1,
+  "evidence": "[verify=VERIFIED] VERIFIED: replay and idempotency correct\n",
+  "code": "from ref_canonical import canonical\nimport hashlib\n\n# Define the genesis hash\nGENESIS_HASH = hashlib.sha256(b\"CNI-X:event-chain:genesis\").hexdigest()\n\ndef replay(events):\n    \"\"\"\n    Returns a summary of the events: count, by_type, last_hash.\n    last_hash is None if the events list is empty.\n    \"\"\"\n    if not events:\n        return {'count': 0, 'by_type': {}, 'last_hash': None}\n    \n    count = len(events)\n    by_type = {}\n    last_hash = events[-1]['event_hash']\n    \n    for event in events:\n        event_type = event['event_type']\n        by_type[event_type] = by_type.get(event_type, 0) + 1\n    \n    return {'count': count, 'by_type': by_type, 'last_hash': last_hash}\n\ndef append_idem(events, event_type, payload, idem_key):\n    \"\"\"\n    Appends a new event to the events list if the idem_key does not already exist.\n    Returns the new record if appended, or the original record if idem_key exists.\n    \"\"\"\n    # Check if the idem_key already exists in the events\n    for event in events:\n        if event['idempotency_key'] == idem_key:\n            return event  # Return the original record without appending\n\n    # If not found, append the new event\n    if not events:\n        prev_event_hash = GENESIS_HASH\n    else:\n        prev_event_hash = events[-1]['event_hash']\n    \n    payload_hash = hashlib.sha256(canonical(payload)).hexdigest()\n    event_hash = hashlib.sha256(canonical({\n        'seq': len(events) + 1,\n        'event_type': event_type,\n        'payload': payload,\n        'prev_event_hash': prev_event_hash,\n        'payload_hash': payload_hash,\n        'idempotency_key': idem_key\n    })).hexdigest()\n    \n    new_event = {\n        'seq': len(events) + 1,\n        'event_type': event_type,\n        'payload': payload,\n        'prev_event_hash': prev_event_hash,\n        'payload_hash': payload_hash,\n        'event_hash': event_hash,\n        'idempotency_key': idem_key\n    }\n    \n    events.append(new_event)\n    return new_event",
+  "records": [
+    "28998feaf50c4ba2b44b4bf552859a47"
+  ],
+  "persisted": [
+    6
+  ],
+  "fell_back": false,
+  "schema_ids": [],
+  "trial_ids": []
+}

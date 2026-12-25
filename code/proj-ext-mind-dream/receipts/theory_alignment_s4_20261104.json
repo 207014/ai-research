@@ -1,0 +1,26 @@
+{
+  "receipt": {
+    "kind": "theory_alignment_s4",
+    "date": "2026-11-04",
+    "source_commit_before": "a4be210",
+    "plan": "docs/THEORY_ALIGNMENT_PLAN.md",
+    "change": {
+      "before": "observe_data serialized the whole model and attempted compaction for every symbol",
+      "now": "checks and compacts once per batch of 64 symbols; the batch is also the rollback unit when compaction refuses",
+      "semantics": "no learning rule, merge rule or forgetting criterion changed"
+    },
+    "measurements": {
+      "workload": "384 bytes, 128KB budget",
+      "per_symbol_check": {"seconds": 6.22, "symbols": 314, "ms_per_symbol": 19.8},
+      "every_8": {"seconds": 4.55, "symbols": 328, "ms_per_symbol": 13.9},
+      "every_64": {"seconds": 5.15, "symbols": 384, "ms_per_symbol": 13.4},
+      "serialization": {"model_bytes": 137003, "ms_per_call": 2.58}
+    },
+    "real_subject_untouched": true,
+    "boundaries": [
+      "the remaining cost is per-symbol VM evaluation of every program hypothesis (~10ms/symbol), outside the compaction path",
+      "batch granularity changes how many symbols fit before refusal (more are retained), not the criterion",
+      "no new parameters introduced"
+    ]
+  }
+}

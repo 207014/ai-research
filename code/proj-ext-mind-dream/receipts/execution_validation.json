@@ -1,0 +1,452 @@
+{
+  "schema": 1,
+  "date": "2026-11-04",
+  "baseline": "e83bdbd",
+  "validation": {
+    "full_suite_rerun": false,
+    "subject_used": false,
+    "reused": "Unchanged numeric learning fits, raw transport and goal algebra retain earlier evidence.",
+    "command": [
+      "C:\\Users\\Yangx\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+      "-m",
+      "pytest",
+      "-q",
+      "-p",
+      "no:cacheprovider",
+      "--basetemp=D:\\幻梦\\work\\execution_acceptance\\checks_v20uva6u\\pytest",
+      "tests/test_execution.py",
+      "tests/test_future.py",
+      "tests/test_teaching.py",
+      "tests/test_organism.py",
+      "tests/test_seed.py::test_seed_determinism_and_independent_snapshot",
+      "tests/test_seed.py::test_restore_continues_identical_event_trajectory",
+      "tests/test_seed.py::test_atomic_checkpoint_keeps_previous_on_replace_failure",
+      "tests/test_seed.py::test_journal_replays_between_periodic_snapshots_and_compacts_at_boundary",
+      "tests/test_seed.py::test_durable_journal_commit_survives_snapshot_compaction_failure",
+      "tests/test_seed.py::test_failed_forced_snapshot_keeps_writer_head_usable",
+      "tests/test_seed.py::test_latest_corruption_is_an_error_and_partial_temp_is_ignored",
+      "tests/test_seed.py::test_semantically_invalid_checkpoint_does_not_mutate_runtime",
+      "tests/test_seed.py::test_new_organ_channels_bind_without_core_code_changes_and_preserve_state",
+      "tests/test_seed.py::test_cli_process_resume_matches_uninterrupted_run_and_refuses_cold_start",
+      "tests/test_seed.py::test_json_serialization_rejects_nonfinite_state",
+      "tests/test_character.py::test_character_experience_changes_parameters_and_reload_continues_same_subject",
+      "tests/test_character.py::test_character_cli_resumes_all_state_without_replaying_input",
+      "tests/test_character.py::test_character_cli_reports_one_complete_utf8_lesson_and_feedback_only_does_not_tick",
+      "tests/test_character.py::test_character_cli_split_input_continues_the_same_lesson",
+      "tests/test_character.py::test_receipt_and_output_retirement_waits_for_durable_result",
+      "tests/test_character.py::test_legacy_lifetime_state_migrates_without_changing_core_or_unrated_context",
+      "tests/test_character.py::test_capacity_rejection_happens_before_preparing_an_external_effect",
+      "tests/test_character.py::test_explicit_not_executed_cancellation_preserves_subject_and_input",
+      "tests/test_character.py::test_character_cli_reports_each_output_and_silence_after_retirement",
+      "tests/test_life.py::test_feedback_is_bound_to_actual_command_and_survives_reverse_order_and_restart",
+      "tests/test_life.py::test_lesson_feedback_settles_all_real_commands_once_and_survives_restart",
+      "tests/test_life.py::test_rated_history_does_not_consume_active_record_capacity",
+      "tests/test_life.py::test_interval_feedback_save_failure_leaves_everything_untouched",
+      "tests/test_life.py::test_empty_goal_waits_without_action_or_feedback",
+      "tests/test_life.py::test_same_authorized_goal_evaluates_action_selection_and_core_rewrite",
+      "tests/test_life.py::test_authorized_resource_supply_and_lossless_repacking_preserve_same_subject",
+      "tests/test_life.py::test_failed_feedback_or_supply_save_leaves_live_subject_untouched",
+      "tests/test_life.py::test_exact_resource_grants_survive_fractional_supply_and_reject_forged_ledger",
+      "tests/test_life.py::test_node_growth_transports_pending_feedback_features_without_new_subject",
+      "tests/test_life.py::test_cli_persists_feedback_and_supply_to_the_same_character_subject",
+      "tests/test_life.py::test_old_subject_is_migrated_with_explicit_birth_without_resetting_its_weights",
+      "tests/test_life.py::test_storage_grant_really_allows_restoring_a_core_larger_than_the_birth_limit"
+    ],
+    "exit_code": 1,
+    "seconds": 54.96233760000905,
+    "output": "................................F.....................F..F.............. [ 91%]\n.......                                                                  [100%]\n================================== FAILURES ===================================\n__ test_arbitrary_event_port_uses_same_runtime_and_preserves_raw_experience ___\n\ntmp_path = WindowsPath('D:/幻梦/work/execution_acceptance/checks_v20uva6u/pytest/test_arbitrary_event_port_uses0')\n\n    def test_arbitrary_event_port_uses_same_runtime_and_preserves_raw_experience(tmp_path):\n        port = EventOrgan(channels=2)\n        port.push({\"text\": \"新器官不知道是什么\", \"pixels\": [1, 9, 4]})\n        runtime = SeedRuntime.local(SeedCore(CoreConfig(initial_nodes=2, initial_edges=2)),\n                              port, checkpoint_dir=tmp_path,\n                              goals={key: 0.0 for key in port.describe().observation_channels})\n        runtime.tick()\n        history = runtime.core.all_events()\n        assert history[0][\"payload\"][\"value\"][\"text\"] == \"新器官不知道是什么\"\n        restored = SeedRuntime.local(SeedCore(), EventOrgan(channels=2), checkpoint_dir=tmp_path)\n        assert restored.restore_latest()\n        assert restored.state_digest() == runtime.state_digest()\n        for _ in range(3):\n>           assert restored.tick() == runtime.tick()\n\ntests\\test_organism.py:249: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\nmind_seed\\future.py:297: in call\n    return method(runtime, *args, **kwargs)\nmind_seed\\runtime.py:662: in tick\n    self._commit(pending=pending, advance=False)\nmind_seed\\runtime.py:138: in _commit\n    self.checkpoints.commit(state, previous, sequence,\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\n\nself = <mind_seed.checkpoint.CheckpointStore object at 0x000001E6D5882EF0>\nstate = {'schema': 3, 'core': {'schema': 1, 'config': {'seed': 0, 'initial_nodes': 2, 'initial_edges': 2, 'max_nodes': 4096, '...}, 'grants': {}, 'resource_origin_budget': '1000', 'rewrite_episodes': [], 'rewrite_due': None, 'rewrite_status': None}\nprevious = {'schema': 3, 'core': {'schema': 1, 'config': {'seed': 0, 'initial_nodes': 2, 'initial_edges': 2, 'max_nodes': 4096, '...}, 'grants': {}, 'resource_origin_budget': '1000', 'rewrite_episodes': [], 'rewrite_due': None, 'rewrite_status': None}\nsequence = 1, interval = 32\n\n    def commit(self, state: dict[str, Any], previous: dict[str, Any], sequence: int,\n               *, interval: int) -> dict[str, Any]:\n        \"\"\"Atomically journal one transition and snapshot only at the configured interval.\"\"\"\n        sequence, interval = nonnegative_int(sequence), nonnegative_int(interval)\n        if interval < 1:\n            raise CheckpointError(\"snapshot interval must be positive\")\n        state, previous = freeze_json(state), freeze_json(previous)\n        if self._commit_id is None:\n            loaded = self.latest()\n            if loaded is None:\n                base_step = nonnegative_int(previous.get(\"sequence\", sequence))\n                base_digest = self._digest(previous)\n                base_state = previous\n                self._write_snapshot(previous, base_step, 0, base_digest)\n                self._commit_id, self._snapshot_id = 0, 0\n                self._last_digest = self._chain_digest = base_digest\n                self._head_state = base_state\n            else:\n                durable, meta = loaded\n                self._adopt(durable, meta)\n        if self._head_state is None or self._chain_digest is None:\n            raise CheckpointError(\"lifecycle writer has no validated durable head\")\n        # The organ is the only component allowed to advance outside Runtime's\n        # commit boundary: input may arrive or an already prepared command may\n        # finish there. Those changes are included in the next journal delta.\n        external = self._diff(self._head_state, previous)\n        if any(not item.get(\"path\") or item[\"path\"][0] != \"organ\" for item in external):\n            raise CheckpointError(\"runtime state diverged outside the organ boundary\")\n        tx = self._commit_id + 1\n        delta = self._diff(self._head_state, state)\n        # A prepared action carries a staged Core close to the present Core.\n        # Reference the authenticated previous Core and encode only its changes;\n        # never journal a second full life history for each external action.\n        compact = []\n        for operation in delta:\n            value = operation.get(\"value\")\n            if (operation[\"op\"] == \"set\" and operation[\"path\"] == [\"pending_effect\"]\n                    and isinstance(value, dict) and isinstance(value.get(\"staged\"), dict)\n                    and isinstance(self._head_state.get(\"core\"), dict)):\n                compact.append({\"op\": \"set\", \"path\": [\"pending_effect\"],\n                                \"value\": {key: item for key, item in value.items() if key != \"staged\"}})\n                compact.append({\"op\": \"copy\", \"path\": [\"pending_effect\", \"staged\"], \"from\": [\"core\"]})\n                compact.extend(self._diff(self._head_state[\"core\"], value[\"staged\"], (\"pending_effect\", \"staged\")))\n            else:\n                compact.append(operation)\n        record = {\"schema\": 2, \"tx\": tx, \"sequence\": sequence,\n                  \"previous_digest\": self._chain_digest,\n                  \"delta\": compact}\n        record_digest = sha256_bytes(canonical_bytes(freeze_json(record)))\n        record[\"record_digest\"] = record_digest\n        path = self.journal / f\"transaction_{tx:016d}.json\"\n        if path.exists():\n>           raise CheckpointError(\"transaction identifier already exists; restore before continuing\")\nE           mind_seed.checkpoint.CheckpointError: transaction identifier already exists; restore before continuing\n\nmind_seed\\checkpoint.py:349: CheckpointError\n__ test_new_organ_channels_bind_without_core_code_changes_and_preserve_state __\n\ntmp_path = WindowsPath('D:/幻梦/work/execution_acceptance/checks_v20uva6u/pytest/test_new_organ_channels_bind_w0')\n\n    def test_new_organ_channels_bind_without_core_code_changes_and_preserve_state(tmp_path: Path):\n        class OtherOrgan(ToySignalOrgan):\n            def describe(self):\n                return CapabilitySpec(\"other\", (\"new.signal\",), {\"new.motor\": (-1.0, 1.0)})\n    \n            def observe(self):\n                return {\"new.signal\": self.signal}\n    \n            def execute(self, actions):\n                motor = actions[\"new.motor\"]\n                self.signal = max(-1.0, min(1.0, self.signal + 0.2 * motor))\n                self.step_index += 1\n                return self.observe()\n    \n        runtime = _runtime(tmp_path, goals={\"obs.signal\": 0.0})\n        for _ in range(3):\n            runtime.tick()\n        old_weights = runtime.core.input_weights[\"obs.signal\"][:]\n        states = [node.state for node in runtime.core.nodes]\n        step = runtime.core.step_index\n        runtime.set_goals({})\n        runtime.attach_organ(OtherOrgan())\n        assert [node.state for node in runtime.core.nodes] == states\n        assert runtime.core.step_index == step\n        assert runtime.core.input_weights[\"obs.signal\"] == old_weights\n        runtime.set_goals({\"new.signal\": 0.0})\n        runtime.tick()\n        runtime.save_checkpoint()\n        restored = SeedRuntime.local(SeedCore(), OtherOrgan(), checkpoint_dir=tmp_path)\n        assert restored.restore_latest()\n        assert restored.state_digest() == runtime.state_digest()\n>       assert restored.tick() == runtime.tick()\n\ntests\\test_seed.py:372: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\nmind_seed\\future.py:297: in call\n    return method(runtime, *args, **kwargs)\nmind_seed\\runtime.py:662: in tick\n    self._commit(pending=pending, advance=False)\nmind_seed\\runtime.py:138: in _commit\n    self.checkpoints.commit(state, previous, sequence,\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\n\nself = <mind_seed.checkpoint.CheckpointStore object at 0x000001E6D55B5DE0>\nstate = {'schema': 3, 'core': {'schema': 1, 'config': {'seed': 11, 'initial_nodes': 4, 'initial_edges': 4, 'max_nodes': 4096, ...}, 'grants': {}, 'resource_origin_budget': '1000', 'rewrite_episodes': [], 'rewrite_due': None, 'rewrite_status': None}\nprevious = {'schema': 3, 'core': {'schema': 1, 'config': {'seed': 11, 'initial_nodes': 4, 'initial_edges': 4, 'max_nodes': 4096, ...}, 'grants': {}, 'resource_origin_budget': '1000', 'rewrite_episodes': [], 'rewrite_due': None, 'rewrite_status': None}\nsequence = 7, interval = 32\n\n    def commit(self, state: dict[str, Any], previous: dict[str, Any], sequence: int,\n               *, interval: int) -> dict[str, Any]:\n        \"\"\"Atomically journal one transition and snapshot only at the configured interval.\"\"\"\n        sequence, interval = nonnegative_int(sequence), nonnegative_int(interval)\n        if interval < 1:\n            raise CheckpointError(\"snapshot interval must be positive\")\n        state, previous = freeze_json(state), freeze_json(previous)\n        if self._commit_id is None:\n            loaded = self.latest()\n            if loaded is None:\n                base_step = nonnegative_int(previous.get(\"sequence\", sequence))\n                base_digest = self._digest(previous)\n                base_state = previous\n                self._write_snapshot(previous, base_step, 0, base_digest)\n                self._commit_id, self._snapshot_id = 0, 0\n                self._last_digest = self._chain_digest = base_digest\n                self._head_state = base_state\n            else:\n                durable, meta = loaded\n                self._adopt(durable, meta)\n        if self._head_state is None or self._chain_digest is None:\n            raise CheckpointError(\"lifecycle writer has no validated durable head\")\n        # The organ is the only component allowed to advance outside Runtime's\n        # commit boundary: input may arrive or an already prepared command may\n        # finish there. Those changes are included in the next journal delta.\n        external = self._diff(self._head_state, previous)\n        if any(not item.get(\"path\") or item[\"path\"][0] != \"organ\" for item in external):\n            raise CheckpointError(\"runtime state diverged outside the organ boundary\")\n        tx = self._commit_id + 1\n        delta = self._diff(self._head_state, state)\n        # A prepared action carries a staged Core close to the present Core.\n        # Reference the authenticated previous Core and encode only its changes;\n        # never journal a second full life history for each external action.\n        compact = []\n        for operation in delta:\n            value = operation.get(\"value\")\n            if (operation[\"op\"] == \"set\" and operation[\"path\"] == [\"pending_effect\"]\n                    and isinstance(value, dict) and isinstance(value.get(\"staged\"), dict)\n                    and isinstance(self._head_state.get(\"core\"), dict)):\n                compact.append({\"op\": \"set\", \"path\": [\"pending_effect\"],\n                                \"value\": {key: item for key, item in value.items() if key != \"staged\"}})\n                compact.append({\"op\": \"copy\", \"path\": [\"pending_effect\", \"staged\"], \"from\": [\"core\"]})\n                compact.extend(self._diff(self._head_state[\"core\"], value[\"staged\"], (\"pending_effect\", \"staged\")))\n            else:\n                compact.append(operation)\n        record = {\"schema\": 2, \"tx\": tx, \"sequence\": sequence,\n                  \"previous_digest\": self._chain_digest,\n                  \"delta\": compact}\n        record_digest = sha256_bytes(canonical_bytes(freeze_json(record)))\n        record[\"record_digest\"] = record_digest\n        path = self.journal / f\"transaction_{tx:016d}.json\"\n        if path.exists():\n>           raise CheckpointError(\"transaction identifier already exists; restore before continuing\")\nE           mind_seed.checkpoint.CheckpointError: transaction identifier already exists; restore before continuing\n\nmind_seed\\checkpoint.py:349: CheckpointError\n_ test_character_experience_changes_parameters_and_reload_continues_same_subject _\n\ntmp_path = WindowsPath('D:/幻梦/work/execution_acceptance/checks_v20uva6u/pytest/test_character_experience_chan0')\n\n    def test_character_experience_changes_parameters_and_reload_continues_same_subject(tmp_path):\n        port = CharacterOrgan()\n        port.feed(b\"AB\" * 24)\n        runtime = SeedRuntime.local(SeedCore(CoreConfig(seed=7)), port, checkpoint_dir=tmp_path,\n                                    goals={\"read.present\": 1.0})\n        before = parameter_digest(runtime.core)\n        for _ in range(17):\n            runtime.tick()\n        after = parameter_digest(runtime.core)\n        assert after != before\n        restored = SeedRuntime.local(SeedCore(), CharacterOrgan(), checkpoint_dir=tmp_path)\n        assert restored.restore_latest()\n        assert restored.state_digest() == runtime.state_digest()\n        assert parameter_digest(restored.core) == after\n        for _ in range(9):\n>           assert restored.tick() == runtime.tick()\n\ntests\\test_character.py:68: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\nmind_seed\\future.py:297: in call\n    return method(runtime, *args, **kwargs)\nmind_seed\\runtime.py:662: in tick\n    self._commit(pending=pending, advance=False)\nmind_seed\\runtime.py:138: in _commit\n    self.checkpoints.commit(state, previous, sequence,\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\n\nself = <mind_seed.checkpoint.CheckpointStore object at 0x000001E6D656C190>\nstate = {'schema': 3, 'core': {'schema': 1, 'config': {'seed': 7, 'initial_nodes': 16, 'initial_edges': 32, 'max_nodes': 4096,...}, 'grants': {}, 'resource_origin_budget': '1000', 'rewrite_episodes': [], 'rewrite_due': None, 'rewrite_status': None}\nprevious = {'schema': 3, 'core': {'schema': 1, 'config': {'seed': 7, 'initial_nodes': 16, 'initial_edges': 32, 'max_nodes': 4096,...}, 'grants': {}, 'resource_origin_budget': '1000', 'rewrite_episodes': [], 'rewrite_due': None, 'rewrite_status': None}\nsequence = 17, interval = 32\n\n    def commit(self, state: dict[str, Any], previous: dict[str, Any], sequence: int,\n               *, interval: int) -> dict[str, Any]:\n        \"\"\"Atomically journal one transition and snapshot only at the configured interval.\"\"\"\n        sequence, interval = nonnegative_int(sequence), nonnegative_int(interval)\n        if interval < 1:\n            raise CheckpointError(\"snapshot interval must be positive\")\n        state, previous = freeze_json(state), freeze_json(previous)\n        if self._commit_id is None:\n            loaded = self.latest()\n            if loaded is None:\n                base_step = nonnegative_int(previous.get(\"sequence\", sequence))\n                base_digest = self._digest(previous)\n                base_state = previous\n                self._write_snapshot(previous, base_step, 0, base_digest)\n                self._commit_id, self._snapshot_id = 0, 0\n                self._last_digest = self._chain_digest = base_digest\n                self._head_state = base_state\n            else:\n                durable, meta = loaded\n                self._adopt(durable, meta)\n        if self._head_state is None or self._chain_digest is None:\n            raise CheckpointError(\"lifecycle writer has no validated durable head\")\n        # The organ is the only component allowed to advance outside Runtime's\n        # commit boundary: input may arrive or an already prepared command may\n        # finish there. Those changes are included in the next journal delta.\n        external = self._diff(self._head_state, previous)\n        if any(not item.get(\"path\") or item[\"path\"][0] != \"organ\" for item in external):\n            raise CheckpointError(\"runtime state diverged outside the organ boundary\")\n        tx = self._commit_id + 1\n        delta = self._diff(self._head_state, state)\n        # A prepared action carries a staged Core close to the present Core.\n        # Reference the authenticated previous Core and encode only its changes;\n        # never journal a second full life history for each external action.\n        compact = []\n        for operation in delta:\n            value = operation.get(\"value\")\n            if (operation[\"op\"] == \"set\" and operation[\"path\"] == [\"pending_effect\"]\n                    and isinstance(value, dict) and isinstance(value.get(\"staged\"), dict)\n                    and isinstance(self._head_state.get(\"core\"), dict)):\n                compact.append({\"op\": \"set\", \"path\": [\"pending_effect\"],\n                                \"value\": {key: item for key, item in value.items() if key != \"staged\"}})\n                compact.append({\"op\": \"copy\", \"path\": [\"pending_effect\", \"staged\"], \"from\": [\"core\"]})\n                compact.extend(self._diff(self._head_state[\"core\"], value[\"staged\"], (\"pending_effect\", \"staged\")))\n            else:\n                compact.append(operation)\n        record = {\"schema\": 2, \"tx\": tx, \"sequence\": sequence,\n                  \"previous_digest\": self._chain_digest,\n                  \"delta\": compact}\n        record_digest = sha256_bytes(canonical_bytes(freeze_json(record)))\n        record[\"record_digest\"] = record_digest\n        path = self.journal / f\"transaction_{tx:016d}.json\"\n        if path.exists():\n>           raise CheckpointError(\"transaction identifier already exists; restore before continuing\")\nE           mind_seed.checkpoint.CheckpointError: transaction identifier already exists; restore before continuing\n\nmind_seed\\checkpoint.py:349: CheckpointError\n=========================== short test summary info ===========================\nFAILED tests/test_organism.py::test_arbitrary_event_port_uses_same_runtime_and_preserves_raw_experience\nFAILED tests/test_seed.py::test_new_organ_channels_bind_without_core_code_changes_and_preserve_state\nFAILED tests/test_character.py::test_character_experience_changes_parameters_and_reload_continues_same_subject\n3 failed, 76 passed in 54.44s\n"
+  },
+  "completion": {
+    "command": [
+      "C:\\Users\\Yangx\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+      "-m",
+      "pytest",
+      "-q",
+      "-p",
+      "no:cacheprovider",
+      "--basetemp=D:\\幻梦\\work\\execution_acceptance\\completion_v0vm8soe\\pytest",
+      "tests/test_organism.py::test_arbitrary_event_port_uses_same_runtime_and_preserves_raw_experience",
+      "tests/test_seed.py::test_new_organ_channels_bind_without_core_code_changes_and_preserve_state",
+      "tests/test_character.py::test_character_experience_changes_parameters_and_reload_continues_same_subject",
+      "tests/test_teaching.py::test_teacher_restart_recovers_missing_log_without_repeating_a_lesson"
+    ],
+    "exit_code": 0,
+    "seconds": 11.555705300008412,
+    "output": "....                                                                     [100%]\n4 passed in 10.95s\n",
+    "reason": "Three legacy comparison fixtures used two checkpoint writers; persistence now belongs only to the restored continuation. Teacher report now names the actual snapshot plus journal."
+  },
+  "measurement_exit_code": 0,
+  "source_sha256": {
+    "README.md": "a5a82f4151cff4d0bc5526b3d83cb1f5216af65912fbfb2b57627723447dd973",
+    "mind_seed/checkpoint.py": "db53478d29706e4133840ca92f182b06fee289a4c6523bbfd5141e44dbd96a0c",
+    "mind_seed/core.py": "3f26ed7349b6da282c4e2cb288a64946e168d8dc8a392857783a2087d9a27ce4",
+    "mind_seed/future.py": "146cfdd60171ebf08a8fac44f65353d1f5d9740375f7d15de9d7f4287d6bb4bd",
+    "mind_seed/machine.py": "23f50cddcd818cb318aa74340eed275435d787ebf7ddfe9afa26d768d0ec7263",
+    "mind_seed/runtime.py": "01c32a5787b86ee48acc632649032ab1a85a218ff80e570bc084f32bbb2830ea",
+    "mind_seed/schema.py": "c2a087b3022c975826e400f563c69cba693fb95d25552def1fec54fefecfff63",
+    "docs/SEED_CORE_SPEC.md": "44ff62df75498dab6a01110fdbdec55bc503091ead616c42ce93ccf9b2dd8360",
+    "docs/STATUS.md": "25dec6e59d506e39d4b6c6966fde4cf6e4707c68fa16da312aeba58a22bb5126",
+    "scripts/measure_execution.py": "3e96311968b3e48cfae05bb8ac916fdbede173030438f2e5d2548212bb381e19",
+    "scripts/teach.py": "0df9723632a2a6f2a5ee64aaa603f22646819d795f07703806691c40b8977cea",
+    "tests/test_character.py": "4983b617b5f930ce7d42840199e938300a61d613ce534e46b182d8c92fe0c253",
+    "tests/test_execution.py": "afe157c9d84945dd5d2f3996dfba62f57ee0eeed6e3e1655139c0545090e231d",
+    "tests/test_future.py": "a38de4cde4869c334847432a662a8c005751f58c693a4688d04ae2986ae4fd58",
+    "tests/test_life.py": "a979be81730ec51392530742adc93102e87c3dba768810c07b355ac9e9969f53",
+    "tests/test_organism.py": "b7652b1456e40ed9ff538578d3f5ad81f95ea95f4ff903ca6ba09a2579a29b98",
+    "tests/test_seed.py": "879bdfa596a75fed781885e4a3e75bf73b9af12431af26d505bfeb7a4a9c05e2",
+    "tests/test_teaching.py": "eb105d76c8fe152ea9118307dc50e3e8b240261776886476cdc58310843c296e"
+  },
+  "excluded_measurement": {
+    "reason": "Benchmark-only lesson/evaluation identities disagreed with the explicit teacher schedule; falsified support cannot measure a future continuation tree. Persistence and instruction measurements remain valid and are reused.",
+    "future_value": {
+      "before": {
+        "produce_seconds": 0.7775423999992199,
+        "check_seconds": 1.0819857000024058,
+        "keep_bounds": [
+          "0",
+          "1"
+        ],
+        "rewrite_bounds": [
+          "0",
+          "1"
+        ],
+        "support": {
+          "status": "MODEL_CLASS_FALSIFIED",
+          "lower": "0",
+          "upper": "0",
+          "model_tail": "0"
+        },
+        "strict_improvement": false
+      },
+      "after": {
+        "produce_seconds": 0.7248489999910817,
+        "check_seconds": 0.9126270999840926,
+        "keep_bounds": [
+          "0",
+          "1"
+        ],
+        "rewrite_bounds": [
+          "0",
+          "1"
+        ],
+        "support": {
+          "status": "MODEL_CLASS_FALSIFIED",
+          "lower": "0",
+          "upper": "0",
+          "model_tail": "0"
+        },
+        "strict_improvement": false
+      }
+    }
+  },
+  "dag_retirement": {
+    "command": [
+      "C:\\Users\\Yangx\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+      "-m",
+      "pytest",
+      "-q",
+      "-p",
+      "no:cacheprovider",
+      "--basetemp=D:\\幻梦\\work\\execution_acceptance\\dag_dftwc1om",
+      "tests/test_execution.py::test_instruction_dag_reuses_only_equal_bindings_and_preserves_logical_clock"
+    ],
+    "exit_code": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.06s\n",
+    "scope": "DAG retains only witnesses; cache eviction recomputes the same finite derivation without retaining all VM context frames."
+  },
+  "measurement": {
+    "baseline": "e83bdbd",
+    "source_sha256": {
+      "mind_seed\\__init__.py": "aeb8705cb54ef415ba3ec4f6b80149e357e85ec59ea8a7221686edbe1dfa69bf",
+      "mind_seed\\checkpoint.py": "db53478d29706e4133840ca92f182b06fee289a4c6523bbfd5141e44dbd96a0c",
+      "mind_seed\\cli.py": "a09f7e7fc5ac6a06e865d5e0632eba6d9a9d1b8fd11c88cc2d67fd52f99422c4",
+      "mind_seed\\core.py": "3f26ed7349b6da282c4e2cb288a64946e168d8dc8a392857783a2087d9a27ce4",
+      "mind_seed\\future.py": "146cfdd60171ebf08a8fac44f65353d1f5d9740375f7d15de9d7f4287d6bb4bd",
+      "mind_seed\\gate.py": "3fc748ebad51b58bad465b1525b4bfa2819878f0ebd204ba398fcdc1e9d2e83c",
+      "mind_seed\\machine.py": "23f50cddcd818cb318aa74340eed275435d787ebf7ddfe9afa26d768d0ec7263",
+      "mind_seed\\organ.py": "3b29192291c0c0ab0bbc7a5c3327f3ad3fbf6be0d462d75c4e6f965e1f5d3f62",
+      "mind_seed\\runtime.py": "01c32a5787b86ee48acc632649032ab1a85a218ff80e570bc084f32bbb2830ea",
+      "mind_seed\\schema.py": "c2a087b3022c975826e400f563c69cba693fb95d25552def1fec54fefecfff63",
+      "scripts\\teach.py": "0df9723632a2a6f2a5ee64aaa603f22646819d795f07703806691c40b8977cea"
+    },
+    "subject": "synthetic-only; original subject never loaded",
+    "status": "complete",
+    "persistence": {
+      "before": {
+        "initial_state_bytes": 6048466,
+        "lessons": 8,
+        "seconds": 7.990882700018119,
+        "recovery_seconds": 0.15015100000891834,
+        "same_state_after_recovery": true,
+        "complete_state_digest": "55ec8f5428bf8bde492e5a60089f55f7e92e8a7f4bb4243f640c934a6d3e1982",
+        "bytes": 297940703,
+        "replacements": 33
+      },
+      "after": {
+        "initial_state_bytes": 6048466,
+        "lessons": 8,
+        "seconds": 1.9714837000065017,
+        "recovery_seconds": 0.2727905999927316,
+        "same_state_after_recovery": true,
+        "complete_state_digest": "55ec8f5428bf8bde492e5a60089f55f7e92e8a7f4bb4243f640c934a6d3e1982",
+        "bytes": 13823722,
+        "replacements": 34
+      },
+      "speedup": 4.053232953430843,
+      "write_reduction": 21.55285696572891
+    },
+    "instruction_proof": {
+      "before": {
+        "produce_seconds": 2.3596765999973286,
+        "check_seconds": 2.3574827999982517,
+        "produce_step_calls": 2048,
+        "check_step_calls": 2048,
+        "logical_steps_each": 2048,
+        "proof_bytes": 138017,
+        "machine_state_digest": "4c09e769abb54572d8b9ff4e9ac74cc02676e379ead3ddc1f5da46b6ca8d3976"
+      },
+      "after": {
+        "produce_seconds": 0.03279130000737496,
+        "check_seconds": 0.036737099988386035,
+        "produce_step_calls": 512,
+        "check_step_calls": 512,
+        "logical_steps_each": 2048,
+        "proof_bytes": 34798,
+        "machine_state_digest": "4c09e769abb54572d8b9ff4e9ac74cc02676e379ead3ddc1f5da46b6ca8d3976"
+      }
+    },
+    "future_value": {
+      "before": {
+        "produce_seconds": 8.305898999999044,
+        "check_seconds": 8.518739299994195,
+        "keep_bounds": [
+          "0",
+          "1"
+        ],
+        "rewrite_bounds": [
+          "0",
+          "1"
+        ],
+        "support": {
+          "status": "VALID",
+          "lower": "1",
+          "upper": "1",
+          "model_tail": "0"
+        },
+        "strict_improvement": false
+      },
+      "after": {
+        "produce_seconds": 2.504071900009876,
+        "check_seconds": 2.6284649000153877,
+        "keep_bounds": [
+          "0",
+          "1"
+        ],
+        "rewrite_bounds": [
+          "0",
+          "1"
+        ],
+        "support": {
+          "status": "VALID",
+          "lower": "1",
+          "upper": "1",
+          "model_tail": "0"
+        },
+        "strict_improvement": false
+      }
+    },
+    "reused": {
+      "persistence": "Unaffected: final machine change only replaces retained proof frames with witness references; ordinary execute, Core learning, Runtime and persistence sources unchanged.",
+      "before": "All baseline values remain bound to unchanged Git e83bdbd.",
+      "prior_source_sha256": {
+        "mind_seed\\__init__.py": "aeb8705cb54ef415ba3ec4f6b80149e357e85ec59ea8a7221686edbe1dfa69bf",
+        "mind_seed\\checkpoint.py": "db53478d29706e4133840ca92f182b06fee289a4c6523bbfd5141e44dbd96a0c",
+        "mind_seed\\cli.py": "a09f7e7fc5ac6a06e865d5e0632eba6d9a9d1b8fd11c88cc2d67fd52f99422c4",
+        "mind_seed\\core.py": "3f26ed7349b6da282c4e2cb288a64946e168d8dc8a392857783a2087d9a27ce4",
+        "mind_seed\\future.py": "146cfdd60171ebf08a8fac44f65353d1f5d9740375f7d15de9d7f4287d6bb4bd",
+        "mind_seed\\gate.py": "3fc748ebad51b58bad465b1525b4bfa2819878f0ebd204ba398fcdc1e9d2e83c",
+        "mind_seed\\machine.py": "d26ebd8dd1f5d73cffff7c4a8623f2a770785e9f217d376acba708c7ba0df22c",
+        "mind_seed\\organ.py": "3b29192291c0c0ab0bbc7a5c3327f3ad3fbf6be0d462d75c4e6f965e1f5d3f62",
+        "mind_seed\\runtime.py": "01c32a5787b86ee48acc632649032ab1a85a218ff80e570bc084f32bbb2830ea",
+        "mind_seed\\schema.py": "c2a087b3022c975826e400f563c69cba693fb95d25552def1fec54fefecfff63",
+        "scripts\\teach.py": "7c118cf1c044f7ff5db04229c49cf32fb1044ffc168b8e0a34620eda083ec3ce"
+      }
+    }
+  },
+  "measurement_tool_correction": "In-memory teacher needs __file__; no production code or already passed acceptance was rerun for that diagnostic setup error.",
+  "final_scope": {
+    "unique_dependency_affected_checks": 79,
+    "initial_passed": 76,
+    "old_dual_writer_fixtures_corrected": 3,
+    "completion_checks": 4,
+    "dag_retirement_check": 1,
+    "full_suite_rerun": false,
+    "original_subject_loaded": false,
+    "original_subject_started": false,
+    "numeric_training_repeated": false
+  },
+  "cleanup": {
+    "moved": [
+      {
+        "destination": "Windows Recycle Bin",
+        "files": 302,
+        "bytes": 26674405,
+        "path": "D:\\幻梦\\work\\action_codes_test"
+      },
+      {
+        "destination": "Windows Recycle Bin",
+        "files": 300,
+        "bytes": 26341497,
+        "path": "D:\\幻梦\\work\\complete_lifecycle_release"
+      },
+      {
+        "destination": "Windows Recycle Bin",
+        "files": 0,
+        "bytes": 0,
+        "path": "D:\\幻梦\\work\\execution_acceptance"
+      },
+      {
+        "destination": "Windows Recycle Bin",
+        "files": 3,
+        "bytes": 34313,
+        "path": "D:\\幻梦\\work\\future_acceptance"
+      },
+      {
+        "destination": "Windows Recycle Bin",
+        "files": 47,
+        "bytes": 291052,
+        "path": "D:\\幻梦\\work\\pytest"
+      },
+      {
+        "destination": "Windows Recycle Bin",
+        "files": 313,
+        "bytes": 26680882,
+        "path": "D:\\幻梦\\work\\verification"
+      },
+      {
+        "destination": "Windows Recycle Bin",
+        "files": 282,
+        "bytes": 18859216,
+        "path": "D:\\幻梦\\work\\whole_seed_acceptance"
+      },
+      {
+        "destination": "Windows Recycle Bin",
+        "files": 298,
+        "bytes": 19078968,
+        "path": "D:\\幻梦\\work\\whole_seed_final"
+      },
+      {
+        "destination": "Windows Recycle Bin",
+        "files": 302,
+        "bytes": 26574480,
+        "path": "D:\\幻梦\\work\\whole_seed_final_release"
+      },
+      {
+        "destination": "Windows Recycle Bin",
+        "files": 300,
+        "bytes": 26341497,
+        "path": "D:\\幻梦\\work\\whole_seed_finalized"
+      },
+      {
+        "destination": "Windows Recycle Bin",
+        "files": 126,
+        "bytes": 23176800,
+        "path": "D:\\幻梦\\work\\whole_seed_focus"
+      },
+      {
+        "destination": "Windows Recycle Bin",
+        "files": 126,
+        "bytes": 23356428,
+        "path": "D:\\幻梦\\work\\whole_seed_goal_validation"
+      },
+      {
+        "destination": "Windows Recycle Bin",
+        "files": 123,
+        "bytes": 23096352,
+        "path": "D:\\幻梦\\work\\whole_seed_integrate"
+      },
+      {
+        "destination": "Windows Recycle Bin",
+        "files": 125,
+        "bytes": 23350543,
+        "path": "D:\\幻梦\\work\\whole_seed_integrate_fix"
+      },
+      {
+        "destination": "Windows Recycle Bin",
+        "files": 300,
+        "bytes": 26341497,
+        "path": "D:\\幻梦\\work\\whole_seed_release"
+      },
+      {
+        "destination": "Windows Recycle Bin",
+        "files": 302,
+        "bytes": 26674405,
+        "path": "D:\\幻梦\\work\\whole_seed_release2"
+      },
+      {
+        "destination": "Windows Recycle Bin",
+        "files": 302,
+        "bytes": 26674405,
+        "path": "D:\\幻梦\\work\\whole_seed_release3"
+      },
+      {
+        "destination": "Windows Recycle Bin",
+        "files": 300,
+        "bytes": 26341497,
+        "path": "D:\\幻梦\\work\\whole_seed_settled"
+      },
+      {
+        "destination": "Windows Recycle Bin",
+        "files": 1,
+        "bytes": 11059,
+        "path": "D:\\幻梦\\work\\theory_entailment_audit.md"
+      },
+      {
+        "destination": "Windows Recycle Bin",
+        "files": 4,
+        "bytes": 602,
+        "path": "D:\\幻梦\\.pytest_cache"
+      },
+      {
+        "destination": "Windows Recycle Bin",
+        "files": 9,
+        "bytes": 204328,
+        "path": "D:\\幻梦\\mind_seed\\__pycache__"
+      },
+      {
+        "destination": "Windows Recycle Bin",
+        "files": 1,
+        "bytes": 15829,
+        "path": "D:\\幻梦\\scripts\\__pycache__"
+      },
+      {
+        "destination": "Windows Recycle Bin",
+        "files": 1,
+        "bytes": 14022,
+        "path": "D:\\幻梦\\tests\\__pycache__"
+      }
+    ],
+    "items": 23,
+    "remaining_work": [
+      "character_subject"
+    ],
+    "bytes": 370134077,
+    "files": 3867,
+    "preserved": [
+      "work/character_subject",
+      ".git history",
+      "current source and specs",
+      "necessary receipts"
+    ]
+  },
+  "final_repository": {
+    "branch": "main",
+    "worktree_count": 1,
+    "old_source": "Git only; no code copies or extra branches",
+    "remaining_work": [
+      "character_subject"
+    ],
+    "formal_training_resumed": false,
+    "text_encoding": "UTF-8 with LF; newline normalization does not change Python semantics"
+  }
+}

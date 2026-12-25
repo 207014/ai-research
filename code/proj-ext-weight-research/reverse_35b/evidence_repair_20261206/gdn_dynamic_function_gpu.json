@@ -1,0 +1,7 @@
+{
+  "device": "privateuseone:0",
+  "mechanism": "GDN S动态持有+施加512x512专家局部down",
+  "cos_mean": 1.000000013038516,
+  "cos_min": 0.9999998807907104,
+  "note": "cos~1=GDN快权动态生成施加512函数成立(动态按需fit512,绕静态墙);低=delta写矩阵须改进"
+}

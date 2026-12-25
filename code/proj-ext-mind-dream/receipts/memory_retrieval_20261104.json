@@ -1,0 +1,35 @@
+{
+  "receipt": {
+    "kind": "unified_memory_retrieval_v1",
+    "date": "2026-11-04",
+    "source_commit_before": "64dd44e",
+    "scope": "retrieval joins formation and eviction in the same Core-owned memory rule: how many matching views are consulted and how their weights are tempered is now decided by rules['memory']",
+    "design": "docs/MEMORY_ORGANIZATION_DESIGN.md",
+    "real_subject_untouched": true,
+    "mechanism": {
+      "rule_name": "memory",
+      "new_outputs": ["r.views", "r.sharp"],
+      "semantics": {
+        "views": "0 = consult all matching views (default), negative = consult none, positive = top N by model weight",
+        "sharp": "exponent applied to view weights at read time; 1 = unchanged (default), range [1/8, 8]"
+      },
+      "persistence": "effective retrieval is stored in the model as state['retrieval'] and copied into future snapshots, so the learner and the future kernel read with the same rule",
+      "does_not_touch": "stored evidence, counts, posterior weights, or forgetting accounting"
+    },
+    "impact_check": {
+      "method": "one targeted check on 300 bytes, not a test-suite run",
+      "default_identical_bytes": true,
+      "top1_views_changes_prediction": true,
+      "sharp4_changes_prediction": true,
+      "snapshot_prediction_matches_live": true,
+      "default_installed": {"views": 0, "sharp": 1.0},
+      "rule_installed": {"views": 1, "sharp": 1.0}
+    },
+    "not_done": [
+      "per-pair selection inside a class (feature pairs are still all-or-none)",
+      "expression grammar of program seeds",
+      "memory record object model still fixed",
+      "no certificate-accepted organization rewrite yet"
+    ]
+  }
+}

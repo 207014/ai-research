@@ -1,0 +1,80 @@
+{
+  "proof_status": "NOT_A_CERTIFICATE",
+  "scope": "one-shot canonical actual finite-probe m3+ diagnostic; deterministic Gauss descriptor quadrature, IMEX live future, autograd JVP; no finite difference and no parameter scan",
+  "controls": {
+    "horizon": 8.0,
+    "step": 0.01,
+    "n_u": 2,
+    "n_theta_reflection_half": 3,
+    "tail_survival_not_certified": 0.00033546262790251185
+  },
+  "actual_probe_amplitude_at_e1": 0.1111111111111111,
+  "boundary_base_gbar_even_coords_xx_yy": [
+    1.1059971843266971,
+    1.1058186357966626
+  ],
+  "boundary_base_gbar_min_diagonal": 1.1058186357966626,
+  "local_schur_direction_jvps_even_xx_yy": [
+    [
+      0.02616534757950874,
+      0.026185001230288968
+    ],
+    [
+      0.02588813185304961,
+      0.025887435967518347
+    ]
+  ],
+  "half_angle_odd_coordinate_note": "theta was reduced to [0,pi/2] only for reflection-even xx/yy readouts; the raw global xy coordinate is not integrated over its mirror and is therefore intentionally not reported or interpreted as odd leakage",
+  "fast_basis_order": [
+    "boundary_resource_alt",
+    "boundary_radial_displacement_alt"
+  ],
+  "structure_basis_order": [
+    "boundary_radial_structure_alt",
+    "boundary_tangential_structure_alt"
+  ],
+  "A_fast": [
+    [
+      -0.5886000000000002,
+      0.0
+    ],
+    [
+      0.0,
+      -96.00000000000001
+    ]
+  ],
+  "B_fast_from_structure": [
+    [
+      -0.049999999999998636,
+      -0.04999999999999865
+    ],
+    [
+      -0.06480000000000007,
+      8.673617379884035e-19
+    ]
+  ],
+  "static_fast_coeff_minus_AinvB": [
+    [
+      -0.08494733265375232,
+      -0.08494733265375234
+    ],
+    [
+      -0.0006750000000000006,
+      9.035018104045868e-21
+    ]
+  ],
+  "S_dc_actual_target": [
+    [
+      8.557997573403316e-05,
+      8.21847903415339e-05
+    ],
+    [
+      8.585860086744439e-05,
+      8.221418557261825e-05
+    ]
+  ],
+  "det_minus_A": 56.50560000000003,
+  "det_minus_S_dc": -2.0383105010388523e-11,
+  "det_minus_L_via_exact_schur": -1.1517595784750104e-09,
+  "positive_real_root_implied_if_negative": true
+}

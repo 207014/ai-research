@@ -1,0 +1,86 @@
+{
+  "id": "SLC-V5-STREAM-CURSOR-V1",
+  "frozenBeforeImplementation": false,
+  "date": "2026-11-28",
+  "freezeStatus": "Initial per-source design was frozen before implementation; independent audit then required commit-manifest, snapshot and crash-recovery corrections. This amended protocol is frozen before the authority run, not claimed as strict pre-implementation registration.",
+  "auditAmendment": {
+    "preservedDraft": "slc_stream_cursor_preregistration_draft2.json",
+    "preservedDraftSha256": "ec458d209045b928691ecdf869e56b141e781649e6774b0113c3dc4081cefc16",
+    "corrections": ["Use N_W_start everywhere", "validate snapshot sum and recompute prefix counts", "checkpoint commit manifest with exact/replay/index SHA and tail truncation", "fsync all files plus checkpoint temp and parent directory", "checked offset arithmetic", "crash/tamper/v4 rejection tests", "replay clones are not persisted into exact events"]
+  },
+  "purpose": "Define and test per-source replay cursors for SLC LIFE v5 without changing the prediction/update objective; not content-addressed retrieval or continual-learning capability.",
+  "contract": {
+    "checkpointVersion": 5,
+    "exactRecordBytes": 24,
+    "streamIndexFiles": [".stream0", ".stream1", ".stream2", ".stream3", ".stream4"],
+    "streamIndexRecordBytes": 8,
+    "streamIndexRecord": "global event ordinal:u64 little-endian; source is implicit in the file; exact byte position is 24*ordinal",
+    "sourceOrder": ["Pretrain", "World", "SelfOutput", "Replay", "Idle"],
+    "appendOrder": "Write exact 24-byte record, then append its global ordinal to the source-specific index; replay clones are transient and never appended to exact events.",
+    "windowSnapshot": "window_start_event_count E_start and window_start_stream_counts[5] are captured together after each 256-event settlement; sum_s N_s_start must equal E_start.",
+    "replaySource": "LIFE uses World only; Pretrain/SelfOutput/Replay/Idle are not eligible for LIFE replay.",
+    "replaySegment": "85 consecutive World-index entries strictly before N_W_start; source-contiguous does not mean globally adjacent when other sources intervene.",
+    "cursorRule": "start=cursor[World] if cursor[World] <= N_W_start-85, else 0; require N_W_start>=85; next cursor=(start+85)%N_W_start.",
+    "replayState": "Read exact records by indexed ordinals, clone, then mark Replay in memory; roll context/state from zero as before.",
+    "fallback": "If N_W_start<85, return LIFE-only; no fake zero replay and no skipped parameter update.",
+    "checkpointFields": ["exact_events_sha256", "replay_events_sha256", "stream_counts[5]", "stream_sidecar_sha256[5]", "stream_replay_cursors[5]", "window_start_event_count", "window_start_stream_counts[5]"],
+    "commitProtocol": "Checkpoint is the sole commit manifest. Save flushes and fsyncs exact/replay/all five index files, writes and fsyncs checkpoint.pending, renames it, then fsyncs the parent directory. Load validates each committed prefix and SHA, truncates any longer uncommitted tail, and only then opens append handles.",
+    "legacy": "LIFE v4 checkpoints are historical evidence and are rejected, not silently resumed as v5; pretrain initialization still accepts SLC-2/3/4 sources."
+  },
+  "validation": {
+    "loadIndexLength": "each source index committed bytes == 8 * stream_counts[source]; longer tails are truncated only after prefix SHA validation",
+    "loadIndexSha": "SHA256(each committed source-index prefix) == checkpoint.stream_sidecar_sha256[source]",
+    "loadIndexEntries": "ordinals are strictly increasing, below event_count, and the exact record at 24*ordinal has the expected source",
+    "exactReplaySha": "committed exact/replay prefixes match checkpoint SHA; uncommitted tails are truncated",
+    "checkpointCounts": "stream_counts sum to event_count; 0<=E_start<=event_count; sum_s N_s_start=E_start; prefix [0,E_start) recomputes exactly N_s_start",
+    "cursorBounds": "if N_s_start<85 then cursor=0, else cursor<=N_s_start-85; no cursor+85 arithmetic",
+    "noFutureLeakage": "replay index positions are strictly below N_W_start",
+    "overflow": "all byte-length and ordinal-to-byte multiplications use checked arithmetic"
+  },
+  "tests": {
+    "ExactWindow": "existing exact-256 boundary test remains PASS",
+    "CheckpointRoundtrip": "v5 save/load preserves stream counts, cursors, per-source index SHA and fingerprint",
+    "PerSourceCursor": "with at least 85 settled World records and interleaved Idle/SelfOutput records, replay returns 85 World-origin samples and advances only the World cursor",
+    "WrapAround": "cursor near N_W_start wraps to zero and never reads an ordinal at or beyond the window snapshot",
+    "InsufficientWorld": "fewer than 85 settled World records returns LIFE-only",
+    "IndexTamper": "one-byte World-index tamper is rejected on load",
+    "FutureLeakage": "records appended after the window snapshot are never returned by replay",
+    "TailRecovery": "uncommitted exact/replay/index tails are truncated after committed-prefix validation",
+    "SemanticTamper": "changing an exact record source and recomputing its SHA is still rejected by index-source consistency",
+    "SnapshotTamper": "changing window-start stream counts without changing the exact prefix is rejected",
+    "V4Rejection": "a v4 LIFE checkpoint is rejected rather than silently resumed",
+    "ExistingGradient": "finite-difference content/outcome gradient and action-conditioning tests remain PASS"
+  },
+  "smoke": {
+    "ticks": 1000,
+    "seed": 13,
+    "expectedEvents": 30000,
+    "expectedUpdates": 117,
+    "directResumeEquivalence": "direct vs 7+993 checkpoint fingerprint and SHA256 must match",
+    "expectedReplaySource": "World",
+    "expectedReplayUpdates": 116,
+    "expectedWarmupFallbacks": 1,
+    "replayPersistence": "replay clones do not increase exact event_count; exact events remain 30000"
+  },
+  "gates": {
+    "Unit": "all new and existing slc tests PASS",
+    "Cursor": "per-source, wrap, insufficient, tamper, snapshot, tail, v4 and no-future tests PASS",
+    "Smoke": "1000 ticks = 30000 exact events/117 updates/116 World replays/1 LIFE-only fallback; direct and resumed fingerprints match",
+    "Boundary": "documentation must state that source-contiguous replay is not content-addressed retrieval and v4 LIFE checkpoints are historical",
+    "Overall": "Unit and Cursor and Smoke and Boundary must all PASS"
+  },
+  "postRunManifest": {
+    "implementationFix": "Use checked multiplication for pretrain source length and add an overflow rejection test; no protocol threshold or data change.",
+    "sourceSha256": "11d61ec8d897522edc4c6a30018b4f7868934f1882f2a0a5ba48ae06666922fa",
+    "binarySha256": "45dde89ed3a5320feb18fc6b625deaeed236fb1b9a6978fa1ef0022a1e9400d8",
+    "testLog": "slc_v5_tests.log",
+    "testLogSha256": "8412fcc3fb03add74914b478ec854463cd72dd63e49b3a85e64b4e8746ea7d0c",
+    "testsPassed": 18,
+    "directLog": "slc_stream_v5_direct_final.log",
+    "directLogSha256": "2ebcbcd6b264a6dc84395346b121357ebff671efff76db615a676363271f571f",
+    "resumeLog": "slc_stream_v5_split_resume_final.log",
+    "resumeLogSha256": "a05edc1d79e323647c87903e4a127872d3026b8a15f38182ff35a89d8ff8b6c0",
+    "checkpointSha256": "e9095a820ec235f4e9bc24f65a121c8f46514db119eda1c8ccf3d5a4f8242023"
+  },
+  "boundary": "Adds deterministic per-source replay bookkeeping only. It does not add content-addressed retrieval, semantic deduplication, old-task retention proof, G2/G7, continual-learning capability, digital life, or 通用智能."
+}

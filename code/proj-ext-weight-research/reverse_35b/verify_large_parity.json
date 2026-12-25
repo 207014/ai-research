@@ -1,0 +1,752 @@
+{
+ "date": "2026-12-08",
+ "checkpoint": "C:\\权重研究\\transfer_35b_9b\\life_gen_massive1024.pt",
+ "build_script": "C:\\权重研究\\tmp_psi\\life_gen_massive1024_gpu.py",
+ "life_code": "D:\\研究\\life",
+ "env": {
+  "python": "C:\\权重研究\\gpu_env\\Scripts\\python.exe",
+  "torch": "2.4.1+cpu",
+  "threads": 4
+ },
+ "load_recipe": {
+  "steps": [
+   "blob = torch.load(ckpt, map_location='cpu', weights_only=False); cfg, sd, Pk = blob['cfg'], blob['state_dict'], blob['Pk']",
+   "lv = BPEVocab.from_file(r'D:\\研究\\life\\vocab\\bpe_32k\\vocab.json')",
+   "m = LifeModel(cfg, lv.end_ids)  # cfg 来自 checkpoint（heads=1 dk=512 chunk=8 window_max=128 pkm_sub=1024 pkm_heads=1 pkm_k=1 pkm_dq=128）",
+   "m.blocks[3].mix.wq = nn.Linear(512, 512, bias=True); m.blocks[3].mix.wk = nn.Linear(512, 512, bias=True)  # 构建脚本36行",
+   "m.blocks[5].ffn.w1 = nn.Linear(512, 512, bias=True)  # 构建脚本118行",
+   "m.load_state_dict(sd, strict=True); m.eval()",
+   "读出矩阵 enK = normalize(life_emb_str.npy[:V] @ Pk.T)（构建脚本125行；Pk=[256,512] 只存 checkpoint，enK 需重算）"
+  ],
+  "strict_missing": 0,
+  "strict_unexpected": 0,
+  "naive_load_actual": {
+   "missing": 0,
+   "unexpected": 3,
+   "unexpected_keys": [
+    "blocks.3.mix.wq.bias",
+    "blocks.3.mix.wk.bias",
+    "blocks.5.ffn.w1.bias"
+   ],
+   "note": "任务背景说裸加载留162个随机键；实测该 checkpoint 裸 LifeModel(cfg)+strict=False 只丢3个bias键（其余全部加载）。162 可能来自更早的别的 checkpoint/配置。裸加载的真正错误：swa3 的 wq/wk 无 bias（丢掉 c*3/Rc*3 的 rope 偏置），pkm.w1 无 bias（丢掉 silu 门常数3.0 → 门变成 silu(0)=0，PKM 输出全零）。"
+  }
+ },
+ "recall": {
+  "acceptance": "READ token序列 → 末层残差 h[256:512] 归一化 → argmax(enK @ hn) == write首token",
+  "pairs_source": "complete_program.json 按构建脚本61-74行重算（未找到已存配对产物）",
+  "cpu_full": {
+   "n": 10181,
+   "ok": 8741,
+   "pct": 85.85600628621944,
+   "seconds": 225.33082103729248
+  },
+  "cpu_first800": {
+   "n": 800,
+   "ok": 695,
+   "pct": 86.875
+  },
+  "dml_first500": {
+   "n": 500,
+   "ok": 438,
+   "pct": 87.6,
+   "pred_match_cpu": 500,
+   "seconds": 37.55874991416931
+  },
+  "build_logs_reference": {
+   "gen1024.log": "8702/10181=85.5%",
+   "gen1024b.log": "8741/10181=85.9%"
+  },
+  "verdict": "CPU 全量 8741/10181=85.86%，与 gen1024b.log 的 8741 完全同数；期望≈85.5% 达成（85.5 是 gen1024.log 那次构建）。"
+ },
+ "open_generation": {
+  "method": "全词表 logits 贪心续写，逐 token 喂入、状态接力，各12 token，CPU",
+  "correct_load": {
+   "中国的首都是": {
+    "ids": [
+     9261,
+     9261,
+     9261,
+     9261,
+     9261,
+     9261,
+     9261,
+     9261,
+     9261,
+     9261,
+     9261,
+     9261
+    ],
+    "text": "都是都是都是都是都是都是都是都是都是都是都是都是",
+    "full": "中国的首都是都是都是都是都是都是都是都是都是都是都是都是都是"
+   },
+   "今天天气": {
+    "ids": [
+     9112,
+     10421,
+     9112,
+     10421,
+     9112,
+     10421,
+     9112,
+     10421,
+     9112,
+     10421,
+     9112,
+     10421
+    ],
+    "text": "今天天气今天天气今天天气今天天气今天天气今天天气",
+    "full": "今天天气今天天气今天天气今天天气今天天气今天天气今天天气"
+   },
+   "我们一起去": {
+    "ids": [
+     17031,
+     1604,
+     17031,
+     1604,
+     17031,
+     1604,
+     17031,
+     1604,
+     17031,
+     1604,
+     17031,
+     1604
+    ],
+    "text": "我们一起去我们一起去我们一起去我们一起去我们一起去我们一起去",
+    "full": "我们一起去我们一起去我们一起去我们一起去我们一起去我们一起去我们一起去"
+   },
+   "你好": {
+    "ids": [
+     12552,
+     12552,
+     12552,
+     12552,
+     12552,
+     12552,
+     12552,
+     12552,
+     12552,
+     12552,
+     12552,
+     12552
+    ],
+    "text": "你好你好你好你好你好你好你好你好你好你好你好你好",
+    "full": "你好你好你好你好你好你好你好你好你好你好你好你好你好"
+   }
+  },
+  "naive_load": {
+   "中国的首都是": {
+    "ids": [
+     9261,
+     9261,
+     9261,
+     9261,
+     9261,
+     9261,
+     9261,
+     9261,
+     9261,
+     9261,
+     9261,
+     9261
+    ],
+    "text": "都是都是都是都是都是都是都是都是都是都是都是都是"
+   },
+   "今天天气": {
+    "ids": [
+     10421,
+     10421,
+     10421,
+     10421,
+     10421,
+     10421,
+     10421,
+     10421,
+     10421,
+     10421,
+     10421,
+     10421
+    ],
+    "text": "天气天气天气天气天气天气天气天气天气天气天气天气"
+   },
+   "我们一起去": {
+    "ids": [
+     1604,
+     1604,
+     1604,
+     1604,
+     1604,
+     1604,
+     1604,
+     1604,
+     1604,
+     1604,
+     1604,
+     1604
+    ],
+    "text": "去去去去去去去去去去去去"
+   },
+   "你好": {
+    "ids": [
+     12552,
+     12552,
+     12552,
+     12552,
+     12552,
+     12552,
+     12552,
+     12552,
+     12552,
+     12552,
+     12552,
+     12552
+    ],
+    "text": "你好你好你好你好你好你好你好你好你好你好你好你好"
+   }
+  },
+  "verdict": "正确加载后开放生成仍是复读（ echo 前缀或末词）。该 checkpoint 是 READ→WRITE 检索编译器，不是语言模型；正确加载修复了召回（85.9%）但不改变开放生成质量。"
+ },
+ "cpu_dml_parity": {
+  "input": {
+   "B": 1,
+   "T": 16,
+   "seed": 7,
+   "ids": [
+    1867,
+    6640,
+    9717,
+    4914,
+    23519,
+    17407,
+    13987,
+    5427,
+    6552,
+    14837,
+    27434,
+    27859,
+    28980,
+    10885,
+    12362,
+    11270
+   ]
+  },
+  "forward_logits": {
+   "max_abs_diff": 1.430511474609375e-06,
+   "mean_abs_diff": 9.513587428955361e-08,
+   "logits_absmax_cpu": 3.396857976913452,
+   "argmax_mismatch": 0
+  },
+  "backward_eval_mode": {
+   "loss_cpu": 10.44158935546875,
+   "loss_dml": 10.441587448120117,
+   "worst10": [
+    {
+     "param": "blocks.7.mix.wq.weight",
+     "rel": 1.0,
+     "abs": 5.1551858632592484e-05,
+     "cpu_absmax": 5.1551858632592484e-05
+    },
+    {
+     "param": "blocks.7.mix.wk.weight",
+     "rel": 1.0,
+     "abs": 2.5654603632574435e-06,
+     "cpu_absmax": 2.5654603632574435e-06
+    },
+    {
+     "param": "blocks.3.mix.wq.weight",
+     "rel": 1.0,
+     "abs": 5.714295548386872e-05,
+     "cpu_absmax": 5.714295548386872e-05
+    },
+    {
+     "param": "blocks.3.mix.wq.bias",
+     "rel": 1.0,
+     "abs": 3.2706734600651544e-06,
+     "cpu_absmax": 3.2706734600651544e-06
+    },
+    {
+     "param": "blocks.3.mix.wk.weight",
+     "rel": 1.0,
+     "abs": 7.823568739695475e-05,
+     "cpu_absmax": 7.823568739695475e-05
+    },
+    {
+     "param": "blocks.3.mix.wk.bias",
+     "rel": 1.0,
+     "abs": 4.345915385783883e-06,
+     "cpu_absmax": 4.345915385783883e-06
+    },
+    {
+     "param": "blocks.3.n1.weight",
+     "rel": 0.9986507510455401,
+     "abs": 0.2154432237148285,
+     "cpu_absmax": 0.2157343029975891
+    },
+    {
+     "param": "blocks.0.mix.wo.weight",
+     "rel": 0.9982059424573108,
+     "abs": 0.0030405735597014427,
+     "cpu_absmax": 0.0030460383277386427
+    },
+    {
+     "param": "blocks.2.mix.wo.weight",
+     "rel": 0.996643123751679,
+     "abs": 0.0024320080410689116,
+     "cpu_absmax": 0.002440199488773942
+    },
+    {
+     "param": "blocks.2.ffn.w3.weight",
+     "rel": 0.9867486601090398,
+     "abs": 2.239885091781616,
+     "cpu_absmax": 2.269965171813965
+    }
+   ],
+   "note": "eval 模式、无 teacher（路径确定）。141 个参数中 15 个 rel>0.5。GDN 各层与 PKM 全部 ≤1.9e-6（今天修复的部分在大配置下正常）；分叉全部来自 SWA 的 SDPA 反向。"
+  },
+  "block_localization": {
+   "7": {
+    "loss_cpu": 1.0079045295715332,
+    "loss_dml": 1.007905125617981,
+    "fwd_h_max_abs_diff": 2.86102294921875e-06,
+    "worst5": [
+     {
+      "param": "blocks.7.mix.wq.weight",
+      "rel": 1.0,
+      "abs": 8.695897122379392e-06,
+      "cpu_absmax": 8.695897122379392e-06
+     },
+     {
+      "param": "blocks.7.mix.wk.weight",
+      "rel": 1.0,
+      "abs": 5.094742618894088e-07,
+      "cpu_absmax": 5.094742618894088e-07
+     },
+     {
+      "param": "blocks.3.mix.wq.weight",
+      "rel": 1.0,
+      "abs": 0.0003409597557038069,
+      "cpu_absmax": 0.0003409597557038069
+     },
+     {
+      "param": "blocks.3.mix.wq.bias",
+      "rel": 1.0,
+      "abs": 6.395142554538324e-05,
+      "cpu_absmax": 6.395142554538324e-05
+     },
+     {
+      "param": "blocks.3.mix.wk.weight",
+      "rel": 1.0,
+      "abs": 0.00040246223215945065,
+      "cpu_absmax": 0.00040246223215945065
+     }
+    ]
+   },
+   "6": {
+    "loss_cpu": 0.9943056702613831,
+    "loss_dml": 0.9943060874938965,
+    "fwd_h_max_abs_diff": 2.86102294921875e-06,
+    "worst5": [
+     {
+      "param": "blocks.3.mix.wq.weight",
+      "rel": 1.0,
+      "abs": 0.0001882417855085805,
+      "cpu_absmax": 0.0001882417855085805
+     },
+     {
+      "param": "blocks.3.mix.wq.bias",
+      "rel": 1.0,
+      "abs": 3.2361924240831286e-05,
+      "cpu_absmax": 3.2361924240831286e-05
+     },
+     {
+      "param": "blocks.3.mix.wk.weight",
+      "rel": 1.0,
+      "abs": 0.00023896252969279885,
+      "cpu_absmax": 0.00023896252969279885
+     },
+     {
+      "param": "blocks.3.mix.wk.bias",
+      "rel": 1.0,
+      "abs": 4.408902532304637e-05,
+      "cpu_absmax": 4.408902532304637e-05
+     },
+     {
+      "param": "emb.weight",
+      "rel": 0.9816688597832756,
+      "abs": 0.6896296739578247,
+      "cpu_absmax": 0.7025074362754822
+     }
+    ]
+   },
+   "5": {
+    "loss_cpu": 0.9943056702613831,
+    "loss_dml": 0.9943060874938965,
+    "fwd_h_max_abs_diff": 2.86102294921875e-06,
+    "worst5": [
+     {
+      "param": "blocks.3.mix.wq.weight",
+      "rel": 1.0,
+      "abs": 0.0001882417855085805,
+      "cpu_absmax": 0.0001882417855085805
+     },
+     {
+      "param": "blocks.3.mix.wq.bias",
+      "rel": 1.0,
+      "abs": 3.2361924240831286e-05,
+      "cpu_absmax": 3.2361924240831286e-05
+     },
+     {
+      "param": "blocks.3.mix.wk.weight",
+      "rel": 1.0,
+      "abs": 0.00023896252969279885,
+      "cpu_absmax": 0.00023896252969279885
+     },
+     {
+      "param": "blocks.3.mix.wk.bias",
+      "rel": 1.0,
+      "abs": 4.408902532304637e-05,
+      "cpu_absmax": 4.408902532304637e-05
+     },
+     {
+      "param": "emb.weight",
+      "rel": 0.9816688597832756,
+      "abs": 0.6896296739578247,
+      "cpu_absmax": 0.7025074362754822
+     }
+    ]
+   },
+   "4": {
+    "loss_cpu": 0.9902642369270325,
+    "loss_dml": 0.9902647733688354,
+    "fwd_h_max_abs_diff": 2.86102294921875e-06,
+    "worst5": [
+     {
+      "param": "blocks.3.mix.wq.weight",
+      "rel": 1.0,
+      "abs": 0.00047558764345012605,
+      "cpu_absmax": 0.00047558764345012605
+     },
+     {
+      "param": "blocks.3.mix.wq.bias",
+      "rel": 1.0,
+      "abs": 9.000697900773957e-06,
+      "cpu_absmax": 9.000697900773957e-06
+     },
+     {
+      "param": "blocks.3.mix.wk.weight",
+      "rel": 1.0,
+      "abs": 0.000683802121784538,
+      "cpu_absmax": 0.000683802121784538
+     },
+     {
+      "param": "blocks.3.mix.wk.bias",
+      "rel": 1.0,
+      "abs": 9.934978152159601e-06,
+      "cpu_absmax": 9.934978152159601e-06
+     },
+     {
+      "param": "blocks.2.ffn.w3.weight",
+      "rel": 0.9817105550396772,
+      "abs": 0.695307195186615,
+      "cpu_absmax": 0.7082608938217163
+     }
+    ]
+   },
+   "3": {
+    "loss_cpu": 0.9902642369270325,
+    "loss_dml": 0.9902647733688354,
+    "fwd_h_max_abs_diff": 2.86102294921875e-06,
+    "worst5": [
+     {
+      "param": "blocks.3.mix.wq.weight",
+      "rel": 1.0,
+      "abs": 0.00047558764345012605,
+      "cpu_absmax": 0.00047558764345012605
+     },
+     {
+      "param": "blocks.3.mix.wq.bias",
+      "rel": 1.0,
+      "abs": 9.000697900773957e-06,
+      "cpu_absmax": 9.000697900773957e-06
+     },
+     {
+      "param": "blocks.3.mix.wk.weight",
+      "rel": 1.0,
+      "abs": 0.000683802121784538,
+      "cpu_absmax": 0.000683802121784538
+     },
+     {
+      "param": "blocks.3.mix.wk.bias",
+      "rel": 1.0,
+      "abs": 9.934978152159601e-06,
+      "cpu_absmax": 9.934978152159601e-06
+     },
+     {
+      "param": "blocks.2.ffn.w3.weight",
+      "rel": 0.9817105550396772,
+      "abs": 0.695307195186615,
+      "cpu_absmax": 0.7082608938217163
+     }
+    ]
+   },
+   "2": {
+    "loss_cpu": 0.001425895607098937,
+    "loss_dml": 0.001425895607098937,
+    "fwd_h_max_abs_diff": 0.0,
+    "worst5": [
+     {
+      "param": "blocks.0.mix.wo.weight",
+      "rel": 1.168278322839111e-06,
+      "abs": 1.7053025658242404e-13,
+      "cpu_absmax": 1.4596714947856526e-07
+     },
+     {
+      "param": "blocks.0.ffn.w3.weight",
+      "rel": 9.530179314135868e-07,
+      "abs": 1.0913936421275139e-10,
+      "cpu_absmax": 0.00011451973841758445
+     },
+     {
+      "param": "blocks.2.mix.wo.weight",
+      "rel": 9.222614311422323e-07,
+      "abs": 1.1368683772161603e-13,
+      "cpu_absmax": 1.232696433817182e-07
+     },
+     {
+      "param": "blocks.1.mix.wo.weight",
+      "rel": 8.013249106071979e-07,
+      "abs": 1.1368683772161603e-13,
+      "cpu_absmax": 1.418735848801589e-07
+     },
+     {
+      "param": "blocks.2.ffn.w3.weight",
+      "rel": 6.753806203969192e-07,
+      "abs": 7.639755494892597e-11,
+      "cpu_absmax": 0.00011311777780065313
+     }
+    ]
+   },
+   "1": {
+    "loss_cpu": 0.001425895607098937,
+    "loss_dml": 0.001425895607098937,
+    "fwd_h_max_abs_diff": 0.0,
+    "worst5": [
+     {
+      "param": "blocks.0.mix.wo.weight",
+      "rel": 1.168278322839111e-06,
+      "abs": 1.7053025658242404e-13,
+      "cpu_absmax": 1.4596714947856526e-07
+     },
+     {
+      "param": "blocks.0.ffn.w3.weight",
+      "rel": 9.530179314135868e-07,
+      "abs": 1.0913936421275139e-10,
+      "cpu_absmax": 0.00011451973841758445
+     },
+     {
+      "param": "blocks.1.mix.wo.weight",
+      "rel": 8.013249106071979e-07,
+      "abs": 1.1368683772161603e-13,
+      "cpu_absmax": 1.418735848801589e-07
+     },
+     {
+      "param": "blocks.1.ffn.w3.weight",
+      "rel": 5.110157101559773e-07,
+      "abs": 8.731149137020111e-11,
+      "cpu_absmax": 0.00017085872241295874
+     },
+     {
+      "param": "emb.weight",
+      "rel": 0.0,
+      "abs": 0.0,
+      "cpu_absmax": 6.17927944404073e-05
+     }
+    ]
+   },
+   "0": {
+    "loss_cpu": 0.001425895607098937,
+    "loss_dml": 0.001425895607098937,
+    "fwd_h_max_abs_diff": 0.0,
+    "worst5": [
+     {
+      "param": "blocks.0.mix.wo.weight",
+      "rel": 1.168278322839111e-06,
+      "abs": 1.7053025658242404e-13,
+      "cpu_absmax": 1.4596714947856526e-07
+     },
+     {
+      "param": "blocks.0.ffn.w3.weight",
+      "rel": 9.530179314135868e-07,
+      "abs": 1.0913936421275139e-10,
+      "cpu_absmax": 0.00011451973841758445
+     },
+     {
+      "param": "emb.weight",
+      "rel": 0.0,
+      "abs": 0.0,
+      "cpu_absmax": 6.17927944404073e-05
+     }
+    ]
+   }
+  }
+ },
+ "new_dml_bug": {
+  "operator": "aten::scaled_dot_product_attention 融合反向（DirectML 后端）",
+  "symptom": "softmax 饱和时 SDPA 反向 dq/dk 被冲成 0 或错值，dv 随饱和程度出错；前向正确。实测阈值（B1 H1 T16 dh512, randn）：独立随机 q/k 元素幅值 scale=30 时 dq rel=7.3e-2，scale>=40 时 rel=1（DML dq~0）；q==k（完全对齐）时 scale=5 即 DML dq 精确 0 而 CPU 为 2e-6。DML 上强制 MATH 后端同样错 ⇒ 是 DML 底层算子（softmax 饱和区反向）问题，非融合 kernel 独有。",
+  "impact_on_this_checkpoint": "构建脚本把 swa3/swa7 的 wq/wk 乘 F=50*sqrt(512)≈1131，注意力硬饱和 ⇒ blocks.3/7.mix.wq/wk（含bias）在 DML 上梯度恒 0，wv/n1 及上游 emb/ffn 梯度大幅错误。CPU 梯度正确。前向与召回不受影响（DML 500 对预测与 CPU 完全一致）。",
+  "threshold_scan": {
+   "random_1": {
+    "dq_rel": 6.690272571936763e-07,
+    "dq_cpu": 1.51455557346344,
+    "dq_dml": 1.5145562887191772,
+    "fwd_abs": 1.2246891856193542e-06
+   },
+   "random_5": {
+    "dq_rel": 3.2874848260362544e-06,
+    "dq_cpu": 6.708386421203613,
+    "dq_dml": 6.708385467529297,
+    "fwd_abs": 8.940696716308594e-06
+   },
+   "random_10": {
+    "dq_rel": 1.2790192412243932e-05,
+    "dq_cpu": 9.786385536193848,
+    "dq_dml": 9.786355018615723,
+    "fwd_abs": 5.602836608886719e-06
+   },
+   "random_15": {
+    "dq_rel": 2.2873288550171325e-05,
+    "dq_cpu": 4.065145492553711,
+    "dq_dml": 4.0652384757995605,
+    "fwd_abs": 3.2186508178710938e-06
+   },
+   "random_20": {
+    "dq_rel": 9.492900027725851e-05,
+    "dq_cpu": 0.5827532410621643,
+    "dq_dml": 0.5827735066413879,
+    "fwd_abs": 4.76837158203125e-07
+   },
+   "random_25": {
+    "dq_rel": 0.0018555430431524934,
+    "dq_cpu": 0.037264563143253326,
+    "dq_dml": 0.03728209063410759,
+    "fwd_abs": 2.384185791015625e-07
+   },
+   "random_30": {
+    "dq_rel": 0.07324871734106375,
+    "dq_cpu": 0.0011327872052788734,
+    "dq_dml": 0.0011653596302494407,
+    "fwd_abs": 2.384185791015625e-07
+   },
+   "random_40": {
+    "dq_rel": 1.0,
+    "dq_cpu": 0.00011066062143072486,
+    "dq_dml": 1.1611314221227076e-07,
+    "fwd_abs": 0.0
+   },
+   "random_60": {
+    "dq_rel": 1.0,
+    "dq_cpu": 0.00016595041961409152,
+    "dq_dml": 5.3781422271819615e-19,
+    "fwd_abs": 0.0
+   },
+   "random_100": {
+    "dq_rel": 1.0,
+    "dq_cpu": 0.00027658400358632207,
+    "dq_dml": 0.0,
+    "fwd_abs": 0.0
+   },
+   "aligned_1": {
+    "dq_rel": 0.9999896833973849,
+    "dq_cpu": 2.7769881398853613e-06,
+    "dq_dml": 2.873473903264312e-08,
+    "fwd_abs": 0.0
+   },
+   "aligned_5": {
+    "dq_rel": 1.0,
+    "dq_cpu": 1.3885619409848005e-05,
+    "dq_dml": 0.0,
+    "fwd_abs": 0.0
+   },
+   "aligned_10": {
+    "dq_rel": 1.0,
+    "dq_cpu": 2.7776324714068323e-05,
+    "dq_dml": 0.0,
+    "fwd_abs": 0.0
+   },
+   "aligned_15": {
+    "dq_rel": 1.0,
+    "dq_cpu": 4.165431164437905e-05,
+    "dq_dml": 0.0,
+    "fwd_abs": 0.0
+   },
+   "aligned_20": {
+    "dq_rel": 1.0,
+    "dq_cpu": 5.559334749705158e-05,
+    "dq_dml": 0.0,
+    "fwd_abs": 0.0
+   },
+   "aligned_25": {
+    "dq_rel": 1.0,
+    "dq_cpu": 6.949168164283037e-05,
+    "dq_dml": 0.0,
+    "fwd_abs": 0.0
+   },
+   "aligned_30": {
+    "dq_rel": 1.0,
+    "dq_cpu": 8.33086232887581e-05,
+    "dq_dml": 0.0,
+    "fwd_abs": 0.0
+   },
+   "aligned_40": {
+    "dq_rel": 1.0,
+    "dq_cpu": 0.00011151291255373508,
+    "dq_dml": 0.0,
+    "fwd_abs": 0.0
+   },
+   "aligned_60": {
+    "dq_rel": 1.0,
+    "dq_cpu": 0.0001666172465775162,
+    "dq_dml": 0.0,
+    "fwd_abs": 0.0
+   },
+   "aligned_100": {
+    "dq_rel": 1.0,
+    "dq_cpu": 0.0002820685040205717,
+    "dq_dml": 0.0,
+    "fwd_abs": 0.0
+   }
+  },
+  "minimal_repro_file": "C:\\权重研究\\tmp_psi\\verify_large_sdpa_minimal.py",
+  "minimal_repro_output": "scale=1: dq 一致(rel 5.8e-6)；scale=5: CPU |dq|max=2.03e-6, DML=0, DML-MATH=0；scale=20 同样。B1 H1 T4 dh64 即复现。",
+  "life_code_site": "D:\\研究\\life\\life\\model\\attn.py:54 (SWA.forward 的 F.scaled_dot_product_attention)",
+  "not_fixed": "按要求未改 life 代码。"
+ },
+ "artifacts": {
+  "scripts": [
+   "C:\\权重研究\\tmp_psi\\verify_large_load_recall.py",
+   "C:\\权重研究\\tmp_psi\\verify_large_open_gen.py",
+   "C:\\权重研究\\tmp_psi\\verify_large_parity.py",
+   "C:\\权重研究\\tmp_psi\\verify_large_bwd_diag.py",
+   "C:\\权重研究\\tmp_psi\\verify_large_naive_diag.py",
+   "C:\\权重研究\\tmp_psi\\verify_large_swa_repro.py",
+   "C:\\权重研究\\tmp_psi\\verify_large_rope_repro.py",
+   "C:\\权重研究\\tmp_psi\\verify_large_rope_noncontig.py",
+   "C:\\权重研究\\tmp_psi\\verify_large_rope_sdpa_isolate.py",
+   "C:\\权重研究\\tmp_psi\\verify_large_sdpa_mask_repro.py",
+   "C:\\权重研究\\tmp_psi\\verify_large_block_repro.py",
+   "C:\\权重研究\\tmp_psi\\verify_large_swa_grad_isolate.py",
+   "C:\\权重研究\\tmp_psi\\verify_large_sdpa_scale_repro.py",
+   "C:\\权重研究\\tmp_psi\\verify_large_sdpa_threshold.py",
+   "C:\\权重研究\\tmp_psi\\verify_large_sdpa_minimal.py",
+   "C:\\权重研究\\tmp_psi\\verify_large_finalize.py"
+  ],
+  "raw_json": [
+   "verify_large_recall_cpu_full.json",
+   "verify_large_recall_cpu800.json",
+   "verify_large_open_gen.json",
+   "verify_large_parity_raw.json",
+   "verify_large_bwd_diag.json",
+   "verify_large_sdpa_threshold.json"
+  ]
+ }
+}

@@ -1,0 +1,84 @@
+{
+  "roots": [
+    "C:\\权重研究",
+    "D:\\研究",
+    "C:\\aimodels\\llama.cpp"
+  ],
+  "bytes_by_suffix": {
+    ".json": 356699518,
+    ".py": 163647219,
+    ".csv": 52711029,
+    ".h": 38149967,
+    ".cpp": 26549114,
+    ".md": 7247108,
+    ".c": 4986617,
+    ".txt": 2781000,
+    ".hpp": 2187429,
+    ".yaml": 808147,
+    ".yml": 428536
+  },
+  "total_bytes": 656195684,
+  "largest_files": [
+    [
+      12814013,
+      "C:\\权重研究\\universal_vocab\\universal_vocab.json"
+    ],
+    [
+      7214198,
+      "D:\\研究\\evidence\\unified_gate_data_seed-23_r22.json"
+    ],
+    [
+      7214198,
+      "D:\\研究\\archive\\life-pre-stream-20261202\\evidence\\unified_gate_data_seed-23_r22.json"
+    ],
+    [
+      7214073,
+      "D:\\研究\\evidence\\unified_gate_data_seed-11_r22.json"
+    ],
+    [
+      7214073,
+      "D:\\研究\\archive\\life-pre-stream-20261202\\evidence\\unified_gate_data_seed-11_r22.json"
+    ],
+    [
+      7213981,
+      "D:\\研究\\evidence\\unified_gate_data_seed-73_r22.json"
+    ],
+    [
+      7213981,
+      "D:\\研究\\archive\\life-pre-stream-20261202\\evidence\\unified_gate_data_seed-73_r22.json"
+    ],
+    [
+      7213959,
+      "D:\\研究\\evidence\\unified_gate_data_seed-37_r22.json"
+    ],
+    [
+      7213959,
+      "D:\\研究\\archive\\life-pre-stream-20261202\\evidence\\unified_gate_data_seed-37_r22.json"
+    ],
+    [
+      7213948,
+      "D:\\研究\\evidence\\unified_gate_data_seed-51_r22.json"
+    ],
+    [
+      7213948,
+      "D:\\研究\\archive\\life-pre-stream-20261202\\evidence\\unified_gate_data_seed-51_r22.json"
+    ],
+    [
+      7189623,
+      "D:\\研究\\evidence\\unified_gate_data_seed-23_r20.json"
+    ],
+    [
+      7189623,
+      "D:\\研究\\archive\\life-pre-stream-20261202\\evidence\\unified_gate_data_seed-23_r20.json"
+    ],
+    [
+      7189498,
+      "D:\\研究\\evidence\\unified_gate_data_seed-11_r20.json"
+    ],
+    [
+      7189498,
+      "D:\\研究\\archive\\life-pre-stream-20261202\\evidence\\unified_gate_data_seed-11_r20.json"
+    ]
+  ],
+  "note": "Inventory only; no content read. Excludes build outputs and dumped tensor directories."
+}

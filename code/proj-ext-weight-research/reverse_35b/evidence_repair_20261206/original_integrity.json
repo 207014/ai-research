@@ -1,0 +1,11 @@
+{
+  "directory": "C:\\权重研究\\reverse_35b\\activations",
+  "manifest_sha256": "5cbf8de22694716772fe22dae5240afe78d478623f03f0296343f9499719a58a",
+  "records": 1982,
+  "unique_binary_files": 1982,
+  "counter_resets": 0,
+  "size_mismatches": 0,
+  "status": "structurally_valid",
+  "errors": [],
+  "note": "Structural validation does not establish model capability or prompt provenance."
+}

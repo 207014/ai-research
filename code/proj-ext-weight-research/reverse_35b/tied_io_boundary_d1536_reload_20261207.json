@@ -1,0 +1,51 @@
+{
+  "schema": "psi-native-tied-boundary-check/v1",
+  "device": "privateuseone:0",
+  "artifact": "C:\\权重研究\\transfer_35b_9b\\tied_io_boundary_d1536_20261207.pt",
+  "artifact_sha256": "1fe1df773fbf5b2a5865b7eaa109641bdef5a902241036e5297afa6a25b64d5a",
+  "contract": {
+    "input_width": 767,
+    "output_width": 767,
+    "reference_slot": 1534,
+    "filler_slot": 1535,
+    "reference": 19.11410259755472,
+    "norm_eps": 1.1920928955078125e-07,
+    "state_energy_bound": 1.8405603545904157,
+    "relative_radial_error": 0.01,
+    "radial_lower_bound": 0.9900000049741435,
+    "entry_mixer_output_must_be_zero": true,
+    "intervening_writes_must_preserve_reference_and_zero_output_filler": true,
+    "complete_vocabulary": false,
+    "content_state_program_compiled": false,
+    "runnable_model": false
+  },
+  "paired_rows": 20686,
+  "entry_samples": 12,
+  "terminal_samples": 48,
+  "entry_erasure_max_abs": 2.384185791015625e-07,
+  "native_logits_formula_max_abs": 8.568167686462402e-08,
+  "native_logits_formula_relative_l2": 6.036237891748897e-07,
+  "radial_min": 0.9946603178977966,
+  "radial_max": 0.9999880194664001,
+  "sorting_agreement_against_same_projected_output_rows": {
+    "correct": 48,
+    "total": 48
+  },
+  "input_readout_isolation_max_abs": 0.0,
+  "strict_weights_only_reload_max_abs": 0.0,
+  "reload_into_fresh_modules_with_saved_eps": true,
+  "existing_artifact_rechecked": true,
+  "compiler_sha256": "88ead126fa7def678ce1f681bf1ac1821a3495bc9bcc96cdfdda8268d0250b23",
+  "validator_sha256": "6b6ad82f01498e18f748ce29eab35170860526249b88db4e451ed54759041894",
+  "native_modules_executed": [
+    "life.model.model.FFN",
+    "torch.nn.RMSNorm",
+    "F.linear tied embedding"
+  ],
+  "full_LifeModel_forward_verified": false,
+  "state_or_content_program_compiled": false,
+  "source_model_logits_compared": false,
+  "language_capability_tested": false,
+  "training_started": false,
+  "scope": "Boundary algebra only. Synthetic terminal states use real token rows; no answers fitted. Full vocabulary, intermediate program, persistent state and language behavior remain uncompiled."
+}

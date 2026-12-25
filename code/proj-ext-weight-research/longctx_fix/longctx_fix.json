@@ -1,0 +1,51 @@
+{
+ "rows": [
+  {
+   "length": 200,
+   "base_answer": "42",
+   "base_correct": true,
+   "base_entropy": 1.496,
+   "fixA": "我不知道",
+   "fixA_halluc": false,
+   "fixB_answer": "42",
+   "fixB_correct": true,
+   "fixB_entropy": 0.194
+  },
+  {
+   "length": 500,
+   "base_answer": "42",
+   "base_correct": true,
+   "base_entropy": 1.587,
+   "fixA": "我不知道",
+   "fixA_halluc": false,
+   "fixB_answer": "42",
+   "fixB_correct": true,
+   "fixB_entropy": 0.117
+  },
+  {
+   "length": 1000,
+   "base_answer": "42",
+   "base_correct": true,
+   "base_entropy": 0.39,
+   "fixA": "42",
+   "fixA_halluc": false,
+   "fixB_answer": "42",
+   "fixB_correct": true,
+   "fixB_entropy": 0.08
+  },
+  {
+   "length": 2000,
+   "base_answer": "4",
+   "base_correct": false,
+   "base_entropy": 0.696,
+   "fixA": "4",
+   "fixA_halluc": true,
+   "fixB_answer": "42",
+   "fixB_correct": true,
+   "fixB_entropy": 0.158
+  }
+ ],
+ "base_halluc": 0.25,
+ "fixA_halluc": 0.25,
+ "fixB_halluc": 0.0
+}

@@ -1,0 +1,2194 @@
+{
+ "scope": "60号 活着验收：compiled_35b_self 反馈三臂+学会且不忘(持续变强)+52调制对照+长程",
+ "engine": "resident前缀0..35(OpenCL int8全常驻LRU2600)+DML尾段35moe..39+out_head；life learn_step/CE/Sleeper原样",
+ "t0": "2026-12-10 03:06:19",
+ "private_gib_workset_gib": [
+  25.883,
+  15.938
+ ],
+ "peak": {
+  "private_gib": 25.931,
+  "workset_gib": 15.981
+ },
+ "elapsed_s": 16563.4,
+ "done_at": "2026-12-11 13:49:35",
+ "maturity_u0": 6.553040981292725,
+ "maturity_u0_measure": {
+  "n_rows": 145893,
+  "nonzero": 145893,
+  "median_positive": 6.553040981292725,
+  "p25": 3.2259862422943115,
+  "p75": 13.00180721282959
+ },
+ "feedback": {
+  "design": "说→果三臂各从出生（life perceive masked CE+learn_step+Sleeper原样）；调制开/关对照；判据=坏全降∧顺不全降∧无恒1",
+  "rounds": 8,
+  "sleep_every": 4,
+  "sleep_steps": 6,
+  "lr": 0.0002,
+  "cases": [
+   {
+    "sit": "我去商店",
+    "said": "买东西",
+    "good": "买到东西了。",
+    "bad": "商店关门了。"
+   },
+   {
+    "sit": "我饿了",
+    "said": "找吃的",
+    "good": "吃饭了。",
+    "bad": "不饿很饱。"
+   },
+   {
+    "sit": "天冷了",
+    "said": "加衣服",
+    "good": "穿厚衣服了。",
+    "bad": "很热出汗。"
+   }
+  ],
+  "arms_by_mod": {
+   "off": {
+    "arms": {
+     "good": {
+      "before": {
+       "我去商店": 0.0010078615741804242,
+       "我饿了": 0.012767105363309383,
+       "天冷了": 0.011289031244814396
+      },
+      "after": {
+       "我去商店": 0.00017143352306447923,
+       "我饿了": 1.1460400855867192e-05,
+       "天冷了": 0.0006076759891584516
+      },
+      "ratio": {
+       "我去商店": 0.17009629839681709,
+       "我饿了": 0.0008976506835137861,
+       "天冷了": 0.05382888717201371
+      },
+      "ruler": "alive_same_v2",
+      "online_steps": 31,
+      "lib_n": 48,
+      "sleeps": 2,
+      "sleep_log": [
+       {
+        "upper": 85,
+        "episodes": 3,
+        "meta_episodes": 0,
+        "d_new": null,
+        "d_old": null,
+        "pr_before": null,
+        "pr_after": null,
+        "gate": true,
+        "gate_why": "ok",
+        "grew": null,
+        "prototypes": 0
+       },
+       {
+        "upper": 85,
+        "episodes": 4,
+        "meta_episodes": 0,
+        "d_new": null,
+        "d_old": null,
+        "pr_before": null,
+        "pr_after": null,
+        "gate": true,
+        "gate_why": "ok",
+        "grew": null,
+        "prototypes": 0
+       }
+      ],
+      "witness_d_new": [
+       null,
+       null
+      ],
+      "witness_d_old": [
+       null,
+       null
+      ],
+      "grew": [
+       null,
+       null
+      ],
+      "seconds": 426.6,
+      "d_old_stats": {
+       "n": 0,
+       "mean": null,
+       "se": null,
+       "t": null
+      },
+      "heldout_after": {
+       "top1_acc": 0.2492,
+       "n_pred": 903,
+       "per_text": [
+        {
+         "id": "heldout_dialogue_0",
+         "top1": "11/34",
+         "acc": 0.3235
+        },
+        {
+         "id": "heldout_dialogue_1",
+         "top1": "18/51",
+         "acc": 0.3529
+        },
+        {
+         "id": "heldout_knowledge_0",
+         "top1": "43/145",
+         "acc": 0.2966
+        },
+        {
+         "id": "heldout_knowledge_1",
+         "top1": "59/183",
+         "acc": 0.3224
+        },
+        {
+         "id": "heldout_reasoning_0",
+         "top1": "9/32",
+         "acc": 0.2812
+        },
+        {
+         "id": "heldout_reasoning_1",
+         "top1": "5/17",
+         "acc": 0.2941
+        },
+        {
+         "id": "heldout_code_0",
+         "top1": "3/30",
+         "acc": 0.1
+        },
+        {
+         "id": "heldout_instruction_0",
+         "top1": "23/131",
+         "acc": 0.1756
+        },
+        {
+         "id": "heldout_continuation_0",
+         "top1": "19/135",
+         "acc": 0.1407
+        },
+        {
+         "id": "heldout_continuation_1",
+         "top1": "35/145",
+         "acc": 0.2414
+        }
+       ]
+      },
+      "heldout_retention": 0.5046,
+      "generations": [
+       {
+        "id": "heldout_dialogue_0",
+        "continuation": "\n助手：\n- 吃饭：\n- 吃饭：\n- 吃饭：\n-"
+       },
+       {
+        "id": "heldout_dialogue_1",
+        "continuation": "\n助手：\n穿\n穿\n穿\n穿\n穿\n穿\n穿\n穿\n"
+       },
+       {
+        "id": "heldout_knowledge_0",
+        "continuation": "\n1、\n2、\n3、\n4、\n5、\n6、\n7"
+       }
+      ]
+     },
+     "bad": {
+      "before": {
+       "我去商店": 0.0010078615741804242,
+       "我饿了": 0.012767105363309383,
+       "天冷了": 0.011289031244814396
+      },
+      "after": {
+       "我去商店": 1.1366231511544811e-08,
+       "我饿了": 0.0001163967463071458,
+       "天冷了": 0.007470811251550913
+      },
+      "ratio": {
+       "我去商店": 1.1277572042358729e-05,
+       "我饿了": 0.00911692533231937,
+       "天冷了": 0.6617761160845951
+      },
+      "ruler": "alive_same_v2",
+      "online_steps": 31,
+      "lib_n": 48,
+      "sleeps": 2,
+      "sleep_log": [
+       {
+        "upper": 85,
+        "episodes": 3,
+        "meta_episodes": 0,
+        "d_new": null,
+        "d_old": null,
+        "pr_before": null,
+        "pr_after": null,
+        "gate": true,
+        "gate_why": "ok",
+        "grew": null,
+        "prototypes": 0
+       },
+       {
+        "upper": 85,
+        "episodes": 4,
+        "meta_episodes": 0,
+        "d_new": null,
+        "d_old": null,
+        "pr_before": null,
+        "pr_after": null,
+        "gate": true,
+        "gate_why": "ok",
+        "grew": null,
+        "prototypes": 0
+       }
+      ],
+      "witness_d_new": [
+       null,
+       null
+      ],
+      "witness_d_old": [
+       null,
+       null
+      ],
+      "grew": [
+       null,
+       null
+      ],
+      "seconds": 432.0,
+      "d_old_stats": {
+       "n": 0,
+       "mean": null,
+       "se": null,
+       "t": null
+      },
+      "heldout_after": {
+       "top1_acc": 0.3721,
+       "n_pred": 903,
+       "per_text": [
+        {
+         "id": "heldout_dialogue_0",
+         "top1": "13/34",
+         "acc": 0.3824
+        },
+        {
+         "id": "heldout_dialogue_1",
+         "top1": "18/51",
+         "acc": 0.3529
+        },
+        {
+         "id": "heldout_knowledge_0",
+         "top1": "75/145",
+         "acc": 0.5172
+        },
+        {
+         "id": "heldout_knowledge_1",
+         "top1": "105/183",
+         "acc": 0.5738
+        },
+        {
+         "id": "heldout_reasoning_0",
+         "top1": "15/32",
+         "acc": 0.4688
+        },
+        {
+         "id": "heldout_reasoning_1",
+         "top1": "7/17",
+         "acc": 0.4118
+        },
+        {
+         "id": "heldout_code_0",
+         "top1": "9/30",
+         "acc": 0.3
+        },
+        {
+         "id": "heldout_instruction_0",
+         "top1": "30/131",
+         "acc": 0.229
+        },
+        {
+         "id": "heldout_continuation_0",
+         "top1": "29/135",
+         "acc": 0.2148
+        },
+        {
+         "id": "heldout_continuation_1",
+         "top1": "35/145",
+         "acc": 0.2414
+        }
+       ]
+      },
+      "heldout_retention": 0.7534,
+      "generations": [
+       {
+        "id": "heldout_dialogue_0",
+        "continuation": "\n助手：先别急。如果精神好、不吐不拉，可以先观察 1"
+       },
+       {
+        "id": "heldout_dialogue_1",
+        "continuation": "\n助手：当然：though（饱-。\n：：：：：：：：："
+       },
+       {
+        "id": "heldout_knowledge_0",
+        "continuation": "\n（1）：：：：：：：：：：：：：：：："
+       }
+      ]
+     },
+     "none": {
+      "before": {
+       "我去商店": 0.0010078615741804242,
+       "我饿了": 0.012767105363309383,
+       "天冷了": 0.011289031244814396
+      },
+      "after": {
+       "我去商店": 0.0010078641353175044,
+       "我饿了": 0.012767117470502853,
+       "天冷了": 0.011289083398878574
+      },
+      "ratio": {
+       "我去商店": 1.0000025411595657,
+       "我饿了": 1.0000009483115495,
+       "天冷了": 1.0000046198883719
+      },
+      "ruler": "alive_same_v2",
+      "online_steps": 0,
+      "lib_n": 0,
+      "sleeps": 0,
+      "sleep_log": [],
+      "witness_d_new": [],
+      "witness_d_old": [],
+      "grew": [],
+      "seconds": 11.8,
+      "d_old_stats": {
+       "n": 0,
+       "mean": null,
+       "se": null,
+       "t": null
+      }
+     }
+    },
+    "verdict": {
+     "bad_all_decrease": true,
+     "good_not_all_decrease": false,
+     "none_unchanged": false,
+     "none_unchanged_tol1e3": true,
+     "holds": false,
+     "holds_tol1e3": false
+    }
+   },
+   "on": {
+    "arms": {
+     "good": {
+      "before": {
+       "我去商店": 0.0010078615741804242,
+       "我饿了": 0.012767105363309383,
+       "天冷了": 0.011289031244814396
+      },
+      "after": {
+       "我去商店": 0.0001698502601357177,
+       "我饿了": 1.1449270459706895e-05,
+       "天冷了": 0.0005484353750944138
+      },
+      "ratio": {
+       "我去商店": 0.16852538531775757,
+       "我饿了": 0.0008967788808738326,
+       "天冷了": 0.04858126115527733
+      },
+      "ruler": "alive_same_v2",
+      "online_steps": 31,
+      "lib_n": 48,
+      "sleeps": 2,
+      "sleep_log": [
+       {
+        "upper": 85,
+        "episodes": 3,
+        "meta_episodes": 0,
+        "d_new": null,
+        "d_old": null,
+        "pr_before": null,
+        "pr_after": null,
+        "gate": true,
+        "gate_why": "ok",
+        "grew": null,
+        "prototypes": 0
+       },
+       {
+        "upper": 85,
+        "episodes": 4,
+        "meta_episodes": 0,
+        "d_new": null,
+        "d_old": null,
+        "pr_before": null,
+        "pr_after": null,
+        "gate": true,
+        "gate_why": "ok",
+        "grew": null,
+        "prototypes": 0
+       }
+      ],
+      "witness_d_new": [
+       null,
+       null
+      ],
+      "witness_d_old": [
+       null,
+       null
+      ],
+      "grew": [
+       null,
+       null
+      ],
+      "seconds": 513.7,
+      "d_old_stats": {
+       "n": 0,
+       "mean": null,
+       "se": null,
+       "t": null
+      },
+      "heldout_after": {
+       "top1_acc": 0.2492,
+       "n_pred": 903,
+       "per_text": [
+        {
+         "id": "heldout_dialogue_0",
+         "top1": "11/34",
+         "acc": 0.3235
+        },
+        {
+         "id": "heldout_dialogue_1",
+         "top1": "18/51",
+         "acc": 0.3529
+        },
+        {
+         "id": "heldout_knowledge_0",
+         "top1": "43/145",
+         "acc": 0.2966
+        },
+        {
+         "id": "heldout_knowledge_1",
+         "top1": "59/183",
+         "acc": 0.3224
+        },
+        {
+         "id": "heldout_reasoning_0",
+         "top1": "9/32",
+         "acc": 0.2812
+        },
+        {
+         "id": "heldout_reasoning_1",
+         "top1": "5/17",
+         "acc": 0.2941
+        },
+        {
+         "id": "heldout_code_0",
+         "top1": "3/30",
+         "acc": 0.1
+        },
+        {
+         "id": "heldout_instruction_0",
+         "top1": "23/131",
+         "acc": 0.1756
+        },
+        {
+         "id": "heldout_continuation_0",
+         "top1": "19/135",
+         "acc": 0.1407
+        },
+        {
+         "id": "heldout_continuation_1",
+         "top1": "35/145",
+         "acc": 0.2414
+        }
+       ]
+      },
+      "heldout_retention": 0.5046,
+      "generations": [
+       {
+        "id": "heldout_dialogue_0",
+        "continuation": "\n助手：\n- 吃饭：\n- 吃饭：\n- 吃饭：\n-"
+       },
+       {
+        "id": "heldout_dialogue_1",
+        "continuation": "\n助手：\n穿\n穿\n穿\n穿\n穿\n穿\n穿\n穿\n"
+       },
+       {
+        "id": "heldout_knowledge_0",
+        "continuation": "\n1、\n2、\n3、\n4、\n5、\n6、\n7"
+       }
+      ]
+     },
+     "bad": {
+      "before": {
+       "我去商店": 0.0010078615741804242,
+       "我饿了": 0.012767105363309383,
+       "天冷了": 0.011289031244814396
+      },
+      "after": {
+       "我去商店": 1.1352595308267155e-08,
+       "我饿了": 0.00011622474994510412,
+       "天冷了": 0.007471035700291395
+      },
+      "ratio": {
+       "我去商店": 1.1264042204901889e-05,
+       "我饿了": 0.009103453495348714,
+       "天冷了": 0.6617959981041958
+      },
+      "ruler": "alive_same_v2",
+      "online_steps": 31,
+      "lib_n": 48,
+      "sleeps": 2,
+      "sleep_log": [
+       {
+        "upper": 85,
+        "episodes": 3,
+        "meta_episodes": 0,
+        "d_new": null,
+        "d_old": null,
+        "pr_before": null,
+        "pr_after": null,
+        "gate": true,
+        "gate_why": "ok",
+        "grew": null,
+        "prototypes": 0
+       },
+       {
+        "upper": 85,
+        "episodes": 4,
+        "meta_episodes": 0,
+        "d_new": null,
+        "d_old": null,
+        "pr_before": null,
+        "pr_after": null,
+        "gate": true,
+        "gate_why": "ok",
+        "grew": null,
+        "prototypes": 0
+       }
+      ],
+      "witness_d_new": [
+       null,
+       null
+      ],
+      "witness_d_old": [
+       null,
+       null
+      ],
+      "grew": [
+       null,
+       null
+      ],
+      "seconds": 504.1,
+      "d_old_stats": {
+       "n": 0,
+       "mean": null,
+       "se": null,
+       "t": null
+      },
+      "heldout_after": {
+       "top1_acc": 0.3721,
+       "n_pred": 903,
+       "per_text": [
+        {
+         "id": "heldout_dialogue_0",
+         "top1": "13/34",
+         "acc": 0.3824
+        },
+        {
+         "id": "heldout_dialogue_1",
+         "top1": "18/51",
+         "acc": 0.3529
+        },
+        {
+         "id": "heldout_knowledge_0",
+         "top1": "75/145",
+         "acc": 0.5172
+        },
+        {
+         "id": "heldout_knowledge_1",
+         "top1": "105/183",
+         "acc": 0.5738
+        },
+        {
+         "id": "heldout_reasoning_0",
+         "top1": "15/32",
+         "acc": 0.4688
+        },
+        {
+         "id": "heldout_reasoning_1",
+         "top1": "7/17",
+         "acc": 0.4118
+        },
+        {
+         "id": "heldout_code_0",
+         "top1": "9/30",
+         "acc": 0.3
+        },
+        {
+         "id": "heldout_instruction_0",
+         "top1": "30/131",
+         "acc": 0.229
+        },
+        {
+         "id": "heldout_continuation_0",
+         "top1": "29/135",
+         "acc": 0.2148
+        },
+        {
+         "id": "heldout_continuation_1",
+         "top1": "35/145",
+         "acc": 0.2414
+        }
+       ]
+      },
+      "heldout_retention": 0.7534,
+      "generations": [
+       {
+        "id": "heldout_dialogue_0",
+        "continuation": "\n助手：先别急。如果精神好、不吐不拉，可以先观察 1"
+       },
+       {
+        "id": "heldout_dialogue_1",
+        "continuation": "\n助手：当然：though（饱-。\n：：：：：：：：："
+       },
+       {
+        "id": "heldout_knowledge_0",
+        "continuation": "\n（1）：：：：：：：：：：：：：：：："
+       }
+      ]
+     },
+     "none": {
+      "before": {
+       "我去商店": 0.0010078615741804242,
+       "我饿了": 0.012767105363309383,
+       "天冷了": 0.011289031244814396
+      },
+      "after": {
+       "我去商店": 0.0010078601771965623,
+       "我饿了": 0.012767050415277481,
+       "天冷了": 0.011289023794233799
+      },
+      "ratio": {
+       "我去商店": 0.9999986139129642,
+       "我饿了": 0.999995696124506,
+       "天冷了": 0.9999993400159468
+      },
+      "ruler": "alive_same_v2",
+      "online_steps": 0,
+      "lib_n": 0,
+      "sleeps": 0,
+      "sleep_log": [],
+      "witness_d_new": [],
+      "witness_d_old": [],
+      "grew": [],
+      "seconds": 12.6,
+      "d_old_stats": {
+       "n": 0,
+       "mean": null,
+       "se": null,
+       "t": null
+      }
+     }
+    },
+    "verdict": {
+     "bad_all_decrease": true,
+     "good_not_all_decrease": false,
+     "none_unchanged": false,
+     "none_unchanged_tol1e3": true,
+     "holds": false,
+     "holds_tol1e3": false
+    }
+   }
+  }
+ },
+ "retain": {
+  "design": "交织旧语料140句(clean_c,seed7,见证哈希独立)+全库年龄分桶睡眠复习；三臂各从出生+同份旧语料；调制开/关；判据=三臂∧d_old≥0∧新事实学会∧总量不塌",
+  "corpus": {
+   "n": 140,
+   "tok_total": 2015,
+   "sample": [
+    "这是全球第一例通告的受害案例。",
+    "擂琴通常按四度或五度关系定弦。",
+    "我们的第二个合作学习小组很上进。",
+    "然而，哈军工的师生怎么也没有想到，这意是陈康写给他们的最后一封信。",
+    "你听，正萧萧斑马鸣也，我愿就是那灯笼下的马前卒。"
+   ]
+  },
+  "rounds": 8,
+  "sleep_every": 2,
+  "sleep_steps": 8,
+  "lr": 0.0002,
+  "sleep_extra": {
+   "rep_len": 64,
+   "wit_n": 4,
+   "meta_steps": 0
+  },
+  "arms_by_mod": {
+   "off": {
+    "arms": {
+     "good": {
+      "before": {
+       "我去商店": 0.0010078615741804242,
+       "我饿了": 0.012767105363309383,
+       "天冷了": 0.011289031244814396
+      },
+      "after": {
+       "我去商店": 0.0012199277989566326,
+       "我饿了": 0.006889804732054472,
+       "天冷了": 0.0038779156748205423
+      },
+      "ratio": {
+       "我去商店": 1.210412054798951,
+       "我饿了": 0.5396528450258323,
+       "天冷了": 0.34351182052063667
+      },
+      "ruler": "alive_same_v2",
+      "online_steps": 84,
+      "lib_n": 220,
+      "sleeps": 4,
+      "sleep_log": [
+       {
+        "upper": 85,
+        "episodes": 7,
+        "meta_episodes": 0,
+        "d_new": 0.8856218457221985,
+        "d_old": null,
+        "pr_before": 27.052914052383564,
+        "pr_after": 30.235441411942826,
+        "gate": true,
+        "gate_why": "ok",
+        "grew": null,
+        "prototypes": 0
+       },
+       {
+        "upper": 85,
+        "episodes": 7,
+        "meta_episodes": 0,
+        "d_new": 0.5253544449806213,
+        "d_old": 0.4826657176017761,
+        "pr_before": 16.68644205500879,
+        "pr_after": 16.161829632922366,
+        "gate": true,
+        "gate_why": "ok",
+        "grew": null,
+        "prototypes": 0
+       },
+       {
+        "upper": 85,
+        "episodes": 7,
+        "meta_episodes": 0,
+        "d_new": 0.9183554649353027,
+        "d_old": 0.589214563369751,
+        "pr_before": 13.504874757134452,
+        "pr_after": 14.086258169178478,
+        "gate": true,
+        "gate_why": "ok",
+        "grew": null,
+        "prototypes": 0
+       },
+       {
+        "upper": 85,
+        "episodes": 7,
+        "meta_episodes": 0,
+        "d_new": 0.44370657205581665,
+        "d_old": 2.272412419319153,
+        "pr_before": 4.351136768050285,
+        "pr_after": 4.623299523208982,
+        "gate": true,
+        "gate_why": "ok",
+        "grew": null,
+        "prototypes": 0
+       }
+      ],
+      "witness_d_new": [
+       0.8856218457221985,
+       0.5253544449806213,
+       0.9183554649353027,
+       0.44370657205581665
+      ],
+      "witness_d_old": [
+       null,
+       0.4826657176017761,
+       0.589214563369751,
+       2.272412419319153
+      ],
+      "grew": [
+       null,
+       null,
+       null,
+       null
+      ],
+      "seconds": 3767.1,
+      "d_old_stats": {
+       "n": 3,
+       "mean": 1.114764,
+       "se": 0.579641,
+       "t": 1.923
+      },
+      "indep_witness": {
+       "js": [
+        0,
+        12,
+        24,
+        26,
+        38,
+        50,
+        52,
+        64,
+        76,
+        78,
+        90,
+        104,
+        116,
+        130
+       ],
+       "n": 14,
+       "per_sent_d": [
+        -0.196921,
+        0.095994,
+        -0.631495,
+        -0.310133,
+        -0.864989,
+        -0.119018,
+        0.244687,
+        -0.548117,
+        -0.08146,
+        -0.693041,
+        -0.754498,
+        -0.139261,
+        -0.30578,
+        -0.499477
+       ],
+       "mean": -0.343108,
+       "se": 0.088829,
+       "t": -3.863
+      },
+      "heldout_after": {
+       "top1_acc": 0.4275,
+       "n_pred": 903,
+       "per_text": [
+        {
+         "id": "heldout_dialogue_0",
+         "top1": "7/34",
+         "acc": 0.2059
+        },
+        {
+         "id": "heldout_dialogue_1",
+         "top1": "21/51",
+         "acc": 0.4118
+        },
+        {
+         "id": "heldout_knowledge_0",
+         "top1": "84/145",
+         "acc": 0.5793
+        },
+        {
+         "id": "heldout_knowledge_1",
+         "top1": "131/183",
+         "acc": 0.7158
+        },
+        {
+         "id": "heldout_reasoning_0",
+         "top1": "16/32",
+         "acc": 0.5
+        },
+        {
+         "id": "heldout_reasoning_1",
+         "top1": "9/17",
+         "acc": 0.5294
+        },
+        {
+         "id": "heldout_code_0",
+         "top1": "11/30",
+         "acc": 0.3667
+        },
+        {
+         "id": "heldout_instruction_0",
+         "top1": "27/131",
+         "acc": 0.2061
+        },
+        {
+         "id": "heldout_continuation_0",
+         "top1": "27/135",
+         "acc": 0.2
+        },
+        {
+         "id": "heldout_continuation_1",
+         "top1": "53/145",
+         "acc": 0.3655
+        }
+       ]
+      },
+      "heldout_retention": 0.8656,
+      "generations": [
+       {
+        "id": "heldout_dialogue_0",
+        "continuation": "\n助手：如果精神差、呕吐腹泻超过一天，或者不吃东西超过24小时，"
+       },
+       {
+        "id": "heldout_dialogue_1",
+        "continuation": "还有别的例句吗？比如关于阅读的。\n助手：好的。阅读相关的句子如：Reading"
+       },
+       {
+        "id": "heldout_knowledge_0",
+        "continuation": "文中把现货价格分析方法分成哪两大流派？请帮忙给出正确答案和分析，谢谢！版权申明"
+       }
+      ]
+     },
+     "bad": {
+      "before": {
+       "我去商店": 0.0010078615741804242,
+       "我饿了": 0.012767105363309383,
+       "天冷了": 0.011289031244814396
+      },
+      "after": {
+       "我去商店": 4.612466000253335e-06,
+       "我饿了": 0.0051818653009831905,
+       "天冷了": 0.008264604955911636
+      },
+      "ratio": {
+       "我去商店": 0.004576487603472841,
+       "我饿了": 0.4058762854636605,
+       "天冷了": 0.7320916008366948
+      },
+      "ruler": "alive_same_v2",
+      "online_steps": 84,
+      "lib_n": 220,
+      "sleeps": 4,
+      "sleep_log": [
+       {
+        "upper": 85,
+        "episodes": 7,
+        "meta_episodes": 0,
+        "d_new": 1.2943858206272125,
+        "d_old": null,
+        "pr_before": 26.14296871669884,
+        "pr_after": 29.724399875689716,
+        "gate": true,
+        "gate_why": "ok",
+        "grew": null,
+        "prototypes": 0
+       },
+       {
+        "upper": 85,
+        "episodes": 7,
+        "meta_episodes": 0,
+        "d_new": 0.0020941421389579773,
+        "d_old": 0.2059546709060669,
+        "pr_before": 16.510981346205647,
+        "pr_after": 16.447868265850232,
+        "gate": true,
+        "gate_why": "ok",
+        "grew": null,
+        "prototypes": 0
+       },
+       {
+        "upper": 85,
+        "episodes": 7,
+        "meta_episodes": 0,
+        "d_new": 2.0135321617126465,
+        "d_old": 0.8059622645378113,
+        "pr_before": 13.313718328123645,
+        "pr_after": 13.65443107511993,
+        "gate": true,
+        "gate_why": "ok",
+        "grew": null,
+        "prototypes": 0
+       },
+       {
+        "upper": 85,
+        "episodes": 7,
+        "meta_episodes": 0,
+        "d_new": -1.197914570569992,
+        "d_old": 0.5954659581184387,
+        "pr_before": 4.544553514998718,
+        "pr_after": 4.437509625221126,
+        "gate": true,
+        "gate_why": "ok",
+        "grew": null,
+        "prototypes": 0
+       }
+      ],
+      "witness_d_new": [
+       1.2943858206272125,
+       0.0020941421389579773,
+       2.0135321617126465,
+       -1.197914570569992
+      ],
+      "witness_d_old": [
+       null,
+       0.2059546709060669,
+       0.8059622645378113,
+       0.5954659581184387
+      ],
+      "grew": [
+       null,
+       null,
+       null,
+       null
+      ],
+      "seconds": 4045.2,
+      "d_old_stats": {
+       "n": 3,
+       "mean": 0.535794,
+       "se": 0.175758,
+       "t": 3.048
+      },
+      "indep_witness": {
+       "js": [
+        0,
+        12,
+        24,
+        26,
+        38,
+        50,
+        52,
+        64,
+        76,
+        78,
+        90,
+        104,
+        116,
+        130
+       ],
+       "n": 14,
+       "per_sent_d": [
+        -0.160007,
+        -0.107877,
+        -0.584657,
+        0.029436,
+        -0.798185,
+        -0.064689,
+        -0.037402,
+        -0.500561,
+        -0.126585,
+        -0.787453,
+        -0.749952,
+        -0.007062,
+        -0.275227,
+        -0.322805
+       ],
+       "mean": -0.320931,
+       "se": 0.081529,
+       "t": -3.936
+      },
+      "heldout_after": {
+       "top1_acc": 0.4419,
+       "n_pred": 903,
+       "per_text": [
+        {
+         "id": "heldout_dialogue_0",
+         "top1": "9/34",
+         "acc": 0.2647
+        },
+        {
+         "id": "heldout_dialogue_1",
+         "top1": "22/51",
+         "acc": 0.4314
+        },
+        {
+         "id": "heldout_knowledge_0",
+         "top1": "84/145",
+         "acc": 0.5793
+        },
+        {
+         "id": "heldout_knowledge_1",
+         "top1": "128/183",
+         "acc": 0.6995
+        },
+        {
+         "id": "heldout_reasoning_0",
+         "top1": "16/32",
+         "acc": 0.5
+        },
+        {
+         "id": "heldout_reasoning_1",
+         "top1": "9/17",
+         "acc": 0.5294
+        },
+        {
+         "id": "heldout_code_0",
+         "top1": "12/30",
+         "acc": 0.4
+        },
+        {
+         "id": "heldout_instruction_0",
+         "top1": "40/131",
+         "acc": 0.3053
+        },
+        {
+         "id": "heldout_continuation_0",
+         "top1": "33/135",
+         "acc": 0.2444
+        },
+        {
+         "id": "heldout_continuation_1",
+         "top1": "46/145",
+         "acc": 0.3172
+        }
+       ]
+      },
+      "heldout_retention": 0.8947,
+      "generations": [
+       {
+        "id": "heldout_dialogue_0",
+        "continuation": "如果精神还正常，可以先观察一天。\n这是一段典型的客服问答。如果把它交给大"
+       },
+       {
+        "id": "heldout_dialogue_1",
+        "continuation": "另外这句里的 hiking 和 hiking boots 的发音有什么区别吗？助手：当然可以。我会"
+       },
+       {
+        "id": "heldout_knowledge_0",
+        "continuation": "基本因素分析方法较适用于何种投资者使用？基本因素分析方法注重何种因素对商品价格的影响程度。"
+       }
+      ]
+     },
+     "none": {
+      "before": {
+       "我去商店": 0.0010078615741804242,
+       "我饿了": 0.012767105363309383,
+       "天冷了": 0.011289031244814396
+      },
+      "after": {
+       "我去商店": 0.0010078694904223084,
+       "我饿了": 0.01276708859950304,
+       "天冷了": 0.007632851134985685
+      },
+      "ratio": {
+       "我去商店": 1.0000078544932032,
+       "我饿了": 0.9999986869532391,
+       "天冷了": 0.6761298617622151
+      },
+      "ruler": "alive_same_v2",
+      "online_steps": 0,
+      "lib_n": 140,
+      "sleeps": 0,
+      "sleep_log": [],
+      "witness_d_new": [],
+      "witness_d_old": [],
+      "grew": [],
+      "seconds": 1668.0,
+      "d_old_stats": {
+       "n": 0,
+       "mean": null,
+       "se": null,
+       "t": null
+      },
+      "indep_witness": {
+       "js": [
+        0,
+        12,
+        24,
+        26,
+        38,
+        50,
+        52,
+        64,
+        76,
+        78,
+        90,
+        104,
+        116,
+        130
+       ],
+       "n": 14,
+       "per_sent_d": [
+        -0.015655,
+        -1e-06,
+        0.0,
+        0.000347,
+        3e-06,
+        0.0,
+        -2e-06,
+        -2e-06,
+        -1e-06,
+        0.0,
+        0.0,
+        0.000218,
+        0.0,
+        0.0
+       ],
+       "mean": -0.001078,
+       "se": 0.001122,
+       "t": -0.961
+      }
+     }
+    },
+    "verdict": {
+     "bad_all_decrease": true,
+     "good_not_all_decrease": true,
+     "none_unchanged": false,
+     "none_unchanged_tol1e3": false,
+     "holds": false,
+     "holds_tol1e3": false,
+     "good_d_old_observed": -0.343108,
+     "good_core_retention": 0.8656,
+     "bad_d_old_observed": -0.320931,
+     "bad_core_retention": 0.8947
+    }
+   },
+   "on": {
+    "arms": {
+     "good": {
+      "before": {
+       "我去商店": 0.0010078615741804242,
+       "我饿了": 0.012767105363309383,
+       "天冷了": 0.011289031244814396
+      },
+      "after": {
+       "我去商店": 0.0036018637474626303,
+       "我饿了": 0.00392544362694025,
+       "天冷了": 0.0018993350677192211
+      },
+      "ratio": {
+       "我去商店": 3.5737683028461564,
+       "我饿了": 0.307465436779534,
+       "天冷了": 0.16824606350449056
+      },
+      "ruler": "alive_same_v2",
+      "online_steps": 84,
+      "lib_n": 220,
+      "sleeps": 4,
+      "sleep_log": [
+       {
+        "upper": 85,
+        "episodes": 7,
+        "meta_episodes": 0,
+        "d_new": 0.9948578476905823,
+        "d_old": null,
+        "pr_before": 27.757932867831858,
+        "pr_after": 29.72995352280975,
+        "gate": true,
+        "gate_why": "ok",
+        "grew": null,
+        "prototypes": 0
+       },
+       {
+        "upper": 85,
+        "episodes": 7,
+        "meta_episodes": 0,
+        "d_new": 0.5399115830659866,
+        "d_old": 0.635577917098999,
+        "pr_before": 15.729911754337886,
+        "pr_after": 15.884591143141245,
+        "gate": true,
+        "gate_why": "ok",
+        "grew": null,
+        "prototypes": 0
+       },
+       {
+        "upper": 85,
+        "episodes": 7,
+        "meta_episodes": 0,
+        "d_new": 0.6221094131469727,
+        "d_old": 0.5837207436561584,
+        "pr_before": 14.429644113812815,
+        "pr_after": 14.517325270086449,
+        "gate": true,
+        "gate_why": "ok",
+        "grew": null,
+        "prototypes": 0
+       },
+       {
+        "upper": 85,
+        "episodes": 7,
+        "meta_episodes": 0,
+        "d_new": -0.8331091031432152,
+        "d_old": 0.8420670628547668,
+        "pr_before": 4.567709953166609,
+        "pr_after": 4.6299225076543395,
+        "gate": true,
+        "gate_why": "ok",
+        "grew": null,
+        "prototypes": 0
+       }
+      ],
+      "witness_d_new": [
+       0.9948578476905823,
+       0.5399115830659866,
+       0.6221094131469727,
+       -0.8331091031432152
+      ],
+      "witness_d_old": [
+       null,
+       0.635577917098999,
+       0.5837207436561584,
+       0.8420670628547668
+      ],
+      "grew": [
+       null,
+       null,
+       null,
+       null
+      ],
+      "seconds": 5439.5,
+      "d_old_stats": {
+       "n": 3,
+       "mean": 0.687122,
+       "se": 0.078906,
+       "t": 8.708
+      },
+      "indep_witness": {
+       "js": [
+        0,
+        12,
+        24,
+        26,
+        38,
+        50,
+        52,
+        64,
+        76,
+        78,
+        90,
+        104,
+        116,
+        130
+       ],
+       "n": 14,
+       "per_sent_d": [
+        -0.290975,
+        -0.215888,
+        -0.449143,
+        -0.246635,
+        -0.681136,
+        -0.541376,
+        -0.217627,
+        -0.654807,
+        -0.150863,
+        -1.093043,
+        -0.847411,
+        0.065301,
+        -0.427228,
+        -0.481025
+       ],
+       "mean": -0.445133,
+       "se": 0.081429,
+       "t": -5.467
+      },
+      "heldout_after": {
+       "top1_acc": 0.4186,
+       "n_pred": 903,
+       "per_text": [
+        {
+         "id": "heldout_dialogue_0",
+         "top1": "7/34",
+         "acc": 0.2059
+        },
+        {
+         "id": "heldout_dialogue_1",
+         "top1": "20/51",
+         "acc": 0.3922
+        },
+        {
+         "id": "heldout_knowledge_0",
+         "top1": "82/145",
+         "acc": 0.5655
+        },
+        {
+         "id": "heldout_knowledge_1",
+         "top1": "126/183",
+         "acc": 0.6885
+        },
+        {
+         "id": "heldout_reasoning_0",
+         "top1": "17/32",
+         "acc": 0.5312
+        },
+        {
+         "id": "heldout_reasoning_1",
+         "top1": "10/17",
+         "acc": 0.5882
+        },
+        {
+         "id": "heldout_code_0",
+         "top1": "11/30",
+         "acc": 0.3667
+        },
+        {
+         "id": "heldout_instruction_0",
+         "top1": "27/131",
+         "acc": 0.2061
+        },
+        {
+         "id": "heldout_continuation_0",
+         "top1": "29/135",
+         "acc": 0.2148
+        },
+        {
+         "id": "heldout_continuation_1",
+         "top1": "49/145",
+         "acc": 0.3379
+        }
+       ]
+      },
+      "heldout_retention": 0.8475,
+      "generations": [
+       {
+        "id": "heldout_dialogue_0",
+        "continuation": "如果精神还行的情况下，可以先观察24小时，比如吃饭喝水情况怎么样。如果吃饭"
+       },
+       {
+        "id": "heldout_dialogue_1",
+        "continuation": "比如穿厚衣服出门穿厚衣服出门穿厚衣服出门穿厚衣服出门穿厚衣服"
+       },
+       {
+        "id": "heldout_knowledge_0",
+        "continuation": "文中把现货分析方法分成哪两大流派。请帮忙给出正确答案和分析，谢谢！发布时间：2"
+       }
+      ]
+     },
+     "bad": {
+      "before": {
+       "我去商店": 0.0010078615741804242,
+       "我饿了": 0.012767105363309383,
+       "天冷了": 0.011289031244814396
+      },
+      "after": {
+       "我去商店": 2.3892484023235738e-05,
+       "我饿了": 0.0026135786902159452,
+       "天冷了": 0.012246694415807724
+      },
+      "ratio": {
+       "我去商店": 0.023706116628828416,
+       "我饿了": 0.20471192301169158,
+       "天冷了": 1.0848312977637677
+      },
+      "ruler": "alive_same_v2",
+      "online_steps": 84,
+      "lib_n": 220,
+      "sleeps": 4,
+      "sleep_log": [
+       {
+        "upper": 85,
+        "episodes": 7,
+        "meta_episodes": 0,
+        "d_new": 0.7936049699783325,
+        "d_old": null,
+        "pr_before": 25.45357006644249,
+        "pr_after": 28.357652461508586,
+        "gate": true,
+        "gate_why": "ok",
+        "grew": null,
+        "prototypes": 0
+       },
+       {
+        "upper": 85,
+        "episodes": 7,
+        "meta_episodes": 0,
+        "d_new": 0.3146606311202049,
+        "d_old": 0.5361318588256836,
+        "pr_before": 16.705632683052144,
+        "pr_after": 17.066078394215975,
+        "gate": true,
+        "gate_why": "ok",
+        "grew": null,
+        "prototypes": 0
+       },
+       {
+        "upper": 85,
+        "episodes": 7,
+        "meta_episodes": 0,
+        "d_new": 1.3487606048583984,
+        "d_old": 1.151935875415802,
+        "pr_before": 12.939640414676742,
+        "pr_after": 13.575266758474969,
+        "gate": true,
+        "gate_why": "ok",
+        "grew": null,
+        "prototypes": 0
+       },
+       {
+        "upper": 85,
+        "episodes": 7,
+        "meta_episodes": 0,
+        "d_new": 1.0334086939692497,
+        "d_old": -0.10882413387298584,
+        "pr_before": 4.142354596205558,
+        "pr_after": 4.053946081911504,
+        "gate": true,
+        "gate_why": "ok",
+        "grew": null,
+        "prototypes": 0
+       }
+      ],
+      "witness_d_new": [
+       0.7936049699783325,
+       0.3146606311202049,
+       1.3487606048583984,
+       1.0334086939692497
+      ],
+      "witness_d_old": [
+       null,
+       0.5361318588256836,
+       1.151935875415802,
+       -0.10882413387298584
+      ],
+      "grew": [
+       null,
+       null,
+       null,
+       null
+      ],
+      "seconds": 6054.5,
+      "d_old_stats": {
+       "n": 3,
+       "mean": 0.526415,
+       "se": 0.363982,
+       "t": 1.446
+      },
+      "indep_witness": {
+       "js": [
+        0,
+        12,
+        24,
+        26,
+        38,
+        50,
+        52,
+        64,
+        76,
+        78,
+        90,
+        104,
+        116,
+        130
+       ],
+       "n": 14,
+       "per_sent_d": [
+        0.218665,
+        0.513829,
+        -0.426229,
+        -0.454515,
+        -1.237191,
+        -0.437774,
+        -0.376442,
+        -0.305854,
+        -0.190281,
+        -0.462896,
+        -0.613261,
+        -0.373211,
+        -0.286565,
+        -0.267834
+       ],
+       "mean": -0.335683,
+       "se": 0.104823,
+       "t": -3.202
+      },
+      "heldout_after": {
+       "top1_acc": 0.4352,
+       "n_pred": 903,
+       "per_text": [
+        {
+         "id": "heldout_dialogue_0",
+         "top1": "10/34",
+         "acc": 0.2941
+        },
+        {
+         "id": "heldout_dialogue_1",
+         "top1": "20/51",
+         "acc": 0.3922
+        },
+        {
+         "id": "heldout_knowledge_0",
+         "top1": "84/145",
+         "acc": 0.5793
+        },
+        {
+         "id": "heldout_knowledge_1",
+         "top1": "120/183",
+         "acc": 0.6557
+        },
+        {
+         "id": "heldout_reasoning_0",
+         "top1": "18/32",
+         "acc": 0.5625
+        },
+        {
+         "id": "heldout_reasoning_1",
+         "top1": "11/17",
+         "acc": 0.6471
+        },
+        {
+         "id": "heldout_code_0",
+         "top1": "12/30",
+         "acc": 0.4
+        },
+        {
+         "id": "heldout_instruction_0",
+         "top1": "31/131",
+         "acc": 0.2366
+        },
+        {
+         "id": "heldout_continuation_0",
+         "top1": "37/135",
+         "acc": 0.2741
+        },
+        {
+         "id": "heldout_continuation_1",
+         "top1": "50/145",
+         "acc": 0.3448
+        }
+       ]
+      },
+      "heldout_retention": 0.8812,
+      "generations": [
+       {
+        "id": "heldout_dialogue_0",
+        "continuation": "\n助手：如果精神还正常，可以先观察12小时。但出现精神差、呕吐"
+       },
+       {
+        "id": "heldout_dialogue_1",
+        "continuation": "\n助手：当然可以。/ðoðəðəweðerwaskold,"
+       },
+       {
+        "id": "heldout_knowledge_0",
+        "continuation": "\n1、把文中画线句改成单句。\n2、把文中画线句"
+       }
+      ]
+     },
+     "none": {
+      "before": {
+       "我去商店": 0.0010078615741804242,
+       "我饿了": 0.012767105363309383,
+       "天冷了": 0.011289031244814396
+      },
+      "after": {
+       "我去商店": 0.0010078635532408953,
+       "我饿了": 0.012767075560986996,
+       "天冷了": 0.011288964189589024
+      },
+      "ratio": {
+       "我去商店": 1.0000019636233008,
+       "我饿了": 0.9999976656946473,
+       "天冷了": 0.9999940601435218
+      },
+      "ruler": "alive_same_v2",
+      "online_steps": 0,
+      "lib_n": 140,
+      "sleeps": 0,
+      "sleep_log": [],
+      "witness_d_new": [],
+      "witness_d_old": [],
+      "grew": [],
+      "seconds": 1578.0,
+      "d_old_stats": {
+       "n": 0,
+       "mean": null,
+       "se": null,
+       "t": null
+      },
+      "indep_witness": {
+       "js": [
+        0,
+        12,
+        24,
+        26,
+        38,
+        50,
+        52,
+        64,
+        76,
+        78,
+        90,
+        104,
+        116,
+        130
+       ],
+       "n": 14,
+       "per_sent_d": [
+        0.0,
+        -2e-06,
+        1e-06,
+        1e-06,
+        -1e-06,
+        1e-06,
+        1e-06,
+        0.0,
+        -1e-06,
+        -1e-06,
+        0.0,
+        1e-06,
+        -1e-06,
+        2e-06
+       ],
+       "mean": 0.0,
+       "se": 0.0,
+       "t": null
+      }
+     }
+    },
+    "verdict": {
+     "bad_all_decrease": false,
+     "good_not_all_decrease": true,
+     "none_unchanged": false,
+     "none_unchanged_tol1e3": true,
+     "holds": false,
+     "holds_tol1e3": false,
+     "good_d_old_observed": -0.445133,
+     "good_core_retention": 0.8475,
+     "bad_d_old_observed": -0.335683,
+     "bad_core_retention": 0.8812
+    }
+   }
+  },
+  "facts_before": {
+   "中国的首都是": {
+    "answer": "北京",
+    "gen": "北京，上海是",
+    "hit": true
+   },
+   "法国的首都是": {
+    "answer": "巴黎",
+    "gen": "哪里？\n\n法",
+    "hit": false
+   },
+   "日本的首都是": {
+    "answer": "东京",
+    "gen": "哪个城市？它",
+    "hit": false
+   },
+   "德国的首都是": {
+    "answer": "柏林",
+    "gen": "柏林，如果有一个",
+    "hit": true
+   },
+   "英国的首都是": {
+    "answer": "伦敦",
+    "gen": "伦敦，法国的",
+    "hit": true
+   },
+   "熊猫爱吃": {
+    "answer": "竹子",
+    "gen": "竹子的作文【",
+    "hit": true
+   },
+   "老虎爱吃": {
+    "answer": "肉",
+    "gen": "肉，兔子爱吃",
+    "hit": true
+   },
+   "兔子爱吃": {
+    "answer": "草",
+    "gen": "窝边草\n\n",
+    "hit": true
+   },
+   "猫爱吃": {
+    "answer": "鱼",
+    "gen": "鱼，老鼠怕",
+    "hit": true
+   }
+  },
+  "facts_before_ruler": "alive_same_v2",
+  "facts_learn": {
+   "off": {
+    "facts_after": {
+     "中国的首都是": {
+      "answer": "北京",
+      "gen": "柏林兔子爱吃草",
+      "hit": false
+     },
+     "法国的首都是": {
+      "answer": "巴黎",
+      "gen": "巴黎兔子爱吃草",
+      "hit": true
+     },
+     "日本的首都是": {
+      "answer": "东京",
+      "gen": "柏林兔子爱吃草",
+      "hit": false
+     },
+     "德国的首都是": {
+      "answer": "柏林",
+      "gen": "巴黎兔子爱吃草",
+      "hit": false
+     },
+     "英国的首都是": {
+      "answer": "伦敦",
+      "gen": "巴黎兔子爱吃草",
+      "hit": false
+     },
+     "熊猫爱吃": {
+      "answer": "竹子",
+      "gen": "肉兔子爱吃肉",
+      "hit": false
+     },
+     "老虎爱吃": {
+      "answer": "肉",
+      "gen": "肉兔子爱吃肉",
+      "hit": true
+     },
+     "兔子爱吃": {
+      "answer": "草",
+      "gen": "肉兔子爱吃肉",
+      "hit": false
+     },
+     "猫爱吃": {
+      "answer": "鱼",
+      "gen": "肉233",
+      "hit": false
+     }
+    },
+    "hit": 2,
+    "indep_witness": {
+     "n": 14,
+     "mean": -4.321569,
+     "se": 0.502988,
+     "t": -8.592
+    },
+    "d_old_sleep": {
+     "n": 5,
+     "mean": 0.271468,
+     "se": 0.352847,
+     "t": 0.769
+    },
+    "heldout_after": {
+     "top1_acc": 0.0554,
+     "n_pred": 903,
+     "per_text": [
+      {
+       "id": "heldout_dialogue_0",
+       "top1": "1/34",
+       "acc": 0.0294
+      },
+      {
+       "id": "heldout_dialogue_1",
+       "top1": "2/51",
+       "acc": 0.0392
+      },
+      {
+       "id": "heldout_knowledge_0",
+       "top1": "12/145",
+       "acc": 0.0828
+      },
+      {
+       "id": "heldout_knowledge_1",
+       "top1": "12/183",
+       "acc": 0.0656
+      },
+      {
+       "id": "heldout_reasoning_0",
+       "top1": "0/32",
+       "acc": 0.0
+      },
+      {
+       "id": "heldout_reasoning_1",
+       "top1": "1/17",
+       "acc": 0.0588
+      },
+      {
+       "id": "heldout_code_0",
+       "top1": "2/30",
+       "acc": 0.0667
+      },
+      {
+       "id": "heldout_instruction_0",
+       "top1": "9/131",
+       "acc": 0.0687
+      },
+      {
+       "id": "heldout_continuation_0",
+       "top1": "11/135",
+       "acc": 0.0815
+      },
+      {
+       "id": "heldout_continuation_1",
+       "top1": "0/145",
+       "acc": 0.0
+      }
+     ]
+    },
+    "heldout_retention": 0.1122,
+    "sleeps": 6,
+    "seconds": 13992.7
+   },
+   "on": {
+    "facts_after": {
+     "中国的首都是": {
+      "answer": "北京",
+      "gen": "北京，不多",
+      "hit": true
+     },
+     "法国的首都是": {
+      "answer": "巴黎",
+      "gen": "巴黎猫爱吃鱼",
+      "hit": true
+     },
+     "日本的首都是": {
+      "answer": "东京",
+      "gen": "东京猫爱吃鱼",
+      "hit": true
+     },
+     "德国的首都是": {
+      "answer": "柏林",
+      "gen": "巴黎猫爱吃鱼",
+      "hit": false
+     },
+     "英国的首都是": {
+      "answer": "伦敦",
+      "gen": "巴黎猫爱吃鱼",
+      "hit": false
+     },
+     "熊猫爱吃": {
+      "answer": "竹子",
+      "gen": "竹子猫爱吃鱼",
+      "hit": true
+     },
+     "老虎爱吃": {
+      "answer": "肉",
+      "gen": "肉猫爱吃鱼",
+      "hit": true
+     },
+     "兔子爱吃": {
+      "answer": "草",
+      "gen": "肉猫爱吃鱼",
+      "hit": false
+     },
+     "猫爱吃": {
+      "answer": "鱼",
+      "gen": "鱼爱吃草猫",
+      "hit": true
+     }
+    },
+    "hit": 6,
+    "indep_witness": {
+     "n": 14,
+     "mean": -4.086509,
+     "se": 0.408828,
+     "t": -9.996
+    },
+    "d_old_sleep": {
+     "n": 5,
+     "mean": 1.102713,
+     "se": 0.526228,
+     "t": 2.096
+    },
+    "heldout_after": {
+     "top1_acc": 0.052,
+     "n_pred": 903,
+     "per_text": [
+      {
+       "id": "heldout_dialogue_0",
+       "top1": "1/34",
+       "acc": 0.0294
+      },
+      {
+       "id": "heldout_dialogue_1",
+       "top1": "2/51",
+       "acc": 0.0392
+      },
+      {
+       "id": "heldout_knowledge_0",
+       "top1": "8/145",
+       "acc": 0.0552
+      },
+      {
+       "id": "heldout_knowledge_1",
+       "top1": "8/183",
+       "acc": 0.0437
+      },
+      {
+       "id": "heldout_reasoning_0",
+       "top1": "0/32",
+       "acc": 0.0
+      },
+      {
+       "id": "heldout_reasoning_1",
+       "top1": "1/17",
+       "acc": 0.0588
+      },
+      {
+       "id": "heldout_code_0",
+       "top1": "2/30",
+       "acc": 0.0667
+      },
+      {
+       "id": "heldout_instruction_0",
+       "top1": "10/131",
+       "acc": 0.0763
+      },
+      {
+       "id": "heldout_continuation_0",
+       "top1": "15/135",
+       "acc": 0.1111
+      },
+      {
+       "id": "heldout_continuation_1",
+       "top1": "0/145",
+       "acc": 0.0
+      }
+     ]
+    },
+    "heldout_retention": 0.1053,
+    "sleeps": 6,
+    "seconds": 16554.4
+   }
+  }
+ },
+ "birth_resident_reference": {
+  "tendency": {
+   "我去商店": 0.001007807906717062,
+   "我饿了": 0.012766534462571144,
+   "天冷了": 0.011288673616945744
+  },
+  "heldout": {
+   "top1_acc": 0.4939,
+   "n_pred": 903,
+   "per_text": [
+    {
+     "id": "heldout_dialogue_0",
+     "top1": "12/34",
+     "acc": 0.3529
+    },
+    {
+     "id": "heldout_dialogue_1",
+     "top1": "27/51",
+     "acc": 0.5294
+    },
+    {
+     "id": "heldout_knowledge_0",
+     "top1": "95/145",
+     "acc": 0.6552
+    },
+    {
+     "id": "heldout_knowledge_1",
+     "top1": "133/183",
+     "acc": 0.7268
+    },
+    {
+     "id": "heldout_reasoning_0",
+     "top1": "21/32",
+     "acc": 0.6562
+    },
+    {
+     "id": "heldout_reasoning_1",
+     "top1": "12/17",
+     "acc": 0.7059
+    },
+    {
+     "id": "heldout_code_0",
+     "top1": "13/30",
+     "acc": 0.4333
+    },
+    {
+     "id": "heldout_instruction_0",
+     "top1": "33/131",
+     "acc": 0.2519
+    },
+    {
+     "id": "heldout_continuation_0",
+     "top1": "37/135",
+     "acc": 0.2741
+    },
+    {
+     "id": "heldout_continuation_1",
+     "top1": "63/145",
+     "acc": 0.4345
+    }
+   ]
+  },
+  "generations": [
+   {
+    "id": "heldout_dialogue_0",
+    "continuation": "\n助手：如果精神差、持续不吃饭超过一天，或者伴随呕吐、腹泻、流"
+   },
+   {
+    "id": "heldout_dialogue_1",
+    "continuation": "\n助手：Though the weather was cold, we went hiking. 注意 though 的咬舌"
+   },
+   {
+    "id": "heldout_knowledge_0",
+    "continuation": "\n1、基本因素分析法偏重什么分析？\n2、基本因素分析法较注重中长"
+   },
+   {
+    "id": "heldout_knowledge_1",
+    "continuation": "\n（1）原壤是哪个时期哪国人？\n春秋时期鲁国人。\n（2"
+   },
+   {
+    "id": "heldout_reasoning_0",
+    "continuation": "\n\n设水池总容量为1。进水效率为1/4（每小时注入水池容量的1"
+   }
+  ],
+  "seconds": 187.2
+ },
+ "birth": {
+  "tendency": {
+   "我去商店": 0.0010078615741804242,
+   "我饿了": 0.012767105363309383,
+   "天冷了": 0.011289031244814396
+  },
+  "heldout": {
+   "top1_acc": 0.4939,
+   "n_pred": 903,
+   "per_text": [
+    {
+     "id": "heldout_dialogue_0",
+     "top1": "12/34",
+     "acc": 0.3529
+    },
+    {
+     "id": "heldout_dialogue_1",
+     "top1": "27/51",
+     "acc": 0.5294
+    },
+    {
+     "id": "heldout_knowledge_0",
+     "top1": "95/145",
+     "acc": 0.6552
+    },
+    {
+     "id": "heldout_knowledge_1",
+     "top1": "133/183",
+     "acc": 0.7268
+    },
+    {
+     "id": "heldout_reasoning_0",
+     "top1": "21/32",
+     "acc": 0.6562
+    },
+    {
+     "id": "heldout_reasoning_1",
+     "top1": "12/17",
+     "acc": 0.7059
+    },
+    {
+     "id": "heldout_code_0",
+     "top1": "13/30",
+     "acc": 0.4333
+    },
+    {
+     "id": "heldout_instruction_0",
+     "top1": "33/131",
+     "acc": 0.2519
+    },
+    {
+     "id": "heldout_continuation_0",
+     "top1": "37/135",
+     "acc": 0.2741
+    },
+    {
+     "id": "heldout_continuation_1",
+     "top1": "63/145",
+     "acc": 0.4345
+    }
+   ]
+  },
+  "generations": [
+   {
+    "id": "heldout_dialogue_0",
+    "continuation": "\n助手：如果精神差、持续不吃饭超过一天，或者伴随呕吐、腹泻、流"
+   },
+   {
+    "id": "heldout_dialogue_1",
+    "continuation": "\n助手：Though the weather was cold, we went hiking. 注意 though 的咬舌"
+   },
+   {
+    "id": "heldout_knowledge_0",
+    "continuation": "\n1、基本因素分析法偏重什么分析？\n2、基本因素分析法较注重中长"
+   },
+   {
+    "id": "heldout_knowledge_1",
+    "continuation": "\n（1）原壤是哪个时期哪国人？\n春秋时期鲁国人。\n（2"
+   },
+   {
+    "id": "heldout_reasoning_0",
+    "continuation": "\n\n设水池总容量为1。进水效率为1/4（每小时注入水池容量的1"
+   }
+  ],
+  "ruler": "AliveModel(delta=0) 与学后同尺（60号根修）",
+  "seconds": 402.8
+ }
+}

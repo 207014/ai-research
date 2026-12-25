@@ -1,0 +1,107 @@
+{
+  "checkpoint_step": 125,
+  "time": "1.25000000",
+  "base_g": [
+    {
+      "lo": "-0.102471179695",
+      "hi": "3.663800145210"
+    },
+    {
+      "lo": "-0.484424435775",
+      "hi": "3.319146373683"
+    },
+    {
+      "lo": "-0.452976908802",
+      "hi": "3.287697326471"
+    }
+  ],
+  "affine_second_derivative_lower": "0.000000000000000000",
+  "affine_onset_proved": false,
+  "cross_channel_coordination_proved": false,
+  "feedback_status": "unresolved",
+  "feedback_reason": "diagonal interval overlaps zero",
+  "pairs": [
+    {
+      "H": "C",
+      "P": "PC",
+      "iv": {
+        "lo": "-9151346.994394264041",
+        "hi": "9151347.189671517471"
+      },
+      "excludes_zero": false
+    },
+    {
+      "H": "C",
+      "P": "PR",
+      "iv": {
+        "lo": "-9240194.929024500964",
+        "hi": "9240194.931752783299"
+      },
+      "excludes_zero": false
+    },
+    {
+      "H": "C",
+      "P": "PT",
+      "iv": {
+        "lo": "-9029035.042403810749",
+        "hi": "9029035.046961592191"
+      },
+      "excludes_zero": false
+    },
+    {
+      "H": "R",
+      "P": "PC",
+      "iv": {
+        "lo": "-18476741.309652911833",
+        "hi": "18476741.315745247240"
+      },
+      "excludes_zero": false
+    },
+    {
+      "H": "R",
+      "P": "PR",
+      "iv": {
+        "lo": "-18656142.122700372597",
+        "hi": "18656142.247234308213"
+      },
+      "excludes_zero": false
+    },
+    {
+      "H": "R",
+      "P": "PT",
+      "iv": {
+        "lo": "-18229541.741213273457",
+        "hi": "18229541.864212851357"
+      },
+      "excludes_zero": false
+    },
+    {
+      "H": "T",
+      "P": "PC",
+      "iv": {
+        "lo": "-18058035.659852678334",
+        "hi": "18058035.663528622057"
+      },
+      "excludes_zero": false
+    },
+    {
+      "H": "T",
+      "P": "PR",
+      "iv": {
+        "lo": "-18233119.528572612149",
+        "hi": "18233119.651916272640"
+      },
+      "excludes_zero": false
+    },
+    {
+      "H": "T",
+      "P": "PT",
+      "iv": {
+        "lo": "-17818709.681506521542",
+        "hi": "17818709.803082236034"
+      },
+      "excludes_zero": false
+    }
+  ],
+  "all_three_layers_decided": false
+}

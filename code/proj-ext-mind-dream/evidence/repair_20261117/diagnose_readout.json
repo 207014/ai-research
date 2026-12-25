@@ -1,0 +1,28 @@
+{
+ "train_rows": 11999,
+ "test_rows": 4095,
+ "params": {
+  "states": 18,
+  "quad": null
+ },
+ "L0_states": {
+  "bit_acc": 0.7558,
+  "byte_exact": 0.1673,
+  "features": 18
+ },
+ "L1_states+cur": {
+  "bit_acc": 0.7552,
+  "byte_exact": 0.1665,
+  "features": 26
+ },
+ "L2_+prev": {
+  "bit_acc": 0.758,
+  "byte_exact": 0.1756,
+  "features": 34
+ },
+ "Q2_+pairwise": {
+  "bit_acc": 0.7901,
+  "byte_exact": 0.2469,
+  "features": 629
+ }
+}

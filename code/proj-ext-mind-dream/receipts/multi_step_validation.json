@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "date": "2026-11-04",
+  "branch": "main",
+  "head": "a6c8185219cb2e14a1fefb6c034df0def2a42b80",
+  "scope": "multi-lesson GoalEpoch scheduling and short K=2/K=8 probes on subject copies",
+  "source_sha256": {
+    "scripts/teach.py": "f57668d6dcb9b7fe76d62191e026f6abbde8105027ad0b0f21456ec1a5a4df52",
+    "tests/test_teaching.py": "b075a2913833a2c0725a8c214c943ee792ea103cf93d8bd623909c223343e07f"
+  },
+  "scheduling": {
+    "unit": "one GoalEpoch covers count real owner evaluations",
+    "search": "one search at the segment start; each feedback uses search=False",
+    "reauthorize": "only at the segment boundary or a stage switch",
+    "restart": "current_segment_evaluations counts settled owner evaluations in the authorized event_average window, so a restart does not silently reset a partial segment",
+    "tests": {
+      "test_multi_lesson_course_keeps_one_epoch_and_one_search": "4 lessons, count=2 -> 2 epochs and 2 searches",
+      "test_multi_lesson_segment_survives_restart": "1+1 lessons, count=2 -> same epoch and cursor, segment reaches 2",
+      "teaching_tests_passed": 9
+    }
+  },
+  "probes": {
+    "K=2": {
+      "subject": "copy of work/character_subject at step 4501",
+      "start_step": 4501,
+      "end_step": 4533,
+      "lessons": 32,
+      "segments": 16,
+      "exact": 16,
+      "exact_rate": 0.5,
+      "mean_bits": 7.46875,
+      "mean_score": 0.8671875,
+      "per_input": {
+        "A": {"count": 8, "exact": 8, "outputs": {"A": 8}},
+        "B": {"count": 8, "exact": 8, "outputs": {"B": 8}},
+        "C": {"count": 8, "exact": 0, "outputs": {"B": 7, "@": 1}},
+        "D": {"count": 8, "exact": 0, "outputs": {"@": 8}}
+      },
+      "goal_epoch_before": 391,
+      "goal_epoch_after": 407,
+      "search_cursor_before": 732,
+      "search_cursor_after": 748,
+      "remaining_budget_after": "30326990793/1310720",
+      "search_cost_per_segment": 130.275,
+      "rewrite_count": 1,
+      "second_rewrite": false,
+      "exploration": 0.0,
+      "note": "Two-lesson segments do not repeat a symbol; exploring C cannot improve the other lesson of the same segment."
+    },
+    "K=8": {
+      "subject": "copy of work/character_subject at step 4501",
+      "start_step": 4501,
+      "end_step": 4533,
+      "lessons": 32,
+      "segments": 4,
+      "exact": 16,
+      "exact_rate": 0.5,
+      "mean_bits": 7.46875,
+      "mean_score": 0.8671875,
+      "per_input": {
+        "A": {"count": 8, "exact": 8, "outputs": {"A": 8}},
+        "B": {"count": 8, "exact": 8, "outputs": {"B": 8}},
+        "C": {"count": 8, "exact": 0, "outputs": {"B": 7, "@": 1}},
+        "D": {"count": 8, "exact": 0, "outputs": {"@": 8}}
+      },
+      "goal_epoch_before": 391,
+      "goal_epoch_after": 395,
+      "search_cursor_before": 732,
+      "search_cursor_after": 736,
+      "remaining_budget_after": "37589034953/1310720",
+      "search_cost_per_segment": 135.975,
+      "rewrite_count": 1,
+      "second_rewrite": false,
+      "exploration": 0.0,
+      "note": "Eight-lesson segments repeat every symbol twice, so information gained on the first C could pay off on the second C within the same G."
+    }
+  },
+  "conclusion": "K=2 and K=8 both remain at 50% exact: A/B exact, C almost always B, D always '@'. No second rewrite was accepted and exploration stayed 0. Extending the same G to a horizon where each symbol repeats did not break the 0.75 local optimum. The next bottleneck is representation or the learning/selection rule, not the horizon or a random exploration switch.",
+  "boundaries": [
+    "Both probes used disposable subject copies; the real subject remains at step 4501, sequence 11623, rewrite_count 1, exploration 0, about 17222 budget, checkpoint 11617.",
+    "The K=2 probe used the segment scheduling before the restart helper was added; the K=8 probe uses commit a6c8185.",
+    "The probes are finite copy-course measurements; they do not establish mastery, transfer or general exploration learning.",
+    "No 50k budget was spent; no real training was run after the 128 ABCD round.",
+    "Only the teacher tests were rerun (9 passed); no core/runtime source changed in this commit."
+  ]
+}

@@ -1,0 +1,255 @@
+[
+ {
+  "folder": "bespoke_stratos",
+  "status": "ok",
+  "files": 1,
+  "gb": 0.12,
+  "rows": 16710,
+  "schema": [
+   "system",
+   "conversations"
+  ],
+  "cjk_pct": 0.0,
+  "think_marker_pct": 100.0,
+  "sampled": 40,
+  "sample_file": "data\\train-00000-of-00001.parquet"
+ },
+ {
+  "folder": "chinese_r1_110k",
+  "status": "ok",
+  "files": 1,
+  "gb": 0.63,
+  "rows": 110000,
+  "schema": [
+   "input",
+   "content",
+   "reasoning_content",
+   "repo_name",
+   "prompt_tokens_len",
+   "content_tokens_len",
+   "reasoning_content_tokens_len",
+   "score"
+  ],
+  "cjk_pct": 86.3,
+  "think_marker_pct": 35.0,
+  "sampled": 40,
+  "sample_file": "distill_r1_110k.jsonl"
+ },
+ {
+  "folder": "coig_cqia",
+  "status": "ok",
+  "files": 46,
+  "gb": 0.28,
+  "rows": 89388,
+  "schema": [
+   "instruction",
+   "input",
+   "output",
+   "task_type",
+   "domain",
+   "metadata",
+   "answer_from",
+   "human_verified",
+   "copyright"
+  ],
+  "cjk_pct": 87.6,
+  "think_marker_pct": 0.0,
+  "sampled": 40,
+  "sample_file": "COIG-CQIA-full.jsonl"
+ },
+ {
+  "folder": "magpie_qwen2_zh",
+  "status": "ok",
+  "files": 2,
+  "gb": 0.45,
+  "rows": 200000,
+  "schema": [
+   "uuid",
+   "model",
+   "gen_input_configs",
+   "instruction",
+   "response",
+   "conversations",
+   "task_category",
+   "other_task_category",
+   "task_category_generator",
+   "difficulty",
+   "intent",
+   "knowledge",
+   "difficulty_generator",
+   "input_quality",
+   "quality_explanation",
+   "quality_generator",
+   "llama_guard_2",
+   "reward_model",
+   "instruct_reward",
+   "min_neighbor_distance",
+   "repeat_count",
+   "min_similar_uuid",
+   "instruction_length",
+   "response_length",
+   "language"
+  ],
+  "cjk_pct": 39.5,
+  "think_marker_pct": 12.0,
+  "sampled": 40,
+  "sample_file": "data\\train-00000-of-00002.parquet"
+ },
+ {
+  "folder": "medical_o1",
+  "status": "ok",
+  "files": 4,
+  "gb": 0.23,
+  "rows": 90120,
+  "schema": [
+   "Question",
+   "Complex_CoT",
+   "Response"
+  ],
+  "cjk_pct": 0.0,
+  "think_marker_pct": 78.0,
+  "sampled": 40,
+  "sample_file": "medical_o1_sft_mix.json"
+ },
+ {
+  "folder": "mixture_of_thoughts",
+  "status": "ok",
+  "files": 31,
+  "gb": 5.65,
+  "rows": 698634,
+  "schema": [
+   "messages",
+   "num_tokens",
+   "source"
+  ],
+  "cjk_pct": 0.0,
+  "think_marker_pct": 62.0,
+  "sampled": 40,
+  "sample_file": "all\\train-00010-of-00015.parquet"
+ },
+ {
+  "folder": "numina_math",
+  "status": "ok",
+  "files": 6,
+  "gb": 1.15,
+  "rows": 859594,
+  "schema": [
+   "source",
+   "problem",
+   "solution",
+   "messages"
+  ],
+  "cjk_pct": 0.0,
+  "think_marker_pct": 2.0,
+  "sampled": 40,
+  "sample_file": "data\\train-00001-of-00005.parquet"
+ },
+ {
+  "folder": "opencode_reasoning",
+  "status": "ok",
+  "files": 40,
+  "gb": 9.06,
+  "rows": 735255,
+  "schema": [
+   "id",
+   "input",
+   "output",
+   "source",
+   "license",
+   "dataset",
+   "split",
+   "difficulty",
+   "solution"
+  ],
+  "cjk_pct": 0.0,
+  "think_marker_pct": 22.0,
+  "sampled": 40,
+  "sample_file": "split_0\\train-00021-of-00030.parquet"
+ },
+ {
+  "folder": "openo1_sft",
+  "status": "ok",
+  "files": 1,
+  "gb": 0.36,
+  "rows": 77685,
+  "schema": [
+   "instruction",
+   "output"
+  ],
+  "cjk_pct": 0.0,
+  "think_marker_pct": 90.0,
+  "sampled": 40,
+  "sample_file": "OpenO1-SFT.jsonl"
+ },
+ {
+  "folder": "openthoughts_114k",
+  "status": "ok",
+  "files": 18,
+  "gb": 3.3,
+  "rows": 227914,
+  "schema": [
+   "problem",
+   "deepseek_reasoning",
+   "deepseek_solution",
+   "ground_truth_solution",
+   "domain",
+   "source",
+   "test_cases",
+   "starter_code"
+  ],
+  "cjk_pct": 0.0,
+  "think_marker_pct": 22.0,
+  "sampled": 40,
+  "sample_file": "metadata\\train-00010-of-00012.parquet"
+ },
+ {
+  "folder": "sharegpt_zh",
+  "status": "ok",
+  "files": 12,
+  "gb": 1.41,
+  "rows": 320105,
+  "schema": [
+   "conversation_id",
+   "category",
+   "conversation"
+  ],
+  "cjk_pct": 59.1,
+  "think_marker_pct": 10.0,
+  "sampled": 40,
+  "sample_file": "sharegpt_jsonl\\common_zh_70k.jsonl"
+ },
+ {
+  "folder": "supenor_reasoning",
+  "status": "ok",
+  "files": 2,
+  "gb": 23.07,
+  "rows": 434521,
+  "schema": [
+   "uuid",
+   "input",
+   "output",
+   "domain",
+   "meta"
+  ],
+  "cjk_pct": 0.0,
+  "think_marker_pct": 100.0,
+  "sampled": 40,
+  "sample_file": "Superior-Reasoning-SFT-gpt-oss-120b-stage2-train-data.jsonl"
+ },
+ {
+  "folder": "tulu3_sft",
+  "status": "ok",
+  "files": 6,
+  "gb": 1.32,
+  "rows": 939343,
+  "schema": [
+   "id",
+   "messages",
+   "source"
+  ],
+  "cjk_pct": 4.7,
+  "think_marker_pct": 5.0,
+  "sampled": 40,
+  "sample_file": "data\\train-00001-of-00006.parquet"
+ }
+]

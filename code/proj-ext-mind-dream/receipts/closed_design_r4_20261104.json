@@ -1,0 +1,20 @@
+{
+  "receipt": {
+    "kind": "closed_design_r4",
+    "date": "2026-11-04",
+    "source_commit_before": "47486e8",
+    "plan": "docs/THEORY_ALIGNMENT_PLAN.md section 9.4",
+    "real_subject_untouched": true,
+    "gap_closed": {
+      "problem": "the generic memory rewrite op could overwrite or delete experience_model, bypassing validation, compaction accounting and the forgetting counters",
+      "fix": "the memory op rejects the experience_model key; the belief changes only through the experience operation"
+    },
+    "read_contract": {
+      "statement": "graph, parameter, selection-rule and capacity rewrites leave predict() output bit-identical for the same context",
+      "scope": "non-belief rewrites only",
+      "test": "tests/test_experience.py::test_experience_read_contract_survives_non_belief_rewrites"
+    },
+    "still_unproven": "that a merged/forgotten belief is decision-equivalent to the unmerged one; merged models continue to refuse certification (R3)",
+    "checks": {"tests": "tests/test_experience.py 7 passed"}
+  }
+}

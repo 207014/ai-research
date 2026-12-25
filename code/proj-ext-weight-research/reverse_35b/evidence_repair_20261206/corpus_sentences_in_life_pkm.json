@@ -1,0 +1,10 @@
+{
+  "question": "Does life predict the next token of unseen real sentences after writing corpus sentences into PKM?",
+  "training": "none",
+  "train_sentences": 1500,
+  "held_sentences": 500,
+  "captured_prefixes": 24324,
+  "heldout_positions": 8660,
+  "next_token_accuracy": 0.025173210161662816,
+  "note": "Knowledge is real corpus sentences written through the proven capture path; the test sentences were never written. This is next-token continuation, not multi-hop composition."
+}

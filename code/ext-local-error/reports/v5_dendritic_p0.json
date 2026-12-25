@@ -1,0 +1,45 @@
+{
+  "schema": "v5-dendritic-p0/1",
+  "date": "2026-10-29",
+  "protocol": "docs/DENDRITIC_COMPARTMENT_THEORY.md",
+  "command": "python -X utf8 tools/v5_dendritic_p0_validation.py",
+  "status": "failed_and_control_passed",
+  "config": {
+    "N": 16, "r": 8, "q": 32, "m": 8,
+    "dt": 0.1, "tau_a": 2.0, "tau_H": 0.2,
+    "dendritic_compartment": true,
+    "readout": "linear on d or H; fixed random W_d/W_s",
+    "train": "full-fit readout, 3000 steps, SGD lr=0.05",
+    "split": "all 64 pairs, representation certificate"
+  },
+  "results": [
+    {
+      "seed": 1,
+      "P0a_d": {"rank": 64, "affine_rank": 64, "condition": 1620.0, "top1": 1.0, "pass": false},
+      "P0b_H": {"rank": 64, "affine_rank": 64, "condition": 3167.9, "top1": 0.265625, "pass": false},
+      "P1_single_H": {"rank": 64, "affine_rank": 64, "condition": 41.9, "top1": 1.0}
+    },
+    {
+      "seed": 2,
+      "P0a_d": {"rank": 64, "affine_rank": 64, "condition": 1720.0, "top1": 1.0, "pass": false},
+      "P0b_H": {"rank": 64, "affine_rank": 64, "condition": 2512.5, "top1": 0.34375, "pass": false},
+      "P1_single_H": {"rank": 64, "affine_rank": 64, "condition": 51.1, "top1": 1.0}
+    },
+    {
+      "seed": 3,
+      "P0a_d": {"rank": 64, "affine_rank": 64, "condition": 1513.5, "top1": 1.0, "pass": false},
+      "P0b_H": {"rank": 64, "affine_rank": 64, "condition": 2298.2, "top1": 0.296875, "pass": false},
+      "P1_single_H": {"rank": 64, "affine_rank": 64, "condition": 34.7, "top1": 1.0}
+    }
+  ],
+  "conclusions": {
+    "affine_rank_correction": "64 points are affinely independent when rank([D,1])=64, not 65; the original 65 requirement was a mathematical error",
+    "dendrite_representation": "P0a fits 64 classes (top1=1.0) and its affine rank 64 passes the corrected certificate",
+    "somatic_readout": "P0b H-only fails (0.27-0.34) despite rank 64; this is readout conditioning, not representation degeneracy",
+    "dendrite_necessary": false,
+    "reason": "P1 single-layer 128-D H with the same readout solves 64 classes perfectly; dendritic two-stage does not provide a necessary advantage for this task",
+    "no_tuning": true,
+    "no_rerun": true
+  },
+  "decision": "freeze; the dendritic 2-stage hypothesis is not supported for this composition task; do not implement P2 local learning on a non-necessary structure"
+}

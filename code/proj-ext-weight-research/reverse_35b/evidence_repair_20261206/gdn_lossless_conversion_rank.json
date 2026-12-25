@@ -1,0 +1,38 @@
+{
+  "question": "Does a lossless coordinate conversion from source 128-dim GDN heads into life 64-dim heads exist?",
+  "limit_per_life_head": 64,
+  "train_tokens": 221,
+  "heldout_tokens": 15,
+  "worst_head": {
+    "q": {
+      "rank_99": 91,
+      "rank_999": 117,
+      "rank_9999": 126,
+      "numerical_rank": 128
+    },
+    "k": {
+      "rank_99": 95,
+      "rank_999": 119,
+      "rank_9999": 126,
+      "numerical_rank": 128
+    },
+    "v": {
+      "rank_99": 67,
+      "rank_999": 105,
+      "rank_9999": 123,
+      "numerical_rank": 128
+    }
+  },
+  "worst_heldout_residual_at_64": {
+    "q": 0.25608108887917785,
+    "k": 0.32642327865226023,
+    "v": 0.13962922454057258
+  },
+  "worst_state": {
+    "rank_999": 81,
+    "rank_9999": 100,
+    "numerical_rank": 128
+  },
+  "lossless_at_64": false,
+  "note": "Ranks are measured on real dynamic trajectories and the resulting fast-weight state, not on static weights. A rank above 64 means no coordinate change can make a 64-dim life head carry that head without loss."
+}

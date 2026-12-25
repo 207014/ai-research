@@ -1,0 +1,38 @@
+# 备份：Harness 里的 bendiai-local（手搓 provider）配置块，2026-10 因改用现成 opencode-go 而移除
+      # ── bendiAI agent（本地 TaskAgent，OpenAI 兼容端点）─────────────
+      # 起服务：先 llama-server（18081，见 C:/bendiAI/config/brains.yaml），再 python tools/agent_server.py（C:/bendiAI，端口 18082）。两服务都要起；只问答不写库（UNRESOLVED 只读参与）。
+      bendiai-local:
+        headers:
+          # 本地回环无须真鉴权；沿用 local-27b 旧例放 dummy 头，只为过 Harness 的 key 必填检查
+          authorization: Bearer local
+        displayName: bendiAI 本地 Agent
+        api: openai-completions
+        baseURL: http://127.0.0.1:18082/v1
+        defaultContextWindow: 8192
+        defaultMaxTokens: 2048
+        models:
+          # 三个可选项，在 GUI 模型选择器里直接挑（网关按 id 决定用哪套大脑）
+          - id: bendiai-qwen3-4b
+            name: bendiAI（默认 · 思考 low）
+            contextWindow: 8192
+            maxTokens: 2048
+            input:
+              - text
+          - id: bendiai-low
+            name: bendiAI · 思考 low（最快）
+            contextWindow: 8192
+            maxTokens: 2048
+            input:
+              - text
+          - id: bendiai-medium
+            name: bendiAI · 思考 medium（平衡）
+            contextWindow: 8192
+            maxTokens: 2048
+            input:
+              - text
+          - id: bendiai-high
+            name: bendiAI · 思考 high（慢但更强）
+            contextWindow: 8192
+            maxTokens: 2048
+            input:
+              - text

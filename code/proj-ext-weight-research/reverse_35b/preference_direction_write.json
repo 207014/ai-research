@@ -1,0 +1,30 @@
+{
+ "N": 6,
+ "keys": [
+  "鳄鱼",
+  "大象",
+  "狮子",
+  "中国",
+  "法国",
+  "俄罗斯"
+ ],
+ "design": "偏好方向写律：输入情境→转向方向，delta律写状态，wo恒等读出驱动",
+ "preference_retrieve": {
+  "鳄鱼": 0.674989975284097,
+  "大象": 0.5095477638663537,
+  "狮子": 0.6167083380507015,
+  "中国": 0.7824840125940857,
+  "法国": 0.5541488017681471,
+  "俄罗斯": 0.6159165326845482
+ },
+ "preference_mean_cos": 0.6256325707079888,
+ "preference_min_cos": 0.5095477638663537,
+ "preference_driver_offdiag_max_cos": 0.4792325794696808,
+ "preference_driver_offdiag_mean_cos": 0.24567496875921885,
+ "empty_out_norm": 0.0,
+ "exp_out_norm": 3.999997854232788,
+ "same_input_diff_state_cos": 0.0,
+ "continuous_old_before_mean": 0.6275757834135781,
+ "continuous_old_after_mean": 0.6275757721722637,
+ "continuous_new_cos": 0.6159165438629002
+}

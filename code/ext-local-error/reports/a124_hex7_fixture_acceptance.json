@@ -1,0 +1,195 @@
+{
+  "gate": "A124_HEX7_rigid_fixture_identity",
+  "scope": "fixture identity / exact rigidity / existing mechanical-resource ledgers only; no credit result, morphology run, division, learning, training, or parameter scan",
+  "frozen_fixture": {
+    "n_material": 7,
+    "n_environment": 6,
+    "cohesive_cutoff": 1.25,
+    "environment_cutoff": 1.25,
+    "material_resource_initial": 1.0,
+    "environment_volume": 0.25,
+    "environment_resource_initial": 0.25,
+    "source_inventory": 2.0,
+    "source_rate": 0.125,
+    "loss_rate": 0.125,
+    "probe_mean_lifetime": 1.0
+  },
+  "exact_geometry": {
+    "material_edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "material_edge_squared_distances": [
+      "1"
+    ],
+    "environment_material_pair_count": 18,
+    "environment_material_squared_distances": [
+      "1/4",
+      "3/4"
+    ],
+    "environment_edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "environment_edge_squared_distances": [
+      "3/4"
+    ]
+  },
+  "exact_rigidity": {
+    "rank": 11,
+    "nullity": 3,
+    "self_stress_dimension": 1,
+    "eigenvalues_with_multiplicity": [
+      [
+        "0",
+        3
+      ],
+      [
+        "7/4 - sqrt(13)/4",
+        2
+      ],
+      [
+        "1",
+        1
+      ],
+      [
+        "11/4 - sqrt(37)/4",
+        2
+      ],
+      [
+        "2",
+        1
+      ],
+      [
+        "sqrt(13)/4 + 7/4",
+        2
+      ],
+      [
+        "3",
+        1
+      ],
+      [
+        "sqrt(37)/4 + 11/4",
+        2
+      ]
+    ],
+    "lambda_min_positive_exact": "7/4 - sqrt(13)/4",
+    "alpha_hex7_exact": "168 - 24*sqrt(13)",
+    "alpha_hex7_decimal": 81.46676938886425,
+    "alpha_gt_81_integer_square_margin": 81
+  },
+  "runtime_mechanics": {
+    "max_edge_distance_error": 1.1102230246251565e-16,
+    "derived_cohesive_force_representation_bound": 2.5579538487363617e-13,
+    "cohesive_force_norm": 3.9879112138130155e-14,
+    "active_force_norm": 0.0,
+    "velocity_norm": 3.9879112138130155e-14,
+    "net_internal_force_norm": 0.0,
+    "mechanical_power_residual_abs": 0.0,
+    "derived_roundoff_bound": 5.684341886080802e-14
+  },
+  "runtime_resource": {
+    "environment_exchange_flux_norm": 0.0,
+    "material_diffusion_flux_norm": 0.0,
+    "environment_diffusion_flux_norm": 0.0,
+    "operating_surplus_norm": 0.0,
+    "conservation_residual_abs": 0.0,
+    "derived_roundoff_bound": 8.526512829121202e-14,
+    "source_rate": -0.24999999999999997,
+    "outflow_rate": 0.1875
+  },
+  "checks": {
+    "exact_material_support_has_12_edges": true,
+    "runtime_material_support_matches_exact_geometry": true,
+    "exact_env_material_support_has_18_pairs": true,
+    "runtime_env_material_support_matches_exact_geometry": true,
+    "exact_env_diffusion_support_has_6_edges": true,
+    "runtime_env_diffusion_support_matches_exact_geometry": true,
+    "rigidity_rank_is_11": true,
+    "rigidity_nullity_is_only_3_rigid_modes": true,
+    "one_dimensional_self_stress": true,
+    "exact_min_positive_stiffness_eigenvalue": true,
+    "exact_mechanical_gap_gt_81": true,
+    "zero_persistent_structure": true,
+    "zero_probe_structure": true,
+    "active_force_exactly_zero": true,
+    "runtime_cohesive_force_within_coordinate_representation_bound": true,
+    "net_internal_force_roundoff_only": true,
+    "mechanical_ledger_roundoff_only": true,
+    "initial_env_material_flux_zero_at_equal_concentration": true,
+    "initial_material_diffusion_flux_zero_at_equal_concentration": true,
+    "initial_env_diffusion_flux_zero_at_equal_concentration": true,
+    "initial_operating_surplus_zero_without_structure": true,
+    "resource_ledger_roundoff_only": true,
+    "single_connected_material_component": true
+  },
+  "passed": true
+}

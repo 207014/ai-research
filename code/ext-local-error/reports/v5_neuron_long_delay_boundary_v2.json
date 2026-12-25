@@ -1,0 +1,17 @@
+{
+  "schema": "v5-neuron-long-delay-boundary-v2/1",
+  "date": "2026-10-29",
+  "protocol": "docs/LONG_DELAY_BOUNDARY_PROTOCOL_V2.md",
+  "command": "python -X utf8 tools/v5_neuron_long_delay_boundary_v2.py",
+  "status": "passed_discrete_only",
+  "results": [
+    {"delay": 64, "top1": [1.0, 1.0, 1.0], "readout_norm": [0.0022448545787483454, 0.0022098668850958347, 0.0021740845404565334], "pass_seeds": 3},
+    {"delay": 128, "top1": [1.0, 1.0, 1.0], "readout_norm": [2.5771498712856555e-06, 2.578002749942243e-06, 2.63718493442866e-06], "pass_seeds": 3}
+  ],
+  "largest_passing_delay": 128,
+  "interpretation": {
+    "proves": "离散步序列上的输入迹可保持 cue 至少 128 步",
+    "does_not_prove": "连续思维 / 连续时间状态 / tick 细分一致性",
+    "note": "advance() 是离散步，不是连续时间积分"
+  }
+}

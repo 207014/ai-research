@@ -1,0 +1,2 @@
+index,split,input_byte,target_byte,assistant_target,domain,loss,top1,output_entropy,effective_dimension,centered_state_energy,input_context_energy,q_norm,g_norm,soft_topology_mean,r_norm
+0,validation,0,60,0,other,5.045617533454286,0,4.859085820638952,9.782653138089326,0.1844484320370149,0.07623647125163832,4.682356157838847,0.0593263624153383,0.0013414532837759514,0.01629908992133955

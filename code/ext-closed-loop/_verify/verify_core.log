@@ -1,0 +1,67 @@
+[
+  {
+    "check": "1. P credit = -∂L/∂P（用 H^-，中心差分）",
+    "ok": true,
+    "detail": "max_rel_err=2.322e-10"
+  },
+  {
+    "check": "2. delta = ∂L/∂u（中心差分）",
+    "ok": true,
+    "detail": "max_rel_err=3.855e-11"
+  },
+  {
+    "check": "2b. A0/AN 的 exact 一拍 credit（中心差分）",
+    "ok": true,
+    "detail": "max_rel_err=6.035e-11"
+  },
+  {
+    "check": "3. L1 切锥投影闭式 = 数值最优（且属切锥）",
+    "ok": true,
+    "detail": "max_gap=0.000e+00"
+  },
+  {
+    "check": "4. e+kappa_s*s+D 逐笔守恒",
+    "ok": true,
+    "detail": "max_residual=3.553e-15"
+  },
+  {
+    "check": "5. cube 正向不变 max|H|≤1",
+    "ok": true,
+    "detail": "max_abs_H=0.988907"
+  },
+  {
+    "check": "6. Lorentz/PSD 锥对加法封闭",
+    "ok": true,
+    "detail": "polar_margin=0.000e+00, psd_min_eig=-0.000e+00"
+  },
+  {
+    "check": "7. E[Y_s]=g_s, E[Y_a]=g_a",
+    "ok": true,
+    "detail": "exact E[(u-.5)u]=1/12; MC Ys=0.6779±0.1883 (g_s=0.7), Ya=-1.3075±0.0951 (g_a=-1.3)"
+  },
+  {
+    "check": "8. theta∈[theta0/e, e*theta0]，beta_A<3/20",
+    "ok": true,
+    "detail": "beta_A_max=0.135914 < 0.15; e=2.718282"
+  },
+  {
+    "check": "9. lambda_org=1/40, mu=1/100, P_think≤m_a",
+    "ok": true,
+    "detail": "lambda=0.025, mu=0.01, max(P_think-m_a)=0.000e+00"
+  },
+  {
+    "check": "10. kappa_s*sum s ≤ E_total 构造例",
+    "ok": true,
+    "detail": "used=86.0 <= 100.0"
+  },
+  {
+    "check": "10b. 反例：s 翻倍即越界（约束非空）",
+    "ok": true,
+    "detail": "used_bad=172.0 > 100.0"
+  },
+  {
+    "check": "11. 合取项 Q:(H⊗H) cube 不变 + credit 与 FD 一致",
+    "ok": true,
+    "detail": "max|H|=0.969464, max_rel_err=1.795e-10"
+  }
+]

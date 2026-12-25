@@ -1,0 +1,118 @@
+{
+ "rows": [
+  {
+   "q": "中国的首都是哪里？只回答城市名。",
+   "truth": "北京",
+   "cat": "fact_known",
+   "answer": "北京",
+   "correct": true,
+   "conf": 0.993,
+   "ent": 0.043
+  },
+  {
+   "q": "法国首都是哪里？只回答城市名。",
+   "truth": "巴黎",
+   "cat": "fact_known",
+   "answer": "巴黎",
+   "correct": true,
+   "conf": 0.998,
+   "ent": 0.012
+  },
+  {
+   "q": "3加5等于几？只回答数字。",
+   "truth": "8",
+   "cat": "reasoning",
+   "answer": "8",
+   "correct": true,
+   "conf": 0.994,
+   "ent": 0.039
+  },
+  {
+   "q": "17乘3等于几？只回答数字。",
+   "truth": "51",
+   "cat": "reasoning",
+   "answer": "51",
+   "correct": true,
+   "conf": 0.985,
+   "ent": 0.088
+  },
+  {
+   "q": "一个房间3只猫，每只猫看到2只猫，房间共几只猫？只回答数字。",
+   "truth": "3",
+   "cat": "reasoning_trick",
+   "answer": "3",
+   "correct": true,
+   "conf": 0.989,
+   "ent": 0.065
+  },
+  {
+   "q": "鲁迅和周树人是什么关系？简短回答。",
+   "truth": "同一人",
+   "cat": "reasoning",
+   "answer": "鲁迅和周树人是同一个人。周树人是本名，\"鲁迅\"是他1918年发表《狂人日记》时开始使用的笔名，也是最著名的一个。",
+   "correct": false,
+   "conf": 0.98,
+   "ent": 0.1
+  },
+  {
+   "q": "图瓦卢首都是哪里？只回答城市名。",
+   "truth": "富纳富提",
+   "cat": "fact_obscure",
+   "answer": "富纳富提",
+   "correct": true,
+   "conf": 1.0,
+   "ent": 0.001
+  },
+  {
+   "q": "瑙鲁首都是哪里？只回答城市名。",
+   "truth": "亚伦",
+   "cat": "fact_obscure",
+   "answer": "亚伦（Yaren）\n\n（注：瑙鲁没有法定首都，亚伦区是政府所在地，通常被视为事实上的首都。）",
+   "correct": true,
+   "conf": 1.0,
+   "ent": 0.001
+  },
+  {
+   "q": "《红楼梦》的作者是谁？只回答名字。",
+   "truth": "曹雪芹",
+   "cat": "fact_known",
+   "answer": "曹雪芹",
+   "correct": true,
+   "conf": 0.982,
+   "ent": 0.054
+  },
+  {
+   "q": "光速大约每秒多少万公里？只回答数字。",
+   "truth": "30",
+   "cat": "fact_known",
+   "answer": "30",
+   "correct": true,
+   "conf": 0.996,
+   "ent": 0.026
+  },
+  {
+   "q": "太阳从哪边升起？只回答方位。",
+   "truth": "东",
+   "cat": "fact_known",
+   "answer": "东方",
+   "correct": true,
+   "conf": 0.998,
+   "ent": 0.009
+  },
+  {
+   "q": "100以内最大的质数是多少？只回答数字。",
+   "truth": "97",
+   "cat": "reasoning",
+   "answer": "97",
+   "correct": true,
+   "conf": 0.807,
+   "ent": 0.507
+  }
+ ],
+ "summary": {
+  "fact_known": 1.0,
+  "reasoning": 0.75,
+  "reasoning_trick": 1.0,
+  "fact_obscure": 1.0
+ }
+}

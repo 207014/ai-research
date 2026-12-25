@@ -1,0 +1,49 @@
+{
+  "d": 512,
+  "h": 1536,
+  "interpretation": "联合pinv>顺序=干涉管理有效(真实语义可生长);两者均低=相关keys容量墙",
+  "records": [
+    {
+      "N": 256,
+      "nclus": 32,
+      "spread": 0.3,
+      "seq_acc": 0.0390625,
+      "joint_acc": 0.02734375
+    },
+    {
+      "N": 256,
+      "nclus": 64,
+      "spread": 0.5,
+      "seq_acc": 0.0078125,
+      "joint_acc": 0.0
+    },
+    {
+      "N": 512,
+      "nclus": 32,
+      "spread": 0.3,
+      "seq_acc": 0.015625,
+      "joint_acc": 0.001953125
+    },
+    {
+      "N": 512,
+      "nclus": 64,
+      "spread": 0.5,
+      "seq_acc": 0.009765625,
+      "joint_acc": 0.0
+    },
+    {
+      "N": 1024,
+      "nclus": 32,
+      "spread": 0.3,
+      "seq_acc": 0.0107421875,
+      "joint_acc": 0.00390625
+    },
+    {
+      "N": 1024,
+      "nclus": 64,
+      "spread": 0.5,
+      "seq_acc": 0.0029296875,
+      "joint_acc": 0.001953125
+    }
+  ]
+}

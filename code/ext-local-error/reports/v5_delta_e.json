@@ -1,0 +1,17 @@
+{
+  "schema": "v5-delta-e/1",
+  "train_steps": 5000,
+  "eval_steps": 200,
+  "e_cond_model": 1.3174108636379243,
+  "e_marg_model": 1.2538800504803658,
+  "e_marg_world": 0.6365141682948128,
+  "delta_e_model": -0.06353081315755849,
+  "delta_ratio": -0.09981052476452193,
+  "ratio_ceiling": 0.6370635882093759,
+  "sanity_marg": false,
+  "state_flip_rate_nonzero": 0.0,
+  "nonzero_actions": 3313,
+  "M_norm": 0.32400792837142944,
+  "p_max_eval": 0.4198920726776123,
+  "passed": false
+}

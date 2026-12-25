@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Team Room",
+    "description": "A shared room for a persistent agent team: every member's message lands in one stream and is pushed to all other members, so teammates trigger each other directly instead of being relayed by the lead. Switched on and off per session."
+  }
+}

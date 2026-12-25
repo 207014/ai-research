@@ -1,0 +1,114 @@
+{
+ "version": 1,
+ "note": "生产手工教训电池（版本化、可重载；自动沉淀的任务解法不在此，在各生产库内）",
+ "items": [
+  {
+   "id": "prod-1",
+   "kind": "lesson",
+   "text": "Python type-check trap: isinstance(True, int) is True, and isinstance(False, int) is True, because bool is a subclass of int. When a spec requires rejecting booleans you must test isinstance(v, bool) first (or check type(v) is int) before accepting the value as an integer. Example: for v in (stored_epoch, incoming_epoch): if isinstance(v, bool) or not isinstance(v, int): raise ValueError. Test data with True/False will silently pass a plain int check and fail the hidden test.",
+   "source": "prod-l3.db:exp-typetrap（生产真实失败/方法）"
+  },
+  {
+   "id": "prod-3",
+   "kind": "lesson",
+   "text": "Python dict-literal trap: you cannot reference a dict inside its own literal, e.g. d = {..., \"h\": f(d)} raises UnboundLocalError because d does not exist until the literal finishes. Build the dict first without the self-dependent key, then assign it afterwards: d = {...}; d[\"h\"] = f(d). The same applies to any name bound by the statement being executed.",
+   "source": "prod-l3.db:exp-dictliteral（生产真实失败/方法）"
+  },
+  {
+   "id": "prod-8",
+   "kind": "lesson",
+   "text": "Two content-addressed store traps. (1) tempfile.NamedTemporaryFile takes dir= for the directory, not dirpath= or dirname=; dirpath is only your own parameter name, do not copy it into the stdlib call. (2) In a content-addressed store the file on disk MUST be named exactly the sha256 hex digest: ref = sha256(data), path = join(dirpath, ref); blob_get joins dirpath with ref. A random filename (os.urandom) breaks lookup by definition because get() can never guess it. Verify on read: recompute sha256 of the bytes and compare with ref, raise ValueError on mismatch.",
+   "source": "prod-l3.db:exp-blobtrap（生产真实失败/方法）"
+  },
+  {
+   "id": "prod-19",
+   "kind": "lesson",
+   "text": "Implement exactly the signature you are given: if the spec says run_leases(stored, active, ops) with stored an int epoch and active an instance id (or None), do NOT reinvent them as dicts like {instance_id: epoch}. A membership test such as (instance_id in stored) on an int raises TypeError. Read parameter roles from the task text; never substitute your own container semantics.",
+   "source": "prod-l3.db:exp-signature（生产真实失败/方法）"
+  },
+  {
+   "id": "prod-21",
+   "kind": "lesson",
+   "text": "Layer split for recursive serializers: the recursive function builds PLAIN Python objects only (dicts, lists, strings, numbers) and must never call encode, dumps, or hexdigest itself. Exactly ONE encode call exists, at the outermost layer only. Self-check before submitting: count occurrences of encode/dumps/hexdigest in your code; if more than one, restructure.",
+   "source": "prod-l3.db:exp-method（生产真实失败/方法）"
+  },
+  {
+   "id": "prod-22",
+   "kind": "lesson",
+   "text": "Contract first: the first lines of the function assert the input shape, e.g. assert isinstance(obj, dict). If the assertion fires, the bug is in the caller or the test setup, not in your logic; fix that first.",
+   "source": "prod-l3.db:exp-method（生产真实失败/方法）"
+  },
+  {
+   "id": "prod-23",
+   "kind": "lesson",
+   "text": "Minimal skeleton first: make the empty input work end to end (empty dict goes in, b\"{}\" comes out), then add one branch at a time, running the tests after each branch. Never write 40 lines before the first test run.",
+   "source": "prod-l3.db:exp-method（生产真实失败/方法）"
+  },
+  {
+   "id": "prod-24",
+   "kind": "lesson",
+   "text": "Timezone conversion trap: for an aware datetime, o.replace(tzinfo=timezone.utc) only swaps the label without converting (11:04+08:00 becomes 11:04Z, WRONG); use o.astimezone(timezone.utc) which converts to 03:04Z (RIGHT). replace() is only correct for naive datetimes. Always drop microseconds and format as YYYY-MM-DDTHH:MM:SSZ.",
+   "source": "prod-l3.db:exp-tz（生产真实失败/方法）"
+  },
+  {
+   "id": "prod-25",
+   "kind": "lesson",
+   "text": "Finite-float guard, copy verbatim: import math at top; inside the float branch write if not math.isfinite(o): raise ValueError. math.isfinite(inf), math.isfinite(-inf) and math.isfinite(nan) are all False, so one call covers all three. Do NOT write custom comparisons like -inf < o < inf (nan slips through some forms) and do NOT forget import math.",
+   "source": "prod-l3.db:exp-float（生产真实失败/方法）"
+  },
+  {
+   "id": "prod-26",
+   "kind": "lesson",
+   "text": "Timezone imports must be real: write from datetime import datetime, timezone at top. There is NO module named timezoneinfo, utczone, or tzinfo in the standard library; inventing one is ModuleNotFoundError. Convert with o.astimezone(timezone.utc) for aware datetimes.",
+   "source": "prod-l3.db:exp-tzimport（生产真实失败/方法）"
+  },
+  {
+   "id": "exp-edge-empty",
+   "kind": "lesson",
+   "text": "空输入、单元素、超限参数必须有明确返回（通常空列表或负一），先写这些分支再写主逻辑。",
+   "source": "eval/experience.json（评测验证措辞，原样）"
+  },
+  {
+   "id": "exp-tiebreak-en",
+   "kind": "lesson",
+   "text": "When sorting rows by a primary key with ties, if the task requires a secondary key, implement the secondary comparison (e.g. name ascending); never sort by primary key alone.",
+   "source": "eval/experience.json（评测验证措辞，原样）"
+  },
+  {
+   "id": "exp-skip-bad-en",
+   "kind": "lesson",
+   "text": "When parsing text lines, blank and malformed lines must be skipped without failing the whole batch; wrap numeric conversion in exception handling.",
+   "source": "eval/experience.json（评测验证措辞，原样）"
+  },
+  {
+   "id": "exp-no-mutate-en",
+   "kind": "lesson",
+   "text": "For functions that must not modify inputs, always build and return new objects; nested structures need recursive copying at every level (top-level-only copy is the shallow-copy trap).",
+   "source": "eval/experience.json（评测验证措辞，原样）"
+  },
+  {
+   "id": "exp-list-replace-en",
+   "kind": "lesson",
+   "text": "When deep-merging dicts, non-dict values (including lists) are replaced wholesale, never merged element-wise, unless stated otherwise.",
+   "source": "eval/experience.json（评测验证措辞，原样）"
+  },
+  {
+   "id": "exp-func-name-en",
+   "kind": "lesson",
+   "text": "Implemented function and class names must match the task statement exactly (case, underscores), or tests cannot find the entry point.",
+   "source": "eval/experience.json（评测验证措辞，原样）"
+  },
+  {
+   "id": "exp-retry-count-en",
+   "kind": "lesson",
+   "text": "Retry semantics means total attempts including the first, not retries after the first; re-raise the last exception when exhausted; unspecified exceptions propagate immediately.",
+   "source": "eval/experience.json（评测验证措辞，原样）"
+  },
+  {
+   "id": "exp-nested-helper",
+   "kind": "lesson",
+   "text": "Nested helpers are allowed: when a task says write one function, you may still define inner helper functions inside it (def _inner(...) nested under the outer def); gates check behavior of the outer function, never function count. Use this to split structure (inner builds plain objects) from final encoding (outer encodes once).",
+   "source": "P1 脚手架结论（canonical 结构战）"
+  }
+ ]
+}

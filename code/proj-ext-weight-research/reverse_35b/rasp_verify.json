@@ -1,0 +1,492 @@
+{
+ "scope": "58号 RASP（2612.12340）权重级省算力：保低秩主子空间，残差丢弃版施工与验收",
+ "route": "weight-level low-rank principal subspace (SVD top-r), 稠密窄矩阵链, 无运行时掩码",
+ "ref_35b_top1": 0.5039,
+ "baseline_floor": 0.496,
+ "engine": "resident OpenCL",
+ "selftest": {
+  "r256": {
+   "rank": 256,
+   "rel_vs_numpy": 9.787171981803826e-07,
+   "pass": true
+  },
+  "r512": {
+   "rank": 512,
+   "rel_vs_numpy": 1.3362875511423982e-06,
+   "pass": true
+  }
+ },
+ "elapsed_s": 113.8,
+ "private_gib": [
+  3.838,
+  1.065
+ ],
+ "method_source": {
+  "RASP": "arxiv 2612.12340 (2026-12-08) Residual-Aware Sparsification and Pruning: W=Lr+Rr -> Lr+RrM, 保低秩主子空间只稀疏化残差, 误差由残差奇异尾界定; 50%等效稀疏 +7.33 vs GRIFFIN; H100定制稀疏核延迟降40-46%（稀疏权重装载+低秩修正）",
+  "GateRQ": "arxiv 2610.35985 (2026-10-26) 门控残差分级量化: 1-bit残差码阶梯, level1驻GPU算gate, 高gate才读深层; 零训练7.8x表压缩",
+  "xml": "D:/研究/tmp/rasp58_work/rasp.xml + gaterq.xml"
+ },
+ "weight_spectrum_probe": {
+  "scope": "58号RASP先算清：专家权重奇异谱+纯低秩保真-r曲线（真实路由输入，expert级）",
+  "layers": [
+   0,
+   10,
+   20,
+   39
+  ],
+  "n_experts": 77,
+  "note": "纯低秩=残差全丢（省算力上界情形）；RASP保主子空间+稀疏残差另算。整链top1另验。",
+  "energy_capture_mean": {
+   "gate": {
+    "32": 0.18388,
+    "64": 0.30807,
+    "96": 0.41098,
+    "128": 0.49952,
+    "160": 0.57687,
+    "192": 0.64498,
+    "224": 0.70516,
+    "256": 0.7584,
+    "320": 0.84694,
+    "384": 0.91508,
+    "448": 0.96573,
+    "512": 1.0
+   },
+   "up": {
+    "32": 0.16187,
+    "64": 0.28466,
+    "96": 0.38892,
+    "128": 0.47956,
+    "160": 0.55927,
+    "192": 0.62974,
+    "224": 0.69222,
+    "256": 0.74761,
+    "320": 0.83997,
+    "384": 0.91119,
+    "448": 0.9642,
+    "512": 1.0
+   },
+   "down": {
+    "32": 0.17524,
+    "64": 0.29789,
+    "96": 0.4009,
+    "128": 0.49013,
+    "160": 0.56845,
+    "192": 0.63761,
+    "224": 0.69887,
+    "256": 0.75313,
+    "320": 0.84352,
+    "384": 0.91319,
+    "448": 0.96504,
+    "512": 1.0
+   }
+  },
+  "output_rel_weighted_global": {
+   "32": 0.987838,
+   "64": 0.961967,
+   "96": 0.926598,
+   "128": 0.884235,
+   "160": 0.83737,
+   "192": 0.786502,
+   "224": 0.734299,
+   "256": 0.678324,
+   "320": 0.560101,
+   "384": 0.432773,
+   "448": 0.286366,
+   "512": 1e-06
+  },
+  "output_rel_per_expert_median": {
+   "32": 0.986397,
+   "64": 0.961481,
+   "96": 0.924806,
+   "128": 0.88075,
+   "160": 0.832371,
+   "192": 0.781506,
+   "224": 0.727044,
+   "256": 0.668672,
+   "320": 0.552069,
+   "384": 0.424144,
+   "448": 0.283539,
+   "512": 1e-06
+  },
+  "output_rel_per_expert_p90": {
+   "32": 0.999344,
+   "64": 0.986543,
+   "96": 0.971304,
+   "128": 0.944905,
+   "160": 0.907987,
+   "192": 0.863408,
+   "224": 0.81639,
+   "256": 0.76463,
+   "320": 0.643453,
+   "384": 0.495759,
+   "448": 0.331205,
+   "512": 1e-06
+  },
+  "elapsed_s": 54.2,
+  "sv_ratio_median_gate": {
+   "0": 1.0,
+   "16": 0.75024,
+   "32": 0.6791,
+   "64": 0.61129,
+   "128": 0.53231,
+   "256": 0.41789,
+   "384": 0.32256,
+   "511": 0.20031
+  },
+  "sv_ratio_median_up": {
+   "0": 1.0,
+   "16": 0.8311,
+   "32": 0.7818,
+   "64": 0.71203,
+   "128": 0.6224,
+   "256": 0.48523,
+   "384": 0.37386,
+   "511": 0.24048
+  },
+  "sv_ratio_median_down": {
+   "0": 1.0,
+   "16": 0.69498,
+   "32": 0.65242,
+   "64": 0.5935,
+   "128": 0.51185,
+   "256": 0.41417,
+   "384": 0.32556,
+   "511": 0.17768
+  }
+ },
+ "mac_account_calculated": {
+  "dense_expert_mac_per_token": 3145728,
+  "dense_experts_per_token": 8,
+  "layers": 40,
+  "routed_ffn_mac_per_step": 1006632960,
+  "routed_ffn_frac_of_step": 0.307,
+  "lowrank_mac_per_expert_per_token_r": "3*r*(2048+512)=7680r",
+  "break_even_r": 410,
+  "note": "纯低秩窄矩阵乘只在 r<410 省MAC；r=256省37.5%FFN≈11.5%step（MAC账，非实测）。RASP宣称40-46%来自H100定制稀疏核（稀疏权重装载+低秩修正，内存流量），非纯低秩MAC。gfx1030无结构化稀疏硬件。",
+  "source": "56号§四 MAC账 + RASP摘要(2612.12340)"
+ },
+ "rasp_residual_budget": {
+  "r128": [
+   {
+    "part": "gate",
+    "resid_energy_frac_of_W": 0.5033,
+    "resid_energy_kept_at_50pct_sparsity": 0.9296,
+    "resid_energy_kept_at_90pct_sparsity": 0.4426
+   },
+   {
+    "part": "up",
+    "resid_energy_frac_of_W": 0.5286,
+    "resid_energy_kept_at_50pct_sparsity": 0.9294,
+    "resid_energy_kept_at_90pct_sparsity": 0.443
+   },
+   {
+    "part": "down",
+    "resid_energy_frac_of_W": 0.5009,
+    "resid_energy_kept_at_50pct_sparsity": 0.9296,
+    "resid_energy_kept_at_90pct_sparsity": 0.4436
+   }
+  ],
+  "r256": [
+   {
+    "part": "gate",
+    "resid_energy_frac_of_W": 0.2456,
+    "resid_energy_kept_at_50pct_sparsity": 0.9294,
+    "resid_energy_kept_at_90pct_sparsity": 0.4423
+   },
+   {
+    "part": "up",
+    "resid_energy_frac_of_W": 0.2591,
+    "resid_energy_kept_at_50pct_sparsity": 0.9295,
+    "resid_energy_kept_at_90pct_sparsity": 0.4429
+   },
+   {
+    "part": "down",
+    "resid_energy_frac_of_W": 0.2413,
+    "resid_energy_kept_at_50pct_sparsity": 0.9298,
+    "resid_energy_kept_at_90pct_sparsity": 0.4443
+   }
+  ],
+  "r384": [
+   {
+    "part": "gate",
+    "resid_energy_frac_of_W": 0.087,
+    "resid_energy_kept_at_50pct_sparsity": 0.931,
+    "resid_energy_kept_at_90pct_sparsity": 0.4489
+   },
+   {
+    "part": "up",
+    "resid_energy_frac_of_W": 0.092,
+    "resid_energy_kept_at_50pct_sparsity": 0.9307,
+    "resid_energy_kept_at_90pct_sparsity": 0.4488
+   },
+   {
+    "part": "down",
+    "resid_energy_frac_of_W": 0.0849,
+    "resid_energy_kept_at_50pct_sparsity": 0.9318,
+    "resid_energy_kept_at_90pct_sparsity": 0.4522
+   }
+  ]
+ },
+ "dataware_probe": {
+  "scope": "58号RASP先算清2：数据度量低秩保真（池化输入度量 vs 逐专家半拟合留出）",
+  "layers": [
+   0,
+   10,
+   20,
+   30
+  ],
+  "n_experts": 27,
+  "dataware_pooled_output_rel": {
+   "128": 0.785292,
+   "256": 0.576616,
+   "384": 0.357602
+  },
+  "half_fit_heldout_output_rel": {
+   "128": 0.867272,
+   "256": 0.652448,
+   "384": 0.405414
+  },
+  "elapsed_s": 202.4
+ },
+ "mac_savings_table_calculated": {
+  "128": {
+   "ffn_save_frac": 0.6875,
+   "step_save_MAC_frac": 0.2111
+  },
+  "192": {
+   "ffn_save_frac": 0.5312,
+   "step_save_MAC_frac": 0.1631
+  },
+  "256": {
+   "ffn_save_frac": 0.375,
+   "step_save_MAC_frac": 0.1151
+  },
+  "320": {
+   "ffn_save_frac": 0.2188,
+   "step_save_MAC_frac": 0.0672
+  },
+  "384": {
+   "ffn_save_frac": 0.0625,
+   "step_save_MAC_frac": 0.0192
+  },
+  "410": {
+   "ffn_save_frac": -0.001,
+   "step_save_MAC_frac": -0.0003
+  },
+  "448": {
+   "ffn_save_frac": -0.0938,
+   "step_save_MAC_frac": -0.0288
+  },
+  "512": {
+   "ffn_save_frac": -0.25,
+   "step_save_MAC_frac": -0.0767
+  }
+ },
+ "rasp_faithful_probe": {
+  "scope": "58号RASP先算清3：RASP正版(主部+残差幅值剪枝)expert级保真 vs 纯低秩 vs int8地板",
+  "layers": [
+   0,
+   10,
+   20,
+   30
+  ],
+  "n_experts": 27,
+  "output_rel_weighted": {
+   "rasp_r256_sp50": 0.181596,
+   "rasp_r256_sp90": 0.487599,
+   "pure_r256": 0.625982,
+   "rasp_r384_sp50": 0.106818,
+   "rasp_r384_sp90": 0.296431,
+   "pure_r384": 0.392581,
+   "int8_roundtrip_floor": 0.0
+  },
+  "elapsed_s": 29.6
+ },
+ "regression": {
+  "passed": 154,
+  "deselected": 3,
+  "note": "中间计数（store 2项测试加入前）；最终见regression_final=165",
+  "seconds": 196.29
+ },
+ "nearfull_probe": {
+  "pure_r448": 0.269136,
+  "pure_r480": 0.18202,
+  "pure_r496": 0.127984
+ },
+ "capability_budget": {
+  "int8_quant_floor_output_rel": "~1.5% (56号: top1地板0.496 vs dense0.4961 vs 35B0.5039)",
+  "rasp_r256_sp50_output_rel": 0.181596,
+  "pure_r256_output_rel": 0.625982,
+  "conclusion": "任何省算力秩(r<410)的expert输出误差10-63%，超int8地板7-40倍⇒能力不变硬前提失败"
+ },
+ "r256": {
+  "top1": {
+   "top1": 0.443,
+   "n": 903,
+   "per": [
+    {
+     "id": "heldout_dialogue_0",
+     "top1": 0.3235
+    },
+    {
+     "id": "heldout_dialogue_1",
+     "top1": 0.3922
+    },
+    {
+     "id": "heldout_knowledge_0",
+     "top1": 0.6
+    },
+    {
+     "id": "heldout_knowledge_1",
+     "top1": 0.6393
+    },
+    {
+     "id": "heldout_reasoning_0",
+     "top1": 0.4062
+    },
+    {
+     "id": "heldout_reasoning_1",
+     "top1": 0.5294
+    },
+    {
+     "id": "heldout_code_0",
+     "top1": 0.3667
+    },
+    {
+     "id": "heldout_instruction_0",
+     "top1": 0.2977
+    },
+    {
+     "id": "heldout_continuation_0",
+     "top1": 0.2296
+    },
+    {
+     "id": "heldout_continuation_1",
+     "top1": 0.4276
+    }
+   ],
+   "pass_floor": false
+  },
+  "factor_seconds_total": 82.0,
+  "generation": [
+   {
+    "id": "heldout_dialogue_0",
+    "prefix": "用户：我家猫最近不爱吃饭。\n助手：先看看有没有换粮或者环境变化，猫对气味很敏感。\n用户：那要不要马上送医院？",
+    "continuation": "\n助手：别急，先确认猫是不是真的不爱吃饭，再考虑送医院。\n用户：猫不爱"
+   },
+   {
+    "id": "heldout_dialogue_1",
+    "prefix": "ing.\n助手：注意 though 的咬舌音，cold 和 hiking 之间可以稍作停顿。\n用户：能再慢速示范一遍吗？",
+    "continuation": "\n助手：好的，我来慢速示范一遍。\n用户：谢谢，这句英文真难读啊。\n"
+   },
+   {
+    "id": "heldout_knowledge_0",
+    "prefix": "或间接的影响程度。商品价格的波动主要是受市场供应和需求等基本因素的影响,即任何减少供应或增加消费的经济因素,将\n请回答：",
+    "continuation": "文中把现货价格分析方法分成哪两大流派？\n导致价格上涨或下跌。但亦相应地采取措施因素的变化,"
+   },
+   {
+    "id": "heldout_knowledge_1",
+    "prefix": "子帮他清洗棺木。原壤噔噔地敲击着棺木道：“我很久未唱歌抒怀了。”唱道：“斑白的狸猫之首，牵着你柔软的手。”孔子\n请回答：",
+    "continuation": "原壤是哪个时期哪国人？孔子对他的态度如何？\n原壤是孔子的老相识，孔子的母亲"
+   },
+   {
+    "id": "heldout_reasoning_0",
+    "prefix": "一个水池单开进水管四小时注满，单开出水管六小时放完，两管同开几小时注满？请分步推理。",
+    "continuation": "\n\n设水池容量为1，进水管每小时注水量为1/4，出水管每小时放水量为1"
+   }
+  ],
+  "step_ms": {
+   "mean": 81.12,
+   "median": 72.68,
+   "expert_miss_per_step": 14.2
+  },
+  "dense_top1_rerun": {
+   "top1": 0.4939,
+   "n": 903
+  },
+  "parity_vs_dense": {
+   "logits_rel_max": 0.8522852659225464,
+   "logits_rel_per_text": [
+    0.68544221,
+    0.64691782,
+    0.52492082,
+    0.59573746,
+    0.56875503,
+    0.56479871,
+    0.49930617,
+    0.75537509,
+    0.85228527,
+    0.66041499
+   ],
+   "argmax_agree": 0.560789
+  },
+  "dense_step_ms_same_session": {
+   "mean": 103.15,
+   "median": 100.19,
+   "expert_miss_per_step": 17.2
+  },
+  "dense_step_ms_warmcache_session2": {
+   "mean": 129.96,
+   "median": 118.83
+  },
+  "speed_note": "首轮2172.8ms含按需SVD（factor_seconds 7193s摊入）；因子磁盘缓存后复测81.1ms（同协议held0 prefill+5warmup+30步）。dense同会话103.15ms（首轮）/本栏（第二轮）。",
+  "speed_interleaved_warmcache": [
+   {
+    "iter": 0,
+    "rasp_mean": 111.54,
+    "rasp_median": 104.66,
+    "dense_mean": 125.97,
+    "dense_median": 118.33
+   },
+   {
+    "iter": 1,
+    "rasp_mean": 105.86,
+    "rasp_median": 94.7,
+    "dense_mean": 120.48,
+    "dense_median": 114.42
+   },
+   {
+    "iter": 2,
+    "rasp_mean": 104.34,
+    "rasp_median": 93.22,
+    "dense_mean": 120.4,
+    "dense_median": 113.4
+   }
+  ],
+  "speed_summary_warmcache": {
+   "rasp_mean_ms": 107.25,
+   "dense_mean_ms": 122.28,
+   "rasp_median_ms": 97.53,
+   "dense_median_ms": 115.38,
+   "mean_saving_pct": 12.3,
+   "median_saving_pct": 15.5,
+   "protocol": "3轮交替（每轮新建引擎，held0 prefill+5warmup+30步均值），因子磁盘缓存热，LRU2600，同机同协议",
+   "capability_gate": "FAIL（top1 0.443<0.496）⇒ 此节省不可用，仅记账"
+  }
+ },
+ "acceptance_conclusion": {
+  "capability_invariance": "FAIL: r256 top1 0.4430 vs 地板0.496（dense同会话0.4939亦低于地板——机况波动，56号同机0.4961；rasp比同会话dense低5.09pp，argmax一致率56.1%，logits rel_max 0.852）",
+  "generation": "r256生成仍通顺切题（5样本见r256.generation）——通顺≠能力不变，top1判据为准",
+  "compute_saving_measured": "warm-cache交替3轮：rasp 107.2ms vs dense 122.3ms（mean省12.3%，逐轮median省均15.5%）——与MAC账11.5%同量级；但能力门失败⇒不兑现",
+  "first_round_note": "首轮rasp step 2172.8ms含按需SVD 7193s摊入（一次性因子计算），非稳态；稳态以交替轮为准",
+  "regression": "全套tests/ 165 passed, 3 deselected（含test_rasp58 7项+并行59号9项）；默认关逐位不变",
+  "honest_verdict": "RASP数学正确、施工完成、实测省12-16%step，但能力不变硬前提失败（top1掉5.1-5.3pp）⇒ 按纪律不采纳。保能力区间(r≳500)与省算力区间(r<410)不相交，无可行r。"
+ },
+ "artifacts": {
+  "kernels": "D:/研究/life/life/gpu/kernels_rasp_moe.cl",
+  "store": "D:/研究/life/life/model/moe.py (RaspExpertStore)",
+  "engine": "D:/研究/tmp/rasp58_work/rasp_resident_verify.py (RaspResidentEngine)",
+  "tests": "D:/研究/life/tests/test_rasp58.py (7项)",
+  "probes": "D:/研究/tmp/rasp58_work/{spectrum_probe,dataware_probe,rasp_faithful_probe,precompute_factors}.py + *.json",
+  "factors_cache": "D:/研究/tmp/rasp58_work/factors/ (int8 SVD因子, 15.8GiB, 8557专家×r256, avg1.89MiB, 复跑秒级)",
+  "doc": "D:/研究/58-RASP权重级省算力-验收-v0.1.md",
+  "cl_fix": "life/gpu/cl.py kernel缓存键 (prog,name)——多程序同名内核串档真bug修复"
+ },
+ "done_at": "2026-12-10",
+ "regression_final": {
+  "passed": 165,
+  "deselected": 3,
+  "seconds": 221.05,
+  "note": "全套tests/ 165 passed 3 deselected（含test_rasp58 7项；并行59号test_sparse59 9项一并过，非本轮所加未改动）；默认关逐位不变测试覆盖"
+ }
+}

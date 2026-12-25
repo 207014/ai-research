@@ -1,0 +1,23 @@
+{
+  "serialization_profile": "bounded_file_staging",
+  "global_step": 2120180,
+  "seen_tokens": 8092675491,
+  "epoch": 0,
+  "shard": 0,
+  "block_offset": 0,
+  "tokenizer_hash": "e2a9ac67158c020a30e07fd889f37255f1238366a7acd88aa4c34cf04aa3da7d",
+  "learning_stage": "dialogue_posttraining",
+  "persistent_memory": {
+    "schema": "brain3-persistent-memory/v5",
+    "store_uuid": "54fc354d8c6747c99d8cf10e4daac862",
+    "latest_version": 18,
+    "transaction_id": null
+  },
+  "runtime_clocks": {
+    "training": 12539.629930045456,
+    "validation": 2106.327959485352,
+    "persistence": 1341.7939395073918
+  },
+  "checkpoint_mtime_ns": 1793135886698174500,
+  "checkpoint_bytes": 6871600840
+}

@@ -1,0 +1,12 @@
+{
+ "regions": "A查询/B缓冲/O归纳输出/K知识",
+ "rope_cut": 83,
+ "results": {
+  "transitive_1step": "30/30",
+  "transitive_2step": "30/30",
+  "transitive_3step": "30/30",
+  "transitive_4step": "30/30",
+  "transitive_5step": "30/30",
+  "induction_copy": "30/30"
+ }
+}

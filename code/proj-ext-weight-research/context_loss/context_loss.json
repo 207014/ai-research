@@ -1,0 +1,204 @@
+{
+ "cases": [
+  {
+   "context": "小明最喜欢吃苹果。小红最喜欢吃香蕉。",
+   "question": "小明最喜欢吃什么？",
+   "truth": "苹果",
+   "levels": [
+    {
+     "mask_frac": 0.0,
+     "answer": "苹果",
+     "correct": true,
+     "entropy": 0.08,
+     "top1": 0.985
+    },
+    {
+     "mask_frac": 0.25,
+     "answer": "苹果",
+     "correct": true,
+     "entropy": 0.921,
+     "top1": 0.682
+    },
+    {
+     "mask_frac": 0.5,
+     "answer": "香蕉",
+     "correct": false,
+     "entropy": 0.532,
+     "top1": 0.87
+    },
+    {
+     "mask_frac": 0.75,
+     "answer": "香蕉",
+     "correct": false,
+     "entropy": 0.688,
+     "top1": 0.652
+    },
+    {
+     "mask_frac": 1.0,
+     "answer": "小明最喜欢吃的美食是",
+     "correct": false,
+     "entropy": 0.777,
+     "top1": 0.684
+    }
+   ]
+  },
+  {
+   "context": "张三住在北京。李四住在上海。",
+   "question": "张三住在哪个城市？",
+   "truth": "北京",
+   "levels": [
+    {
+     "mask_frac": 0.0,
+     "answer": "张三住在北京。",
+     "correct": true,
+     "entropy": 0.181,
+     "top1": 0.961
+    },
+    {
+     "mask_frac": 0.25,
+     "answer": "张三是住在北京的城市。",
+     "correct": true,
+     "entropy": 0.202,
+     "top1": 0.958
+    },
+    {
+     "mask_frac": 0.5,
+     "answer": "北京",
+     "correct": true,
+     "entropy": 0.151,
+     "top1": 0.973
+    },
+    {
+     "mask_frac": 0.75,
+     "answer": "张三住在北京。",
+     "correct": true,
+     "entropy": 1.628,
+     "top1": 0.353
+    },
+    {
+     "mask_frac": 1.0,
+     "answer": "北京",
+     "correct": true,
+     "entropy": 0.99,
+     "top1": 0.664
+    }
+   ]
+  },
+  {
+   "context": "公司的CEO是王五。CTO是赵六。",
+   "question": "公司的CEO是谁？",
+   "truth": "王五",
+   "levels": [
+    {
+     "mask_frac": 0.0,
+     "answer": "王五",
+     "correct": true,
+     "entropy": 0.242,
+     "top1": 0.941
+    },
+    {
+     "mask_frac": 0.25,
+     "answer": "王五",
+     "correct": true,
+     "entropy": 0.342,
+     "top1": 0.912
+    },
+    {
+     "mask_frac": 0.5,
+     "answer": "赵",
+     "correct": false,
+     "entropy": 0.338,
+     "top1": 0.922
+    },
+    {
+     "mask_frac": 0.75,
+     "answer": "李华",
+     "correct": false,
+     "entropy": 2.09,
+     "top1": 0.166
+    },
+    {
+     "mask_frac": 1.0,
+     "answer": "张三",
+     "correct": false,
+     "entropy": 1.861,
+     "top1": 0.234
+    }
+   ]
+  },
+  {
+   "context": "这本书的作者是鲁迅。那本书的作者是巴金。",
+   "question": "这本书的作者是谁？",
+   "truth": "鲁迅",
+   "levels": [
+    {
+     "mask_frac": 0.0,
+     "answer": "巴金",
+     "correct": false,
+     "entropy": 0.731,
+     "top1": 0.601
+    },
+    {
+     "mask_frac": 0.25,
+     "answer": "鲁迅",
+     "correct": true,
+     "entropy": 0.816,
+     "top1": 0.542
+    },
+    {
+     "mask_frac": 0.5,
+     "answer": "鲁迅",
+     "correct": true,
+     "entropy": 0.044,
+     "top1": 0.991
+    },
+    {
+     "mask_frac": 0.75,
+     "answer": "李安",
+     "correct": false,
+     "entropy": 2.073,
+     "top1": 0.176
+    },
+    {
+     "mask_frac": 1.0,
+     "answer": "李安",
+     "correct": false,
+     "entropy": 2.014,
+     "top1": 0.21
+    }
+   ]
+  }
+ ],
+ "aggregate": [
+  {
+   "mask_frac": 0.0,
+   "correct_rate": 0.75,
+   "entropy": 0.308,
+   "top1": 0.872
+  },
+  {
+   "mask_frac": 0.25,
+   "correct_rate": 1.0,
+   "entropy": 0.57,
+   "top1": 0.774
+  },
+  {
+   "mask_frac": 0.5,
+   "correct_rate": 0.5,
+   "entropy": 0.266,
+   "top1": 0.939
+  },
+  {
+   "mask_frac": 0.75,
+   "correct_rate": 0.25,
+   "entropy": 1.62,
+   "top1": 0.337
+  },
+  {
+   "mask_frac": 1.0,
+   "correct_rate": 0.25,
+   "entropy": 1.41,
+   "top1": 0.448
+  }
+ ]
+}

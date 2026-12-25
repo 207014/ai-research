@@ -1,0 +1,463 @@
+{
+ "checks": {
+  "construct": {
+   "ok": true,
+   "n_opts": 2,
+   "opt_types": [
+    "AdamW",
+    "SparseAdam"
+   ],
+   "online": true,
+   "error_scaled_lr": false,
+   "explore_online": [
+    false
+   ],
+   "sparse_grad_default": [
+    false
+   ],
+   "FREEZE_WRITE_GATE": false,
+   "FREEZE_TIME_SCALE": false
+  },
+  "ticks": [
+   {
+    "mode": "<等5>",
+    "text": "",
+    "wait": 32,
+    "seconds": 0.43,
+    "pos": 8,
+    "lib_n": 1,
+    "n_base": 1,
+    "online_steps": 1,
+    "tail_len": 2,
+    "sleeper_log_n": 0
+   },
+   {
+    "mode": "<说>",
+    "text": "。天气。。。。天气。。。。天气。。天气。。。天气。。。天气。。。摔倒天气天气。。追天气。。天气。。的内部Mi。天气天气。。为每个天气。",
+    "wait": 0,
+    "seconds": 1.02,
+    "pos": 64,
+    "lib_n": 32,
+    "n_base": 32,
+    "online_steps": 2,
+    "tail_len": 52,
+    "sleeper_log_n": 0
+   },
+   {
+    "mode": "<想>",
+    "text": "今天今天今天今天今天今天今天暮色今天今天今天今天天气天气天气今天今天今天今天今天今天天气天气天气天气天气天气结嵐今天今天今天LaTeX天气天气天气今天今天天气天气天气天气今天今天今天馅马忠今天",
+    "wait": 0,
+    "seconds": 1.04,
+    "pos": 120,
+    "lib_n": 34,
+    "n_base": 34,
+    "online_steps": 3,
+    "tail_len": 64,
+    "sleeper_log_n": 0
+   }
+  ],
+  "lib_grew_after_ticks": true,
+  "perceive": {
+   "ok": true,
+   "seconds": 0.12,
+   "online_steps": 4,
+   "pos": 128,
+   "lib_n": 35,
+   "n_base": 35,
+   "tail_len": 64,
+   "sleeper_log_n": 0
+  },
+  "pick_replay": {
+   "ok": true,
+   "picks": [
+    34,
+    1
+   ],
+   "sources": [
+    0,
+    0
+   ],
+   "texts": [
+    "<外>太阳从东边升起。",
+    "<外>今天天气很好。"
+   ]
+  },
+  "sleep1": {
+   "ok": true,
+   "seconds": 9.52,
+   "log": [
+    {
+     "upper": 120,
+     "episodes": 3,
+     "meta_episodes": 0,
+     "d_new": 1.6956911087036133,
+     "d_old": null,
+     "pr_before": 1.5378777139463842,
+     "pr_after": 1.0600934801623072,
+     "prototypes": 0
+    },
+    {
+     "upper": 120,
+     "episodes": 2,
+     "meta_episodes": 0,
+     "d_new": 0.9718484878540039,
+     "d_old": -1.1610455513000488,
+     "pr_before": 1.9274056926505878,
+     "pr_after": 1.2944041086847797,
+     "prototypes": 0
+    }
+   ],
+   "pos": 192,
+   "lib_n": 36,
+   "n_base": 36,
+   "online_steps": 7,
+   "tail_len": 64,
+   "sleeper_log_n": 1
+  },
+  "sleep2": {
+   "ok": true,
+   "seconds": 11.31,
+   "log": [
+    {
+     "upper": 120,
+     "episodes": 3,
+     "meta_episodes": 0,
+     "d_new": 1.6956911087036133,
+     "d_old": null,
+     "pr_before": 1.5378777139463842,
+     "pr_after": 1.0600934801623072,
+     "prototypes": 0
+    },
+    {
+     "upper": 120,
+     "episodes": 2,
+     "meta_episodes": 0,
+     "d_new": 0.9718484878540039,
+     "d_old": -1.1610455513000488,
+     "pr_before": 1.9274056926505878,
+     "pr_after": 1.2944041086847797,
+     "prototypes": 0
+    }
+   ],
+   "pos": 398,
+   "lib_n": 136,
+   "n_base": 136,
+   "online_steps": 12,
+   "tail_len": 64,
+   "sleeper_log_n": 2
+  },
+  "sleep_log_has_deltas": true,
+  "dream_prototypes_total": 0,
+  "save_load": {
+   "seconds": 10.36,
+   "model_equal": true,
+   "lib_equal": true,
+   "gdn_equal": true,
+   "kv_equal": true,
+   "snap_equal": true,
+   "tail_equal": true,
+   "identity_equal": true,
+   "rng_equal": true,
+   "sleeper_equal": true,
+   "next_tick_equal": true,
+   "next_tick": [
+    "<等3>",
+    "",
+    "<等3>",
+    ""
+   ],
+   "ok": true
+  },
+  "upper_params": {
+   "n": 121,
+   "violations": [],
+   "pkm_trainable": [
+    "blocks.5.ffn.k1",
+    "blocks.5.ffn.k2",
+    "blocks.5.ffn.qn.weight",
+    "blocks.5.ffn.w1.bias",
+    "blocks.5.ffn.w1.weight",
+    "blocks.5.ffn.w2.weight",
+    "blocks.5.ffn.wg.bias",
+    "blocks.5.ffn.wg.weight",
+    "blocks.5.ffn.wq.weight"
+   ],
+   "mem_values_in": true,
+   "names": [
+    "age_b.weight",
+    "blocks.2.ffn.w1.weight",
+    "blocks.2.ffn.w2.weight",
+    "blocks.2.ffn.w3.weight",
+    "blocks.2.mix.A_log",
+    "blocks.2.mix.conv.weight",
+    "blocks.2.mix.dt_bias",
+    "blocks.2.mix.onorm.weight",
+    "blocks.2.mix.wa.bias",
+    "blocks.2.mix.wa.weight",
+    "blocks.2.mix.wb.bias",
+    "blocks.2.mix.wb.weight",
+    "blocks.2.mix.wg.weight",
+    "blocks.2.mix.wk.weight",
+    "blocks.2.mix.wo.weight",
+    "blocks.2.mix.wq.weight",
+    "blocks.2.mix.wv.weight",
+    "blocks.2.n1.weight",
+    "blocks.2.n2.weight",
+    "blocks.3.cross.id_gate",
+    "blocks.3.cross.wo.weight",
+    "blocks.3.cross.wq.weight",
+    "blocks.3.ffn.w1.weight",
+    "blocks.3.ffn.w2.weight",
+    "blocks.3.ffn.w3.weight",
+    "blocks.3.mix.sink_k",
+    "blocks.3.mix.sink_v",
+    "blocks.3.mix.wk.bias",
+    "blocks.3.mix.wk.weight",
+    "blocks.3.mix.wo.weight",
+    "blocks.3.mix.wq.bias",
+    "blocks.3.mix.wq.weight",
+    "blocks.3.mix.wv.weight",
+    "blocks.3.n1.weight",
+    "blocks.3.n2.weight",
+    "blocks.3.n3.weight",
+    "blocks.4.ffn.w1.weight",
+    "blocks.4.ffn.w2.weight",
+    "blocks.4.ffn.w3.weight",
+    "blocks.4.mix.A_log",
+    "blocks.4.mix.conv.weight",
+    "blocks.4.mix.dt_bias",
+    "blocks.4.mix.onorm.weight",
+    "blocks.4.mix.wa.bias",
+    "blocks.4.mix.wa.weight",
+    "blocks.4.mix.wb.bias",
+    "blocks.4.mix.wb.weight",
+    "blocks.4.mix.wg.weight",
+    "blocks.4.mix.wk.weight",
+    "blocks.4.mix.wo.weight",
+    "blocks.4.mix.wq.weight",
+    "blocks.4.mix.wv.weight",
+    "blocks.4.n1.weight",
+    "blocks.4.n2.weight",
+    "blocks.5.ffn.k1",
+    "blocks.5.ffn.k2",
+    "blocks.5.ffn.qn.weight",
+    "blocks.5.ffn.w1.bias",
+    "blocks.5.ffn.w1.weight",
+    "blocks.5.ffn.w2.weight",
+    "blocks.5.ffn.wg.bias",
+    "blocks.5.ffn.wg.weight",
+    "blocks.5.ffn.wq.weight",
+    "blocks.5.mix.A_log",
+    "blocks.5.mix.conv.weight",
+    "blocks.5.mix.dt_bias",
+    "blocks.5.mix.onorm.weight",
+    "blocks.5.mix.wa.bias",
+    "blocks.5.mix.wa.weight",
+    "blocks.5.mix.wb.bias",
+    "blocks.5.mix.wb.weight",
+    "blocks.5.mix.wg.weight",
+    "blocks.5.mix.wk.weight",
+    "blocks.5.mix.wo.weight",
+    "blocks.5.mix.wq.weight",
+    "blocks.5.mix.wv.weight",
+    "blocks.5.n1.weight",
+    "blocks.5.n2.weight",
+    "blocks.6.ffn.w1.weight",
+    "blocks.6.ffn.w2.weight",
+    "blocks.6.ffn.w3.weight",
+    "blocks.6.mix.A_log",
+    "blocks.6.mix.conv.weight",
+    "blocks.6.mix.dt_bias",
+    "blocks.6.mix.onorm.weight",
+    "blocks.6.mix.wa.bias",
+    "blocks.6.mix.wa.weight",
+    "blocks.6.mix.wb.bias",
+    "blocks.6.mix.wb.weight",
+    "blocks.6.mix.wg.weight",
+    "blocks.6.mix.wk.weight",
+    "blocks.6.mix.wo.weight",
+    "blocks.6.mix.wq.weight",
+    "blocks.6.mix.wv.weight",
+    "blocks.6.n1.weight",
+    "blocks.6.n2.weight",
+    "blocks.7.cross.id_gate",
+    "blocks.7.cross.wo.weight",
+    "blocks.7.cross.wq.weight",
+    "blocks.7.ffn.w1.weight",
+    "blocks.7.ffn.w2.weight",
+    "blocks.7.ffn.w3.weight",
+    "blocks.7.mix.sink_k",
+    "blocks.7.mix.sink_v",
+    "blocks.7.mix.wk.weight",
+    "blocks.7.mix.wo.weight",
+    "blocks.7.mix.wq.weight",
+    "blocks.7.mix.wv.weight",
+    "blocks.7.n1.weight",
+    "blocks.7.n2.weight",
+    "blocks.7.n3.weight",
+    "lvl_b.weight",
+    "mem_kv.norm.weight",
+    "mem_kv.pk.weight",
+    "mem_kv.wK.weight",
+    "mem_kv.wV.weight",
+    "mem_values.weight",
+    "pos_w",
+    "pq.weight",
+    "sal_b.weight",
+    "wq_res.weight"
+   ]
+  },
+  "make_opt_cpu": {
+   "types": [
+    "AdamW",
+    "SparseAdam"
+   ],
+   "groups": [
+    {
+     "opt": "AdamW",
+     "n": 118,
+     "lr_mult": 1.0,
+     "lr": 0.002,
+     "wd": 0.01
+    },
+    {
+     "opt": "AdamW",
+     "n": 2,
+     "lr_mult": 1.0,
+     "lr": 0.002,
+     "wd": 0.0
+    },
+    {
+     "opt": "SparseAdam",
+     "n": 1,
+     "lr_mult": 4.0,
+     "lr": 0.008,
+     "wd": null
+    }
+   ]
+  },
+  "grow_memory": {
+   "seconds": 48.74,
+   "old_values_preserved": true,
+   "old_halfkeys_preserved": true,
+   "new_sub": 1025,
+   "sparseadam_had_state": true,
+   "opt_state_before": {
+    "is_sparse": false,
+    "shape": [
+     1048576,
+     512
+    ],
+    "rows": null
+   },
+   "opt_state_after": {
+    "is_sparse": false,
+    "shape": [
+     1050625,
+     512
+    ],
+    "rows": null
+   },
+   "opt_rows_remapped": null,
+   "dense_moment_remap_ok": true,
+   "forward_ok": true,
+   "learn_after_ok": true,
+   "save_load_direct_ok": false,
+   "save_load_note": "Life.__init__ 在 life.py:57 对 weights.pt 严格 load_state_dict，骨架 pkm_sub=1024 与存档 1025 形状不符；调用方须先按存档 cfg 构造/生长模型再建 Life",
+   "save_load_after_pregrow_ok": true
+  },
+  "rep_len256_default": {
+   "ok": true,
+   "seconds": 22.16,
+   "log": [
+    {
+     "upper": 120,
+     "episodes": 1,
+     "meta_episodes": 0,
+     "d_new": -0.5079388618469238,
+     "d_old": null,
+     "pr_before": 2.1015109578036926,
+     "pr_after": 2.2164278837865163,
+     "prototypes": 0
+    }
+   ],
+   "note": "rep_len=256 > window_max=128：learn_replay 一次前向 256 token，窗口内注意力只看 128，RoPE 相对位置正常"
+  },
+  "card_dim512": {
+   "lib_D": 512,
+   "cfg_card_dim": 512,
+   "cards_shape": [
+    8,
+    512
+   ],
+   "norm_min": 22.620553970336914,
+   "norm_max": 22.634105682373047,
+   "expected_norm": 22.627416997969522,
+   "ok": true
+  },
+  "loss_w": {
+   "shape": [
+    32284
+   ],
+   "vocab_size": 32284,
+   "n_half": 12,
+   "low_weight_ids": [
+    6,
+    7,
+    9,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "ok": true
+  },
+  "mode_pick": {
+   "ok": true,
+   "mode_ids": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "picked": 8
+  },
+  "scan_unit_cap": {
+   "n_tokens": 97,
+   "unit_lens": [
+    64,
+    33
+   ],
+   "max_unit_len": 64,
+   "unit_cap": 64,
+   "min_gap": 8,
+   "chunk": 8,
+   "ok": true
+  },
+  "gdn_chunk8_equiv": {
+   "max_out_err": 1.1641532182693481e-10,
+   "max_state_err": 1.2732925824820995e-11,
+   "ok": true
+  }
+ },
+ "errors": [],
+ "findings": [
+  "grow_memory 后 save/load：按原 cfg 重建模型直接加载失败（RuntimeError），须先 grow_memory 到存档尺寸。RuntimeError: Error(s) in loading state_dict for LifeModel:\n\tsize mismatch for bg_presence: copying a param with shape torch.Size([1050625]) from checkpoint, the shape in current model is torch.Size([1048576]).\n\tsize mismatch for mem_values.weight: copying a param with shape torch.Size([1050625, 512]) from checkpoint, the shape in current model is torch.Size([1048576, 512]).\n\tsize mismatch for mem_values.usage:"
+ ],
+ "ok": true,
+ "seconds_total": 121.44
+}

@@ -1,0 +1,27 @@
+{
+ "coref_layer": 4,
+ "rms_coref_layer_max": 3.000098523548512,
+ "G": 2401.0,
+ "subject_signal_k": [
+  800.3070503031694,
+  800.3070503031674,
+  800.3070503031686,
+  800.3070503031702,
+  800.3070503031689,
+  800.3070503031684
+ ],
+ "pronoun_signal_q": [
+  800.3070503031686,
+  800.307050303168,
+  800.3070503031689
+ ],
+ "ordinary_leak_k_median": 0.0,
+ "ordinary_leak_q_median": 0.0,
+ "ordinary_leak_k_max": 0.0,
+ "material_neg_leak_k_max": 0.0,
+ "material_neg_leak_q_max": 0.0,
+ "verb_leak_k": 0.0,
+ "verb_leak_q": 0.0,
+ "outside_material_frac_positive_k": 0.3959729461404815,
+ "outside_material_frac_positive_q": 0.3887441052370315
+}

@@ -1,0 +1,19 @@
+{
+  "task_id": "task-ce210e9f1d22",
+  "verdict": "VERIFIED",
+  "rounds": 1,
+  "hint_used": 1,
+  "evidence": "[verify=VERIFIED] VERIFIED: idempotency key correct\n",
+  "code": "import hashlib\n\ndef idem_key(event_type, source_id, payload_bytes):\n    \"\"\"\n    Generate an idempotency key by hashing the event_type, source_id, and payload_bytes.\n\n    Args:\n        event_type (str): Non-empty string representing the event type.\n        source_id (str): Non-empty string representing the source ID.\n        payload_bytes (bytes): Bytes object representing the payload.\n\n    Returns:\n        str: Lowercase hexadecimal string of the SHA-256 hash.\n\n    Raises:\n        ValueError: If event_type or source_id is empty or not a string.\n        TypeError: If payload_bytes is not bytes.\n    \"\"\"\n    # Validate event_type is a non-empty string\n    if not isinstance(event_type, str) or not event_type:\n        raise ValueError(\"event_type must be a non-empty string\")\n\n    # Validate source_id is a non-empty string\n    if not isinstance(source_id, str) or not source_id:\n        raise ValueError(\"source_id must be a non-empty string\")\n\n    # Validate payload_bytes is bytes\n    if not isinstance(payload_bytes, bytes):\n        raise TypeError(\"payload_bytes must be bytes\")\n\n    # Concatenate event_type, source_id, payload_bytes with pipe bytes\n    # Format: event_type_bytes + b'|' + source_id_bytes + b'|' + payload_bytes\n    combined = event_type.encode('utf-8') + b'|' + source_id.encode('utf-8') + b'|' + payload_bytes\n\n    # Compute SHA-256 hash and return as lowercase hex string\n    return hashlib.sha256(combined).hexdigest()",
+  "records": [
+    "8846a46e7f094fbd86c8bcb8d7e59f4e"
+  ],
+  "persisted": [
+    10
+  ],
+  "fell_back": false,
+  "schema_ids": [
+    1
+  ],
+  "trial_ids": []
+}

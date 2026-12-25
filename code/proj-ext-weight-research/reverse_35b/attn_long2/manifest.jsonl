@@ -1,0 +1,310 @@
+{"idx":0,"name":"hc_mixed-0","ne":[2048,15,1,1],"file":"00000_hc_mixed_0.f32"}
+{"idx":1,"name":"attn_output-0","ne":[128,32,15,1],"file":"00001_attn_output_0.f32"}
+{"idx":2,"name":"hc_mixed-0","ne":[2048,15,1,1],"file":"00002_hc_mixed_0.f32"}
+{"idx":3,"name":"hc_mixed-0 (reshaped)","ne":[2048,1,15,1],"file":"00003_hc_mixed_0__reshaped_.f32"}
+{"idx":4,"name":"hc_mixed-1","ne":[2048,15,1,1],"file":"00004_hc_mixed_1.f32"}
+{"idx":5,"name":"attn_output-1","ne":[128,32,15,1],"file":"00005_attn_output_1.f32"}
+{"idx":6,"name":"hc_mixed-1","ne":[2048,15,1,1],"file":"00006_hc_mixed_1.f32"}
+{"idx":7,"name":"hc_mixed-1 (reshaped)","ne":[2048,1,15,1],"file":"00007_hc_mixed_1__reshaped_.f32"}
+{"idx":8,"name":"hc_mixed-2","ne":[2048,15,1,1],"file":"00008_hc_mixed_2.f32"}
+{"idx":9,"name":"attn_output-2","ne":[128,32,15,1],"file":"00009_attn_output_2.f32"}
+{"idx":10,"name":"hc_mixed-2","ne":[2048,15,1,1],"file":"00010_hc_mixed_2.f32"}
+{"idx":11,"name":"hc_mixed-2 (reshaped)","ne":[2048,1,15,1],"file":"00011_hc_mixed_2__reshaped_.f32"}
+{"idx":12,"name":"hc_mixed-3","ne":[2048,15,1,1],"file":"00012_hc_mixed_3.f32"}
+{"idx":13,"name":"Qcur_full-3","ne":[8192,15,1,1],"file":"00013_Qcur_full_3.f32"}
+{"idx":14,"name":"Qcur_reshaped-3","ne":[256,16,15,1],"file":"00014_Qcur_reshaped_3.f32"}
+{"idx":15,"name":"Qcur_normed-3","ne":[256,16,15,1],"file":"00015_Qcur_normed_3.f32"}
+{"idx":16,"name":"Qcur-3","ne":[256,16,15,1],"file":"00016_Qcur_3.f32"}
+{"idx":17,"name":"Vcur-3","ne":[512,15,1,1],"file":"00017_Vcur_3.f32"}
+{"idx":18,"name":"Vcur-3","ne":[256,2,15,1],"file":"00018_Vcur_3.f32"}
+{"idx":19,"name":"Kcur-3","ne":[512,15,1,1],"file":"00019_Kcur_3.f32"}
+{"idx":20,"name":"Kcur-3 (reshaped)","ne":[256,2,15,1],"file":"00020_Kcur_3__reshaped_.f32"}
+{"idx":21,"name":"Vcur-3 (view)","ne":[512,15,1,1],"file":"00021_Vcur_3__view_.f32"}
+{"idx":22,"name":"Qcur-3 (view)","ne":[256,16,15,1],"file":"00022_Qcur_3__view_.f32"}
+{"idx":23,"name":"Qcur-3 (view) (permuted)","ne":[256,15,16,1],"file":"00023_Qcur_3__view___permuted_.f32"}
+{"idx":24,"name":"Kcur_normed-3","ne":[256,2,15,1],"file":"00024_Kcur_normed_3.f32"}
+{"idx":25,"name":"Kcur-3","ne":[256,2,15,1],"file":"00025_Kcur_3.f32"}
+{"idx":26,"name":"Kcur-3 (view)","ne":[512,15,1,1],"file":"00026_Kcur_3__view_.f32"}
+{"idx":27,"name":"Qcur_full-3 (view)","ne":[256,16,15,1],"file":"00027_Qcur_full_3__view_.f32"}
+{"idx":28,"name":"attn_output-3","ne":[2048,15,1,1],"file":"00028_attn_output_3.f32"}
+{"idx":29,"name":"hc_mixed-3","ne":[2048,15,1,1],"file":"00029_hc_mixed_3.f32"}
+{"idx":30,"name":"hc_mixed-3 (reshaped)","ne":[2048,1,15,1],"file":"00030_hc_mixed_3__reshaped_.f32"}
+{"idx":31,"name":"hc_mixed-4","ne":[2048,15,1,1],"file":"00031_hc_mixed_4.f32"}
+{"idx":32,"name":"attn_output-4","ne":[128,32,15,1],"file":"00032_attn_output_4.f32"}
+{"idx":33,"name":"hc_mixed-4","ne":[2048,15,1,1],"file":"00033_hc_mixed_4.f32"}
+{"idx":34,"name":"hc_mixed-4 (reshaped)","ne":[2048,1,15,1],"file":"00034_hc_mixed_4__reshaped_.f32"}
+{"idx":35,"name":"hc_mixed-5","ne":[2048,15,1,1],"file":"00035_hc_mixed_5.f32"}
+{"idx":36,"name":"attn_output-5","ne":[128,32,15,1],"file":"00036_attn_output_5.f32"}
+{"idx":37,"name":"hc_mixed-5","ne":[2048,15,1,1],"file":"00037_hc_mixed_5.f32"}
+{"idx":38,"name":"hc_mixed-5 (reshaped)","ne":[2048,1,15,1],"file":"00038_hc_mixed_5__reshaped_.f32"}
+{"idx":39,"name":"hc_mixed-6","ne":[2048,15,1,1],"file":"00039_hc_mixed_6.f32"}
+{"idx":40,"name":"attn_output-6","ne":[128,32,15,1],"file":"00040_attn_output_6.f32"}
+{"idx":41,"name":"hc_mixed-6","ne":[2048,15,1,1],"file":"00041_hc_mixed_6.f32"}
+{"idx":42,"name":"hc_mixed-6 (reshaped)","ne":[2048,1,15,1],"file":"00042_hc_mixed_6__reshaped_.f32"}
+{"idx":43,"name":"hc_mixed-7","ne":[2048,15,1,1],"file":"00043_hc_mixed_7.f32"}
+{"idx":44,"name":"Qcur_full-7","ne":[8192,15,1,1],"file":"00044_Qcur_full_7.f32"}
+{"idx":45,"name":"Qcur_reshaped-7","ne":[256,16,15,1],"file":"00045_Qcur_reshaped_7.f32"}
+{"idx":46,"name":"Qcur_normed-7","ne":[256,16,15,1],"file":"00046_Qcur_normed_7.f32"}
+{"idx":47,"name":"Qcur-7","ne":[256,16,15,1],"file":"00047_Qcur_7.f32"}
+{"idx":48,"name":"Vcur-7","ne":[512,15,1,1],"file":"00048_Vcur_7.f32"}
+{"idx":49,"name":"Vcur-7","ne":[256,2,15,1],"file":"00049_Vcur_7.f32"}
+{"idx":50,"name":"Kcur-7","ne":[512,15,1,1],"file":"00050_Kcur_7.f32"}
+{"idx":51,"name":"Kcur-7 (reshaped)","ne":[256,2,15,1],"file":"00051_Kcur_7__reshaped_.f32"}
+{"idx":52,"name":"Vcur-7 (view)","ne":[512,15,1,1],"file":"00052_Vcur_7__view_.f32"}
+{"idx":53,"name":"Qcur-7 (view)","ne":[256,16,15,1],"file":"00053_Qcur_7__view_.f32"}
+{"idx":54,"name":"Qcur-7 (view) (permuted)","ne":[256,15,16,1],"file":"00054_Qcur_7__view___permuted_.f32"}
+{"idx":55,"name":"Kcur_normed-7","ne":[256,2,15,1],"file":"00055_Kcur_normed_7.f32"}
+{"idx":56,"name":"Kcur-7","ne":[256,2,15,1],"file":"00056_Kcur_7.f32"}
+{"idx":57,"name":"Kcur-7 (view)","ne":[512,15,1,1],"file":"00057_Kcur_7__view_.f32"}
+{"idx":58,"name":"Qcur_full-7 (view)","ne":[256,16,15,1],"file":"00058_Qcur_full_7__view_.f32"}
+{"idx":59,"name":"attn_output-7","ne":[2048,15,1,1],"file":"00059_attn_output_7.f32"}
+{"idx":60,"name":"hc_mixed-7","ne":[2048,15,1,1],"file":"00060_hc_mixed_7.f32"}
+{"idx":61,"name":"hc_mixed-7 (reshaped)","ne":[2048,1,15,1],"file":"00061_hc_mixed_7__reshaped_.f32"}
+{"idx":62,"name":"hc_mixed-8","ne":[2048,15,1,1],"file":"00062_hc_mixed_8.f32"}
+{"idx":63,"name":"attn_output-8","ne":[128,32,15,1],"file":"00063_attn_output_8.f32"}
+{"idx":64,"name":"hc_mixed-8","ne":[2048,15,1,1],"file":"00064_hc_mixed_8.f32"}
+{"idx":65,"name":"hc_mixed-8 (reshaped)","ne":[2048,1,15,1],"file":"00065_hc_mixed_8__reshaped_.f32"}
+{"idx":66,"name":"hc_mixed-9","ne":[2048,15,1,1],"file":"00066_hc_mixed_9.f32"}
+{"idx":67,"name":"attn_output-9","ne":[128,32,15,1],"file":"00067_attn_output_9.f32"}
+{"idx":68,"name":"hc_mixed-9","ne":[2048,15,1,1],"file":"00068_hc_mixed_9.f32"}
+{"idx":69,"name":"hc_mixed-9 (reshaped)","ne":[2048,1,15,1],"file":"00069_hc_mixed_9__reshaped_.f32"}
+{"idx":70,"name":"hc_mixed-10","ne":[2048,15,1,1],"file":"00070_hc_mixed_10.f32"}
+{"idx":71,"name":"attn_output-10","ne":[128,32,15,1],"file":"00071_attn_output_10.f32"}
+{"idx":72,"name":"hc_mixed-10","ne":[2048,15,1,1],"file":"00072_hc_mixed_10.f32"}
+{"idx":73,"name":"hc_mixed-10 (reshaped)","ne":[2048,1,15,1],"file":"00073_hc_mixed_10__reshaped_.f32"}
+{"idx":74,"name":"hc_mixed-11","ne":[2048,15,1,1],"file":"00074_hc_mixed_11.f32"}
+{"idx":75,"name":"Qcur_full-11","ne":[8192,15,1,1],"file":"00075_Qcur_full_11.f32"}
+{"idx":76,"name":"Qcur_reshaped-11","ne":[256,16,15,1],"file":"00076_Qcur_reshaped_11.f32"}
+{"idx":77,"name":"Qcur_normed-11","ne":[256,16,15,1],"file":"00077_Qcur_normed_11.f32"}
+{"idx":78,"name":"Qcur-11","ne":[256,16,15,1],"file":"00078_Qcur_11.f32"}
+{"idx":79,"name":"Vcur-11","ne":[512,15,1,1],"file":"00079_Vcur_11.f32"}
+{"idx":80,"name":"Vcur-11","ne":[256,2,15,1],"file":"00080_Vcur_11.f32"}
+{"idx":81,"name":"Kcur-11","ne":[512,15,1,1],"file":"00081_Kcur_11.f32"}
+{"idx":82,"name":"Kcur-11 (reshaped)","ne":[256,2,15,1],"file":"00082_Kcur_11__reshaped_.f32"}
+{"idx":83,"name":"Vcur-11 (view)","ne":[512,15,1,1],"file":"00083_Vcur_11__view_.f32"}
+{"idx":84,"name":"Qcur-11 (view)","ne":[256,16,15,1],"file":"00084_Qcur_11__view_.f32"}
+{"idx":85,"name":"Qcur-11 (view) (permuted)","ne":[256,15,16,1],"file":"00085_Qcur_11__view___permuted_.f32"}
+{"idx":86,"name":"Kcur_normed-11","ne":[256,2,15,1],"file":"00086_Kcur_normed_11.f32"}
+{"idx":87,"name":"Kcur-11","ne":[256,2,15,1],"file":"00087_Kcur_11.f32"}
+{"idx":88,"name":"Kcur-11 (view)","ne":[512,15,1,1],"file":"00088_Kcur_11__view_.f32"}
+{"idx":89,"name":"Qcur_full-11 (view)","ne":[256,16,15,1],"file":"00089_Qcur_full_11__view_.f32"}
+{"idx":90,"name":"attn_output-11","ne":[2048,15,1,1],"file":"00090_attn_output_11.f32"}
+{"idx":91,"name":"hc_mixed-11","ne":[2048,15,1,1],"file":"00091_hc_mixed_11.f32"}
+{"idx":92,"name":"hc_mixed-11 (reshaped)","ne":[2048,1,15,1],"file":"00092_hc_mixed_11__reshaped_.f32"}
+{"idx":93,"name":"hc_mixed-12","ne":[2048,15,1,1],"file":"00093_hc_mixed_12.f32"}
+{"idx":94,"name":"attn_output-12","ne":[128,32,15,1],"file":"00094_attn_output_12.f32"}
+{"idx":95,"name":"hc_mixed-12","ne":[2048,15,1,1],"file":"00095_hc_mixed_12.f32"}
+{"idx":96,"name":"hc_mixed-12 (reshaped)","ne":[2048,1,15,1],"file":"00096_hc_mixed_12__reshaped_.f32"}
+{"idx":97,"name":"hc_mixed-13","ne":[2048,15,1,1],"file":"00097_hc_mixed_13.f32"}
+{"idx":98,"name":"attn_output-13","ne":[128,32,15,1],"file":"00098_attn_output_13.f32"}
+{"idx":99,"name":"hc_mixed-13","ne":[2048,15,1,1],"file":"00099_hc_mixed_13.f32"}
+{"idx":100,"name":"hc_mixed-13 (reshaped)","ne":[2048,1,15,1],"file":"00100_hc_mixed_13__reshaped_.f32"}
+{"idx":101,"name":"hc_mixed-14","ne":[2048,15,1,1],"file":"00101_hc_mixed_14.f32"}
+{"idx":102,"name":"attn_output-14","ne":[128,32,15,1],"file":"00102_attn_output_14.f32"}
+{"idx":103,"name":"hc_mixed-14","ne":[2048,15,1,1],"file":"00103_hc_mixed_14.f32"}
+{"idx":104,"name":"hc_mixed-14 (reshaped)","ne":[2048,1,15,1],"file":"00104_hc_mixed_14__reshaped_.f32"}
+{"idx":105,"name":"hc_mixed-15","ne":[2048,15,1,1],"file":"00105_hc_mixed_15.f32"}
+{"idx":106,"name":"Qcur_full-15","ne":[8192,15,1,1],"file":"00106_Qcur_full_15.f32"}
+{"idx":107,"name":"Qcur_reshaped-15","ne":[256,16,15,1],"file":"00107_Qcur_reshaped_15.f32"}
+{"idx":108,"name":"Qcur_normed-15","ne":[256,16,15,1],"file":"00108_Qcur_normed_15.f32"}
+{"idx":109,"name":"Qcur-15","ne":[256,16,15,1],"file":"00109_Qcur_15.f32"}
+{"idx":110,"name":"Vcur-15","ne":[512,15,1,1],"file":"00110_Vcur_15.f32"}
+{"idx":111,"name":"Vcur-15","ne":[256,2,15,1],"file":"00111_Vcur_15.f32"}
+{"idx":112,"name":"Kcur-15","ne":[512,15,1,1],"file":"00112_Kcur_15.f32"}
+{"idx":113,"name":"Kcur-15 (reshaped)","ne":[256,2,15,1],"file":"00113_Kcur_15__reshaped_.f32"}
+{"idx":114,"name":"Vcur-15 (view)","ne":[512,15,1,1],"file":"00114_Vcur_15__view_.f32"}
+{"idx":115,"name":"Qcur-15 (view)","ne":[256,16,15,1],"file":"00115_Qcur_15__view_.f32"}
+{"idx":116,"name":"Qcur-15 (view) (permuted)","ne":[256,15,16,1],"file":"00116_Qcur_15__view___permuted_.f32"}
+{"idx":117,"name":"Kcur_normed-15","ne":[256,2,15,1],"file":"00117_Kcur_normed_15.f32"}
+{"idx":118,"name":"Kcur-15","ne":[256,2,15,1],"file":"00118_Kcur_15.f32"}
+{"idx":119,"name":"Kcur-15 (view)","ne":[512,15,1,1],"file":"00119_Kcur_15__view_.f32"}
+{"idx":120,"name":"Qcur_full-15 (view)","ne":[256,16,15,1],"file":"00120_Qcur_full_15__view_.f32"}
+{"idx":121,"name":"attn_output-15","ne":[2048,15,1,1],"file":"00121_attn_output_15.f32"}
+{"idx":122,"name":"hc_mixed-15","ne":[2048,15,1,1],"file":"00122_hc_mixed_15.f32"}
+{"idx":123,"name":"hc_mixed-15 (reshaped)","ne":[2048,1,15,1],"file":"00123_hc_mixed_15__reshaped_.f32"}
+{"idx":124,"name":"hc_mixed-16","ne":[2048,15,1,1],"file":"00124_hc_mixed_16.f32"}
+{"idx":125,"name":"attn_output-16","ne":[128,32,15,1],"file":"00125_attn_output_16.f32"}
+{"idx":126,"name":"hc_mixed-16","ne":[2048,15,1,1],"file":"00126_hc_mixed_16.f32"}
+{"idx":127,"name":"hc_mixed-16 (reshaped)","ne":[2048,1,15,1],"file":"00127_hc_mixed_16__reshaped_.f32"}
+{"idx":128,"name":"hc_mixed-17","ne":[2048,15,1,1],"file":"00128_hc_mixed_17.f32"}
+{"idx":129,"name":"attn_output-17","ne":[128,32,15,1],"file":"00129_attn_output_17.f32"}
+{"idx":130,"name":"hc_mixed-17","ne":[2048,15,1,1],"file":"00130_hc_mixed_17.f32"}
+{"idx":131,"name":"hc_mixed-17 (reshaped)","ne":[2048,1,15,1],"file":"00131_hc_mixed_17__reshaped_.f32"}
+{"idx":132,"name":"hc_mixed-18","ne":[2048,15,1,1],"file":"00132_hc_mixed_18.f32"}
+{"idx":133,"name":"attn_output-18","ne":[128,32,15,1],"file":"00133_attn_output_18.f32"}
+{"idx":134,"name":"hc_mixed-18","ne":[2048,15,1,1],"file":"00134_hc_mixed_18.f32"}
+{"idx":135,"name":"hc_mixed-18 (reshaped)","ne":[2048,1,15,1],"file":"00135_hc_mixed_18__reshaped_.f32"}
+{"idx":136,"name":"hc_mixed-19","ne":[2048,15,1,1],"file":"00136_hc_mixed_19.f32"}
+{"idx":137,"name":"Qcur_full-19","ne":[8192,15,1,1],"file":"00137_Qcur_full_19.f32"}
+{"idx":138,"name":"Qcur_reshaped-19","ne":[256,16,15,1],"file":"00138_Qcur_reshaped_19.f32"}
+{"idx":139,"name":"Qcur_normed-19","ne":[256,16,15,1],"file":"00139_Qcur_normed_19.f32"}
+{"idx":140,"name":"Qcur-19","ne":[256,16,15,1],"file":"00140_Qcur_19.f32"}
+{"idx":141,"name":"Vcur-19","ne":[512,15,1,1],"file":"00141_Vcur_19.f32"}
+{"idx":142,"name":"Vcur-19","ne":[256,2,15,1],"file":"00142_Vcur_19.f32"}
+{"idx":143,"name":"Kcur-19","ne":[512,15,1,1],"file":"00143_Kcur_19.f32"}
+{"idx":144,"name":"Kcur-19 (reshaped)","ne":[256,2,15,1],"file":"00144_Kcur_19__reshaped_.f32"}
+{"idx":145,"name":"Vcur-19 (view)","ne":[512,15,1,1],"file":"00145_Vcur_19__view_.f32"}
+{"idx":146,"name":"Qcur-19 (view)","ne":[256,16,15,1],"file":"00146_Qcur_19__view_.f32"}
+{"idx":147,"name":"Qcur-19 (view) (permuted)","ne":[256,15,16,1],"file":"00147_Qcur_19__view___permuted_.f32"}
+{"idx":148,"name":"Kcur_normed-19","ne":[256,2,15,1],"file":"00148_Kcur_normed_19.f32"}
+{"idx":149,"name":"Kcur-19","ne":[256,2,15,1],"file":"00149_Kcur_19.f32"}
+{"idx":150,"name":"Kcur-19 (view)","ne":[512,15,1,1],"file":"00150_Kcur_19__view_.f32"}
+{"idx":151,"name":"Qcur_full-19 (view)","ne":[256,16,15,1],"file":"00151_Qcur_full_19__view_.f32"}
+{"idx":152,"name":"attn_output-19","ne":[2048,15,1,1],"file":"00152_attn_output_19.f32"}
+{"idx":153,"name":"hc_mixed-19","ne":[2048,15,1,1],"file":"00153_hc_mixed_19.f32"}
+{"idx":154,"name":"hc_mixed-19 (reshaped)","ne":[2048,1,15,1],"file":"00154_hc_mixed_19__reshaped_.f32"}
+{"idx":155,"name":"hc_mixed-20","ne":[2048,15,1,1],"file":"00155_hc_mixed_20.f32"}
+{"idx":156,"name":"attn_output-20","ne":[128,32,15,1],"file":"00156_attn_output_20.f32"}
+{"idx":157,"name":"hc_mixed-20","ne":[2048,15,1,1],"file":"00157_hc_mixed_20.f32"}
+{"idx":158,"name":"hc_mixed-20 (reshaped)","ne":[2048,1,15,1],"file":"00158_hc_mixed_20__reshaped_.f32"}
+{"idx":159,"name":"hc_mixed-21","ne":[2048,15,1,1],"file":"00159_hc_mixed_21.f32"}
+{"idx":160,"name":"attn_output-21","ne":[128,32,15,1],"file":"00160_attn_output_21.f32"}
+{"idx":161,"name":"hc_mixed-21","ne":[2048,15,1,1],"file":"00161_hc_mixed_21.f32"}
+{"idx":162,"name":"hc_mixed-21 (reshaped)","ne":[2048,1,15,1],"file":"00162_hc_mixed_21__reshaped_.f32"}
+{"idx":163,"name":"hc_mixed-22","ne":[2048,15,1,1],"file":"00163_hc_mixed_22.f32"}
+{"idx":164,"name":"attn_output-22","ne":[128,32,15,1],"file":"00164_attn_output_22.f32"}
+{"idx":165,"name":"hc_mixed-22","ne":[2048,15,1,1],"file":"00165_hc_mixed_22.f32"}
+{"idx":166,"name":"hc_mixed-22 (reshaped)","ne":[2048,1,15,1],"file":"00166_hc_mixed_22__reshaped_.f32"}
+{"idx":167,"name":"hc_mixed-23","ne":[2048,15,1,1],"file":"00167_hc_mixed_23.f32"}
+{"idx":168,"name":"Qcur_full-23","ne":[8192,15,1,1],"file":"00168_Qcur_full_23.f32"}
+{"idx":169,"name":"Qcur_reshaped-23","ne":[256,16,15,1],"file":"00169_Qcur_reshaped_23.f32"}
+{"idx":170,"name":"Qcur_normed-23","ne":[256,16,15,1],"file":"00170_Qcur_normed_23.f32"}
+{"idx":171,"name":"Qcur-23","ne":[256,16,15,1],"file":"00171_Qcur_23.f32"}
+{"idx":172,"name":"Vcur-23","ne":[512,15,1,1],"file":"00172_Vcur_23.f32"}
+{"idx":173,"name":"Vcur-23","ne":[256,2,15,1],"file":"00173_Vcur_23.f32"}
+{"idx":174,"name":"Kcur-23","ne":[512,15,1,1],"file":"00174_Kcur_23.f32"}
+{"idx":175,"name":"Kcur-23 (reshaped)","ne":[256,2,15,1],"file":"00175_Kcur_23__reshaped_.f32"}
+{"idx":176,"name":"Vcur-23 (view)","ne":[512,15,1,1],"file":"00176_Vcur_23__view_.f32"}
+{"idx":177,"name":"Qcur-23 (view)","ne":[256,16,15,1],"file":"00177_Qcur_23__view_.f32"}
+{"idx":178,"name":"Qcur-23 (view) (permuted)","ne":[256,15,16,1],"file":"00178_Qcur_23__view___permuted_.f32"}
+{"idx":179,"name":"Kcur_normed-23","ne":[256,2,15,1],"file":"00179_Kcur_normed_23.f32"}
+{"idx":180,"name":"Kcur-23","ne":[256,2,15,1],"file":"00180_Kcur_23.f32"}
+{"idx":181,"name":"Kcur-23 (view)","ne":[512,15,1,1],"file":"00181_Kcur_23__view_.f32"}
+{"idx":182,"name":"Qcur_full-23 (view)","ne":[256,16,15,1],"file":"00182_Qcur_full_23__view_.f32"}
+{"idx":183,"name":"attn_output-23","ne":[2048,15,1,1],"file":"00183_attn_output_23.f32"}
+{"idx":184,"name":"hc_mixed-23","ne":[2048,15,1,1],"file":"00184_hc_mixed_23.f32"}
+{"idx":185,"name":"hc_mixed-23 (reshaped)","ne":[2048,1,15,1],"file":"00185_hc_mixed_23__reshaped_.f32"}
+{"idx":186,"name":"hc_mixed-24","ne":[2048,15,1,1],"file":"00186_hc_mixed_24.f32"}
+{"idx":187,"name":"attn_output-24","ne":[128,32,15,1],"file":"00187_attn_output_24.f32"}
+{"idx":188,"name":"hc_mixed-24","ne":[2048,15,1,1],"file":"00188_hc_mixed_24.f32"}
+{"idx":189,"name":"hc_mixed-24 (reshaped)","ne":[2048,1,15,1],"file":"00189_hc_mixed_24__reshaped_.f32"}
+{"idx":190,"name":"hc_mixed-25","ne":[2048,15,1,1],"file":"00190_hc_mixed_25.f32"}
+{"idx":191,"name":"attn_output-25","ne":[128,32,15,1],"file":"00191_attn_output_25.f32"}
+{"idx":192,"name":"hc_mixed-25","ne":[2048,15,1,1],"file":"00192_hc_mixed_25.f32"}
+{"idx":193,"name":"hc_mixed-25 (reshaped)","ne":[2048,1,15,1],"file":"00193_hc_mixed_25__reshaped_.f32"}
+{"idx":194,"name":"hc_mixed-26","ne":[2048,15,1,1],"file":"00194_hc_mixed_26.f32"}
+{"idx":195,"name":"attn_output-26","ne":[128,32,15,1],"file":"00195_attn_output_26.f32"}
+{"idx":196,"name":"hc_mixed-26","ne":[2048,15,1,1],"file":"00196_hc_mixed_26.f32"}
+{"idx":197,"name":"hc_mixed-26 (reshaped)","ne":[2048,1,15,1],"file":"00197_hc_mixed_26__reshaped_.f32"}
+{"idx":198,"name":"hc_mixed-27","ne":[2048,15,1,1],"file":"00198_hc_mixed_27.f32"}
+{"idx":199,"name":"Qcur_full-27","ne":[8192,15,1,1],"file":"00199_Qcur_full_27.f32"}
+{"idx":200,"name":"Qcur_reshaped-27","ne":[256,16,15,1],"file":"00200_Qcur_reshaped_27.f32"}
+{"idx":201,"name":"Qcur_normed-27","ne":[256,16,15,1],"file":"00201_Qcur_normed_27.f32"}
+{"idx":202,"name":"Qcur-27","ne":[256,16,15,1],"file":"00202_Qcur_27.f32"}
+{"idx":203,"name":"Vcur-27","ne":[512,15,1,1],"file":"00203_Vcur_27.f32"}
+{"idx":204,"name":"Vcur-27","ne":[256,2,15,1],"file":"00204_Vcur_27.f32"}
+{"idx":205,"name":"Kcur-27","ne":[512,15,1,1],"file":"00205_Kcur_27.f32"}
+{"idx":206,"name":"Kcur-27 (reshaped)","ne":[256,2,15,1],"file":"00206_Kcur_27__reshaped_.f32"}
+{"idx":207,"name":"Vcur-27 (view)","ne":[512,15,1,1],"file":"00207_Vcur_27__view_.f32"}
+{"idx":208,"name":"Qcur-27 (view)","ne":[256,16,15,1],"file":"00208_Qcur_27__view_.f32"}
+{"idx":209,"name":"Qcur-27 (view) (permuted)","ne":[256,15,16,1],"file":"00209_Qcur_27__view___permuted_.f32"}
+{"idx":210,"name":"Kcur_normed-27","ne":[256,2,15,1],"file":"00210_Kcur_normed_27.f32"}
+{"idx":211,"name":"Kcur-27","ne":[256,2,15,1],"file":"00211_Kcur_27.f32"}
+{"idx":212,"name":"Kcur-27 (view)","ne":[512,15,1,1],"file":"00212_Kcur_27__view_.f32"}
+{"idx":213,"name":"Qcur_full-27 (view)","ne":[256,16,15,1],"file":"00213_Qcur_full_27__view_.f32"}
+{"idx":214,"name":"attn_output-27","ne":[2048,15,1,1],"file":"00214_attn_output_27.f32"}
+{"idx":215,"name":"hc_mixed-27","ne":[2048,15,1,1],"file":"00215_hc_mixed_27.f32"}
+{"idx":216,"name":"hc_mixed-27 (reshaped)","ne":[2048,1,15,1],"file":"00216_hc_mixed_27__reshaped_.f32"}
+{"idx":217,"name":"hc_mixed-28","ne":[2048,15,1,1],"file":"00217_hc_mixed_28.f32"}
+{"idx":218,"name":"attn_output-28","ne":[128,32,15,1],"file":"00218_attn_output_28.f32"}
+{"idx":219,"name":"hc_mixed-28","ne":[2048,15,1,1],"file":"00219_hc_mixed_28.f32"}
+{"idx":220,"name":"hc_mixed-28 (reshaped)","ne":[2048,1,15,1],"file":"00220_hc_mixed_28__reshaped_.f32"}
+{"idx":221,"name":"hc_mixed-29","ne":[2048,15,1,1],"file":"00221_hc_mixed_29.f32"}
+{"idx":222,"name":"attn_output-29","ne":[128,32,15,1],"file":"00222_attn_output_29.f32"}
+{"idx":223,"name":"hc_mixed-29","ne":[2048,15,1,1],"file":"00223_hc_mixed_29.f32"}
+{"idx":224,"name":"hc_mixed-29 (reshaped)","ne":[2048,1,15,1],"file":"00224_hc_mixed_29__reshaped_.f32"}
+{"idx":225,"name":"hc_mixed-30","ne":[2048,15,1,1],"file":"00225_hc_mixed_30.f32"}
+{"idx":226,"name":"attn_output-30","ne":[128,32,15,1],"file":"00226_attn_output_30.f32"}
+{"idx":227,"name":"hc_mixed-30","ne":[2048,15,1,1],"file":"00227_hc_mixed_30.f32"}
+{"idx":228,"name":"hc_mixed-30 (reshaped)","ne":[2048,1,15,1],"file":"00228_hc_mixed_30__reshaped_.f32"}
+{"idx":229,"name":"hc_mixed-31","ne":[2048,15,1,1],"file":"00229_hc_mixed_31.f32"}
+{"idx":230,"name":"Qcur_full-31","ne":[8192,15,1,1],"file":"00230_Qcur_full_31.f32"}
+{"idx":231,"name":"Qcur_reshaped-31","ne":[256,16,15,1],"file":"00231_Qcur_reshaped_31.f32"}
+{"idx":232,"name":"Qcur_normed-31","ne":[256,16,15,1],"file":"00232_Qcur_normed_31.f32"}
+{"idx":233,"name":"Qcur-31","ne":[256,16,15,1],"file":"00233_Qcur_31.f32"}
+{"idx":234,"name":"Vcur-31","ne":[512,15,1,1],"file":"00234_Vcur_31.f32"}
+{"idx":235,"name":"Vcur-31","ne":[256,2,15,1],"file":"00235_Vcur_31.f32"}
+{"idx":236,"name":"Kcur-31","ne":[512,15,1,1],"file":"00236_Kcur_31.f32"}
+{"idx":237,"name":"Kcur-31 (reshaped)","ne":[256,2,15,1],"file":"00237_Kcur_31__reshaped_.f32"}
+{"idx":238,"name":"Vcur-31 (view)","ne":[512,15,1,1],"file":"00238_Vcur_31__view_.f32"}
+{"idx":239,"name":"Qcur-31 (view)","ne":[256,16,15,1],"file":"00239_Qcur_31__view_.f32"}
+{"idx":240,"name":"Qcur-31 (view) (permuted)","ne":[256,15,16,1],"file":"00240_Qcur_31__view___permuted_.f32"}
+{"idx":241,"name":"Kcur_normed-31","ne":[256,2,15,1],"file":"00241_Kcur_normed_31.f32"}
+{"idx":242,"name":"Kcur-31","ne":[256,2,15,1],"file":"00242_Kcur_31.f32"}
+{"idx":243,"name":"Kcur-31 (view)","ne":[512,15,1,1],"file":"00243_Kcur_31__view_.f32"}
+{"idx":244,"name":"Qcur_full-31 (view)","ne":[256,16,15,1],"file":"00244_Qcur_full_31__view_.f32"}
+{"idx":245,"name":"attn_output-31","ne":[2048,15,1,1],"file":"00245_attn_output_31.f32"}
+{"idx":246,"name":"hc_mixed-31","ne":[2048,15,1,1],"file":"00246_hc_mixed_31.f32"}
+{"idx":247,"name":"hc_mixed-31 (reshaped)","ne":[2048,1,15,1],"file":"00247_hc_mixed_31__reshaped_.f32"}
+{"idx":248,"name":"hc_mixed-32","ne":[2048,15,1,1],"file":"00248_hc_mixed_32.f32"}
+{"idx":249,"name":"attn_output-32","ne":[128,32,15,1],"file":"00249_attn_output_32.f32"}
+{"idx":250,"name":"hc_mixed-32","ne":[2048,15,1,1],"file":"00250_hc_mixed_32.f32"}
+{"idx":251,"name":"hc_mixed-32 (reshaped)","ne":[2048,1,15,1],"file":"00251_hc_mixed_32__reshaped_.f32"}
+{"idx":252,"name":"hc_mixed-33","ne":[2048,15,1,1],"file":"00252_hc_mixed_33.f32"}
+{"idx":253,"name":"attn_output-33","ne":[128,32,15,1],"file":"00253_attn_output_33.f32"}
+{"idx":254,"name":"hc_mixed-33","ne":[2048,15,1,1],"file":"00254_hc_mixed_33.f32"}
+{"idx":255,"name":"hc_mixed-33 (reshaped)","ne":[2048,1,15,1],"file":"00255_hc_mixed_33__reshaped_.f32"}
+{"idx":256,"name":"hc_mixed-34","ne":[2048,15,1,1],"file":"00256_hc_mixed_34.f32"}
+{"idx":257,"name":"attn_output-34","ne":[128,32,15,1],"file":"00257_attn_output_34.f32"}
+{"idx":258,"name":"hc_mixed-34","ne":[2048,15,1,1],"file":"00258_hc_mixed_34.f32"}
+{"idx":259,"name":"hc_mixed-34 (reshaped)","ne":[2048,1,15,1],"file":"00259_hc_mixed_34__reshaped_.f32"}
+{"idx":260,"name":"hc_mixed-35","ne":[2048,15,1,1],"file":"00260_hc_mixed_35.f32"}
+{"idx":261,"name":"Qcur_full-35","ne":[8192,15,1,1],"file":"00261_Qcur_full_35.f32"}
+{"idx":262,"name":"Qcur_reshaped-35","ne":[256,16,15,1],"file":"00262_Qcur_reshaped_35.f32"}
+{"idx":263,"name":"Qcur_normed-35","ne":[256,16,15,1],"file":"00263_Qcur_normed_35.f32"}
+{"idx":264,"name":"Qcur-35","ne":[256,16,15,1],"file":"00264_Qcur_35.f32"}
+{"idx":265,"name":"Vcur-35","ne":[512,15,1,1],"file":"00265_Vcur_35.f32"}
+{"idx":266,"name":"Vcur-35","ne":[256,2,15,1],"file":"00266_Vcur_35.f32"}
+{"idx":267,"name":"Kcur-35","ne":[512,15,1,1],"file":"00267_Kcur_35.f32"}
+{"idx":268,"name":"Kcur-35 (reshaped)","ne":[256,2,15,1],"file":"00268_Kcur_35__reshaped_.f32"}
+{"idx":269,"name":"Vcur-35 (view)","ne":[512,15,1,1],"file":"00269_Vcur_35__view_.f32"}
+{"idx":270,"name":"Qcur-35 (view)","ne":[256,16,15,1],"file":"00270_Qcur_35__view_.f32"}
+{"idx":271,"name":"Qcur-35 (view) (permuted)","ne":[256,15,16,1],"file":"00271_Qcur_35__view___permuted_.f32"}
+{"idx":272,"name":"Kcur_normed-35","ne":[256,2,15,1],"file":"00272_Kcur_normed_35.f32"}
+{"idx":273,"name":"Kcur-35","ne":[256,2,15,1],"file":"00273_Kcur_35.f32"}
+{"idx":274,"name":"Kcur-35 (view)","ne":[512,15,1,1],"file":"00274_Kcur_35__view_.f32"}
+{"idx":275,"name":"Qcur_full-35 (view)","ne":[256,16,15,1],"file":"00275_Qcur_full_35__view_.f32"}
+{"idx":276,"name":"attn_output-35","ne":[2048,15,1,1],"file":"00276_attn_output_35.f32"}
+{"idx":277,"name":"hc_mixed-35","ne":[2048,15,1,1],"file":"00277_hc_mixed_35.f32"}
+{"idx":278,"name":"hc_mixed-35 (reshaped)","ne":[2048,1,15,1],"file":"00278_hc_mixed_35__reshaped_.f32"}
+{"idx":279,"name":"hc_mixed-36","ne":[2048,15,1,1],"file":"00279_hc_mixed_36.f32"}
+{"idx":280,"name":"attn_output-36","ne":[128,32,15,1],"file":"00280_attn_output_36.f32"}
+{"idx":281,"name":"hc_mixed-36","ne":[2048,15,1,1],"file":"00281_hc_mixed_36.f32"}
+{"idx":282,"name":"hc_mixed-36 (reshaped)","ne":[2048,1,15,1],"file":"00282_hc_mixed_36__reshaped_.f32"}
+{"idx":283,"name":"hc_mixed-37","ne":[2048,15,1,1],"file":"00283_hc_mixed_37.f32"}
+{"idx":284,"name":"attn_output-37","ne":[128,32,15,1],"file":"00284_attn_output_37.f32"}
+{"idx":285,"name":"hc_mixed-37","ne":[2048,15,1,1],"file":"00285_hc_mixed_37.f32"}
+{"idx":286,"name":"hc_mixed-37 (reshaped)","ne":[2048,1,15,1],"file":"00286_hc_mixed_37__reshaped_.f32"}
+{"idx":287,"name":"hc_mixed-38","ne":[2048,15,1,1],"file":"00287_hc_mixed_38.f32"}
+{"idx":288,"name":"attn_output-38","ne":[128,32,15,1],"file":"00288_attn_output_38.f32"}
+{"idx":289,"name":"hc_mixed-38","ne":[2048,15,1,1],"file":"00289_hc_mixed_38.f32"}
+{"idx":290,"name":"hc_mixed-38 (reshaped)","ne":[2048,1,15,1],"file":"00290_hc_mixed_38__reshaped_.f32"}
+{"idx":291,"name":"hc_mixed-39","ne":[2048,15,1,1],"file":"00291_hc_mixed_39.f32"}
+{"idx":292,"name":"Qcur_full-39","ne":[8192,15,1,1],"file":"00292_Qcur_full_39.f32"}
+{"idx":293,"name":"Qcur_reshaped-39","ne":[256,16,15,1],"file":"00293_Qcur_reshaped_39.f32"}
+{"idx":294,"name":"Qcur_normed-39","ne":[256,16,15,1],"file":"00294_Qcur_normed_39.f32"}
+{"idx":295,"name":"Qcur-39","ne":[256,16,15,1],"file":"00295_Qcur_39.f32"}
+{"idx":296,"name":"Vcur-39","ne":[512,15,1,1],"file":"00296_Vcur_39.f32"}
+{"idx":297,"name":"Vcur-39","ne":[256,2,15,1],"file":"00297_Vcur_39.f32"}
+{"idx":298,"name":"Kcur-39","ne":[512,15,1,1],"file":"00298_Kcur_39.f32"}
+{"idx":299,"name":"Kcur-39 (reshaped)","ne":[256,2,15,1],"file":"00299_Kcur_39__reshaped_.f32"}
+{"idx":300,"name":"Vcur-39 (view)","ne":[512,15,1,1],"file":"00300_Vcur_39__view_.f32"}
+{"idx":301,"name":"Qcur-39 (view)","ne":[256,16,15,1],"file":"00301_Qcur_39__view_.f32"}
+{"idx":302,"name":"Qcur-39 (view) (permuted)","ne":[256,15,16,1],"file":"00302_Qcur_39__view___permuted_.f32"}
+{"idx":303,"name":"Kcur_normed-39","ne":[256,2,15,1],"file":"00303_Kcur_normed_39.f32"}
+{"idx":304,"name":"Kcur-39","ne":[256,2,15,1],"file":"00304_Kcur_39.f32"}
+{"idx":305,"name":"Kcur-39 (view)","ne":[512,15,1,1],"file":"00305_Kcur_39__view_.f32"}
+{"idx":306,"name":"Qcur_full-39 (view)","ne":[256,16,15,1],"file":"00306_Qcur_full_39__view_.f32"}
+{"idx":307,"name":"attn_output-39","ne":[2048,15,1,1],"file":"00307_attn_output_39.f32"}
+{"idx":308,"name":"hc_mixed-39","ne":[2048,1,1,1],"file":"00308_hc_mixed_39.f32"}
+{"idx":309,"name":"hc_mixed-39 (reshaped)","ne":[2048,1,1,1],"file":"00309_hc_mixed_39__reshaped_.f32"}

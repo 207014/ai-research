@@ -1,0 +1,222 @@
+{
+  "created_at": "2026-11-07T12:51:09.154539+00:00",
+  "base_commit": "940552967b60a1b2deeb6b830ee3f0d93ac58206",
+  "scope": "Teacher-scored offline action comparison in live growth trials; presence teacher, receipts and recovery wired; no formal training.",
+  "sources": [
+    {
+      "path": "mind_seed/__init__.py",
+      "sha256": "ee8286d24817ecb5874a8bd410a57df6fff91e98e9bb309f4653f7fe6bbe6a8b"
+    },
+    {
+      "path": "mind_seed/checkpoint.py",
+      "sha256": "ac238098eb49a24ecc6c88ef5dfe1f98e9825519ef00998996d36103a2eda6c9"
+    },
+    {
+      "path": "mind_seed/cli.py",
+      "sha256": "96baf3e70b7f8f6cf7b3ea8b8e2a93b12d1336c96915189d973c6af56d5e1912"
+    },
+    {
+      "path": "mind_seed/core.py",
+      "sha256": "e9571e996ebd9f2393804858f09eb91068849233792639a8a89b0e3ccc32e628"
+    },
+    {
+      "path": "mind_seed/experience.py",
+      "sha256": "b7dcadf8596e30c4ea32437195aaa27e02abd2090454d749609e95106fa4ce39"
+    },
+    {
+      "path": "mind_seed/future.py",
+      "sha256": "e357b5e2d731a572aabe1cc6b74524a6fb7e98fe48fc7a28c60cc27b9b3c1a83"
+    },
+    {
+      "path": "mind_seed/gate.py",
+      "sha256": "2ab7efbce7b5016a84dd5f7a48b303af994281e50f0f3bcb032123462fad2e4e"
+    },
+    {
+      "path": "mind_seed/machine.py",
+      "sha256": "0ba8b223d2b570eeb4c67a1c04f7162e0bc3e8b1470129d1c200048cc2ea02ff"
+    },
+    {
+      "path": "mind_seed/organ.py",
+      "sha256": "f6a160a610bfbb9e162ececa5c58a176d7d4e14dd53c5153c9d3d2c7faa23d0d"
+    },
+    {
+      "path": "mind_seed/runtime.py",
+      "sha256": "eac2fd3b76b739577f9a4db9a6dd4d35518e6347809a0ebf5fabdc1245705532"
+    },
+    {
+      "path": "mind_seed/schema.py",
+      "sha256": "49de15cff0dbd01d812a4c8c6b3d07a0dbf3f602c2716a1df9a841743ed9c5c2"
+    },
+    {
+      "path": "scripts/teach.py",
+      "sha256": "b2cd3c2b9dc285e4e05a3b56109c4e14854527e8e731b4c863bd6783ebf6675b"
+    }
+  ],
+  "documents_and_tests": [
+    {
+      "path": "README.md",
+      "sha256": "6c657aa76576200be7cbf074fda82f2b13d5007d8d41e9c542e1bb55cee0fa60"
+    },
+    {
+      "path": "docs/SEED_CORE_SPEC.md",
+      "sha256": "b1bdc2a1dd7f3466bfccf77286fe39dbf64bc51f42472e231a67f21db8d53f88"
+    },
+    {
+      "path": "docs/STATUS.md",
+      "sha256": "24fe0b9e30338214e3771654ccf0b05adb7463f815b0b617607001eed06f3ddb"
+    },
+    {
+      "path": "docs/FILE_INDEX.md",
+      "sha256": "fbbe3abe175d0324c81c88e471dddbfb3a2957733f9cba0f540bef6eca01b52e"
+    },
+    {
+      "path": "docs/LEARNING_CURRICULUM.md",
+      "sha256": "855b0c38143c7b9cdb18c3f34863ef65cda566debd56850f552d103fe5bb8df4"
+    },
+    {
+      "path": "docs/THEORY_ALIGNMENT_PLAN.md",
+      "sha256": "422f0bc4f6de027e08333a3b39fa4c8b0caf570d379061ec4c8bbf30db8a6552"
+    },
+    {
+      "path": "tests/test_open_growth_runtime.py",
+      "sha256": "6ec56c2376d0a523b14237a2fdde5a131c5dc8f4a9a2d8238de3c148683996c6"
+    },
+    {
+      "path": "tests/test_presence_payloads.py",
+      "sha256": "15417ea9330574ca878390d3f68466c4726308c800e7a7e3bf17f3027a2f263c"
+    }
+  ],
+  "verification": {
+    "initial": {
+      "cases": 27,
+      "passed": 26,
+      "failed": 1,
+      "command": [
+        "C:\\Users\\Yangx\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-X",
+        "utf8",
+        "-m",
+        "pytest",
+        "-q",
+        "tests/test_open_growth_runtime.py::test_feedback_enters_real_trial_without_proof_tree",
+        "tests/test_open_growth_runtime.py::test_trial_withdraws_structure_but_keeps_real_learning_and_receipts",
+        "tests/test_open_growth_runtime.py::test_finite_loss_improvement_retains_trial_without_certification",
+        "tests/test_open_growth_runtime.py::test_neutral_selection_trial_is_retained_without_claiming_improvement",
+        "tests/test_open_growth_runtime.py::test_teacher_compares_actions_before_prediction_loss",
+        "tests/test_open_growth_runtime.py::test_comparison_score_restores_and_cannot_be_replaced",
+        "tests/test_open_growth_runtime.py::test_trial_new_feedback_channel_settles_and_survives_withdrawal",
+        "tests/test_open_growth_runtime.py::test_trial_comparison_reads_the_same_real_event_prefix",
+        "tests/test_open_growth_runtime.py::test_failed_experience_trial_keeps_acquired_data_and_can_change_body",
+        "tests/test_open_growth_runtime.py::test_trial_and_original_context_restore_at_actual_action_boundary",
+        "tests/test_presence_payloads.py::test_presence_full_byte_table_is_copied_bound_and_scheduled",
+        "tests/test_presence_payloads.py::test_presence_variable_bytes_match_all_wires_and_causal_entries",
+        "tests/test_presence_payloads.py::test_presence_model_uses_same_target_for_actual_and_offline_actions",
+        "tests/test_presence_payloads.py::test_presence_teacher_scores_offline_choice_and_restores_same_feedback",
+        "tests/test_presence_payloads.py::test_presence_byte_table_resume_rejects_change_and_never_repeats_feedback",
+        "tests/test_presence_closure.py::test_presence_finite_model_all_entries_and_pending_recovery",
+        "tests/test_presence_source_transition.py::test_explicit_source_transition_resumes_same_course_without_replay",
+        "--junitxml=work\\growth_task_score\\20261107\\targeted.xml"
+      ],
+      "exit_code": 1,
+      "wall_seconds": 34.74751869996544
+    },
+    "retry": {
+      "cases": 1,
+      "passed": 1,
+      "command": [
+        "C:\\Users\\Yangx\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-X",
+        "utf8",
+        "-m",
+        "pytest",
+        "-q",
+        "tests/test_open_growth_runtime.py::test_comparison_score_restores_and_cannot_be_replaced",
+        "--junitxml=work\\growth_task_score\\20261107\\recovery_fixture.xml"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 1.6157029999885708
+    },
+    "failed_then_passed": [
+      "tests.test_open_growth_runtime::test_comparison_score_restores_and_cannot_be_replaced"
+    ],
+    "distinct_cases_with_final_pass": 27,
+    "fix_after_initial_run": "Save the deliberately modified initial test fixture before starting its persistent trial.",
+    "production_source_changed_after_initial_run": false,
+    "full_suite_run": false,
+    "outputs": [
+      "work\\growth_task_score\\20261107\\targeted.txt",
+      "work\\growth_task_score\\20261107\\recovery_fixture.txt"
+    ]
+  },
+  "selection_rule": "Higher same-window teacher task-score sum wins; ties use lower same-experience prediction loss; exact ties retain without improvement claim. No teacher comparison uses the previous loss-only rule.",
+  "historical_evidence": "work\\growth_task_score\\20261107\\historical_evidence.json",
+  "protection": {
+    "complete_durable_state_unchanged": true,
+    "state_sha256": "3783c51b54137e1b0d10783640cb443326fa45126b25b7442a169bd74b362694",
+    "meta_unchanged": true,
+    "checked_files": [
+      {
+        "path": "work/character_subject/presence_curriculum_progress.json",
+        "bytes": 204968,
+        "sha256": "5df89073e19dac523730573c3a59cf5cdc822852792194b377a6a9e15cf692b0"
+      },
+      {
+        "path": "work/presence_learning/presence-c1-batch-002/resume_attempts/3b57c8eedfdf4d388dc086f650fb4587/result.json",
+        "bytes": 3900,
+        "sha256": "46146e6ea0245e5b12106a72feeec2997ca676d2a215f8fe4e9351b532eb1b9c"
+      },
+      {
+        "path": "docs/theory/幻.txt",
+        "bytes": 433757,
+        "sha256": "40d6912405d0616db2f1fd429ef2cdd32146800cbf651c2814ac6cb134fcbacb"
+      },
+      {
+        "path": "work/character_subject/journal/transaction_0000000000016979.json",
+        "bytes": 207578,
+        "sha256": "d7cf61e6197c0e4134ca29fc359551c1a8236306e26878339cda61f613e4b211"
+      },
+      {
+        "path": "work/character_subject/journal/transaction_0000000000016980.json",
+        "bytes": 2768,
+        "sha256": "3dcddbbb5e1e2457dc06edb8285a317e4174e297c671b11b07eee351c19e77f5"
+      },
+      {
+        "path": "work/character_subject/journal/transaction_0000000000016981.json",
+        "bytes": 622657,
+        "sha256": "103010ddeae92c2ed637d8e2c86718e489ace0998db354c31709075e1a4132f3"
+      },
+      {
+        "path": "work/character_subject/journal/transaction_0000000000016982.json",
+        "bytes": 3505,
+        "sha256": "137873e6c8327d3678046ad8a0383d963d0372f7c97651d9ffcce40b0b92470c"
+      },
+      {
+        "path": "work/character_subject/journal/transaction_0000000000016983.json",
+        "bytes": 13377,
+        "sha256": "49b3a4c869729e887fe747e6b9f99c35d26b7f06204b1f3fadf5664ca2bcb2f6"
+      },
+      {
+        "path": "work/character_subject/checkpoint_000000016505.json",
+        "bytes": 13244115,
+        "sha256": "8e4e6e5f38191eabafbd0b5d9a70518a22eb2226c328deaea4b277d4ce69bccb"
+      }
+    ],
+    "scope": "Full durable-state digest plus listed files, not a recursive artifact-directory manifest.",
+    "step": 6000,
+    "nodes": 16,
+    "rewrite_count": 74,
+    "search_cursor": 1111,
+    "remaining_budget": "2261392087/262144",
+    "active_trial_start_step": 5998,
+    "active_trial_feedbacks": 2,
+    "active_trial_expected_feedbacks": 4
+  },
+  "formal_training_started": false,
+  "formal_subject_written": false,
+  "limits": [
+    "Task-score evidence is wired to presence; callers without comparison_value retain loss-only evidence.",
+    "Teacher counterfactual scores are not executed organ outcomes.",
+    "Historical training results remain under their original contracts and source.",
+    "No post-fix formal capability or throughput measurement."
+  ]
+}

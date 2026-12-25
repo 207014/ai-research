@@ -1,0 +1,23 @@
+{
+  "name": "@local/dsh-theory-gate-3",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Adaptive theory gate with per-session theory files: read-only work needs no theory, docs need light, code needs standard, growing tasks escalate to deep; theory is isolated per session so shared workspaces cannot cross-unlock.",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

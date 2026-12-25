@@ -1,0 +1,12 @@
+{
+  "project": "cno-runtime",
+  "protocol": "CNO-B0",
+  "version": 1,
+  "status": "IMPLEMENTED_VERIFIED_B0_PASS",
+  "scope": ["B0b_restart_recovery", "B0d_corruption_detection_and_rollback"],
+  "forbidden_in_this_stage": ["M6", "GPU", "mutation", "human_reward", "multi_agent_ecology", "通用智能_claim"],
+  "kill_after_seq": [1, 2, 5, 11, 17, 29],
+  "faults": ["payload", "meta_hash", "truncate", "delete_meta", "delete_payload", "identity", "event_seq", "delete_all"],
+  "required_seeds": 3,
+  "required_repeated_runs": 10
+}

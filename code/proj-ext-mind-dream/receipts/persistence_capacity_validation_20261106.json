@@ -1,0 +1,105 @@
+{
+  "scope": "Canonical persistence capacity admission and future certificate context binding; no training or learning capability claim",
+  "original_validation": {
+    "evidence_source": "Earlier exec_command tool result; original raw log file was not saved. This entry transcribes that captured tool output, not a recreated raw log.",
+    "tool_chunk_id": "69a0c9",
+    "phase": "Before capacity_contract extraction and certificate binding",
+    "command": "python -m pytest -q tests/test_persistence_capacity.py tests/test_experience.py::test_runtime_experience_persists_and_continues tests/test_seed.py::test_atomic_checkpoint_keeps_previous_on_replace_failure tests/test_seed.py::test_journal_replays_between_periodic_snapshots_and_compacts_at_boundary tests/test_seed.py::test_durable_journal_commit_survives_snapshot_compaction_failure tests/test_seed.py::test_failed_forced_snapshot_keeps_writer_head_usable tests/test_character.py::test_capacity_rejection_happens_before_preparing_an_external_effect tests/test_character.py::test_explicit_not_executed_cancellation_preserves_subject_and_input tests/test_teaching.py::test_sequence_recovery_after_x2_receive tests/test_teaching.py::test_sequence_recovery_after_first_recall tests/test_teaching.py::test_sequence_recovery_after_four_ticks",
+    "exit_code": 0,
+    "captured_output": ".....................                                                    [100%]\n21 passed in 7.09s\n"
+  },
+  "formal_read_only_check": {
+    "sequence": 13720,
+    "core_memory_bytes": 111896,
+    "core_bytes": 1776940,
+    "runtime_bytes": 5677928,
+    "pending": false,
+    "operation": "CheckpointStore.latest plus pure capacity check, no restore/save; existing file size and mtime_ns unchanged"
+  },
+  "contract_followup_before_recovery_reserve": {
+    "evidence_source": "subprocess stdout/stderr captured directly for this receipt",
+    "command": [
+      "C:\\Users\\Yangx\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+      "-m",
+      "pytest",
+      "-q",
+      "tests/test_persistence_capacity.py::test_old_capacity_contract_certificate_rejected_without_state_change",
+      "tests/test_persistence_capacity.py::test_canonical_chinese_encoding_bounds_are_inclusive",
+      "tests/test_persistence_capacity.py::test_chinese_experience_at_exact_memory_bound_restores_and_one_byte_more_refuses",
+      "tests/test_future.py::test_rule_call_contract_fuel_change_invalidates_old_certificates"
+    ],
+    "exit_code": 0,
+    "stdout": ".......                                                                  [100%]\n7 passed in 7.21s\n",
+    "stderr": "",
+    "source_sha256": {
+      "mind_seed/schema.py": "baa2203695c8034b3a803f48ec733aa5de7aced6ab1c071e09fae1c775f5bb3f",
+      "mind_seed/core.py": "e121c35d2b00aa347e42768949b8a7c72447dba39da3f9a01636286e5683fbe6",
+      "mind_seed/runtime.py": "e780846209b0f6916d0331033cd420a8571a91f347d49accf365c7d21d418b5f",
+      "tests/test_persistence_capacity.py": "1581bf6995f5a4ded1a64e947bbb2f72379ef988378bda2cabda72f9cad0f385"
+    }
+  },
+  "final_contract_validation": {
+    "evidence_source": "Captured directly from exec_command in this session; command completed with exit code 0.",
+    "command": [
+      "C:\\Users\\Yangx\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+      "-m",
+      "pytest",
+      "-q",
+      "tests/test_persistence_capacity.py",
+      "tests/test_future.py::test_rule_call_contract_fuel_change_invalidates_old_certificates"
+    ],
+    "exit_code": 0,
+    "stdout": "...................                                                      [100%]\r\n19 passed in 10.20s\r\n",
+    "stderr": "",
+    "source_sha256": {
+      "mind_seed/schema.py": "49de15cff0dbd01d812a4c8c6b3d07a0dbf3f602c2716a1df9a841743ed9c5c2",
+      "mind_seed/core.py": "e121c35d2b00aa347e42768949b8a7c72447dba39da3f9a01636286e5683fbe6",
+      "mind_seed/runtime.py": "365b874f9724890dacce1cf93c590b5e5351e65a88c8b7859d36abfee91bed2c",
+      "tests/test_persistence_capacity.py": "5e9f604d607ee71a5df993a6d957564f9f60e650f730796f39861383428fd393"
+    }
+  },
+  "failed_boundary_fixture_correction": "The first real pending boundary test omitted _commit(pending=runtime.pending_effect), which explicitly clears pending by API design; the test now retains that actual pending during both candidate commits. No production change was made after this test failure.",
+  "corrected_boundary_validation": {
+    "evidence_source": "subprocess stdout/stderr captured directly with UTF-8",
+    "command": [
+      "C:\\Users\\Yangx\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+      "-m",
+      "pytest",
+      "-q",
+      "tests/test_persistence_capacity.py::test_real_pending_admission_reserves_exact_recovery_halt_bytes"
+    ],
+    "exit_code": 0,
+    "stdout": ".                                                                        [100%]\n1 passed in 2.33s\n",
+    "stderr": "",
+    "source_sha256": {
+      "mind_seed/schema.py": "49de15cff0dbd01d812a4c8c6b3d07a0dbf3f602c2716a1df9a841743ed9c5c2",
+      "mind_seed/core.py": "e121c35d2b00aa347e42768949b8a7c72447dba39da3f9a01636286e5683fbe6",
+      "mind_seed/runtime.py": "365b874f9724890dacce1cf93c590b5e5351e65a88c8b7859d36abfee91bed2c",
+      "tests/test_persistence_capacity.py": "43323a32fafb6ff6d2a3f77884cac3a824a39ff30b5ee0c0cb11f26aede2e043"
+    }
+  },
+  "previous_failed_final_contract_validation": {
+    "evidence_source": "subprocess stdout/stderr captured directly for this receipt",
+    "command": [
+      "C:\\Users\\Yangx\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+      "-m",
+      "pytest",
+      "-q",
+      "tests/test_persistence_capacity.py::test_old_capacity_contract_certificate_rejected_without_state_change",
+      "tests/test_persistence_capacity.py::test_canonical_chinese_encoding_bounds_are_inclusive",
+      "tests/test_persistence_capacity.py::test_chinese_experience_at_exact_memory_bound_restores_and_one_byte_more_refuses",
+      "tests/test_persistence_capacity.py::test_real_pending_admission_reserves_exact_recovery_halt_bytes",
+      "tests/test_persistence_capacity.py::test_recovery_reserve_matches_actual_halt_normalization",
+      "tests/test_future.py::test_rule_call_contract_fuel_change_invalidates_old_certificates"
+    ],
+    "exit_code": 1,
+    "stdout": "......F....                                                              [100%]\n================================== FAILURES ===================================\n_______ test_real_pending_admission_reserves_exact_recovery_halt_bytes ________\n\ntmp_path = WindowsPath('C:/Users/<user>/AppData/Local/Temp/pytest-of-Yangx/pytest-3737/test_real_pending_admission_re0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x0000025B9D6972B0>\n\n    def test_real_pending_admission_reserves_exact_recovery_halt_bytes(tmp_path, monkeypatch):\n        runtime = runtime_at(tmp_path, goals={\"read.present\": 1.0})\n        runtime.organ.feed(\"中\".encode(\"utf-8\"))\n    \n        def interrupt_before_execute(*args):\n            raise KeyboardInterrupt(\"prepared action remains unresolved\")\n    \n        with monkeypatch.context() as patch:\n            patch.setattr(runtime.organ, \"execute_command\", interrupt_before_execute)\n            with pytest.raises(KeyboardInterrupt, match=\"prepared action\"):\n                runtime.tick()\n        assert runtime.pending_effect is not None and runtime.halted is None\n        contract = capacity_contract()\n        reserve = (len(canonical_bytes(contract[\"pending_recovery_halt\"]))\n                   - len(canonical_bytes(None)))\n        assert reserve > 0\n        limit = runtime.core.config.encoding_capacity * contract[\"runtime_core_multiplier\"]\n        state = runtime.state_dict()\n        state[\"rewrite_status\"] = {}\n        room = limit - reserve - len(canonical_bytes(state)) + len(canonical_bytes({}))\n        fill_to_size(state[\"rewrite_status\"], room)\n        runtime._commit(protected={\"rewrite_status\": state[\"rewrite_status\"]}, advance=False)\n>       assert len(canonical_bytes(runtime.state_dict())) == limit - reserve\nE       assert 33540254 == (33554432 - 40)\nE        +  where 33540254 = len(b'{\"birth\":{\"authorities\":[\"owner\"],\"capability\":{\"action_limits\":{\"write.bit.0\":[-1.0,1.0],\"write.bit.1\":[-1.0,1.0],\"...\\xad\\xe4\\xb8\\xad\\xe4\\xb8\\xadxx\"},\"risk\":{\"allocations\":[\"0\"],\"current_bound\":\"0\",\"limit\":\"0\"},\"schema\":3,\"sequence\":0}')\nE        +    where b'{\"birth\":{\"authorities\":[\"owner\"],\"capability\":{\"action_limits\":{\"write.bit.0\":[-1.0,1.0],\"write.bit.1\":[-1.0,1.0],\"...\\xad\\xe4\\xb8\\xad\\xe4\\xb8\\xadxx\"},\"risk\":{\"allocations\":[\"0\"],\"current_bound\":\"0\",\"limit\":\"0\"},\"schema\":3,\"sequence\":0}' = canonical_bytes({'schema': 3, 'core': {'schema': 1, 'config': {'seed': 0, 'initial_nodes': 4, 'initial_edges': 8, 'max_nodes': 4096, .....0], ...}}, 'organ': {'organ_id': 'port.characters', 'channels': 9, 'queue': [228, 184, 173], 'outputs': [], ...}, ...})\nE        +      where {'schema': 3, 'core': {'schema': 1, 'config': {'seed': 0, 'initial_nodes': 4, 'initial_edges': 8, 'max_nodes': 4096, .....0], ...}}, 'organ': {'organ_id': 'port.characters', 'channels': 9, 'queue': [228, 184, 173], 'outputs': [], ...}, ...} = state_dict()\nE        +        where state_dict = <mind_seed.runtime.SeedRuntime object at 0x0000025B9D697490>.state_dict\n\ntests\\test_persistence_capacity.py:202: AssertionError\n=========================== short test summary info ===========================\nFAILED tests/test_persistence_capacity.py::test_real_pending_admission_reserves_exact_recovery_halt_bytes\n1 failed, 10 passed in 7.94s\n",
+    "stderr": "",
+    "source_sha256": {
+      "mind_seed/schema.py": "49de15cff0dbd01d812a4c8c6b3d07a0dbf3f602c2716a1df9a841743ed9c5c2",
+      "mind_seed/core.py": "e121c35d2b00aa347e42768949b8a7c72447dba39da3f9a01636286e5683fbe6",
+      "mind_seed/runtime.py": "365b874f9724890dacce1cf93c590b5e5351e65a88c8b7859d36abfee91bed2c",
+      "tests/test_persistence_capacity.py": "313d10e7f6d591da32b9b36b33a5c17adb324e1d21794967ad78375055712e05"
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+ "ok": true,
+ "seconds": 6.34,
+ "cfg": {
+  "vocab_size": 32284,
+  "d": 512,
+  "pattern": "GGGAGGGA",
+  "heads": 1,
+  "dk": 512,
+  "dv": 512,
+  "ffn": 512,
+  "conv_k": 4,
+  "chunk": 8,
+  "hl_base": 4.0,
+  "window_max": 128,
+  "window_train": [
+   64,
+   128,
+   256
+  ],
+  "n_sink": 1,
+  "card_dim": 512,
+  "card_q": 32.0,
+  "k_ret": 2,
+  "ret_rounds": 2,
+  "cand_m": 64,
+  "n_ident": 2,
+  "ev_fetch_cap": 16,
+  "unit_cap": 64,
+  "min_gap": 8,
+  "fan": 8,
+  "n_levels": 3,
+  "age_buckets": 24,
+  "sal_buckets": 8,
+  "gumbel_tau": 1.0,
+  "pkm_layers": [
+   5
+  ],
+  "pkm_sub": 1024,
+  "pkm_heads": 1,
+  "pkm_k": 1,
+  "pkm_dq": 128,
+  "pkm_lr_mult": 4.0,
+  "pkm_explore": 0.1
+ },
+ "vocab_size": 32284,
+ "strict_load": true,
+ "n_params": 572107905,
+ "n_state_keys": 165,
+ "bias_keys": 3,
+ "smoke_forward": {
+  "input": "今天天气很好。",
+  "n_ids": 4,
+  "top5": [
+   [
+    "今天",
+    1.3348004817962646
+   ],
+   [
+    "。",
+    1.0511715412139893
+   ],
+   [
+    "结",
+    0.9904178380966187
+   ],
+   [
+    "暮色",
+    0.9003721475601196
+   ],
+   [
+    "Mi",
+    0.6986523866653442
+   ]
+  ]
+ },
+ "skeleton_path": "C:\\权重研究\\tmp_psi\\verify_large_skeleton.pt"
+}

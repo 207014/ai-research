@@ -1,0 +1,3 @@
+{"avg_ms_per_step": 18.617, "early_ms_per_step": 21.308, "edges": 32, "final_nodes": 16, "initial_nodes": 16, "late_early_ratio": 0.747, "late_ms_per_step": 15.927, "steps": 200}
+{"avg_ms_per_step": 21.494, "early_ms_per_step": 24.295, "edges": 64, "final_nodes": 32, "initial_nodes": 32, "late_early_ratio": 0.769, "late_ms_per_step": 18.693, "steps": 200}
+{"avg_ms_per_step": 39.56, "early_ms_per_step": 44.811, "edges": 128, "final_nodes": 64, "initial_nodes": 64, "late_early_ratio": 0.766, "late_ms_per_step": 34.309, "steps": 200}

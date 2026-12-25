@@ -1,0 +1,23 @@
+﻿{
+  "schema": "v5-action-world-diagnostic/2",
+  "date": "2026-10-30",
+  "command": "python -X utf8 tools/v5_action_world_acceptance.py",
+  "status": "failed",
+  "variant": "adaptive readout normalization + adaptive G step",
+  "rows": [
+    {"seed": 1, "e_cond": 6.225721415635198, "e_marg": 6.226608564299531, "delta_e": 0.0008871486643329263},
+    {"seed": 2, "e_cond": 1.7020197233557701, "e_marg": 1.701474025771022, "delta_e": -0.000545697584748206},
+    {"seed": 3, "e_cond": 2.0610280406375066, "e_marg": 2.06438124072738, "delta_e": 0.0033532000798732753}
+  ],
+  "e_marg_world": 0.8676,
+  "ratio_ceiling": 0.4674,
+  "passed": false,
+  "diagnosis": {
+    "readout_not_uniform": "E_cond no longer ln4; predictions are confidently wrong on some seeds",
+    "sanity_failed": "E_marg_model far from 0.8676 on all seeds",
+    "action_effect": "delta_e ~ 1e-3 or negative; no action-conditioned gain",
+    "cause": "normalized logits gradient and G update path inconsistent/oscillatory; not representation evidence",
+    "no_tuning": true,
+    "no_acceptance_rerun": true
+  }
+}

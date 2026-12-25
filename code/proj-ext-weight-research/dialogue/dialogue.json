@@ -1,0 +1,47 @@
+[
+ {
+  "user": "你好",
+  "intent": "greeting",
+  "response": "你好！很高兴和你聊天。"
+ },
+ {
+  "user": "北京是什么",
+  "intent": "what-is:city",
+  "response": "北京是一个城市。"
+ },
+ {
+  "user": "那上海呢",
+  "intent": "followup:city",
+  "response": "上海也是一个城市。"
+ },
+ {
+  "user": "老虎是什么",
+  "intent": "what-is:animal",
+  "response": "老虎是一个动物。"
+ },
+ {
+  "user": "7是什么",
+  "intent": "what-is:number",
+  "response": "7是一个数字。"
+ },
+ {
+  "user": "谢谢",
+  "intent": "thanks",
+  "response": "不客气，能帮到你真好。"
+ },
+ {
+  "user": "你叫什么",
+  "intent": "name",
+  "response": "我是 Ψ 模型，一个手写权重的小语言模型。"
+ },
+ {
+  "user": "莫斯科是什么",
+  "intent": "what-is:city",
+  "response": "莫斯科是一个城市。"
+ },
+ {
+  "user": "再见",
+  "intent": "farewell",
+  "response": "再见！下次再聊。"
+ }
+]

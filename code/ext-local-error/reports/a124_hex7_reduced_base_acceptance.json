@@ -1,0 +1,81 @@
+{
+  "gate": "A124_HEX7_D6_reduced_base_formula_identity",
+  "scope": "single conservation-constructed algebraic identity witness only; no trajectory, lifetime-credit result, morphology run, division, learning, training, or parameter scan",
+  "state_order": [
+    "a",
+    "C",
+    "e_C",
+    "e_B",
+    "source",
+    "s_C",
+    "s_R",
+    "s_T"
+  ],
+  "witness": {
+    "a": "2041/2048 (midpoint of proved §35 invariant interval)",
+    "C": "1/4",
+    "e_C": "3/4",
+    "e_B": "29/32",
+    "s_C": "1/32",
+    "s_R": "1/64",
+    "s_T": "1/128",
+    "source": 1.9932708740234375,
+    "credit_branch_witness_only": [
+      1.5,
+      -0.5,
+      1.25
+    ]
+  },
+  "errors": {
+    "state_rate_max_abs": 1.4210854715202004e-14,
+    "named_component_errors": {
+      "a_dot": 1.4210854715202004e-14,
+      "environment_rate": 6.938893903907228e-18,
+      "center_transport": 0.0,
+      "boundary_transport": 1.734723475976807e-18,
+      "center_active_work": 1.5959455978986625e-16,
+      "boundary_active_work": 3.2959746043559335e-17,
+      "center_maintenance": 0.0,
+      "boundary_maintenance": 0.0,
+      "center_principal": 0.0,
+      "boundary_principal": 0.0,
+      "source_rate": 5.551115123125783e-17,
+      "outflow_rate": 0.0
+    },
+    "named_component_max_abs": 1.4210854715202004e-14,
+    "D6_symmetry_spread_max_abs": 9.270362255620057e-15,
+    "derived_roundoff_bound": 3.637978807091713e-12
+  },
+  "rates": {
+    "reduced": [
+      0.652252952006788,
+      -0.027268972952331973,
+      0.09113440551597343,
+      0.011060877511962133,
+      -0.2491588592529297,
+      0.006428571428571429,
+      -0.005,
+      0.005942622950819673
+    ],
+    "full_runtime": [
+      0.6522529520068022,
+      -0.027268972952331966,
+      0.0911344055159736,
+      0.011060877511962164,
+      -0.24915885925292974,
+      0.006428571428571429,
+      -0.004999999999999998,
+      0.00594262295081967
+    ]
+  },
+  "checks": {
+    "witness_material_resource_plus_structure_principal_equals_initial_7": true,
+    "witness_resource_plus_cohesive_storage_matches_initial_total": true,
+    "full_runtime_remains_D6_invariant_to_roundoff": true,
+    "reduced_state_rate_matches_full_runtime": true,
+    "all_named_subterms_match_full_runtime": true,
+    "full_mechanical_ledger_roundoff_only": true,
+    "full_spatial_resource_ledger_roundoff_only": true
+  },
+  "passed": true
+}

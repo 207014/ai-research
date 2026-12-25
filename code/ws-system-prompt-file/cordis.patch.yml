@@ -1,0 +1,3 @@
+- insert:
+    - id: system-prompt-file
+      name: '@local/dsh-system-prompt-file'

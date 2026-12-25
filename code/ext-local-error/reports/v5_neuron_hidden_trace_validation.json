@@ -1,0 +1,30 @@
+{
+  "schema": "v5-neuron-hidden-trace-validation/1",
+  "date": "2026-10-29",
+  "protocol": "docs/HIDDEN_TRACE_VALIDATION_PROTOCOL.md",
+  "command": "python -X utf8 tools/v5_neuron_hidden_trace_validation.py",
+  "status": "failed_threshold",
+  "design": "hidden eligibility trace enters h drive only; R=0; W/R frozen; readout learns",
+  "results": [
+    {"seed": 1, "on_top1": 0.75, "off_top1": 0.125,
+     "trace_norm_mean": 2.105020743303001,
+     "readout_norm_p99": 1.216500425338745, "all_pass": false},
+    {"seed": 2, "on_top1": 0.75, "off_top1": 0.125,
+     "trace_norm_mean": 2.2364511896103623,
+     "readout_norm_p99": 1.4494151585765838, "all_pass": false},
+    {"seed": 3, "on_top1": 0.625, "off_top1": 0.125,
+     "trace_norm_mean": 1.997015010701865,
+     "readout_norm_p99": 1.3785131421421052, "all_pass": false}
+  ],
+  "pass_count": 0,
+  "passed": false,
+  "observation": {
+    "off_exactly_chance": true,
+    "on_above_chance": true,
+    "on_threshold_0.80_missed": true,
+    "trace_norm_nonzero": true,
+    "readout_norm_below_bound": true
+  },
+  "interpretation": "hidden trace provides the only cue path (off chance), but sparse readout does not reliably reach 0.80",
+  "decision": "freeze; no tuning; no rerun; do not claim hidden trace functional pass"
+}

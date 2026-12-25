@@ -1,0 +1,114 @@
+{
+ "city": {
+  "seed_count": 7,
+  "covered": 189,
+  "sweep": {
+   "0.3": 6582,
+   "0.35": 189,
+   "0.4": 64,
+   "0.45": 28
+  },
+  "examples": [
+   "北京",
+   "上海",
+   "广州",
+   "London",
+   "深圳",
+   "Paris",
+   "Berlin",
+   " Beijing",
+   " london",
+   " London",
+   " Shanghai",
+   " Paris",
+   "巴黎",
+   "杭州",
+   " Berlin",
+   "伦敦",
+   "Toronto",
+   "天津"
+  ]
+ },
+ "animal": {
+  "seed_count": 8,
+  "covered": 4979,
+  "sweep": {
+   "0.3": 7977,
+   "0.35": 4979,
+   "0.4": 58,
+   "0.45": 36
+  },
+  "examples": [
+   "狗",
+   "猫",
+   "dog",
+   "bird",
+   "鱼",
+   "鸟",
+   "fish",
+   "Dog",
+   "魚",
+   "Fish",
+   " Dog",
+   "鳥",
+   " dog",
+   "(cat",
+   "-cat",
+   "birds",
+   "dogs",
+   "Bird"
+  ]
+ },
+ "number": {
+  "seed_count": 10,
+  "covered": 24,
+  "sweep": {
+   "0.3": 47,
+   "0.35": 24,
+   "0.4": 18,
+   "0.45": 15
+  },
+  "examples": [
+   "6",
+   "5",
+   "4",
+   "7",
+   "8",
+   "3",
+   "1",
+   "9",
+   "2",
+   "0",
+   " ",
+   ",",
+   ".",
+   " (",
+   "-",
+   "/",
+   ":",
+   "_"
+  ]
+ },
+ "code_kw": {
+  "seed_count": 7,
+  "covered": 10,
+  "sweep": {
+   "0.3": 36,
+   "0.35": 10,
+   "0.4": 8,
+   "0.45": 7
+  },
+  "examples": [
+   "class",
+   "def",
+   "const",
+   "function",
+   "import",
+   "var",
+   "return",
+   "func",
+   "from",
+   "\treturn"
+  ]
+ }
+}

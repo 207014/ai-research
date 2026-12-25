@@ -1,0 +1,15 @@
+{
+  "schema": "v5-register-table-baseline/1",
+  "status": "external_upper_bound",
+  "train_steps": 1000,
+  "states_covered": 24,
+  "held_out": false,
+  "e_cond": 0.0,
+  "e_marg": 0.6466803066730499,
+  "e_marg_world": 0.6365141682948128,
+  "delta_e": 0.6466803066730499,
+  "delta_ratio": 1.0159715822280464,
+  "sanity": true,
+  "canonical": false,
+  "passed": true
+}

@@ -1,0 +1,5 @@
+step=2000 lvl=0 11.1ms/step nodes=15 prog=0 rules=1 learn_prog=1 rewrites=13 gen_probe=0.000 err_ema=0.3203
+step=4000 lvl=1 37.3ms/step nodes=15 prog=0 rules=1 learn_prog=1 rewrites=27 gen_probe=0.000 err_ema=0.2020
+step=6000 lvl=1 31.9ms/step nodes=14 prog=0 rules=1 learn_prog=1 rewrites=46 gen_probe=0.000 err_ema=0.2090
+step=8000 lvl=2 38.1ms/step nodes=14 prog=0 rules=0 learn_prog=1 rewrites=65 gen_probe=0.150 err_ema=0.1666
+SUMMARY steps=8000 wall=238.3s avg=29.79ms/step nodes=14

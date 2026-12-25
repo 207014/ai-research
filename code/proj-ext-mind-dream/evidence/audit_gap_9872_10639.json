@@ -1,0 +1,220 @@
+{
+  "kind": "reconciliation_record",
+  "not_a_life_receipt": true,
+  "purpose": "只读核对 README 所记端点（9872 拍）与唯一存档实际端点（10639 拍）之间的差距。本文件由事后读存档和旧回执写成，不是正式生活的逐拍回执；这段生活当时没有留下逐拍回执。",
+  "made_on": "2026-11-29",
+  "made_by": "Claude（事后核对，未参与这段生活的运行）",
+  "capability_claim_allowed": false,
+  "what_this_run_of_the_audit_did_not_do": [
+    "没有续跑主体（没有调用生活、教学或产物生成脚本的运行入口）",
+    "没有写入、覆盖或重命名 work/life/subject.json 及其写锁",
+    "没有修改 README、旧回执或任何已跟踪文件",
+    "没有暂存或提交任何内容"
+  ],
+  "how_the_facts_were_read": {
+    "save": "seed.persist.load_state 只读载入；另用 scripts/world_live 的校验函数（validate_cursor、_validate_relation_cursor、_life_metrics、_tissue）与 LiveShell.load_state_dict 读档核对，save_every=0、save_path=None，未调用 tick / step_once / save",
+    "receipts": "直接读取 evidence/formula_life_from_9808.json（9872 端点）",
+    "source": "git show / git status，对照提交 a2c5743",
+    "file_times": "stat 读取文件的创建、修改时间"
+  },
+
+  "save_at_audit_end": {
+    "path": "work/life/subject.json",
+    "sha256": "36c25970b9089a4502fcf05c31e114e2733585fbacb8fedda33f64e112ad3d11",
+    "bytes": 402813004,
+    "created": "2026-11-20 20:20:32.247 +0800",
+    "last_modified": "2026-11-20 20:20:54.464 +0800",
+    "lock_file": "work/life/subject.lock，2026-11-18 18:50:07 起，大小 0，内容未变",
+    "leftover_temp_files": "无（work/life 下只有 subject.json 和 subject.lock）"
+  },
+
+  "official_entry_checks": "全部通过：存档版本、器官身份、存档步数与核心步数一致、教材身份与出生时绑定一致、文字游标、题目游标、读位置与已见前缀均相符",
+  "clocks": {"save": 10639, "core_step_index": 10639, "neural_clock": 10639, "organ_clock": 10639},
+  "complete_flag": true,
+  "pending_heartbeat": false,
+
+  "source": {
+    "commit": "a2c574371153ecb5d0bcb97dd44cfa16bb236523",
+    "committed": "2026-11-20 20:13:29 +0800",
+    "author": "Codex",
+    "subject": "在同一主体上贯通连续语料、本地动作学习和真实提问回应",
+    "tracked_files_modified_after_commit": "无（git status 无已跟踪文件的改动）",
+    "equations_file_sha256_now": "00daf014005d81b3f2da455d2c9698a7d98d3dcb6eb71a37416cdca5be79d3e3",
+    "equations_file_sha256_at_9872": "a54baab4628b92002564b0ecb01a084411ee8d86d1843e18a0786f53daf2d226",
+    "readout_law_in_save": "local_cell_returns_v4",
+    "readout_law_at_9872_receipt": "local_cell_returns_v3",
+    "note": "存档里的读出律是 v4，与提交 a2c5743 的源码一致。运行时工作区是否与该提交完全一致无法事后证明，只能确认现在没有改动。"
+  },
+
+  "who_ran_it": {
+    "status": "未查明",
+    "looked_for": [
+      "操作者或代理的会话记录：~/.codex/sessions 及 archived_sessions 中没有 2026-11-20 晚间的运行记录；~/.qoder 下的项目记录自 2026-11-21 00:14 起，没有 11-20 的",
+      "PowerShell 命令历史（ConsoleHost_history.txt）：最后修改 2026-11-12，其中没有 world_live / corpus-bytes / 10639",
+      "D 盘文件变更日志：现存最早记录为 2026-11-28 19:46，11-20 的记录已不在",
+      "仓库内：任何文档、回执、脚本里都没有 10639"
+    ],
+    "known": "存档写于 2026-11-20 20:20:32–20:20:54，即提交 a2c5743 之后约 7 分钟。.pytest_cache 的写入时间是 20:13:07，说明提交前跑过测试。",
+    "unknown": "命令行、运行人、屏幕上打印的回执、线程数"
+  },
+
+  "endpoint_discrepancy": {
+    "readme_says": {"step": 9872, "cells": 16, "nonzero_edges": 96},
+    "save_says": {"step": 10639, "cells": 20, "nonzero_edges": 151},
+    "gap_beats": 767
+  },
+
+  "world_mode": {
+    "stream_training_in_save": true,
+    "entered_during_this_stretch": true,
+    "evidence": "9872 回执没有 stream_training 和 request 两个字段；该模式由提交 a2c5743 引入；存档 growth_state.contact_evidence_after_step = 9872",
+    "difference_from_before": "此前教材按“沉默走一格、发对走两格、发错停住”前进；流模式下教材每拍独立前进一个字节，与主体是否发声无关，另加“输出与下一个到达字节每相符一位，相关程度加 0.25”的结果通道，以及外界安静时听见自己发声的通道",
+    "world_switch_reset": "切换时只重起短期比较缓冲（start_world_evidence），细胞、已学参数和教材位置保留",
+    "old_world_counters": {"accelerations": 11, "stalls": 2512, "unchanged_in_this_stretch": true}
+  },
+
+  "correction_to_an_earlier_claim": {
+    "earlier_claim": "9872→10639 这段教材一个字节都没消耗（已读停在 8058）；9040 拍的已读数是 7437",
+    "wrong_because": "9040 拍的已读数应为 6750（README 记 8400→9040 的终点游标），7437 是把 9040 的起点数加错了。更直接的证据：9872 回执第一条逐拍记录的读位置是 7322，最后一条是 7371。",
+    "correct": "起点已读 7371，终点已读 8058，这段新读 687 字节"
+  },
+
+  "text_progress": {
+    "read_offset_9872": 7371,
+    "read_offset_10639": 8058,
+    "newly_read_bytes": 687,
+    "fed": 9000,
+    "seen_offset": 8059,
+    "inner_cursor": 559,
+    "queue_length": 1501,
+    "unread": 942,
+    "cross_check": "最近一次喂入 1500 字节发生在已读 7499 时（未读不足 2），其后读了 559 字节到 8058，与游标 559 相符"
+  },
+
+  "how_the_767_beats_divide": {
+    "lesson_beats": {"range": "9873–10559", "count": 687, "basis": "流模式下每个非访客拍恰好读一字节，读数 687"},
+    "visitor_speaking": {"range": "10560–10607", "count": 48, "basis": "倒推得出：总拍数减去读教材拍数再减去回应期拍数。访客说话期间教材游标暂停，存档里没有这段的逐拍记录"},
+    "quiet_reply": {"range": "10608–10639", "count": 32, "basis": "直接读出。存档经历表里 10616 拍出手前的 read.silence 是 -0.5000（即已连续安静 8 拍），10639 拍是 +0.9375（31 拍）；用空的新器官对象复现同一套代码，确认回应期第 k 拍出手前的值是 (k-1)/32，所以 10616 是回应期第 9 拍，回应期第 1 拍是 10608"},
+    "sum": "687 + 48 + 32 = 767",
+    "what_was_said_to_the_subject": "未查明。存档只保留访客回合是否在进行，结束后即清空；说话期 48 拍对应 48 个字节，内容无从恢复",
+    "reply_beats_requested": "安静期为 32 拍，不是入口默认的 64 拍，说明运行时指定了回应拍数",
+    "single_invocation": "10639 不是 64 的倍数，最后一次保存是跑满预算时的保存。是否此前还有别的调用（其保存已被覆盖）无法排除"
+  },
+
+  "growth": {
+    "splits": [
+      {"step": 9944, "parent": 184, "daughters": [251, 252], "segment": "lesson"},
+      {"step": 10320, "parent": 98, "daughters": [279, 280], "segment": "lesson"},
+      {"step": 10456, "parent": 183, "daughters": [303, 304], "segment": "lesson"},
+      {"step": 10544, "parent": 33, "daughters": [335, 336], "segment": "lesson"}
+    ],
+    "cells": {"at_9872": 16, "at_10639": 20, "exited": [33, 98, 183, 184], "entered": [251, 252, 279, 280, 303, 304, 335, 336]},
+    "nonzero_edges": {"at_9872": 96, "at_10639": 151, "net": 55},
+    "edges_by_cell_pair": {
+      "pairs_at_9872": 96, "still_present": 60, "no_longer_present": 36, "new_pairs": 91, "pairs_at_10639": 151,
+      "of_the_36_gone": "34 对至少一端是已结束的母细胞；另 2 对是仍在的细胞之间的 (114,136)、(114,159)，由 114 号发起、仍在试用中的两次断线撤掉",
+      "of_the_91_new": "91 对全部至少一端是新细胞，其中没有一对是主动接线的结果",
+      "among_the_12_surviving_old_cells": "9872 时 62 对，现在 60 对，少的正是上面 2 对",
+      "disconnects_still_in_probation": [[114, 136], [114, 159], [279, 14]]
+    },
+    "active_wiring_trials": {"at_9872": 18, "at_10639": 18, "new": 0, "meaning": "这段里没有任何一次由细胞主动发起的接线进入试用；新增的非零连线全部来自分裂时子细胞继承母细胞的连线"},
+    "local_initiations": {"attempts_at_9872": 1155, "attempts_at_10639": 1240, "delta": 85, "accepted_at_9872": 608, "accepted_at_10639": 656, "accepted_delta": 48, "cadence": "存档里最近 16 次局部发起落在 10536、10544、10552……10632，每 8 拍一次，每次两个候选"},
+    "families_trials": {"add_node_at_9872": 17, "add_node_at_10639": 21, "connect_at_9872": 18, "connect_at_10639": 18},
+    "probation_at_save": [
+      {"kind": "parameter.conditional_effects", "initiator": 223, "birth_step": 10576, "until_step": 10640, "segment": "visitor_speaking"},
+      {"kind": "disconnect", "initiator": 114, "birth_step": 10592, "until_step": 10656, "segment": "visitor_speaking"},
+      {"kind": "disconnect", "initiator": 14, "birth_step": 10600, "until_step": 10664, "segment": "visitor_speaking"},
+      {"kind": "parameter.input_weights", "initiator": 51, "birth_step": 10608, "until_step": 10672, "segment": "quiet_reply"},
+      {"kind": "disconnect", "initiator": 159, "birth_step": 10624, "until_step": 10688, "segment": "quiet_reply"},
+      {"kind": "parameter.edges", "initiator": 136, "birth_step": 10632, "until_step": 10696, "segment": "quiet_reply"}
+    ],
+    "probation_note": "最早一项在 10640 拍到期，即存档后的第一拍；下次续跑第一步就会结算它",
+    "delayed_credit_at_save": [
+      {"node": 280, "registered_step": 10384, "until_step": 10896, "invalidated": true, "reason": "登记时连着的 20 条边里，编号 285 的那条后来被删"},
+      {"node": 304, "registered_step": 10520, "until_step": 11032, "invalidated": true, "reason": "登记时连着的 28 条边里，编号 311–314 的四条后来被删"},
+      {"node": 336, "registered_step": 10608, "until_step": 11120, "invalidated": false, "reason": "登记的边都还在"}
+    ],
+    "delayed_credit_note": "按现行规则，身份已失效的分裂到期时记为“未知”，不给提案者记功过。这是规则按设计保守运行，不是故障。"
+  },
+
+  "contacts": {
+    "write.present": [223],
+    "world.act": [114],
+    "read.agreement": [280],
+    "read.agreement.present": [224],
+    "read.self": [223],
+    "changed_since_9872": [
+      "223 号新增 read.self（原有 read.bit.5、read.bit.6、read.present、read.clock、read.silence、world.noise.bit.6、write.present）",
+      "224 号新增 read.agreement.present（原有 read.bit.3）"
+    ]
+  },
+
+  "behaviour_that_can_still_be_read": {
+    "stream_emissions": 234,
+    "emissions_total_life": 2757,
+    "silent_beats_total_life": 7882,
+    "caveat": "234 次发声的具体拍数、发出的字节和吻合程度，绝大部分已无法找回：当时只打印在屏幕上，没有存文件。下面是从存档残留记录里还能读到的部分。",
+    "logged_body_answers": {
+      "what_it_is": "核心自己留的最近 17 次有目标可学的身体作答，不是这段全部作答（这段作答约一百多次）",
+      "steps": [10126, 10167, 10180, 10216, 10237, 10256, 10270, 10357, 10362, 10368, 10386, 10414, 10442, 10481, 10498, 10548, 10630],
+      "by_action": {"right": 6, "left": 6, "neutral": 5},
+      "by_result": {"positive": 10, "zero": 5, "negative": 2},
+      "all_from_exploration": true,
+      "note": "17 次里向左、向右、静止各有 6、6、5 次，结果 +1 有 10 条。这 17 次全部来自随机探索，且只是最近的一小部分；单看它不能说明学会了或没学会按指令行动"
+    },
+    "per_beat_records_still_in_save": {
+      "beats": 119,
+      "from_logged_answers": "101 拍，范围 10123–10632（17 条记录各带作答拍前后数拍）",
+      "from_experience_table": "24 拍，范围 10616–10639",
+      "overlap": 6,
+      "share_of_the_stretch": "767 拍里的 119 拍，约 15.5%"
+    },
+    "voice_in_those_119_beats": {
+      "emissions": 25,
+      "in_lesson_segment": 24,
+      "in_visitor_speaking_segment": 0,
+      "in_quiet_reply_segment": 1,
+      "emitted_bytes": {"11010110": 16, "11010111": 2, "11110110": 2, "11011100": 1, "10010110": 1, "01010110": 1, "11010010": 1, "11011010": 1},
+      "agreement_range": "-1.00 到 +0.50",
+      "agreement_values": {"-1.00": 1, "-0.50": 3, "-0.25": 8, "0.00": 60, "0.25": 5, "0.50": 2},
+      "full_byte_matches": 0,
+      "note": "吻合程度按所有留有记录的拍统计（含未发声的拍，未发声时为 0）。约三分之二的发声是同一个字节 11010110，没有一次整字节相符"
+    },
+    "reply_period_10616_to_10639": {
+      "beats_with_records": 24,
+      "of_10608_to_10639": "回应期共 32 拍，前 8 拍（10608–10615）没有留下记录",
+      "emissions": 1,
+      "emitted_byte": "11010110（十进制 214）",
+      "at_step": 10637,
+      "heard_itself_next_beat": true,
+      "heard_at_step": 10638,
+      "echo_byte_identical": true,
+      "origin_of_that_emission": "未查明。10637 拍的出手前选择来源没有留在存档里（存档只留最后一拍的来源）",
+      "body_actions": {"left": 18, "neutral": 5, "right": 1},
+      "note": "这一声是不是它对访客的回应，无法判断；同一种字节在读教材段就发出过 16 次"
+    },
+    "learned_expectations": {
+      "cell_223_write_present": "发声开、关两种动作的预期相关程度都约为 0（各体验 33、41 次）",
+      "cell_114_world_act": "向左、向右的预期结果都约为 -0.89（各体验 8、12 次），静止为 0（8 次）"
+    }
+  },
+
+  "what_is_unrecoverable": [
+    "这段生活的逐拍回执（每拍的预测字节、实际发出、吻合程度、探索来源）",
+    "访客说了什么、主体在回应期前 8 拍（10608–10615）做了什么",
+    "运行命令、运行人、线程数、耗时",
+    "这段开始时是否有别的调用（中间保存已被覆盖）"
+  ],
+
+  "does_this_stretch_count": {
+    "as_the_subjects_life": "算。同一主体连续过来，存档完好、可续跑；这段已经发生过，不应重跑，下次只能从 10639 续。",
+    "as_evidence_of_what_it_learned": "不算。没有逐拍回执，也没有对未见内容的独立测试；这段不能用来支持任何“学会了”或“没学会”的说法。",
+    "readme": "已过时。仍写 9872 拍、16 个细胞、96 条非零连线，且没有提到这次访问回合。"
+  },
+
+  "recommended_followups": [
+    "把 README 的端点更正为 10639 拍、20 个细胞、151 条非零连线，并注明 9872→10639 这段没有逐拍回执、含一次内容不明的访问回合",
+    "以后每次正式生活把屏幕输出同时存成文件（回执只打印到标准输出，不留文件就会像这次一样丢失）",
+    "下次续跑前先知道：第一步就会结算 10640 拍到期的试用项"
+  ]
+}

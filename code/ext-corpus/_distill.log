@@ -1,0 +1,28 @@
+10-15 12:53:12 === distill fetch start, free 255 GB ===
+10-15 12:53:13 openthoughts_114k: 18 files / 3.3 GB from open-thoughts/OpenThoughts-114k
+10-15 13:05:47     files ok=18 fail=0, on disk 3.3 GB
+10-15 13:05:48 chinese_r1_110k: 1 files / 0.6 GB from Congliu/Chinese-DeepSeek-R1-Distill-data-110k
+10-15 13:06:28     files ok=1 fail=0, on disk 0.6 GB
+10-15 13:06:29 mixture_of_thoughts: 31 files / 5.7 GB from open-r1/Mixture-of-Thoughts
+10-15 13:08:35     files ok=31 fail=0, on disk 5.7 GB
+10-15 13:08:36 magpie_qwen2_zh: 2 files / 0.5 GB from Magpie-Align/Magpie-Qwen2-Pro-200K-Chinese
+10-15 13:08:51     files ok=2 fail=0, on disk 0.5 GB
+10-15 13:08:55 coig_cqia: 46 files / 0.3 GB from m-a-p/COIG-CQIA
+10-15 13:09:47     files ok=46 fail=0, on disk 0.3 GB
+10-15 13:09:47 bespoke_stratos: 1 files / 0.1 GB from bespokelabs/Bespoke-Stratos-17k
+10-15 13:09:57     files ok=1 fail=0, on disk 0.1 GB
+10-15 13:09:58 openo1_sft: 1 files / 0.4 GB from O1-OPEN/OpenO1-SFT
+10-15 13:10:13     files ok=1 fail=0, on disk 0.4 GB
+10-15 13:10:14 numina_math: 6 files / 1.1 GB from AI-MO/NuminaMath-CoT
+10-15 13:10:34     files ok=6 fail=0, on disk 1.1 GB
+10-15 13:10:34 tulu3_sft: 6 files / 1.3 GB from allenai/tulu-3-sft-mixture
+10-15 13:10:55     files ok=6 fail=0, on disk 1.3 GB
+10-15 13:10:55 medical_o1: 4 files / 0.2 GB from FreedomIntelligence/medical-o1-reasoning-SFT
+10-15 13:11:05     files ok=4 fail=0, on disk 0.2 GB
+10-15 13:11:06 sharegpt_zh: 12 files / 1.4 GB from shareAI/ShareGPT-Chinese-English-90k
+10-15 13:11:37     files ok=12 fail=0, on disk 1.4 GB
+10-15 13:11:37 opencode_reasoning: 40 files / 9.1 GB from nvidia/OpenCodeReasoning
+10-15 13:15:20     files ok=40 fail=0, on disk 9.1 GB
+10-15 13:15:21 supenor_reasoning: 2 files / 23.1 GB from Alibaba-Apsara/Superior-Reasoning-SFT-gpt-oss-120b
+10-15 14:06:51     files ok=2 fail=0, on disk 23.1 GB
+10-15 14:06:51 === distill fetch done, free 205 GB ===

@@ -1,0 +1,24 @@
+{
+  "schema": "v5-continuous-binding-validation/1",
+  "date": "2026-10-29",
+  "protocol": "docs/CONTINUOUS_BINDING_PROTOCOL.md",
+  "command": "python -X utf8 tools/v5_continuous_binding_validation.py",
+  "status": "passed",
+  "config": {
+    "dt": 0.1, "tau_binding": 2.0, "tau_H": 0.2,
+    "continuous_input_trace": false,
+    "binding_trace_drive": true,
+    "cue_scaling": "x_cue=1/(1-gamma), one tick",
+    "R": 0, "mass_lr": 0
+  },
+  "delays": [
+    {"delay_steps": 1, "top1": [1.0, 1.0, 0.96875]},
+    {"delay_steps": 5, "top1": [1.0, 1.0, 1.0]},
+    {"delay_steps": 10, "top1": [0.9375, 0.9375, 0.9375]},
+    {"delay_steps": 20, "top1": [1.0, 0.96875, 1.0]}
+  ],
+  "binding_trace_alignment": "cue component matches exp(-delay/tau_b) within <1e-5",
+  "max_H": [0.1498, 0.3206, 0.2959, 0.1980],
+  "passed": true,
+  "interpretation": "continuous binding trace carries cue+context and dense readout decodes 32 classes"
+}

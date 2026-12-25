@@ -1,0 +1,38 @@
+{
+  "gate": "A124_objective_local_rigid_spin_corotation_identity",
+  "scope": "identity only; no lifetime-credit result, morphology, division, learning, training, or parameter scan",
+  "canonical_weight": "existing LocalStructureField.contact_kernel with existing cohesive cutoff",
+  "errors": {
+    "single_bond_full_omega": 0.0,
+    "hex7_rigid_rotation_full_omega": 0.0,
+    "pure_translation_zero_spin": 0.0,
+    "proper_rotation_covariance": 4.440892098500626e-16,
+    "tensor_transport_rotation_covariance": 2.498001805406602e-16,
+    "tensor_corotation_analytic_derivative": 0.0,
+    "tensor_transport_symmetric": 0.0,
+    "tensor_trace_derivative_zero": 0.0,
+    "tensor_frobenius_norm_derivative_zero": 0.0,
+    "tensor_eigenvalue_first_derivative_zero": 0.0,
+    "all_directional_states_share_transport": 0.0,
+    "pure_corotation_structure_principal_zero": 0.0,
+    "structure_rate_splits_material_plus_corotation": 0.0,
+    "zero_credit_material_structure_rate_zero": 0.0,
+    "corotation_trace_zero": 0.0,
+    "isolated_unit_zero_spin": 0.0,
+    "derived_roundoff_bound": 2.7284841053187847e-12
+  },
+  "checks": {
+    "single_bond_recovers_complete_omega": true,
+    "multi_bond_rigid_rotation_recovers_complete_omega": true,
+    "pure_translation_gives_zero_spin": true,
+    "global_proper_rotation_covariant": true,
+    "tensor_transport_global_rotation_covariant": true,
+    "tensor_transport_matches_objective_derivative": true,
+    "tensor_transport_preserves_symmetry_trace_norm_eigenvalues_to_first_order": true,
+    "S_P_Ghat_descriptor_share_same_spin": true,
+    "pure_corotation_has_zero_structure_principal": true,
+    "structure_rate_decomposition_identity": true,
+    "isolated_unit_has_zero_spin": true
+  },
+  "passed": true
+}

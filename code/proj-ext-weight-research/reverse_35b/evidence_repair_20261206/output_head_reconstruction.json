@@ -1,0 +1,21 @@
+{
+  "device": "cpu-lapack (compile math only, no model forward)",
+  "result_norm_relative_l2": 5.786604600545906e-08,
+  "result_output_relative_l2": 1.0831183128923677e-07,
+  "top5_expected": [
+    96732,
+    116572,
+    96488,
+    98179,
+    62
+  ],
+  "top5_rebuilt": [
+    96732,
+    116572,
+    96488,
+    98179,
+    62
+  ],
+  "top1_match": true,
+  "note": "Reconstruction of the source output head from the dumped final residual, checked against the dumped result_norm and result_output. Only if this matches can per-layer increments be removed from the final residual to measure their marginal effect on the output."
+}

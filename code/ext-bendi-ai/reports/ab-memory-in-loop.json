@@ -1,0 +1,35 @@
+{
+  "date": "2026-10-03",
+  "question": "让循环带上记忆会不会更好（用户提问）",
+  "task": "task3 append_event（CNI-X 事件写入合同）；同一题、同一模型、同一 session、同 gate",
+  "arms": [
+    {
+      "arm": "E1 空库",
+      "memory_facts": 0,
+      "verdict": "VERIFIED",
+      "rounds": 2,
+      "hint_used": 0,
+      "persisted": [
+        1
+      ]
+    },
+    {
+      "arm": "E2 经验库",
+      "memory_facts": 30,
+      "verdict": "VERIFIED",
+      "rounds": 2,
+      "hint_used": 2,
+      "persisted": [
+        31
+      ]
+    }
+  ],
+  "result": "A/B 零差异：两臂均 VERIFIED@2 轮；第 1 轮失败原因完全相同（AssertionError: returned payload must be a deep copy）。",
+  "interpretation": "在\"模型够得着\"的任务上，通用经验语料既不帮忙也不添乱（中性）。记忆真正翻转结果是 task2 fencing 那次——用的是任务专属教训（bool 陷阱），不是通用语料。推论：小模型场景下，记忆的价值取决于\"是否命中该任务的确切坑\"，而不是语料条数。",
+  "honest_limits": [
+    "n=1 题，A/B 各一次；不能推广为\"记忆无用\"或\"记忆有用\"。",
+    "两臂第 1 轮都栽在深拷贝陷阱，而 E2 注入的 2 条 hint 是否含对应的 exp-no-mutate-en 未逐条核对。",
+    "通用语料 30 条全部为英文短 lessons，与生产任务的检索键重叠度未测。"
+  ],
+  "side_finding": "do_task 账本原按\"记忆库所在目录\"推导（同目录两个库共用一本账，审计串台）→ 已改为跟随记忆库路径（memory + .verify.db）。"
+}

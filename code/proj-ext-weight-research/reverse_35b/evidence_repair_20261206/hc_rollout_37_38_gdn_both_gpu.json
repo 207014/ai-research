@@ -1,0 +1,303 @@
+{
+  "device": "privateuseone:0",
+  "positions_per_layer": 39,
+  "dynamic_replayed_attention_layers": [],
+  "scope": "Source-space rollout from captured L36 residual. Oracle replays attention and FFN increments; neither branch resets the residual. Recomputed GDN starts with zero convolution history and fast state per source prompt. Extracted FP32 weights versus quantized GGUF references. Not a life forward.",
+  "snapshots": [
+    {
+      "directory": "C:\\\u6743\u91cd\u7814\u7a76\\reverse_35b\\activations",
+      "manifest_sha256": "5cbf8de22694716772fe22dae5240afe78d478623f03f0296343f9499719a58a",
+      "records": 1982,
+      "unique_binary_files": 1982,
+      "counter_resets": 0,
+      "size_mismatches": 0,
+      "status": "structurally_valid",
+      "errors": [],
+      "note": "Structural validation does not establish model capability or prompt provenance."
+    },
+    {
+      "directory": "C:\\\u6743\u91cd\u7814\u7a76\\reverse_35b\\multitask\\math",
+      "manifest_sha256": "9686c21c9e15493dc2a6a1c336ac57f159ba9eb85025130cf9eb40d1ae8098e6",
+      "records": 618,
+      "unique_binary_files": 618,
+      "counter_resets": 0,
+      "size_mismatches": 0,
+      "status": "structurally_valid",
+      "errors": [],
+      "note": "Structural validation does not establish model capability or prompt provenance."
+    },
+    {
+      "directory": "C:\\\u6743\u91cd\u7814\u7a76\\reverse_35b\\multitask\\code",
+      "manifest_sha256": "a969d7cbeccde24ef881aa15814c4361e745dac225a6c8cbb6bd6da1704cc6a6",
+      "records": 618,
+      "unique_binary_files": 618,
+      "counter_resets": 0,
+      "size_mismatches": 0,
+      "status": "structurally_valid",
+      "errors": [],
+      "note": "Structural validation does not establish model capability or prompt provenance."
+    },
+    {
+      "directory": "C:\\\u6743\u91cd\u7814\u7a76\\reverse_35b\\multitask\\dialogue",
+      "manifest_sha256": "bda7d563df6702e1db55123c0116794191b40f337cb2bbc0f2abed175e35a42f",
+      "records": 618,
+      "unique_binary_files": 618,
+      "counter_resets": 0,
+      "size_mismatches": 0,
+      "status": "structurally_valid",
+      "errors": [],
+      "note": "Structural validation does not establish model capability or prompt provenance."
+    },
+    {
+      "directory": "C:\\\u6743\u91cd\u7814\u7a76\\reverse_35b\\multitask\\fact",
+      "manifest_sha256": "bda7d563df6702e1db55123c0116794191b40f337cb2bbc0f2abed175e35a42f",
+      "records": 618,
+      "unique_binary_files": 618,
+      "counter_resets": 0,
+      "size_mismatches": 0,
+      "status": "structurally_valid",
+      "errors": [],
+      "note": "Structural validation does not establish model capability or prompt provenance."
+    },
+    {
+      "directory": "C:\\\u6743\u91cd\u7814\u7a76\\reverse_35b\\multitask\\translate",
+      "manifest_sha256": "9686c21c9e15493dc2a6a1c336ac57f159ba9eb85025130cf9eb40d1ae8098e6",
+      "records": 618,
+      "unique_binary_files": 618,
+      "counter_resets": 0,
+      "size_mismatches": 0,
+      "status": "structurally_valid",
+      "errors": [],
+      "note": "Structural validation does not establish model capability or prompt provenance."
+    },
+    {
+      "directory": "C:\\\u6743\u91cd\u7814\u7a76\\reverse_35b\\multitask\\reason",
+      "manifest_sha256": "460b4332936dd1a127ab1330ee9deef414e65175acbefa4013f6e19a5fe0058b",
+      "records": 618,
+      "unique_binary_files": 618,
+      "counter_resets": 0,
+      "size_mismatches": 0,
+      "status": "structurally_valid",
+      "errors": [],
+      "note": "Structural validation does not establish model capability or prompt provenance."
+    }
+  ],
+  "layers": [
+    {
+      "layer": 37,
+      "exact_routes": 37,
+      "replayed_input_exact_routes": 37,
+      "routed_relative_l2": 0.04283266142010689,
+      "replayed_input_routed_relative_l2": 0.042597685009241104,
+      "ffn_relative_l2": 0.038577914237976074,
+      "replayed_input_ffn_relative_l2": 0.03833819925785065,
+      "ffn_delta_vs_replayed_attention_and_state_relative_l2": 0.0049566468223929405,
+      "oracle_state_relative_l2": 0.0003258053620811552,
+      "dynamic_state_relative_l2": 0.005852066446095705,
+      "dynamic_increment_vs_oracle_relative_l2": 0.04172029718756676,
+      "attn_dynamic_vs_dump_relative_l2": 0.013092308305203915,
+      "attn_replayed_input_vs_dump_relative_l2": 0.013092308305203915,
+      "attn_delta_from_state_handoff_relative_l2": 0.0,
+      "gdn_final_state_delta_from_state_handoff_relative_l2": 0.0,
+      "first_sequence_replayed_hc_input_vs_dump_relative_l2": 0.004510220140218735,
+      "first_sequence_gdn_from_dump_input_vs_dump_relative_l2": 0.01311025395989418,
+      "output_projection_only_relative_l2": 0.012205666862428188,
+      "captured_initial_state_max_abs": 0.0,
+      "z_relative_l2": 0.002074885182082653,
+      "gdn_stages_from_dump_input": {
+        "qkvz": {
+          "relative_l2": 0.0027702234219759703,
+          "norm_ratio": 1.0000075101852417
+        },
+        "qkv_mixed": {
+          "relative_l2": 0.0033798208460211754,
+          "norm_ratio": 1.0000756978988647
+        },
+        "conv_output_raw": {
+          "relative_l2": 0.0029618290718644857,
+          "norm_ratio": 1.0001683235168457
+        },
+        "q_conv_predelta": {
+          "relative_l2": 0.005168156698346138,
+          "norm_ratio": 1.0
+        },
+        "k_conv_predelta": {
+          "relative_l2": 0.004423797596246004,
+          "norm_ratio": 1.000000238418579
+        },
+        "v_conv_predelta": {
+          "relative_l2": 0.0022546022664755583,
+          "norm_ratio": 1.0002847909927368
+        },
+        "a_softplus": {
+          "relative_l2": 0.00207631872035563,
+          "norm_ratio": 0.9993497133255005
+        },
+        "beta_sigmoid": {
+          "relative_l2": 0.0006937170401215553,
+          "norm_ratio": 1.0000594854354858
+        },
+        "attn_output": {
+          "relative_l2": 0.002805859548971057,
+          "norm_ratio": 1.0002591609954834
+        },
+        "final_output": {
+          "relative_l2": 0.0038645730819553137,
+          "norm_ratio": 0.9997800588607788
+        }
+      },
+      "by_sequence": [
+        {
+          "sequence": "activations",
+          "tokens": 9,
+          "exact_routes": 8,
+          "replayed_input_exact_routes": 8
+        },
+        {
+          "sequence": "math",
+          "tokens": 4,
+          "exact_routes": 4,
+          "replayed_input_exact_routes": 4
+        },
+        {
+          "sequence": "code",
+          "tokens": 7,
+          "exact_routes": 7,
+          "replayed_input_exact_routes": 7
+        },
+        {
+          "sequence": "dialogue",
+          "tokens": 3,
+          "exact_routes": 3,
+          "replayed_input_exact_routes": 3
+        },
+        {
+          "sequence": "fact",
+          "tokens": 3,
+          "exact_routes": 3,
+          "replayed_input_exact_routes": 3
+        },
+        {
+          "sequence": "translate",
+          "tokens": 4,
+          "exact_routes": 4,
+          "replayed_input_exact_routes": 4
+        },
+        {
+          "sequence": "reason",
+          "tokens": 9,
+          "exact_routes": 8,
+          "replayed_input_exact_routes": 8
+        }
+      ]
+    },
+    {
+      "layer": 38,
+      "exact_routes": 37,
+      "replayed_input_exact_routes": 37,
+      "routed_relative_l2": 0.059480685740709305,
+      "replayed_input_routed_relative_l2": 0.05854290351271629,
+      "ffn_relative_l2": 0.047702863812446594,
+      "replayed_input_ffn_relative_l2": 0.04684404283761978,
+      "ffn_delta_vs_replayed_attention_and_state_relative_l2": 0.007953985594213009,
+      "oracle_state_relative_l2": 0.0005185084301047027,
+      "dynamic_state_relative_l2": 0.010104603134095669,
+      "dynamic_increment_vs_oracle_relative_l2": 0.05902663990855217,
+      "attn_dynamic_vs_dump_relative_l2": 0.016794780269265175,
+      "attn_replayed_input_vs_dump_relative_l2": 0.01127289142459631,
+      "attn_delta_from_state_handoff_relative_l2": 0.012339168228209019,
+      "gdn_final_state_delta_from_state_handoff_relative_l2": 0.005890776868909597,
+      "first_sequence_replayed_hc_input_vs_dump_relative_l2": 0.0036379597149789333,
+      "first_sequence_gdn_from_dump_input_vs_dump_relative_l2": 0.01030983217060566,
+      "output_projection_only_relative_l2": 0.006482167635113001,
+      "captured_initial_state_max_abs": 0.0,
+      "z_relative_l2": 0.0025536175817251205,
+      "gdn_stages_from_dump_input": {
+        "qkvz": {
+          "relative_l2": 0.003469138639047742,
+          "norm_ratio": 0.9999614357948303
+        },
+        "qkv_mixed": {
+          "relative_l2": 0.0045636678114533424,
+          "norm_ratio": 0.999930202960968
+        },
+        "conv_output_raw": {
+          "relative_l2": 0.0026538355741649866,
+          "norm_ratio": 1.0000511407852173
+        },
+        "q_conv_predelta": {
+          "relative_l2": 0.005085323937237263,
+          "norm_ratio": 1.0
+        },
+        "k_conv_predelta": {
+          "relative_l2": 0.005978583823889494,
+          "norm_ratio": 1.0000001192092896
+        },
+        "v_conv_predelta": {
+          "relative_l2": 0.004828935489058495,
+          "norm_ratio": 0.9997039437294006
+        },
+        "a_softplus": {
+          "relative_l2": 0.0030177938751876354,
+          "norm_ratio": 0.999945878982544
+        },
+        "beta_sigmoid": {
+          "relative_l2": 0.0005212128744460642,
+          "norm_ratio": 0.9999676942825317
+        },
+        "attn_output": {
+          "relative_l2": 0.010384074412286282,
+          "norm_ratio": 0.9950296878814697
+        },
+        "final_output": {
+          "relative_l2": 0.007978761568665504,
+          "norm_ratio": 0.9995816946029663
+        }
+      },
+      "by_sequence": [
+        {
+          "sequence": "activations",
+          "tokens": 9,
+          "exact_routes": 8,
+          "replayed_input_exact_routes": 8
+        },
+        {
+          "sequence": "math",
+          "tokens": 4,
+          "exact_routes": 4,
+          "replayed_input_exact_routes": 4
+        },
+        {
+          "sequence": "code",
+          "tokens": 7,
+          "exact_routes": 7,
+          "replayed_input_exact_routes": 7
+        },
+        {
+          "sequence": "dialogue",
+          "tokens": 3,
+          "exact_routes": 3,
+          "replayed_input_exact_routes": 3
+        },
+        {
+          "sequence": "fact",
+          "tokens": 3,
+          "exact_routes": 3,
+          "replayed_input_exact_routes": 3
+        },
+        {
+          "sequence": "translate",
+          "tokens": 4,
+          "exact_routes": 4,
+          "replayed_input_exact_routes": 4
+        },
+        {
+          "sequence": "reason",
+          "tokens": 9,
+          "exact_routes": 8,
+          "replayed_input_exact_routes": 8
+        }
+      ]
+    }
+  ]
+}

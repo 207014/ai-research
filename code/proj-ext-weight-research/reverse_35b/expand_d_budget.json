@@ -1,0 +1,66 @@
+{
+ "base": {
+  "GDN_each": 1153024,
+  "GDN_total": 6918144,
+  "SWA_each": 1572864,
+  "SWA_total": 3145728,
+  "FFN_each": 2359296,
+  "FFN_total": 9437184,
+  "PKM_each": 671744,
+  "PKM_total": 1343488,
+  "logits": 8388608,
+  "total_MAC": 29233152,
+  "dense_params": 27742208,
+  "pkm_values_slots": 268435456,
+  "pkm_values_GB_fp32": 1.073741824,
+  "dense_GB_fp32": 0.110968832
+ },
+ "rows": [
+  {
+   "d": 512,
+   "MAC": 29233152,
+   "ratio_MAC": 1.0,
+   "dense_params": 27742208,
+   "dense_GB": 0.110968832,
+   "pkm_GB": 1.073741824,
+   "pct_of_source": 0.004872192
+  },
+  {
+   "d": 768,
+   "MAC": 50745344,
+   "ratio_MAC": 1.7358834244080146,
+   "dense_params": 49328128,
+   "dense_GB": 0.197312512,
+   "pkm_GB": 1.610612736,
+   "pct_of_source": 0.008457557333333334
+  },
+  {
+   "d": 1024,
+   "MAC": 77500416,
+   "ratio_MAC": 2.651113913408995,
+   "dense_params": 76156928,
+   "dense_GB": 0.304627712,
+   "pkm_GB": 2.147483648,
+   "pct_of_source": 0.012916736
+  },
+  {
+   "d": 1536,
+   "MAC": 146739200,
+   "ratio_MAC": 5.019616085189855,
+   "dense_params": 145543168,
+   "dense_GB": 0.582172672,
+   "pkm_GB": 3.221225472,
+   "pct_of_source": 0.024456533333333332
+  },
+  {
+   "d": 2048,
+   "MAC": 236949504,
+   "ratio_MAC": 8.105506515342581,
+   "dense_params": 235900928,
+   "dense_GB": 0.943603712,
+   "pkm_GB": 4.294967296,
+   "pct_of_source": 0.039491584
+  }
+ ],
+ "note": "MAC=乘加数/每token；源35B-A3B每token激活约3e9参数，MAC量级约2×激活参数"
+}

@@ -1,0 +1,15 @@
+{"upper": 51, "episodes": 6, "meta_episodes": 0, "d_new": 1.2386208772659302, "d_old": null, "pr_before": 27.61938076017654, "pr_after": 24.761504640287853, "prototypes": 0}
+{"upper": 51, "episodes": 7, "meta_episodes": 0, "d_new": 0.6119835376739502, "d_old": 0.2101464867591858, "pr_before": 15.583422524838296, "pr_after": 15.763214117703138, "prototypes": 0}
+{"upper": 51, "episodes": 7, "meta_episodes": 0, "d_new": 0.7640371359884739, "d_old": 1.9274449348449707, "pr_before": 9.571836886380153, "pr_after": 9.917676467011933, "prototypes": 0}
+{"upper": 51, "episodes": 7, "meta_episodes": 0, "d_new": NaN, "d_old": null, "pr_before": NaN, "pr_after": NaN, "gate": true, "gate_why": "ok", "prototypes": 0}
+{"upper": 51, "episodes": 7, "meta_episodes": 0, "d_new": NaN, "d_old": null, "pr_before": NaN, "pr_after": NaN, "gate": true, "gate_why": "ok", "prototypes": 0}
+{"upper": 51, "episodes": 7, "meta_episodes": 0, "d_new": NaN, "d_old": null, "pr_before": NaN, "pr_after": NaN, "gate": true, "gate_why": "ok", "prototypes": 0}
+{"upper": 51, "episodes": 7, "meta_episodes": 0, "d_new": 1.2464912831783295, "d_old": null, "pr_before": 27.736850191119817, "pr_after": 24.389020425899435, "gate": true, "gate_why": "ok", "prototypes": 0}
+{"upper": 51, "episodes": 7, "meta_episodes": 0, "d_new": 0.43901118636131287, "d_old": 0.031983375549316406, "pr_before": 11.33116283872875, "pr_after": 11.207202913152907, "gate": true, "gate_why": "ok", "prototypes": 0}
+{"upper": 51, "episodes": 6, "meta_episodes": 0, "d_new": 0.12365102767944336, "d_old": 0.6876173615455627, "pr_before": 13.559910778425301, "pr_after": 12.863598217916664, "gate": true, "gate_why": "ok", "prototypes": 0}
+{"upper": 51, "episodes": 6, "meta_episodes": 0, "d_new": 0.8311500549316406, "d_old": 0.40915584564208984, "pr_before": 4.688706862964662, "pr_after": 4.562004385860677, "gate": true, "gate_why": "ok", "prototypes": 0}
+{"upper": 51, "episodes": 7, "meta_episodes": 0, "d_new": 1.5673243701457977, "d_old": null, "pr_before": 26.785432543268513, "pr_after": 25.785476828982308, "gate": true, "gate_why": "ok", "prototypes": 0}
+{"upper": 51, "episodes": 7, "meta_episodes": 0, "d_new": 0.6045470982789993, "d_old": 0.01737534999847412, "pr_before": 12.742318828659965, "pr_after": 12.450116494734784, "gate": true, "gate_why": "ok", "prototypes": 0}
+{"upper": 51, "episodes": 6, "meta_episodes": 0, "d_new": 0.1555236577987671, "d_old": 0.6827502846717834, "pr_before": 13.632124602984831, "pr_after": 13.586562626727448, "gate": true, "gate_why": "ok", "prototypes": 0}
+{"upper": 51, "episodes": 6, "meta_episodes": 0, "d_new": 0.39882802963256836, "d_old": 0.2979830503463745, "pr_before": 5.742113133252794, "pr_after": 5.357221953977638, "gate": true, "gate_why": "ok", "prototypes": 0}
+{"upper": 51, "episodes": 7, "meta_episodes": 0, "d_new": 1.0763277411460876, "d_old": null, "pr_before": 24.753328047683183, "pr_after": 24.268373608236203, "gate": true, "gate_why": "ok", "prototypes": 0}

@@ -1,0 +1,46 @@
+{
+  "schema": "v5-adaptive-composition/1",
+  "date": "2026-10-29",
+  "command": "python -X utf8 tools/v5_adaptive_composition_probe.py",
+  "status": "failed",
+  "config": {
+    "task": "64-class two-cue composition; target=(c1,c2) pair",
+    "n_cells": 96,
+    "n_cells_init": 8,
+    "state_dim": 4,
+    "continuous_time": true,
+    "conductance_synapse": true,
+    "mass_lr": 0.02,
+    "mass_threshold": 1.1,
+    "mass_decay": 0.0,
+    "steps": 5000,
+    "readout": "sparse + dense current H"
+  },
+  "snapshots": [
+    {"step": 500, "division_count": 1, "used_cells": 9, "top1": 0.21875},
+    {"step": 1000, "division_count": 2, "used_cells": 10, "top1": 0.25},
+    {"step": 1500, "division_count": 3, "used_cells": 11, "top1": 0.234375},
+    {"step": 2000, "division_count": 3, "used_cells": 11, "top1": 0.15625},
+    {"step": 2500, "division_count": 4, "used_cells": 12, "top1": 0.171875},
+    {"step": 3000, "division_count": 6, "used_cells": 14, "top1": 0.15625},
+    {"step": 3500, "division_count": 7, "used_cells": 15, "top1": 0.234375},
+    {"step": 4000, "division_count": 8, "used_cells": 16, "top1": 0.1875},
+    {"step": 4500, "division_count": 9, "used_cells": 17, "top1": 0.203125},
+    {"step": 5000, "division_count": 11, "used_cells": 19, "top1": 0.15625}
+  ],
+  "final": {
+    "division_count": 11,
+    "used_cells": 19,
+    "mass_sum": 18.93,
+    "top1": 0.15625
+  },
+  "chance": 0.015625,
+  "passed": false,
+  "interpretation": {
+    "growth_triggered": true,
+    "growth_improved_accuracy": false,
+    "conclusion": "autonomous division alone does not solve 64-class composition; capacity growth is not the missing root",
+    "no_tuning": true,
+    "no_rerun": true
+  }
+}

@@ -1,0 +1,15 @@
+文档与知识卡片许可：CC BY 4.0
+
+本仓库中的 Markdown 文档与知识卡片（含 README.md、AGENTS.md、SCHEMA.md、
+llms.txt、projects/、knowledge/、experience/、achievements/、decisions/、
+archive/、_templates/ 及卡片正文）以 Creative Commons Attribution 4.0
+International（CC BY 4.0）许可发布。
+
+你可以自由地共享（复制、 redistribute）与改编（remix、transform、build upon），
+惟须给出适当署名（注明本仓库）、提供许可链接、并说明是否做了修改。
+
+许可全文：https://creativecommons.org/licenses/by/4.0/legalcode
+人类可读摘要：https://creativecommons.org/licenses/by/4.0/
+
+代码（tools/ 下的 Python 源码与单测）以 MIT 许可发布，见 LICENSE。
+卡片 salvaged_code 指向的 code/ 内第三方来源文件（如有）沿用其原许可。

@@ -1,0 +1,26 @@
+{
+  "receipt": {
+    "kind": "widening_withdrawn",
+    "date": "2026-11-04",
+    "source_commit_before": "36b552c",
+    "real_subject_untouched": true,
+    "bug_found_by_review": "the H*m truncation widening was applied inside nested action_bounds calls too, so a simulated branch charged the same penalty once per decision point instead of once per trajectory",
+    "fix": "the widening mechanism was removed rather than guarded. It also lacked the evidence-likelihood half of the coupling, so it could not have been a certificate bound.",
+    "rule_now": {
+      "reference": "Theta certifies against the current belief beta_t",
+      "merged_model": "is beta_t, so it certifies; merged_models is reported for audit only",
+      "truncated_snapshot": "is a different, smaller model, so certified_action returns INCOMPLETE with reason APPROXIMATE_MODEL",
+      "action_bounds": "reports truncated_models / merged_models and does not change the interval"
+    },
+    "measurement_at_head": {
+      "setup": "ChoiceOrgan, balanced one-step experience (12 updates), two-world prior carrying the learner's evaluation snapshot, epsilon=0",
+      "snapshot": {"truncated_mass": 0.0, "merge_count": 0},
+      "work_4096": {"status": "INCOMPLETE", "lower": "25/72", "rival_upper": "1", "note": "the -1 candidate hit work-frontier and stayed [0,1]"},
+      "work_16384": {"status": "INCOMPLETE", "lower": "25/72", "rival_upper": "13/24", "work_spent": 10386, "bounds": "all three candidates [25/72, 13/24], VALID"},
+      "work_65536": {"status": "INCOMPLETE", "lower": "25/72", "rival_upper": "13/24", "work_spent": 10386, "note": "identical to 16384; work saturates"},
+      "conclusion": "with this much data the learned model does not separate the three actions at all; the block is not work, truncation or merging"
+    },
+    "withdrawn_numbers": "the earlier L=0.2487 / U=0.7487 quotes came from a different, larger training run with a truncated snapshot under the old code; they do not describe HEAD and are not used",
+    "checks": {"tests": "tests/test_future.py 11 passed"}
+  }
+}

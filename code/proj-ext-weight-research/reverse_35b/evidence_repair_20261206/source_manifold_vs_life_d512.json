@@ -1,0 +1,166 @@
+{
+  "question": "Is the reachable manifold of each source layer small enough for life's d=512 residual?",
+  "life_d": 512,
+  "layers": {
+    "0": {
+      "l_last": {
+        "samples": 7262,
+        "columns": 8192,
+        "sample_limited": true,
+        "rank_99": 867,
+        "rank_999": 1660,
+        "rank_9999": 2382,
+        "numerical_rank": 5663,
+        "heldout_residual_relative_l2_at_512": 0.2584249675273895
+      },
+      "ffn_out": {
+        "samples": 7262,
+        "columns": 2048,
+        "sample_limited": false,
+        "rank_99": 822,
+        "rank_999": 1555,
+        "rank_9999": 1939,
+        "numerical_rank": 2048,
+        "heldout_residual_relative_l2_at_512": 0.22512835264205933
+      },
+      "linear_attn_out": {
+        "samples": 7262,
+        "columns": 2048,
+        "sample_limited": false,
+        "rank_99": 680,
+        "rank_999": 1268,
+        "rank_9999": 1741,
+        "numerical_rank": 2048,
+        "heldout_residual_relative_l2_at_512": 0.20898453891277313
+      }
+    },
+    "9": {
+      "l_last": {
+        "samples": 7262,
+        "columns": 8192,
+        "sample_limited": true,
+        "rank_99": 2418,
+        "rank_999": 4129,
+        "rank_9999": 5179,
+        "numerical_rank": 5809,
+        "heldout_residual_relative_l2_at_512": 0.46387529373168945
+      },
+      "ffn_out": {
+        "samples": 7262,
+        "columns": 2048,
+        "sample_limited": false,
+        "rank_99": 1802,
+        "rank_999": 2012,
+        "rank_9999": 2044,
+        "numerical_rank": 2048,
+        "heldout_residual_relative_l2_at_512": 0.6552419066429138
+      },
+      "linear_attn_out": {
+        "samples": 7262,
+        "columns": 2048,
+        "sample_limited": false,
+        "rank_99": 1388,
+        "rank_999": 1862,
+        "rank_9999": 2018,
+        "numerical_rank": 2048,
+        "heldout_residual_relative_l2_at_512": 0.47757643461227417
+      }
+    },
+    "19": {
+      "l_last": {
+        "samples": 7262,
+        "columns": 8192,
+        "sample_limited": true,
+        "rank_99": 3162,
+        "rank_999": 4777,
+        "rank_9999": 5538,
+        "numerical_rank": 5809,
+        "heldout_residual_relative_l2_at_512": 0.5484617948532104
+      },
+      "ffn_out": {
+        "samples": 7262,
+        "columns": 2048,
+        "sample_limited": false,
+        "rank_99": 1732,
+        "rank_999": 1998,
+        "rank_9999": 2043,
+        "numerical_rank": 2048,
+        "heldout_residual_relative_l2_at_512": 0.6135655045509338
+      }
+    },
+    "29": {
+      "l_last": {
+        "samples": 7262,
+        "columns": 8192,
+        "sample_limited": true,
+        "rank_99": 885,
+        "rank_999": 2550,
+        "rank_9999": 4260,
+        "numerical_rank": 5809,
+        "heldout_residual_relative_l2_at_512": 0.5354129672050476
+      },
+      "ffn_out": {
+        "samples": 7262,
+        "columns": 2048,
+        "sample_limited": false,
+        "rank_99": 1687,
+        "rank_999": 1989,
+        "rank_9999": 2042,
+        "numerical_rank": 2048,
+        "heldout_residual_relative_l2_at_512": 0.6939896941184998
+      },
+      "linear_attn_out": {
+        "samples": 7262,
+        "columns": 2048,
+        "sample_limited": false,
+        "rank_99": 1232,
+        "rank_999": 1750,
+        "rank_9999": 1971,
+        "numerical_rank": 2048,
+        "heldout_residual_relative_l2_at_512": 0.43586796522140503
+      }
+    },
+    "38": {
+      "l_last": {
+        "samples": 7262,
+        "columns": 8192,
+        "sample_limited": true,
+        "rank_99": 1930,
+        "rank_999": 3812,
+        "rank_9999": 5073,
+        "numerical_rank": 5809,
+        "heldout_residual_relative_l2_at_512": 0.5659875273704529
+      },
+      "ffn_out": {
+        "samples": 7262,
+        "columns": 2048,
+        "sample_limited": false,
+        "rank_99": 1566,
+        "rank_999": 1958,
+        "rank_9999": 2037,
+        "numerical_rank": 2048,
+        "heldout_residual_relative_l2_at_512": 0.5257959365844727
+      },
+      "linear_attn_out": {
+        "samples": 7262,
+        "columns": 2048,
+        "sample_limited": false,
+        "rank_99": 1216,
+        "rank_999": 1694,
+        "rank_9999": 1932,
+        "numerical_rank": 2048,
+        "heldout_residual_relative_l2_at_512": 0.46784529089927673
+      }
+    }
+  },
+  "missing_probes": {
+    "19": [
+      "attn_output"
+    ]
+  },
+  "worst_heldout_residual_at_512": 0.6939896941184998,
+  "worst_rank_9999": 5538,
+  "any_sample_limited": true,
+  "verdict": null,
+  "note": "sample_limited means the training rows are fewer than the columns, so the rank is capped by the sample count and no verdict is licensed. verdict is the interface test only; it says nothing about GDN head coupling or about capability."
+}

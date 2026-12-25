@@ -1,0 +1,18 @@
+{
+ "steps": 600,
+ "checkpoint": "D:\\研究\\life\\checkpoints\\s2_d256.pt",
+ "n_witness": 40,
+ "change": "train.py protect_lower 用 sleep.upper_params（冻26.4%参数）",
+ "全量更新(原样)": {
+  "zh_before": 4.6428,
+  "zh_after": 5.298,
+  "delta": 0.6551,
+  "seconds": 419.0
+ },
+ "只上层(根治)": {
+  "zh_before": 4.6428,
+  "zh_after": 4.9061,
+  "delta": 0.2632,
+  "seconds": 429.4
+ }
+}

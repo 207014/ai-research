@@ -1,0 +1,139 @@
+{
+  "gate": "A124_HEX7_D6_sector_group_identity",
+  "scope": "single full-runtime Jacobian/group identity acceptance at the passed compression-interior D6 witness; no lifetime-credit result, trajectory, morphology, division, learning, training, or parameter scan",
+  "witness": {
+    "a": "2041/2048",
+    "C": "1/4",
+    "e_C": "3/4",
+    "e_B": "29/32",
+    "s_C": "1/32",
+    "s_R": "1/64",
+    "s_T": "1/128"
+  },
+  "group_algebra_max_abs": {
+    "Tz6": 4.440892098500626e-16,
+    "Ts6": 3.3306690738754696e-16,
+    "Th6": 0.0,
+    "Kz2": 0.0,
+    "Ks2": 0.0,
+    "Kh2": 0.0,
+    "Kz_Tz_Kz_minus_Tz_inv": 3.3306690738754696e-16,
+    "Ks_Ts_Ks_minus_Ts_inv": 2.220446049250313e-16,
+    "Kh_Th_Kh_minus_Th_inv": 0.0
+  },
+  "intertwining_max_abs": {
+    "rotation_Az": 2.842170943040401e-14,
+    "rotation_As": 1.3097162243624894e-15,
+    "rotation_Cz": 7.216449660063518e-16,
+    "rotation_Cs": 1.3097162243624894e-15,
+    "rotation_Qs": 4.440892098500626e-16,
+    "reflection_Az": 2.92300905702092e-15,
+    "reflection_As": 1.3552527156068805e-20,
+    "reflection_Cz": 5.551115123125783e-17,
+    "reflection_Cs": 1.3552527156068805e-20,
+    "reflection_Qs": 0.0
+  },
+  "fast_projectors": {
+    "idempotence_max_abs": 5.601005166209691e-16,
+    "orthogonality_max_abs": 5.60100516620969e-16,
+    "completeness_max_abs": 1.246896402073775e-15,
+    "trace_integrality_max_abs": 2.6645352591003757e-15,
+    "trace_values": [
+      [
+        6.000000000000001,
+        0.0
+      ],
+      [
+        5.0,
+        -1.6653345369377348e-16
+      ],
+      [
+        3.9999999999999982,
+        -1.6653345369377348e-16
+      ],
+      [
+        3.9999999999999982,
+        -1.1331077795295955e-15
+      ],
+      [
+        3.9999999999999973,
+        -2.5905203907920316e-16
+      ],
+      [
+        5.0,
+        -2.96059473233375e-16
+      ]
+    ],
+    "rounded_ranks": [
+      6,
+      5,
+      4,
+      4,
+      4,
+      5
+    ]
+  },
+  "structure_projectors": {
+    "idempotence_max_abs": 4.452922494109548e-16,
+    "orthogonality_max_abs": 2.709752896605177e-16,
+    "completeness_max_abs": 6.992960832877041e-16,
+    "trace_integrality_max_abs": 1.7763568394002505e-15,
+    "trace_values": [
+      [
+        3.9999999999999987,
+        0.0
+      ],
+      [
+        2.999999999999999,
+        -1.2027416100105862e-16
+      ],
+      [
+        3.9999999999999987,
+        9.251858538542975e-18
+      ],
+      [
+        2.9999999999999996,
+        -1.8369701987210272e-16
+      ],
+      [
+        3.9999999999999982,
+        3.6082248300317583e-16
+      ],
+      [
+        2.999999999999999,
+        -1.1379786002407855e-15
+      ]
+    ],
+    "rounded_ranks": [
+      4,
+      3,
+      4,
+      3,
+      4,
+      3
+    ]
+  },
+  "closed_ranks": [
+    10,
+    8,
+    8,
+    7,
+    8,
+    8
+  ],
+  "projector_reflection_max_abs": 5.834950656172774e-16,
+  "derived_roundoff_bound": 1.1692391317434396e-07,
+  "projector_roundoff_bound": 4.0745362639427185e-10,
+  "checks": {
+    "group_algebra_roundoff_only": true,
+    "full_runtime_rotation_reflection_intertwining_roundoff_only": true,
+    "fast_projectors_are_orthogonal_complete_idempotents": true,
+    "structure_projectors_are_orthogonal_complete_idempotents": true,
+    "projector_reflection_maps_m_to_6_minus_m": true,
+    "fast_projector_ranks_match_section_37": true,
+    "structure_projector_ranks_match_section_37": true,
+    "closed_projector_ranks_match_section_37": true,
+    "real_dimension_sum_is_49": true
+  },
+  "passed": true
+}

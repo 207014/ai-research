@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "date": "2026-11-04",
+  "branch": "main",
+  "head": "526c1f04dc19af3262fb127d59c68de4442019e3",
+  "scope": "non-copy mask=1 transform diagnostic on a disposable copy of the 4975 subject; generic one-channel candidates rejected; learning-rule bottleneck isolated",
+  "source_sha256": {
+    "mind_seed/core.py": "b0dc8e204ba3c67338c1dabeba95ff92fa04f4303201dee0597fe46aaeeca3a8",
+    "scripts/teach.py": "986e7a200feed87f5f2478c4ce6a6044181c83555489e4b1ba64ab8ad40a3b5b",
+    "tests/test_life.py": "6eb575baae64220f238de7c23cc4ba12855819e44de86b02a2c80891ca7f38ef",
+    "tests/test_teaching.py": "3e9f2e7792218a412aaa82d3500c39a4bf342cb09578cf8c9561f254d69db2a5"
+  },
+  "real_subject": {
+    "checkpoint": "work/character_subject/checkpoint_000000013251.json",
+    "checkpoint_sha256": "ac7b8ea68adaa01e672558df15f1f61d255ae0b66c4ecbfba9fc73441f24c867",
+    "latest_step": 4975,
+    "latest_sequence": 13256,
+    "rewrite_count": 2,
+    "selection_rule_installed": true,
+    "exploration": 0.0,
+    "remaining_budget": "21062.29",
+    "abcd_ready": true,
+    "note": "The 4501/rewrite_count=1 state is the 11617 backup, not the current subject."
+  },
+  "copy_probe": {
+    "start_step": 4975,
+    "start_sequence": 13256,
+    "end_step": 5007,
+    "end_sequence": 13366,
+    "mask": 1,
+    "target": "source XOR 1",
+    "course": {"K": 8, "segments": 4, "lessons": 32},
+    "result": {
+      "exact": 0,
+      "count": 32,
+      "exact_rate": 0.0,
+      "mean_bits": 7.0,
+      "mean_score": 0.75,
+      "by_source": {
+        "A": {"target": 64, "output": 65, "exact": 0, "count": 8},
+        "B": {"target": 67, "output": 66, "exact": 0, "count": 8},
+        "C": {"target": 66, "output": 67, "exact": 0, "count": 8},
+        "D": {"target": 69, "output": 68, "exact": 0, "count": 8}
+      }
+    },
+    "searches": [
+      {"step": 4975, "status": "NOT_IMPROVED", "accepted": false},
+      {"step": 4983, "status": "NO_CERT", "accepted": false},
+      {"step": 4991, "status": "NOT_IMPROVED", "accepted": false},
+      {"step": 4999, "status": "NO_CERT", "accepted": false}
+    ],
+    "rewrite_count": 2,
+    "old_copy_rule_remained": true,
+    "posterior": {"status": "VALID", "lower": "1", "upper": "1", "model_tail": "0"},
+    "real_subject_modified": false
+  },
+  "conclusion": "The old hand-written copy rule outputs the source and scores 0.75 on the inverse task. Both generic one-channel candidates were correctly rejected: the blind step%8 flip and the model-predicted best neighbour did not raise the authorized future G. The candidate generator is not the current bottleneck; the learning rule updates only the action actually taken, so the model cannot turn the 0.75 partial feedback into a better prediction for the untried inverse action. Next work should be a generic learning-rule/structured credit-assignment change, tested on a copy, not another selection candidate or more task repetition.",
+  "boundaries": [
+    "The diagnostic ran on a disposable copy; the real subject remains at step 4975 and was not modified.",
+    "The 4975 subject still contains the historical hand-written copy rule; the 11617 backup is the pre-rule state.",
+    "The ABCD ready result used that hand-written rule; it is not evidence of generic exploration.",
+    "No reward, curiosity term or manual exploration reset was added.",
+    "The transform model and real scores were consistent (posterior VALID); the 0/32 result is not an ID or scoring mismatch."
+  ]
+}

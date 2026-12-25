@@ -1,0 +1,23 @@
+{
+  "name": "@local/dsh-system-prompt-file",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Editable deployment system-prompt section: the content of $DSH_HOME/system-prompt.md is injected as a required system-prompt section and re-read on every assembly.",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

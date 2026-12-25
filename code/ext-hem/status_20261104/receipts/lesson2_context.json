@@ -1,0 +1,1 @@
+{"arms":{"norm":0.548069871085318,"raw":0.5479555340931737},"checks":{"above_perfect_floor":true,"beats_raw_trace":false,"normalized_trace_hits_floor":false},"protocol":"CNO-LESSON2","protocol_version":1,"status":"FAIL","theory":{"F_w4":0.5509995010909378,"criterion":{"loss_max":0.515,"vs_window":"<=F_w4-0.03"},"perfect":0.5004024235381879,"prediction":0.5004}}

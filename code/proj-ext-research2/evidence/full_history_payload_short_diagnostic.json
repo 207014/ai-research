@@ -1,0 +1,126 @@
+{
+  "status": "FAIL",
+  "protocol": "64-step short-range mechanism diagnostic only; not the 20000-step R1 protocol",
+  "parameters": {
+    "vocab": 256,
+    "summaryDim": 32,
+    "decay": 0.999,
+    "learningRate": 0.05,
+    "filler": 64,
+    "examples": 200,
+    "needle": 65,
+    "targets": [
+      199,
+      100,
+      55,
+      7
+    ],
+    "fillerTolerance": 0.000001
+  },
+  "targetResults": [
+    {
+      "target": 199,
+      "withNeedle": 0.002313555677072547,
+      "withoutNeedle": 0.002313558769493524,
+      "gap": -3.092420976843341e-9
+    },
+    {
+      "target": 100,
+      "withNeedle": 0.030517641260141795,
+      "withoutNeedle": 0.030517632455824794,
+      "gap": 8.804317001148698e-9
+    },
+    {
+      "target": 55,
+      "withNeedle": 0.002655248092167187,
+      "withoutNeedle": 0.002655252416202399,
+      "gap": -4.32403521192018e-9
+    },
+    {
+      "target": 7,
+      "withNeedle": 0.0023814378979564055,
+      "withoutNeedle": 0.002381441271884008,
+      "gap": -3.373927602579041e-9
+    }
+  ],
+  "targetGapSpread": 1.3128352213068878e-8,
+  "targetProbabilitySpread": 0.02820408558306925,
+  "fillerControl": [
+    {
+      "target": 199,
+      "firstWithNeedle": 0.002313555677072547,
+      "firstWithoutNeedle": 0.002313558769493524,
+      "secondWithNeedle": 0.002313324344029439,
+      "secondWithoutNeedle": 0.0023133274361905832,
+      "firstEffect": -3.092420976843341e-9,
+      "secondEffect": -3.0921611443232577e-9,
+      "effectDrift": 2.598325200831031e-13,
+      "sameDirection": true
+    },
+    {
+      "target": 100,
+      "firstWithNeedle": 0.030517641260141795,
+      "firstWithoutNeedle": 0.030517632455824794,
+      "secondWithNeedle": 0.03051938685977749,
+      "secondWithoutNeedle": 0.030519378055608372,
+      "firstEffect": 8.804317001148698e-9,
+      "secondEffect": 8.804169119441818e-9,
+      "effectDrift": 1.4788170688007085e-13,
+      "sameDirection": true
+    },
+    {
+      "target": 55,
+      "firstWithNeedle": 0.002655248092167187,
+      "firstWithoutNeedle": 0.002655252416202399,
+      "secondWithNeedle": 0.002655071557705838,
+      "secondWithoutNeedle": 0.0026550758815102452,
+      "firstEffect": -4.32403521192018e-9,
+      "secondEffect": -4.323804407395382e-9,
+      "effectDrift": 2.308045247978452e-13,
+      "sameDirection": true
+    },
+    {
+      "target": 7,
+      "firstWithNeedle": 0.0023814378979564055,
+      "firstWithoutNeedle": 0.002381441271884008,
+      "secondWithNeedle": 0.0023812447510500006,
+      "secondWithoutNeedle": 0.0023812481247547945,
+      "firstEffect": -3.373927602579041e-9,
+      "secondEffect": -3.373704793828425e-9,
+      "effectDrift": 2.228087506161991e-13,
+      "sameDirection": true
+    }
+  ],
+  "fillerEffectSpread": 2.598325200831031e-13,
+  "fillerStable": true,
+  "probePayloadLearning": false,
+  "checkpointEmbeddingRestored": true,
+  "checkpointBitwiseContinuation": true,
+  "signalRetentionAt20000": 2.0406311867621007e-9,
+  "boundary": "固定随机嵌入+单一指数衰减仅作短程全历史状态机制诊断；指数衰减不是无限精确记忆，本结果不是20000步R1；不声称组合、因果、生命或通用智能。"
+}
+node:internal/assert/utils:146
+  throw error;
+  ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+'FAIL' !== 'PASS'
+
+    at Object.<anonymous> (D:\研究\tools\verify_full_history_payload.js:206:8)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+    at node:internal/main/run_main_module:33:47 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: 'FAIL',
+  expected: 'PASS',
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v26.5.1

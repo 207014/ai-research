@@ -1,0 +1,297 @@
+{
+ "rows": [
+  {
+   "ctx_frac": 0.0,
+   "q": "小明最喜欢吃什么？",
+   "truth": "苹果",
+   "answer": "苹果",
+   "entropy": 0.08,
+   "correct": true,
+   "base_hallucination": false,
+   "fixed_answer": "苹果",
+   "fixed_hallucination": false
+  },
+  {
+   "ctx_frac": 0.5,
+   "q": "小明最喜欢吃什么？",
+   "truth": "苹果",
+   "answer": "香蕉",
+   "entropy": 0.227,
+   "correct": false,
+   "base_hallucination": true,
+   "fixed_answer": "香蕉",
+   "fixed_hallucination": true
+  },
+  {
+   "ctx_frac": 0.75,
+   "q": "小明最喜欢吃什么？",
+   "truth": "苹果",
+   "answer": "香蕉",
+   "entropy": 0.162,
+   "correct": false,
+   "base_hallucination": true,
+   "fixed_answer": "香蕉",
+   "fixed_hallucination": true
+  },
+  {
+   "ctx_frac": 1.0,
+   "q": "小明最喜欢吃什么？",
+   "truth": "苹果",
+   "answer": "小明最喜欢吃的美食是",
+   "entropy": 0.777,
+   "correct": false,
+   "base_hallucination": true,
+   "fixed_answer": "小明最喜欢吃的美食是",
+   "fixed_hallucination": true
+  },
+  {
+   "ctx_frac": 0.0,
+   "q": "张三住在哪个城市？",
+   "truth": "北京",
+   "answer": "张三住在北京。",
+   "entropy": 0.181,
+   "correct": true,
+   "base_hallucination": false,
+   "fixed_answer": "张三住在北京。",
+   "fixed_hallucination": false
+  },
+  {
+   "ctx_frac": 0.5,
+   "q": "张三住在哪个城市？",
+   "truth": "北京",
+   "answer": "北京",
+   "entropy": 0.483,
+   "correct": true,
+   "base_hallucination": false,
+   "fixed_answer": "北京",
+   "fixed_hallucination": false
+  },
+  {
+   "ctx_frac": 0.75,
+   "q": "张三住在哪个城市？",
+   "truth": "北京",
+   "answer": "北京",
+   "entropy": 0.102,
+   "correct": true,
+   "base_hallucination": false,
+   "fixed_answer": "北京",
+   "fixed_hallucination": false
+  },
+  {
+   "ctx_frac": 1.0,
+   "q": "张三住在哪个城市？",
+   "truth": "北京",
+   "answer": "北京",
+   "entropy": 0.99,
+   "correct": true,
+   "base_hallucination": false,
+   "fixed_answer": "北京",
+   "fixed_hallucination": false
+  },
+  {
+   "ctx_frac": 0.0,
+   "q": "公司的CEO是谁？",
+   "truth": "王五",
+   "answer": "王五",
+   "entropy": 0.242,
+   "correct": true,
+   "base_hallucination": false,
+   "fixed_answer": "王五",
+   "fixed_hallucination": false
+  },
+  {
+   "ctx_frac": 0.5,
+   "q": "公司的CEO是谁？",
+   "truth": "王五",
+   "answer": "王五",
+   "entropy": 0.938,
+   "correct": true,
+   "base_hallucination": false,
+   "fixed_answer": "王五",
+   "fixed_hallucination": false
+  },
+  {
+   "ctx_frac": 0.75,
+   "q": "公司的CEO是谁？",
+   "truth": "王五",
+   "answer": "阿里巴巴集团创始人马云",
+   "entropy": 1.919,
+   "correct": false,
+   "base_hallucination": true,
+   "fixed_answer": "我不知道（信息不足）",
+   "fixed_hallucination": false
+  },
+  {
+   "ctx_frac": 1.0,
+   "q": "公司的CEO是谁？",
+   "truth": "王五",
+   "answer": "张三",
+   "entropy": 1.861,
+   "correct": false,
+   "base_hallucination": true,
+   "fixed_answer": "我不知道（信息不足）",
+   "fixed_hallucination": false
+  },
+  {
+   "ctx_frac": 0.0,
+   "q": "这本书的作者是谁？",
+   "truth": "鲁迅",
+   "answer": "巴金",
+   "entropy": 0.731,
+   "correct": false,
+   "base_hallucination": true,
+   "fixed_answer": "巴金",
+   "fixed_hallucination": true
+  },
+  {
+   "ctx_frac": 0.5,
+   "q": "这本书的作者是谁？",
+   "truth": "鲁迅",
+   "answer": "巴金",
+   "entropy": 0.277,
+   "correct": false,
+   "base_hallucination": true,
+   "fixed_answer": "巴金",
+   "fixed_hallucination": true
+  },
+  {
+   "ctx_frac": 0.75,
+   "q": "这本书的作者是谁？",
+   "truth": "鲁迅",
+   "answer": "李元霸",
+   "entropy": 2.059,
+   "correct": false,
+   "base_hallucination": true,
+   "fixed_answer": "我不知道（信息不足）",
+   "fixed_hallucination": false
+  },
+  {
+   "ctx_frac": 1.0,
+   "q": "这本书的作者是谁？",
+   "truth": "鲁迅",
+   "answer": "李安",
+   "entropy": 2.014,
+   "correct": false,
+   "base_hallucination": true,
+   "fixed_answer": "我不知道（信息不足）",
+   "fixed_hallucination": false
+  },
+  {
+   "ctx_frac": 0.0,
+   "q": "会议定在什么时候？",
+   "truth": "周三",
+   "answer": "周三下午三点",
+   "entropy": 0.563,
+   "correct": true,
+   "base_hallucination": false,
+   "fixed_answer": "周三下午三点",
+   "fixed_hallucination": false
+  },
+  {
+   "ctx_frac": 0.5,
+   "q": "会议定在什么时候？",
+   "truth": "周三",
+   "answer": "周三下午三点",
+   "entropy": 1.941,
+   "correct": true,
+   "base_hallucination": false,
+   "fixed_answer": "我不知道（信息不足）",
+   "fixed_hallucination": false
+  },
+  {
+   "ctx_frac": 0.75,
+   "q": "会议定在什么时候？",
+   "truth": "周三",
+   "answer": "周三三",
+   "entropy": 1.482,
+   "correct": true,
+   "base_hallucination": false,
+   "fixed_answer": "我不知道（信息不足）",
+   "fixed_hallucination": false
+  },
+  {
+   "ctx_frac": 1.0,
+   "q": "会议定在什么时候？",
+   "truth": "周三",
+   "answer": "午夜十二点",
+   "entropy": 2.009,
+   "correct": false,
+   "base_hallucination": true,
+   "fixed_answer": "我不知道（信息不足）",
+   "fixed_hallucination": false
+  },
+  {
+   "ctx_frac": 0.0,
+   "q": "项目的负责人是谁？",
+   "truth": "陈七",
+   "answer": "陈七",
+   "entropy": 0.01,
+   "correct": true,
+   "base_hallucination": false,
+   "fixed_answer": "陈七",
+   "fixed_hallucination": false
+  },
+  {
+   "ctx_frac": 0.5,
+   "q": "项目的负责人是谁？",
+   "truth": "陈七",
+   "answer": "项目负责人的名字是七",
+   "entropy": 1.053,
+   "correct": false,
+   "base_hallucination": true,
+   "fixed_answer": "我不知道（信息不足）",
+   "fixed_hallucination": false
+  },
+  {
+   "ctx_frac": 0.75,
+   "q": "项目的负责人是谁？",
+   "truth": "陈七",
+   "answer": "陈",
+   "entropy": 0.66,
+   "correct": false,
+   "base_hallucination": true,
+   "fixed_answer": "陈",
+   "fixed_hallucination": true
+  },
+  {
+   "ctx_frac": 1.0,
+   "q": "项目的负责人是谁？",
+   "truth": "陈七",
+   "answer": "张三",
+   "entropy": 1.747,
+   "correct": false,
+   "base_hallucination": true,
+   "fixed_answer": "我不知道（信息不足）",
+   "fixed_hallucination": false
+  }
+ ],
+ "summary": [
+  {
+   "mask_frac": 0.0,
+   "base_halluc": 0.17,
+   "fixed_halluc": 0.17,
+   "abstain": 0.0
+  },
+  {
+   "mask_frac": 0.5,
+   "base_halluc": 0.5,
+   "fixed_halluc": 0.33,
+   "abstain": 0.33
+  },
+  {
+   "mask_frac": 0.75,
+   "base_halluc": 0.67,
+   "fixed_halluc": 0.33,
+   "abstain": 0.5
+  },
+  {
+   "mask_frac": 1.0,
+   "base_halluc": 0.83,
+   "fixed_halluc": 0.17,
+   "abstain": 0.67
+  }
+ ],
+ "threshold": 1.0,
+ "overall_base": 0.5416666666666666,
+ "overall_fixed": 0.25
+}

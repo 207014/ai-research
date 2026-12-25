@@ -1,0 +1,31 @@
+{
+ "claim": "同输入不同输出=状态依赖；偏移差异应随状态差异同步",
+ "pairs": [
+  {
+   "pair": "0-1",
+   "state_cos_median": 0.5275898540370716,
+   "shift_cos_median": 0.07818132347484022,
+   "corr_state_diff_vs_shift_diff": 0.2750088622653669,
+   "state_rel_diff_median": 0.9684145767387735,
+   "shift_rel_diff_median": 1.3795602592119138
+  },
+  {
+   "pair": "0-2",
+   "state_cos_median": 0.45054417051823625,
+   "shift_cos_median": 0.052153230363108,
+   "corr_state_diff_vs_shift_diff": 0.4076705676966466,
+   "state_rel_diff_median": 1.041736411916034,
+   "shift_rel_diff_median": 1.2743545153392
+  },
+  {
+   "pair": "1-2",
+   "state_cos_median": 0.774299608968589,
+   "shift_cos_median": 0.23219460058106134,
+   "corr_state_diff_vs_shift_diff": 0.4860030073826351,
+   "state_rel_diff_median": 0.6788375937661649,
+   "shift_rel_diff_median": 1.1568191581517853
+  }
+ ],
+ "adjacent_shift_cos_median": 0.4607890186478338,
+ "note": "prefill 确定性，无采样随机；三遍前缀历史不同→状态不同"
+}

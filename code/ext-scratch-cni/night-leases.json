@@ -1,0 +1,22 @@
+{
+  "task_id": "task-ed72053a1af0",
+  "verdict": "FAILED",
+  "rounds": 4,
+  "hint_used": 4,
+  "evidence": "[verify=FAILED] Traceback (most recent call last):\n  File \"C:\\scratch\\cni-x-proto\\tests\\test_leases.py\", line 12, in <module>\n    assert fn(0, None, ops) == [True, True, False, True, False, True], \"lease sequence\"\n  File \"C:\\Users\\Yangx\\AppData\\Local\\Temp\\bendio197wmfx.py\", line 15, in run_leases\n    if instance_id in stored:\nTypeError: argument of type 'int' is not iterable\n",
+  "code": "def run_leases(stored, active, ops):\n    # Initialize results list\n    results = []\n    \n    # stored is a dict: {instance_id: epoch}\n    # active is a dict: {instance_id: epoch}\n    \n    for instance_id, epoch in ops:\n        # Check if epoch is an integer\n        if not isinstance(epoch, int):\n            results.append(False)\n            continue\n        \n        # Check if instance_id is in stored or active\n        if instance_id in stored:\n            stored_epoch = stored[instance_id]\n        else:\n            stored_epoch = None\n        \n        if instance_id in active:\n            active_instance_id = active[instance_id]\n        else:\n            active_instance_id = None\n        \n        # If there is no stored lease, accept the new one\n        if stored_epoch is None:\n            results.append(True)\n            stored[instance_id] = epoch\n            active[instance_id] = instance_id\n            continue\n        \n        # If there is a stored lease, check if the incoming epoch is greater\n        if epoch > stored_epoch:\n            results.append(True)\n            stored[instance_id] = epoch\n            active[instance_id] = instance_id\n        elif epoch == stored_epoch:\n            # Check if instance matches active holder\n            if active_instance_id == instance_id:\n                results.append(True)\n                active[instance_id] = instance_id\n            else:\n                results.append(False)\n        else:\n            results.append(False)\n    \n    return results",
+  "records": [
+    "9b8e810a381f47c7934bfe75be18055b",
+    "46c80a7e6ceb4917bfb6453f6b81bf1b",
+    "f7bed8fbce9944188eac03edf4bcd640",
+    "e479b67b0e914f768eeacfd74fc1e7d4"
+  ],
+  "persisted": [],
+  "fell_back": false,
+  "schema_ids": [
+    1
+  ],
+  "trial_ids": [
+    4
+  ]
+}

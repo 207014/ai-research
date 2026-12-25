@@ -1,0 +1,13 @@
+{
+  "schema": "v5-learned-register/1",
+  "train_steps": 1000,
+  "e_cond": 2.0265579223632814e-09,
+  "e_marg": 0.6466803066730499,
+  "e_marg_world": 0.6365141682948128,
+  "delta_e": 0.646680304646492,
+  "delta_ratio": 1.015994194260003,
+  "sanity": true,
+  "passed": true,
+  "mechanism": "local counting transition table T[(b,z,a)->b']; no hand-written b' formula",
+  "boundary": "state b register + slow z; transition learned; not general/evolution"
+}

@@ -1,0 +1,419 @@
+{
+  "directory": "C:\\权重研究\\reverse_35b\\activations",
+  "manifest_sha256": "5cbf8de22694716772fe22dae5240afe78d478623f03f0296343f9499719a58a",
+  "records": 1982,
+  "unique_binary_files": 1982,
+  "counter_resets": 0,
+  "size_mismatches": 0,
+  "status": "structurally_valid",
+  "errors": [],
+  "note": "Structural validation does not establish model capability or prompt provenance.",
+  "router_check": {
+    "device": "privateuseone:0",
+    "comparison": "source FFN pre-router HC-mixed inputs vs captured source router outputs",
+    "status": "fail",
+    "life_transfer_proven": false,
+    "layers": [
+      {
+        "layer": 0,
+        "input_file": "00027_hc_mixed_0.f32",
+        "input_sha256": "6d65cf70b37d0c2340cee227cee33ff65ae118d874bc09a65376d02d09e35060",
+        "router_sha256": "19384105c7fba903afeacd65fb23fc4ee9cfcb0854e0c57f474edf1da3b24b96",
+        "tokens": 9,
+        "topk_exact_sets": 9,
+        "normalized_weight_max_abs_error": 0.21550168097019196,
+        "status": "fail"
+      },
+      {
+        "layer": 1,
+        "input_file": "00080_hc_mixed_1.f32",
+        "input_sha256": "7da01b402d63bf59fba30bb3888838c7b1519e65ffe861144f7fa1e8fd756c39",
+        "router_sha256": "7f24315ef8b1ff16e9fb81cbf01124b7b9933f95ba1ce47c7366657bbf263f50",
+        "tokens": 9,
+        "topk_exact_sets": 9,
+        "normalized_weight_max_abs_error": 0.17247232794761658,
+        "status": "fail"
+      },
+      {
+        "layer": 2,
+        "input_file": "00127_hc_mixed_2.f32",
+        "input_sha256": "b4f673836f03e65d55976ef45f31ac2fb82e30247487c6b428d52ed6efa690f6",
+        "router_sha256": "26c15a650ea739bb055812b14b8d38e92575605f947cbfe366f5966f0574cb33",
+        "tokens": 9,
+        "topk_exact_sets": 9,
+        "normalized_weight_max_abs_error": 0.12165632098913193,
+        "status": "fail"
+      },
+      {
+        "layer": 3,
+        "input_file": "00183_hc_mixed_3.f32",
+        "input_sha256": "2f2707432d259ebcd0d687a1dadf76cc0ebd3c5919c527400911dcb3d280ca2d",
+        "router_sha256": "acae40191f6db36d6db8169e44271ab1e00d038ab24ce2c5ded8e2c668a3ff4d",
+        "tokens": 9,
+        "topk_exact_sets": 9,
+        "normalized_weight_max_abs_error": 0.1133573055267334,
+        "status": "fail"
+      },
+      {
+        "layer": 4,
+        "input_file": "00230_hc_mixed_4.f32",
+        "input_sha256": "1a78cbed78f6ab89fcee4736d7fd960d7a238366f0d678ceb3ece694ffe8c6fa",
+        "router_sha256": "3288788caf64ad79c26798da9738b8a7dd784de49987edb3659f0029f0c238f9",
+        "tokens": 9,
+        "topk_exact_sets": 9,
+        "normalized_weight_max_abs_error": 0.2280617505311966,
+        "status": "fail"
+      },
+      {
+        "layer": 5,
+        "input_file": "00277_hc_mixed_5.f32",
+        "input_sha256": "41d8512f27770309030c0bd2b7e62e45bf4d8b68d81423a6df8d6e572d9682d4",
+        "router_sha256": "cf5af92e1d325067b914264316ed067938c2a2e1dc937cf58343910201822a55",
+        "tokens": 9,
+        "topk_exact_sets": 9,
+        "normalized_weight_max_abs_error": 0.4536392092704773,
+        "status": "fail"
+      },
+      {
+        "layer": 6,
+        "input_file": "00324_hc_mixed_6.f32",
+        "input_sha256": "1e9c2d07f0cc0a46d5393d8cb84a2d918f5e035d7ef94070a41773a11a790885",
+        "router_sha256": "683ea9396f2873362c881290b2729802dda94aa9d846522e5b5788f5186a4ad8",
+        "tokens": 9,
+        "topk_exact_sets": 9,
+        "normalized_weight_max_abs_error": 0.12123864889144897,
+        "status": "fail"
+      },
+      {
+        "layer": 7,
+        "input_file": "00380_hc_mixed_7.f32",
+        "input_sha256": "e26a92bb2dbc44d76b84e0518e30c40648623d2e5f927bfe6bd3e7635a890418",
+        "router_sha256": "191706719d188808c8e1cf92780940782b055a747413e7c98e955344668ad87a",
+        "tokens": 9,
+        "topk_exact_sets": 9,
+        "normalized_weight_max_abs_error": 0.21556073427200317,
+        "status": "fail"
+      },
+      {
+        "layer": 8,
+        "input_file": "00427_hc_mixed_8.f32",
+        "input_sha256": "7d785240d8319c07d3e3ecf0f4fe114a2dc1ba8466b2204ed3b56e1d729321ee",
+        "router_sha256": "553f82b542de863e5a89c8303d6c1b90b4e04348e890273bc63a32aa851bff25",
+        "tokens": 9,
+        "topk_exact_sets": 9,
+        "normalized_weight_max_abs_error": 0.20219603180885315,
+        "status": "fail"
+      },
+      {
+        "layer": 9,
+        "input_file": "00474_hc_mixed_9.f32",
+        "input_sha256": "a19a22e3d1c09bcce2310239c458a4892e3625717d2eb2dedabd7fdcbe569784",
+        "router_sha256": "83065726d8fc025ca5ddd911321ee2d471e138468491ab59c9edd22d4403996e",
+        "tokens": 9,
+        "topk_exact_sets": 9,
+        "normalized_weight_max_abs_error": 0.2614248991012573,
+        "status": "fail"
+      },
+      {
+        "layer": 10,
+        "input_file": "00521_hc_mixed_10.f32",
+        "input_sha256": "d4267a8a68e7a6bc2e2044d27b8b06b553e34521a7db994aaa71012b61eeb792",
+        "router_sha256": "74f15de334e8f1d8c7b50cd0a3df47da1526e1120f207fba035cedf939328a90",
+        "tokens": 9,
+        "topk_exact_sets": 9,
+        "normalized_weight_max_abs_error": 0.1842181384563446,
+        "status": "fail"
+      },
+      {
+        "layer": 11,
+        "input_file": "00577_hc_mixed_11.f32",
+        "input_sha256": "93a567c6c43dd8689925f3da2d636d5762e35af49b47ea42f29492b526530810",
+        "router_sha256": "d71b8226fcf59e6d897d3301dc8044b513c0bea32e806e1f7e1919d552527a96",
+        "tokens": 9,
+        "topk_exact_sets": 9,
+        "normalized_weight_max_abs_error": 0.2816368341445923,
+        "status": "fail"
+      },
+      {
+        "layer": 12,
+        "input_file": "00624_hc_mixed_12.f32",
+        "input_sha256": "f265f665388d9964fb1e7ada53daaffc7720ae9992d9cd7b95b6c63f8271b9ed",
+        "router_sha256": "273782b7ac614136ecdd9fe46320aa5fcb3f3e6bdb9dadcd5ba608362c4d43bd",
+        "tokens": 9,
+        "topk_exact_sets": 9,
+        "normalized_weight_max_abs_error": 0.17296287417411804,
+        "status": "fail"
+      },
+      {
+        "layer": 13,
+        "input_file": "00671_hc_mixed_13.f32",
+        "input_sha256": "ab57f66ab97ecceab381bc1af46632665bb9cb530dc89fe2be357af8893a7af3",
+        "router_sha256": "197d9749879eb950502041f541e6ce46588f397045095e388b9ecd8fd9330a83",
+        "tokens": 9,
+        "topk_exact_sets": 9,
+        "normalized_weight_max_abs_error": 0.1535322219133377,
+        "status": "fail"
+      },
+      {
+        "layer": 14,
+        "input_file": "00718_hc_mixed_14.f32",
+        "input_sha256": "62d7cbb5a135dc3511685e7ceae702d2cd987c9bc1b85b70d3cd92cc57255ddd",
+        "router_sha256": "6a1a18ee9bc3be15c6119c11da2601a9f20a19c695123a39a56e00803901d8cc",
+        "tokens": 9,
+        "topk_exact_sets": 9,
+        "normalized_weight_max_abs_error": 0.12881433963775635,
+        "status": "fail"
+      },
+      {
+        "layer": 15,
+        "input_file": "00774_hc_mixed_15.f32",
+        "input_sha256": "81d19598acdc79b045cda30c6a5a2fef61ae8c9b6c9bfe7beb46d1725d53c60a",
+        "router_sha256": "9467e4fd79facc4ed432ad0b0e43c0a04c41464c3d5a527c6a3b36d661908126",
+        "tokens": 9,
+        "topk_exact_sets": 9,
+        "normalized_weight_max_abs_error": 0.4207000136375427,
+        "status": "fail"
+      },
+      {
+        "layer": 16,
+        "input_file": "00821_hc_mixed_16.f32",
+        "input_sha256": "6bda2436937fd1fe1357f4a3a26a7d14d94677408d91c65b21f7208d22650498",
+        "router_sha256": "d37d5f751c09e50b6231cf99c3008eade172bde01dee701cfb4c1858c98aacaf",
+        "tokens": 9,
+        "topk_exact_sets": 9,
+        "normalized_weight_max_abs_error": 0.2392401248216629,
+        "status": "fail"
+      },
+      {
+        "layer": 17,
+        "input_file": "00868_hc_mixed_17.f32",
+        "input_sha256": "4636e54073d9593c0cefeb582f048c1ce78fc51ca6f7b066a02c2d6034afc48f",
+        "router_sha256": "c75262fda7bdde9e87d2c7c6c1ef5c620facb41282358fdc98eeafec869ed850",
+        "tokens": 9,
+        "topk_exact_sets": 9,
+        "normalized_weight_max_abs_error": 0.2403419315814972,
+        "status": "fail"
+      },
+      {
+        "layer": 18,
+        "input_file": "00915_hc_mixed_18.f32",
+        "input_sha256": "a76ba4a18a815e949bbe7af0420834053888a35a5ce0e59bcdd71351db9c1ffe",
+        "router_sha256": "4d5e5ef1851f01cc4ea7bfa5e051e57c35efceb5f7bd9df4c963944c2a508e4c",
+        "tokens": 9,
+        "topk_exact_sets": 9,
+        "normalized_weight_max_abs_error": 0.3245941400527954,
+        "status": "fail"
+      },
+      {
+        "layer": 19,
+        "input_file": "00971_hc_mixed_19.f32",
+        "input_sha256": "9d290294cafc55e4aa91b45b3a8fdcb73bc9f1ceb6d63b904fae246e880d4d0d",
+        "router_sha256": "42eda562d0aa7d1305de97dbcff3ff6f60f5b7ece9165fbeb84e588fb3ed0563",
+        "tokens": 9,
+        "topk_exact_sets": 9,
+        "normalized_weight_max_abs_error": 0.21658827364444733,
+        "status": "fail"
+      },
+      {
+        "layer": 20,
+        "input_file": "01018_hc_mixed_20.f32",
+        "input_sha256": "097596f7a6a5377b1008e53de7a9f22581b606b556072c20d564e2b997cc05d6",
+        "router_sha256": "475fad2366a9fa7480f576108b33f27ec01c171a9047fbe7c6fa967f25273b5d",
+        "tokens": 9,
+        "topk_exact_sets": 9,
+        "normalized_weight_max_abs_error": 0.2541258931159973,
+        "status": "fail"
+      },
+      {
+        "layer": 21,
+        "input_file": "01065_hc_mixed_21.f32",
+        "input_sha256": "9a6e54f707fd007db5751a2dec2116f18473573c72299439a6c1a289d31d02b3",
+        "router_sha256": "0042ef8581fb0401c4cf0be2068f3ab34ef6bdf3512b3920a1488b0e7318d934",
+        "tokens": 9,
+        "topk_exact_sets": 9,
+        "normalized_weight_max_abs_error": 0.17485003173351288,
+        "status": "fail"
+      },
+      {
+        "layer": 22,
+        "input_file": "01112_hc_mixed_22.f32",
+        "input_sha256": "54f22d7e797cde4d8f1043fba56093a9b7af362e1f1a4561ef37dcd0ae1934cc",
+        "router_sha256": "d8c9ae8c6f65341fec278bcd6ee7e84bad5674e587fe0e3b4d7f0e066e1cf389",
+        "tokens": 9,
+        "topk_exact_sets": 9,
+        "normalized_weight_max_abs_error": 0.38845014572143555,
+        "status": "fail"
+      },
+      {
+        "layer": 23,
+        "input_file": "01168_hc_mixed_23.f32",
+        "input_sha256": "368f64f0ce743f8848247c330df856916e9edb8eb1a906ee09031769c5404bce",
+        "router_sha256": "e4820c31fe9ca5217f8e93764ee872d587ddd4731aa26338c55efd13dfe25e36",
+        "tokens": 9,
+        "topk_exact_sets": 9,
+        "normalized_weight_max_abs_error": 0.22534596920013428,
+        "status": "fail"
+      },
+      {
+        "layer": 24,
+        "input_file": "01215_hc_mixed_24.f32",
+        "input_sha256": "b8df26f0aab2e0e6e7cfcdfd7af387cdb54413ca6b1cecfb268398318484ee09",
+        "router_sha256": "7e64087b9fbbe6684cc92b92ce05332f5f74e1b153d42bf56190244a33bb4af2",
+        "tokens": 9,
+        "topk_exact_sets": 9,
+        "normalized_weight_max_abs_error": 0.19411605596542358,
+        "status": "fail"
+      },
+      {
+        "layer": 25,
+        "input_file": "01262_hc_mixed_25.f32",
+        "input_sha256": "b34a5646e5a7c34e1b9589e1da19e4b331b88046f297fe09b81bcfa61ec4c671",
+        "router_sha256": "9b34ddb06ec90abe8f8b48e8a8b99078bb69556bd389fc22e7ec92c24dda6c2c",
+        "tokens": 9,
+        "topk_exact_sets": 9,
+        "normalized_weight_max_abs_error": 0.23824788630008698,
+        "status": "fail"
+      },
+      {
+        "layer": 26,
+        "input_file": "01309_hc_mixed_26.f32",
+        "input_sha256": "8cb31da06816855011b9527c1ec02928ceded5e98276fde764a5763935bbc385",
+        "router_sha256": "fa592044a9d1967b472fc89cb35e4a6afd545b0f51e61bccb1605553d9d740d2",
+        "tokens": 9,
+        "topk_exact_sets": 9,
+        "normalized_weight_max_abs_error": 0.3302549719810486,
+        "status": "fail"
+      },
+      {
+        "layer": 27,
+        "input_file": "01365_hc_mixed_27.f32",
+        "input_sha256": "0689bb2e8a456fc3315679a798ab376b1567de7f3795d7dceb43094174fecf7e",
+        "router_sha256": "5857da71f0fbdb00e81a555c79ed664d1aafb1cb3d99bb34e9b1a042ef992f44",
+        "tokens": 9,
+        "topk_exact_sets": 9,
+        "normalized_weight_max_abs_error": 0.23024719953536987,
+        "status": "fail"
+      },
+      {
+        "layer": 28,
+        "input_file": "01412_hc_mixed_28.f32",
+        "input_sha256": "ba1400bee17911b7723f5c2378791cfe3c711e956cb6f821b0eaddec0990aa65",
+        "router_sha256": "f4601518b71913de7d7161cb7305d36853006f7539c43b785228a076cb37abb9",
+        "tokens": 9,
+        "topk_exact_sets": 9,
+        "normalized_weight_max_abs_error": 0.2994305491447449,
+        "status": "fail"
+      },
+      {
+        "layer": 29,
+        "input_file": "01459_hc_mixed_29.f32",
+        "input_sha256": "fc18f4b8fb9e3b1d56533f9c923bb85e3c19ba2773b2ca8119f097b56093829d",
+        "router_sha256": "758d18ba5b8b4896adc6ec468149a226722800bb450b7e74928f94cb7686d2cd",
+        "tokens": 9,
+        "topk_exact_sets": 9,
+        "normalized_weight_max_abs_error": 0.2445211261510849,
+        "status": "fail"
+      },
+      {
+        "layer": 30,
+        "input_file": "01506_hc_mixed_30.f32",
+        "input_sha256": "eabf51c5f9d23340b4a4f2ea9163530921566731746b81b23edb8ece99204894",
+        "router_sha256": "76ab419549c58cedb5da6eab12f251ac69aecf057c927a070a7bb738f71309db",
+        "tokens": 9,
+        "topk_exact_sets": 9,
+        "normalized_weight_max_abs_error": 0.5052974224090576,
+        "status": "fail"
+      },
+      {
+        "layer": 31,
+        "input_file": "01562_hc_mixed_31.f32",
+        "input_sha256": "2fe5857de47545bd95ca6f0af5311e17b621d4c25e01f6ce587e1652cc63c448",
+        "router_sha256": "3048df148668b88370fab2a882ccb7ad1e8d65a0c6f3f46b8e0bc79c48f89ccc",
+        "tokens": 9,
+        "topk_exact_sets": 9,
+        "normalized_weight_max_abs_error": 0.2491030991077423,
+        "status": "fail"
+      },
+      {
+        "layer": 32,
+        "input_file": "01609_hc_mixed_32.f32",
+        "input_sha256": "284d4d93fdfc8280a7a9a567aa1efa93dd0f4235a120e80e376c0d009a53ff42",
+        "router_sha256": "bcbfcd3264a3383b1abd07d99e0e90c1057fb00303abde168fdaa3a89813734e",
+        "tokens": 9,
+        "topk_exact_sets": 9,
+        "normalized_weight_max_abs_error": 0.4028361141681671,
+        "status": "fail"
+      },
+      {
+        "layer": 33,
+        "input_file": "01656_hc_mixed_33.f32",
+        "input_sha256": "8dfdde56dd19dc0ad6258a4cd6cce7d0ddcb532623cbaefdbf29d027a8d2e62d",
+        "router_sha256": "5454e908fb8ccda3b017716cfd3af1350d595b045921498bb688263e8989b482",
+        "tokens": 9,
+        "topk_exact_sets": 9,
+        "normalized_weight_max_abs_error": 0.2634158134460449,
+        "status": "fail"
+      },
+      {
+        "layer": 34,
+        "input_file": "01703_hc_mixed_34.f32",
+        "input_sha256": "cd0fca5f9c23c44d3464d1d214344795a9cdc5c7cbe2af8335f858e6351458d7",
+        "router_sha256": "c79f1ee5bff48321a2542d2d3b9f4bea67bfe8c35bdb722e6b37fc798ef60984",
+        "tokens": 9,
+        "topk_exact_sets": 9,
+        "normalized_weight_max_abs_error": 0.24853122234344482,
+        "status": "fail"
+      },
+      {
+        "layer": 35,
+        "input_file": "01759_hc_mixed_35.f32",
+        "input_sha256": "14f82f42f96f1bf25c110cd9c602bc2f717da3c8629056924e74532c39886009",
+        "router_sha256": "802eef0957a2f542c7e06d957af0f604abb84f1353e3e74ba47c8aefa06766ea",
+        "tokens": 9,
+        "topk_exact_sets": 9,
+        "normalized_weight_max_abs_error": 0.4007774293422699,
+        "status": "fail"
+      },
+      {
+        "layer": 36,
+        "input_file": "01806_hc_mixed_36.f32",
+        "input_sha256": "666029a5d0d9ae4904e303163c85528caa724e91e350d59fcad26667cbe8cb8f",
+        "router_sha256": "4a3bae133137223b527b1a9eb05ad421d05302f2b9bfc1f0b0fadb8c74de95f6",
+        "tokens": 9,
+        "topk_exact_sets": 9,
+        "normalized_weight_max_abs_error": 0.3060595989227295,
+        "status": "fail"
+      },
+      {
+        "layer": 37,
+        "input_file": "01853_hc_mixed_37.f32",
+        "input_sha256": "197880b04d2a6af1fc7c11301af22d439832347f6784ea98f558e37afc0a9455",
+        "router_sha256": "b8ed92c1486bd58145970e74e02823c0bd381a617c84b8b637991dc32726479c",
+        "tokens": 9,
+        "topk_exact_sets": 9,
+        "normalized_weight_max_abs_error": 0.2655753195285797,
+        "status": "fail"
+      },
+      {
+        "layer": 38,
+        "input_file": "01900_hc_mixed_38.f32",
+        "input_sha256": "5931a53f7397688c319bc9931a9819438212d756589a684a94f2886b0ee7163c",
+        "router_sha256": "9276518187e33b7fe8f89a753b6112534edb98db5091519397ec438b91be74cc",
+        "tokens": 9,
+        "topk_exact_sets": 9,
+        "normalized_weight_max_abs_error": 0.11452850699424744,
+        "status": "fail"
+      },
+      {
+        "layer": 39,
+        "input_file": "01957_hc_mixed_39.f32",
+        "input_sha256": "d65d290e2fb5791935a36f9b06c5accbd7e6503674306c31189b015d0b9cf2d7",
+        "router_sha256": "4f63e6ea2cd8638721afafc487757f183200847ed64e1844138da460d8624c8d",
+        "tokens": 1,
+        "topk_exact_sets": 1,
+        "normalized_weight_max_abs_error": 0.1823652684688568,
+        "status": "fail"
+      }
+    ]
+  }
+}

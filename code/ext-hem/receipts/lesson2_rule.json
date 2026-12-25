@@ -1,0 +1,25 @@
+{
+ "protocol": "CNO-L2-RULE",
+ "version": 1,
+ "theory": {
+  "adaGrad_delay_sqrt_n0": 1265,
+  "windowed_delay": 200,
+  "W": 100
+ },
+ "arms": {
+  "windowed": {
+   "final": 2.920118614606194,
+   "delay_after_4000": null
+  },
+  "adagrad": {
+   "final": 0.5650964552078257,
+   "delay_after_4000": null
+  }
+ },
+ "checks": {
+  "windowed_hits_floor": false,
+  "windowed_delay_le_400": false,
+  "adagrad_delay_ge_1000": true
+ },
+ "status": "FAIL"
+}

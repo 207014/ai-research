@@ -1,0 +1,122 @@
+[
+  {
+    "path": "code/proj-ext-test/docs/README.md",
+    "source_path": "D:/试验/README.md",
+    "source_sha256": "1f6196c584591fc4712b4764f36e64129c3bed19787e19b9f4e3d6c9c3e47c40",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-test/docs/FINAL_ARCHITECTURE.md",
+    "source_path": "D:/试验/FINAL_ARCHITECTURE.md",
+    "source_sha256": "86301a3cf3e7e3dd3344d0892500252eadae1263bc0e2361363476d100602d81",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-test/docs/CAUSAL_CORE.md",
+    "source_path": "D:/试验/CAUSAL_CORE.md",
+    "source_sha256": "13a21960d5bb386234be588c5c6a4a30e1a87f5ab66d9fa5d793c48572f24dbf",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-test/docs/seed/README.md",
+    "source_path": "D:/试验/seed/README.md",
+    "source_sha256": "e21c75ecdae300d904bf4112d9692b02f029d372b7144d7e2c21e08e33e07b04",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-test/docs/seed/DESIGN.md",
+    "source_path": "D:/试验/seed/DESIGN.md",
+    "source_sha256": "789a6415f5d43d4ca26166890613dd61b4b5698cf1310476e687b94dc54821aa",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-test/docs/seed/BASELINE_AUDIT.md",
+    "source_path": "D:/试验/seed/BASELINE_AUDIT.md",
+    "source_sha256": "f2f7590a39de9046a282b2e48686cd58ede2e29b5fa768c18acad80e5c574c84",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-test/docs/seed/tmp/FINAL_ARCHITECTURE-before-v4-20261127.md",
+    "source_path": "D:/试验/seed/tmp/FINAL_ARCHITECTURE-before-v4-20261127.md",
+    "source_sha256": "df8eb8e8c9de0fd9f5cbb22b95cb52bfd1a8ccb713f1e9000a27141ebd8cd612",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-test/docs/seed/tmp/README-before-v4-20261127.md",
+    "source_path": "D:/试验/seed/tmp/README-before-v4-20261127.md",
+    "source_sha256": "8acbaec1dd93b159f42a5a37039edaa3a189db1f21ee0e0c4056b60c3a5efead",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-test/docs/_archive/cpc-rust-premature-20261127/CPC_IMPLEMENTATION.md",
+    "source_path": "D:/试验/_archive/cpc-rust-premature-20261127/CPC_IMPLEMENTATION.md",
+    "source_sha256": "3542759af1e34f7119d92591920d06d38e5a1d3183bd86dc6ac85d244f3401f1",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-test/docs/_archive/crp-v1.1/CORE_MODEL.md",
+    "source_path": "D:/试验/_archive/crp-v1.1/CORE_MODEL.md",
+    "source_sha256": "81e6f16899e1867338f041bdf3ef6e591839fb62787b1660b4f30949a8c644b8",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-test/verify/theory_certificates.json",
+    "source_path": "D:/试验/verify/theory_certificates.json",
+    "source_sha256": "e19fc6a910b23bec9fb059fde2a59c6ad38a31d230c7b16997add723059c6018",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-test/verify/theory_checks.js",
+    "source_path": "D:/试验/verify/theory_checks.js",
+    "source_sha256": "1d29c42c560af08cab7d21c63edb1ac9bd6db69ec13d912e0539cd414c09f64c",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-test/verify/fwd_ref.py",
+    "source_path": "D:/试验/verify/fwd_ref.py",
+    "source_sha256": "41bcc88f20d3164f4e3ba4cf72e663935095c66a7b3a765fc4884c11e096d7e5",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-test/verify/cmp.py",
+    "source_path": "D:/试验/verify/cmp.py",
+    "source_sha256": "12aa63127d9da1357cee2f681220abb20567c4955205cdb246ed4fc26b95c067",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-test/seed/Cargo.toml",
+    "source_path": "D:/试验/seed/Cargo.toml",
+    "source_sha256": "ee3d09c9d73e0164f701923665e44470c4e61e3d7aebdd1d0b3672af74b1570a",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-test/seed/src/credit.rs",
+    "source_path": "D:/试验/seed/src/credit.rs",
+    "source_sha256": "03bca983dc2df2ba35480fa9318229a9ff8bdca4b21398cc9e40fea8dc309eee",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-test/seed/src/cpc.rs",
+    "source_path": "D:/试验/seed/src/cpc.rs",
+    "source_sha256": "2a3d18ab7f2d07bb3b2012481767fcd01499dc45fd1ff4e51626cbeb827a208f",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-test/seed/src/model.rs",
+    "source_path": "D:/试验/seed/src/model.rs",
+    "source_sha256": "a1c321956f228439351f77b3ef4c2864f7b2d8b48258a26c337a2b53b09f99b6",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-test/seed/src/stream.rs",
+    "source_path": "D:/试验/seed/src/stream.rs",
+    "source_sha256": "f8a55959c1ee6f159d7959a7f6cdaba9d3308c0c13bd17c43af8d5bfa7cd572a",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-test/seed/src/forward.rs",
+    "source_path": "D:/试验/seed/src/forward.rs",
+    "source_sha256": "40743470c732b970b963e88be6a985510380b4e22f9c53caa9e63c186419c229",
+    "copied_at": "2026-12-18"
+  }
+]

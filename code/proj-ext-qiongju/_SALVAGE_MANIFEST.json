@@ -1,0 +1,132 @@
+[
+ {
+  "path": "code/proj-ext-qiongju/ai-1/ai.py",
+  "sha256": "3234ab8ee20f05470d55ac11d66a0557ceac8e1b11e2c7395813f8d2dcc88ce7",
+  "bytes": 29165
+ },
+ {
+  "path": "code/proj-ext-qiongju/ai-1/ai_旧方向.py",
+  "sha256": "006c9589d144070d6b444fa09e0034cb8e951c0bf3193492288568af57229d79",
+  "bytes": 27659
+ },
+ {
+  "path": "code/proj-ext-qiongju/ai-1/birth.json",
+  "sha256": "27172fc95eacb097afac94cd5d25be7d860b01a83cadc2b0c119323b4a25f6ac",
+  "bytes": 85
+ },
+ {
+  "path": "code/proj-ext-qiongju/ai-1/birth_新方向.json",
+  "sha256": "27172fc95eacb097afac94cd5d25be7d860b01a83cadc2b0c119323b4a25f6ac",
+  "bytes": 85
+ },
+ {
+  "path": "code/proj-ext-qiongju/ai-1/latest.pt",
+  "sha256": "08649e79e04d29b441ba78f37bc4f3ae3917ef251b5a7c2ed2fbdd48ae48e354",
+  "bytes": 2052012
+ },
+ {
+  "path": "code/proj-ext-qiongju/ai-1/latest_新方向.pt",
+  "sha256": "1a88bc11f9c584a865875e423b1136fb8de0a760300bb42c48fc579aa240ef2a",
+  "bytes": 4190188
+ },
+ {
+  "path": "code/proj-ext-qiongju/ai-1/latest_旧方向.pt",
+  "sha256": "8cc9ce724d7cb09d4894bc704f3bb617536fc0e0bdeabe9f02d3489adee073f5",
+  "bytes": 5501393
+ },
+ {
+  "path": "code/proj-ext-qiongju/ai-1/train.log",
+  "sha256": "16148c2503b2b45f01c42a6c6eb8cf7575da880923779bb7a9b4324acdb61639",
+  "bytes": 6079
+ },
+ {
+  "path": "code/proj-ext-qiongju/ai-1/train_新方向.log",
+  "sha256": "6943c7a168a4477cdeea72ccbbbd3c02fa041fbe3e85a1ca7230b2c299566b50",
+  "bytes": 1653
+ },
+ {
+  "path": "code/proj-ext-qiongju/ai-1/train_旧方向.log",
+  "sha256": "a0c4ebb7b76fe3d0c265de9696d1f23be511cb63b76a563b73cac9eed9921683",
+  "bytes": 5082
+ },
+ {
+  "path": "code/proj-ext-qiongju/ai-1/报告.md",
+  "sha256": "019d8fd676a9178c0d7f7498d465c4aac7c87ae8c08b53a27fbada2635bee316",
+  "bytes": 13782
+ },
+ {
+  "path": "code/proj-ext-qiongju/ai-1/续跑核对.log",
+  "sha256": "6040682d8c447ca68bda112ae9ff4b16a0dbabdbeea5da2ab4cc52ffc0cec1c1",
+  "bytes": 1156
+ },
+ {
+  "path": "code/proj-ext-qiongju/ai-1/逐位置平方和核对.log",
+  "sha256": "880b1f37d2eb82cb38c939bd10e37eceab6585942225ca39e1b34da718ec3dbe",
+  "bytes": 142
+ },
+ {
+  "path": "code/proj-ext-qiongju/ai-2/理论.md",
+  "sha256": "2c65772317ecd551a775df6cbdcacacb397167c6668bdc32dcb21e5d478d432c",
+  "bytes": 19575
+ },
+ {
+  "path": "code/proj-ext-qiongju/ai-3/clockfield.py",
+  "sha256": "99c209cd84d6a6146ad047245db3f98b685927e229628d3616c121ce639c0a5f",
+  "bytes": 32640
+ },
+ {
+  "path": "code/proj-ext-qiongju/ai-3/train_梯度对拍.log",
+  "sha256": "b6c7f3f47756728d65524f7713a6ef50e3ddb73da3b5eb152ea4ae8f6e379577",
+  "bytes": 738
+ },
+ {
+  "path": "code/proj-ext-qiongju/ai-3/train_正式.log",
+  "sha256": "f7c4ecab274d6da51452b3c5f0ffe6df336383957fea6aa5f1860e8face706b3",
+  "bytes": 125421
+ },
+ {
+  "path": "code/proj-ext-qiongju/ai-3/出生.pt",
+  "sha256": "8a667c9c87ae4a4d8bca55c23379b908fd18dd2762e8aeb68335db9b239ac7ce",
+  "bytes": 7505173
+ },
+ {
+  "path": "code/proj-ext-qiongju/ai-3/报告.md",
+  "sha256": "0e1fc29e63a6265286d3837f4baa99b19a52f77c9bc91d3c1919f0fce670fc7e",
+  "bytes": 11135
+ },
+ {
+  "path": "code/proj-ext-qiongju/ai-3/理论.md",
+  "sha256": "89e9009b834501b731604eaeaee52a61fff7fc4f5092d1857c8d697b7721eaea",
+  "bytes": 10908
+ },
+ {
+  "path": "code/proj-ext-qiongju/ai-5/yuliu.py",
+  "sha256": "be2b3c51d0ee30d0d381529a413ff7fd972400386eb999ad018d2e057f57d6c8",
+  "bytes": 30115
+ },
+ {
+  "path": "code/proj-ext-qiongju/ai-5/报告.md",
+  "sha256": "2172644f7d5e8068a8313feecd47e3b8c49527f258ab8f37ee455c3bfaeaa6c0",
+  "bytes": 15894
+ },
+ {
+  "path": "code/proj-ext-qiongju/ai-5/理论.md",
+  "sha256": "aaf70ac4644f80c7afe84cbb0a0f2d17e1f6f189f47a481a689b08bd90a92e97",
+  "bytes": 20126
+ },
+ {
+  "path": "code/proj-ext-qiongju/ai-5/训练_19h38_第四版步长律_已停.log",
+  "sha256": "44ac84cbad2ba637f4917305a6c0ddcab625ffa69a3eb9d0c788bca25d1a1fca",
+  "bytes": 133539
+ },
+ {
+  "path": "code/proj-ext-qiongju/ai-5/训练_19h55_字损失量迁移_被停.log",
+  "sha256": "c8b7dd6cde7367151c2d5806b40cb6f973e5a961b70d3a92410d60ec36d3d75d",
+  "bytes": 14334
+ },
+ {
+  "path": "code/proj-ext-qiongju/验收.md",
+  "sha256": "1e8660d1aad481abd26be0b1b2843d87c259b328047151d2ab623c90576f4778",
+  "bytes": 23267
+ }
+]

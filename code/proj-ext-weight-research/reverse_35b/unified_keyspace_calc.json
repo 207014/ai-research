@@ -1,0 +1,11 @@
+{
+ "n_stat": 8192,
+ "n_know": 10181,
+ "collisions": 10769,
+ "occupied": 7604,
+ "stat_cos_median": 0.9999999403953552,
+ "know_cos_median": 0.0,
+ "stat_cos_mean": 0.8884925842285156,
+ "know_cos_mean": 0.15791048109531403,
+ "seconds": 15.3
+}

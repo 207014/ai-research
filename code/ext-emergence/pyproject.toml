@@ -1,0 +1,10 @@
+[project]
+name = "alife-primordial"
+version = "0.1.0"
+description = "只含原始局部规则的人工生命实验场：让细胞样模式从粒子和化学场里长出来"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy", "matplotlib"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

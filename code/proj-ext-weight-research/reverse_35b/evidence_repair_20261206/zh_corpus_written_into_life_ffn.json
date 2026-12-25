@@ -1,0 +1,29 @@
+{
+  "question": "Do corpus statistics written into life's FFN predict the next token on unseen documents?",
+  "device": "privateuseone:0",
+  "training": "none; weights come from counted statistics and the rank-one write law",
+  "compute_path": "co-occurrence, PPMI and the top-512 singular vectors run on the GPU; only file reading, tokenisation and one 512x512 eigen-decomposition run on the CPU",
+  "corpus": {
+    "file": "D:\\语料\\zh_clean\\clean_c.jsonl",
+    "documents": 19757,
+    "chars": 40000229,
+    "train_tokens": 21685023,
+    "heldout_tokens": 5275326
+  },
+  "ffn": {
+    "d": 512,
+    "neurons": 32768,
+    "macs_per_token": 16777216,
+    "flops_per_token": 33554432
+  },
+  "written_pairs": 8192,
+  "pair_form": "one-to-one: each written key is a token, its value is that token's most frequent continuation",
+  "heldout_positions": 5271374,
+  "coverage": 0.9274595200416438,
+  "mechanism_accuracy": 0.3956738677508997,
+  "capability_accuracy_on_covered": 0.0726983059472864,
+  "capability_accuracy_overall": 0.06742473594171083,
+  "unigram_baseline_overall": 0.057550270574616785,
+  "tokens_without_embedding": 24092,
+  "note": "mechanism_accuracy asks whether life's forward retrieves the continuation the statistics specify. capability_accuracy asks how often that continuation is the token that actually follows, which a bigram model can only match at its own top-1 rate. The first run of this script wrote several values per key and compared against the actual next token; that was a design error, not a property of the write law."
+}

@@ -1,0 +1,43 @@
+{
+  "d": 512,
+  "baseline_static_acc": "~0.0(growth_interference/nonlinear)",
+  "interpretation": "delta动态>>0=误差驱动生长破干涉墙(C option1成立);仍~0=动态也破不了须扩维",
+  "records": [
+    {
+      "N": 128,
+      "nclus": 32,
+      "spread": 0.3,
+      "delta_acc": 0.0625
+    },
+    {
+      "N": 128,
+      "nclus": 64,
+      "spread": 0.5,
+      "delta_acc": 0.0546875
+    },
+    {
+      "N": 256,
+      "nclus": 32,
+      "spread": 0.3,
+      "delta_acc": 0.02734375
+    },
+    {
+      "N": 256,
+      "nclus": 64,
+      "spread": 0.5,
+      "delta_acc": 0.015625
+    },
+    {
+      "N": 512,
+      "nclus": 32,
+      "spread": 0.3,
+      "delta_acc": 0.005859375
+    },
+    {
+      "N": 512,
+      "nclus": 64,
+      "spread": 0.5,
+      "delta_acc": 0.00390625
+    }
+  ]
+}

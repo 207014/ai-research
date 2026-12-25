@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "date": "2026-11-04",
+  "branch": "main",
+  "head": "82245f317cf0f914d5699b7ef4200acfed609c74",
+  "scope": "read-only diagnosis of the character predictor's chosen actions for A/B/C/D",
+  "source_sha256": {
+    "scripts/analyze_representation.py": "ba13730e9675e808aa0dd72bb4741877b637f57108d43bd29cec514abad95200",
+    "mind_seed/core.py": "816f3988049b1e3a721ed3de58a0a0c8a3ff9a7fc0fb4bd451832dc99f423a68",
+    "checkpoint": "a52955ac135cd2961cd351671fe7078e648fa439423118830015e115d94a8f14"
+  },
+  "subject": {
+    "checkpoint": "work/character_subject/checkpoint_000000011617.json",
+    "core_step": 4500,
+    "exploration": 0.0,
+    "result_channel": "evaluation.79a59cb784f13d2c",
+    "nodes": 16,
+    "edges": 32
+  },
+  "method": "Enumerate all 512 action combinations for each input byte A/B/C/D; compare the model's highest predicted evaluation with the true byte and the true score; read the state-dependent linear action coefficients.",
+  "rows": {
+    "A": {"model_output": 65, "model_prediction": 0.9427, "model_true_score": 1.0, "true_action_prediction": 0.9427, "true_action_rank": 1, "one_bit_from_model": false},
+    "B": {"model_output": 66, "model_prediction": 0.8932, "model_true_score": 1.0, "true_action_prediction": 0.8932, "true_action_rank": 1, "one_bit_from_model": false},
+    "C": {"model_output": 66, "model_prediction": 0.8409, "model_true_score": 0.75, "true_action_prediction": 0.8209, "true_action_rank": 3, "one_bit_from_model": true, "wrong_bit": 0, "wrong_bit_coefficient": -0.0324},
+    "D": {"model_output": 64, "model_prediction": 0.7491, "model_true_score": 0.75, "true_action_prediction": 0.5677, "true_action_rank": 14, "one_bit_from_model": true, "wrong_bit": 2, "wrong_bit_coefficient": -0.1634}
+  },
+  "coefficient_bits": {
+    "A": [0.3498, -0.4954, -0.0681, -0.1509, -0.1224, -0.2523, 0.3472, -0.1487],
+    "B": [-0.1179, 0.1053, -0.1993, -0.1997, -0.0973, -0.2304, 0.2819, -0.1215],
+    "C": [-0.0324, 0.016, -0.1674, -0.2086, -0.1083, -0.2335, 0.2885, -0.125],
+    "D": [-0.0298, -0.026, -0.1634, -0.1611, -0.0897, -0.2155, 0.2777, -0.1038]
+  },
+  "finding": "The model's chosen byte is a one-bit neighbour of the true byte for both C and D. A and B are rank 1. The missing bit's coefficient has the wrong sign: bit 0 is -0.0324 for C, bit 2 is -0.1634 for D. The predictor is a linear argmax over action coefficients at a fixed state, so the correct sign is representable. The true action's predicted value is only 0.02 below B for C, and the true action ranks 3rd; for D it is 0.18 below '@' and ranks 14th. The model has never taken the true C/D action, so those action coefficients were not taught.",
+  "classification": "off-policy credit assignment / proposal limitation, not representation capacity and not horizon.",
+  "next_step_options": [
+    "Add a finite one-bit-neighbour selection candidate in the same Core: try the current argmax and its eight one-bit neighbours; every candidate still passes the same L_rewrite > U_keep certificate. This directly tests whether directed local tries are sufficient.",
+    "Or replace/extend the learning program so feedback updates alternative actions, not only the taken one; this is a larger change and should follow the smaller test."
+  ],
+  "boundaries": [
+    "Read-only diagnosis; no training, rewrite or live-subject change.",
+    "The analysis is for the character result channel at checkpoint 11617; it does not claim the same coefficients for another organ or task.",
+    "The one-bit-neighbour option is a seed proposal policy, not a curiosity reward and not a manual exploration reset."
+  ]
+}

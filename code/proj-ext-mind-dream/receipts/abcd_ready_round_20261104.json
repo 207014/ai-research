@@ -1,0 +1,101 @@
+{
+  "date": "2026-11-04",
+  "kind": "actual_subject_abcd_ready",
+  "base_commit": "64b8fe6",
+  "start": {
+    "step": 4533,
+    "sequence": 11734,
+    "rewrite_count": 2
+  },
+  "end": {
+    "step": 4975,
+    "sequence": 13256,
+    "rewrite_count": 2,
+    "search_cursor": 792,
+    "exploration": 0.0,
+    "budget": "2760676373/131072",
+    "pending": null,
+    "halted": null
+  },
+  "rounds": [
+    {
+      "limit": 342,
+      "lessons": 342,
+      "exact": 342,
+      "stop": "lesson_limit"
+    },
+    {
+      "limit": 128,
+      "lessons": 100,
+      "exact": 100,
+      "stop": "ABCD_ready_for_sequences"
+    }
+  ],
+  "window": {
+    "total_stage_rows": 612,
+    "size": 512,
+    "ready": true,
+    "total": {
+      "count": 512,
+      "exact": 490,
+      "exact_rate": 0.95703125,
+      "mean_bits": 7.955078125,
+      "absent_rate": 0.0
+    },
+    "by_character": {
+      "A": {
+        "count": 128,
+        "exact": 128,
+        "exact_rate": 1.0,
+        "mean_bits": 8.0,
+        "absent_rate": 0.0
+      },
+      "B": {
+        "count": 128,
+        "exact": 128,
+        "exact_rate": 1.0,
+        "mean_bits": 8.0,
+        "absent_rate": 0.0
+      },
+      "C": {
+        "count": 128,
+        "exact": 116,
+        "exact_rate": 0.90625,
+        "mean_bits": 7.90625,
+        "absent_rate": 0.0
+      },
+      "D": {
+        "count": 128,
+        "exact": 118,
+        "exact_rate": 0.921875,
+        "mean_bits": 7.9140625,
+        "absent_rate": 0.0
+      }
+    }
+  },
+  "posterior": [
+    {
+      "lower": "1",
+      "upper": "1",
+      "model_tail": "0",
+      "status": "VALID"
+    }
+  ],
+  "provenance": {
+    "backup": "work/character_subject_sequence_11617_backup.json",
+    "backup_sha256": "a52955ac135cd2961cd351671fe7078e648fa439423118830015e115d94a8f14",
+    "certificate": "work/character_subject/artifacts/rewrite_000000011628_7e17d30bf5d1c4d9.json",
+    "certificate_sha256": "fd0177ef92789d45da19e165a8531a0a8935631e3ddc08aa7ac1130e780ad61e",
+    "checkpoint": {
+      "chain_digest": "6c13459759bf81247a47846da41431b22bfceb058ef301f0d82cfcc7e61f5009",
+      "commit_id": 8844,
+      "payload_bytes": 6384437,
+      "payload_sha256": "cf64827393f7849379608d413380fcf38a8b1cae448c83c21b35b90a8d09c79d",
+      "schema": 2,
+      "step": 13256,
+      "snapshot_commit_id": 8832,
+      "state_sha256": "63dbeab8a7cb591b15852a091db475acf2399d63546ef0df9451483288037c59"
+    }
+  },
+  "limitations": "ABCD copying only; no new autonomous rewrite, generic exploration or learning-algorithm growth demonstrated"
+}

@@ -1,0 +1,123 @@
+{
+  "kind": "actual_teaching",
+  "rule": "absent=-1; emitted=correct_bits/4-1",
+  "status": "paused",
+  "subject_reinitialized": false,
+  "before": {
+    "step": 4975,
+    "sequence": 13261,
+    "core_digest": "090bf4fddb53d6396d8a97df9c79b1730e8b6ee6f18f2117fd8faf1660296e60",
+    "search_cursor": 793,
+    "rewrite_count": 2
+  },
+  "after": {
+    "step": 4975,
+    "sequence": 13261,
+    "core_digest": "090bf4fddb53d6396d8a97df9c79b1730e8b6ee6f18f2117fd8faf1660296e60",
+    "remaining_budget": "2727056405/131072",
+    "checkpoint": "checkpoint_000000013251.json",
+    "journal": "journal",
+    "search_cursor": 793,
+    "rewrite_count": 2,
+    "nodes": 16,
+    "edges": 32,
+    "exploration": 0.0
+  },
+  "goal_count": 1,
+  "segment_evaluations": 0,
+  "stage": "ABCD",
+  "stop_reason": "interrupted_or_error",
+  "statistics": {
+    "count": 0,
+    "exact": 0,
+    "exact_rate": 0,
+    "mean_bits": 0,
+    "absent_rate": 0,
+    "normal_choice": {
+      "count": 0,
+      "exact": 0,
+      "exact_rate": 0,
+      "mean_bits": 0,
+      "absent_rate": 0
+    },
+    "exploration": {
+      "count": 0,
+      "exact": 0,
+      "exact_rate": 0,
+      "mean_bits": 0,
+      "absent_rate": 0
+    },
+    "core_controlled": {
+      "count": 0,
+      "exact": 0,
+      "exact_rate": 0,
+      "mean_bits": 0,
+      "absent_rate": 0
+    }
+  },
+  "recent": {
+    "count": 256,
+    "exact": 256,
+    "exact_rate": 1.0,
+    "mean_bits": 8.0,
+    "absent_rate": 0.0,
+    "normal_choice": {
+      "count": 0,
+      "exact": 0,
+      "exact_rate": 0,
+      "mean_bits": 0,
+      "absent_rate": 0
+    },
+    "exploration": {
+      "count": 0,
+      "exact": 0,
+      "exact_rate": 0,
+      "mean_bits": 0,
+      "absent_rate": 0
+    },
+    "core_controlled": {
+      "count": 256,
+      "exact": 256,
+      "exact_rate": 1.0,
+      "mean_bits": 8.0,
+      "absent_rate": 0.0
+    }
+  },
+  "transitions": [],
+  "goal_epoch": {
+    "authority": "owner",
+    "goal_digest": "56cfeef0141681a04b97ca39a374a19dd73ebfe9f4738cd5042df0da3e441f39",
+    "number": 452
+  },
+  "future_authorized": true,
+  "posterior": [
+    {
+      "lower": "0",
+      "upper": "0",
+      "model_tail": "0",
+      "status": "MODEL_CLASS_FALSIFIED"
+    }
+  ],
+  "rewrite_status": {
+    "accepted": false,
+    "status": "NOT_IMPROVED",
+    "certificate": null,
+    "operations_digest": "f2f431d4c333b00ac5777c823c44a840a9ac123d48ce9fef1fa119f7f96d4dbd",
+    "proof_checked": false,
+    "screening": {
+      "keep_bounds": [
+        "0",
+        "1"
+      ],
+      "proof_checked": false,
+      "rewrite_bounds": [
+        "0",
+        "1"
+      ]
+    },
+    "source": "fixed_grammar",
+    "verification_cost": "1025/4"
+  },
+  "lessons": [],
+  "limitations": "Finite authorized teacher/device model; unexpanded future proof search keeps an interval; no general growth or 通用智能 claim"
+}

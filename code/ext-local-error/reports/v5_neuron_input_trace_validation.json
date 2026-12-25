@@ -1,0 +1,38 @@
+{
+  "schema": "v5-input-trace-validation/1",
+  "date": "2026-10-29",
+  "protocol": "docs/INPUT_TRACE_VALIDATION_PROTOCOL.md",
+  "command": "python -X utf8 tools/v5_neuron_input_trace_validation.py",
+  "status": "passed",
+  "design": {
+    "structure": "a_t=lambda*a_{t-1}+x_t; h=tanh(Wx+Rh+G a+b); z=[sparse, dense h]",
+    "isolation": "R=0, W/R frozen, only readout learns",
+    "task": "t1 cue, t2 zero, t3 zero; output cue",
+    "train_episodes": 5000,
+    "eval_episodes": 128
+  },
+  "results": [
+    {"seed": 1, "on_top1": 1.0, "off_top1": 0.125,
+     "on_readout_norm_p99": 1.3891597092151642,
+     "on_trace_norm_mean": 0.809999942779541, "all_pass": true},
+    {"seed": 2, "on_top1": 1.0, "off_top1": 0.125,
+     "on_readout_norm_p99": 1.3565500211715698,
+     "on_trace_norm_mean": 0.809999942779541, "all_pass": true},
+    {"seed": 3, "on_top1": 1.0, "off_top1": 0.125,
+     "on_readout_norm_p99": 1.3445645296573638,
+     "on_trace_norm_mean": 0.809999942779541, "all_pass": true}
+  ],
+  "pass_count": 3,
+  "passed": true,
+  "checks": {
+    "on_top1_ge_0.80": true,
+    "off_top1_le_0.25": true,
+    "readout_norm_p99_lt_10": true
+  },
+  "interpretation": {
+    "proves": "输入迹通过固定选择注入进入隐藏层，稠密读出可稳定解码跨回合 cue",
+    "does_not_prove": "突触权重自己学会延迟信用",
+    "no_tuning": true,
+    "no_rerun": true
+  }
+}

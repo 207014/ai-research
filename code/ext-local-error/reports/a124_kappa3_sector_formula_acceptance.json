@@ -1,0 +1,74 @@
+{
+  "gate": "A124_corrected_kappa3_four_sector_formula_identity",
+  "scope": "exact reduced-formula identity only; no kappa_3 sign/morphology/division/training/scan",
+  "base_witness": {
+    "C": 0.25,
+    "e_C": 0.75,
+    "e_B": 0.90625,
+    "source": 1.75
+  },
+  "baseline_error": 5.551115123125783e-17,
+  "sector_rows": [
+    {
+      "m": 0,
+      "mixed_sector": 3,
+      "Y_formula_error": 1.3322676295501878e-15,
+      "X_formula_error": 1.3183898417423734e-15,
+      "Z_formula_error": 8.881784197001252e-16,
+      "U_formula_error": 6.498866485610683e-17,
+      "Y_sector_residual": 3.7730235602495554e-15,
+      "X_sector_residual": 8.881784197001252e-16,
+      "Z_sector_residual": 2.4914318750570287e-15,
+      "U_sector_residual": 6.498866485610683e-17,
+      "block_max_error": 3.7730235602495554e-15
+    },
+    {
+      "m": 1,
+      "mixed_sector": 2,
+      "Y_formula_error": 1.3322676295501878e-15,
+      "X_formula_error": 3.552713678800501e-15,
+      "Z_formula_error": 1.7763568394002505e-15,
+      "U_formula_error": 2.6645352591003757e-15,
+      "Y_sector_residual": 3.7730235602495554e-15,
+      "X_sector_residual": 1.3322676295501878e-15,
+      "Z_sector_residual": 9.992007221626409e-16,
+      "U_sector_residual": 1.7763568394002505e-15,
+      "block_max_error": 3.7730235602495554e-15
+    },
+    {
+      "m": 2,
+      "mixed_sector": 1,
+      "Y_formula_error": 1.3322676295501878e-15,
+      "X_formula_error": 1.4432899320127035e-15,
+      "Z_formula_error": 1.9984014443252818e-15,
+      "U_formula_error": 3.552713678800501e-15,
+      "Y_sector_residual": 3.7730235602495554e-15,
+      "X_sector_residual": 1.3322676295501878e-15,
+      "Z_sector_residual": 1.3322676295501878e-15,
+      "U_sector_residual": 4.440892098500626e-16,
+      "block_max_error": 3.7730235602495554e-15
+    },
+    {
+      "m": 3,
+      "mixed_sector": 0,
+      "Y_formula_error": 1.3322676295501878e-15,
+      "X_formula_error": 1.321859288694327e-15,
+      "Z_formula_error": 4.440892098500626e-16,
+      "U_formula_error": 1.5944889339396974e-15,
+      "Y_sector_residual": 3.7730235602495554e-15,
+      "X_sector_residual": 2.4407559306993676e-15,
+      "Z_sector_residual": 1.0547118733938987e-15,
+      "U_sector_residual": 1.5944889339396974e-15,
+      "block_max_error": 3.7730235602495554e-15
+    }
+  ],
+  "overall_max_error": 3.7730235602495554e-15,
+  "derived_roundoff_bound": 6.705522537231445e-08,
+  "checks": {
+    "baseline_exact_reduction_matches_runtime": true,
+    "all_four_sector_formulas_match_runtime": true,
+    "all_projected_derivatives_remain_in_preregistered_subspaces": true,
+    "four_probe_sectors_all_present": true
+  },
+  "passed": true
+}

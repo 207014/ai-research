@@ -1,0 +1,100 @@
+{
+  "id": "INDUCED-OPERATOR-COMPOSITION-V1",
+  "frozenBeforeImplementation": true,
+  "date": "2026-11-27",
+  "purpose": "Test systematic recombination of induced atom maps under an operator law inferred from training binary examples in a fixed visible-tree DSL; not emergent grammar/stack, open program induction, real language, G2/G7, digital life, or 通用智能.",
+  "data": {
+    "bindings": 3,
+    "atomicPrograms": 3,
+    "surfaces": ["s1", "s2", "s3", "s4"],
+    "surfacePrograms": { "s1": "identity", "s2": "identity", "s3": "swap01", "s4": "cycle012" },
+    "programMaps": {
+      "identity": [0, 1, 2],
+      "swap01": [1, 0, 2],
+      "cycle012": [1, 2, 0]
+    },
+    "testSurfaces": ["s1", "s3", "s4"],
+    "aliasOnlySurface": "s2",
+    "outcomeNoise": 0.05,
+    "noiseLocation": "final observed outcome only; no per-node noise",
+    "repeatsPerAtomicCell": 20,
+    "repeatsPerExpressionBinding": 20,
+    "seeds": [11, 23, 37, 51, 73],
+    "trainBinaryProgramPairs": [["identity", "swap01"], ["swap01", "identity"], ["swap01", "cycle012"], ["cycle012", "swap01"]],
+    "trainBinaryExpressions": ["(s1 o s3)", "(s3 o s1)", "(s3 o s4)", "(s4 o s3)"],
+    "testBinaryExpressions": ["(s1 o s1)", "(s4 o s4)", "(s3 o s3)", "(s1 o s4)", "(s4 o s1)"],
+    "testPureCompositionNested": ["((s1 o s3) o s1)", "((s3 o s1) o s3)", "((s3 o s4) o s4)"],
+    "testNewSubprogramNested": ["((s1 o s4) o s3)", "((s4 o s1) o s4)", "((s1 o s1) o s3)", "((s4 o s4) o s1)"],
+    "testNovelty": "every full test expression-binding pair is absent from train; test A has all proper binary subtrees seen, test B has at least one proper binary subtree unseen",
+    "mapFitUses": "atomic surface×binding outcomes only; operator law fit uses train binary outcomes only; test outcomes are evaluation-only",
+    "functionalGrouping": "test metrics macro-averaged over reachable permutation-function classes and bindings; repeated outcomes are clustered within expression-binding cells"
+  },
+  "model": {
+    "atomMapEstimator": "per-surface per-binding empirical mode",
+    "clustering": "group surfaces with identical estimated maps; canonical program order is lexicographic map order",
+    "operatorCandidates": ["leftAfterRight", "rightAfterLeft", "ignoreRight", "ignoreLeft"],
+    "operatorEstimator": "maximum likelihood on train binary examples; ties broken by fixed candidate order",
+    "interpreter": "one generic explicit continuation-stack evaluator parameterized by the inferred operator law; no expression-specific branches or oracle",
+    "predictionNoiseModel": "predicted outcome probability 0.95, each other outcome 0.025",
+    "labelPermutation": "canonical lexicographic program ordering; metrics invariant to program relabeling",
+    "randomBaselineAccuracy": "1/3 per binding; reachable-function macro average reported separately"
+  },
+  "baselines": {
+    "flatExpressionTable": "empirical table over full train expression-binding pairs; uniform fallback for unseen pairs",
+    "rootSurface": "apply the learned map of the left/root surface directly to binding, ignoring the right subtree",
+    "depth1Operator": "same inferred operator law and atom maps but evaluates only the root pair; cannot execute nested expressions",
+    "samePrefixAndBudget": "all baselines see the same train outcomes and test expression-binding pairs"
+  },
+  "mdl": {
+    "outcomeBits": 2,
+    "atomMapBits": 24,
+    "clusterBits": 8,
+    "operatorSelectionBits": 2,
+    "fixedDslStackBits": 8,
+    "compositionalBits": 44,
+    "flatBits": "atomMap24 + seenPairTable4*3*2=24 + expressionIds8*3=24 + noise2 = 74",
+    "rootBits": 34,
+    "depth1Bits": 36,
+    "reporting": "learned-structure bits and fixed-DSL/stack/noise prior bits are reported separately; compositional MDL is conditional on the fixed DSL",
+    "amortization": "code bits converted to nats and divided by number of test outcomes"
+  },
+  "gates": {
+    "MapRecovery": {
+      "allSurfaceBindingMapsExactEverySeed": true,
+      "aliasClusterPurity": true,
+      "differentProgramsNotMerged": true,
+      "atomicMapErrorBoundReported": true
+    },
+    "OperatorRecovery": {
+      "inferredLawMustBeLeftAfterRightEverySeed": true,
+      "likelihoodMarginOverSecondBestMin": 1e-6
+    },
+    "Composition": {
+      "meanTestAAccuracyMin": 0.94,
+      "meanTestBAccuracyMin": 0.94,
+      "allSeedsMeetThreshold": true,
+      "functionalClassMacroAverageReported": true
+    },
+    "Prediction": {
+      "meanNllGainVsFlatMin": 0.5,
+      "meanNllGainVsRootMin": 0.1,
+      "meanNestedNllGainVsDepth1Min": 0.2,
+      "allSeedGainsPositive": true
+    },
+    "Mdl": {
+      "compositionalMdlMustBeatFlat": true,
+      "compositionalMdlMustBeatRoot": true,
+      "compositionalMdlMustBeatDepth1": true,
+      "allSeedMdlGainsPositive": true
+    },
+    "Leakage": {
+      "testFullExpressionBindingPairsDisjointFromTrain": true,
+      "testAProperSubtreesSeenTestBHasUnseenProperSubtree": true,
+      "aliasSurfaceAbsentFromTest": true,
+      "testOutcomesNotUsedForMapFitOrOperatorSelection": true,
+      "interpreterHasNoExpressionSpecificBranches": true
+    },
+    "Overall": "MapRecovery and OperatorRecovery and Composition and Prediction and Mdl and Leakage must all pass; no post-result changes."
+  },
+  "boundary": "This tests induced atom maps and an induced binary operator law inside a fixed visible-tree DSL and stack. It does not prove the DSL/stack emerged, open program induction, macro growth, real semantics, general language, G2/G7, digital life, or 通用智能."
+}

@@ -1,0 +1,14 @@
+{
+  "question": "Which axis of a source GDN head can be split across independent life heads without loss?",
+  "tokens": 48,
+  "value_axis_split_relative_l2": 0.0,
+  "key_axis_split_relative_l2": 0.09892870652467588,
+  "interpretation": "Splitting the value axis is exact because each head still contracts over the whole key space, which is all the delta rule needs; splitting the key axis is lossy because each head's kv misses the other key half. So the binding life requirement is dk>=128, while dv may stay 64.",
+  "required_life_head": {
+    "dk": 128,
+    "dv": 64
+  },
+  "heads_per_source_layer": 64,
+  "state_entries_per_source_layer": 524288,
+  "note": "Exact arithmetic on synthetic inputs, no model load. Same update order as the source: decay, then kv, then update, then read."
+}

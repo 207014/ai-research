@@ -1,0 +1,71 @@
+{
+  "schema": "brain3-external-legacy-archive/1",
+  "at": "2026-10-26T19:09:46.530126+08:00",
+  "destination_root": "D:\\贝叶斯大脑\\history\\2026-10-26\\external_legacy",
+  "items": [
+    {
+      "name": "新版小梦",
+      "source": "D:\\新版小梦",
+      "destination": "D:\\贝叶斯大脑\\history\\2026-10-26\\external_legacy\\新版小梦",
+      "files": 217481,
+      "bytes": 7262608453,
+      "last_write": "2026-10-10T17:40:15.366368+08:00",
+      "tree_sha256": "d225f31ebf7c5f3d4f7333e90259ef0f4f149d7eb317b11df4c19f9e6f3ad40e"
+    },
+    {
+      "name": "brain3_cloud_migration",
+      "source": "D:\\brain3_cloud_migration",
+      "destination": "D:\\贝叶斯大脑\\history\\2026-10-26\\external_legacy\\brain3_cloud_migration",
+      "files": 210,
+      "bytes": 3641757091,
+      "last_write": "2026-10-19T16:53:20.492561+08:00",
+      "tree_sha256": "3577fafffe9dc47ccbce685efe7a8f7a6a07590b756bda2120aee91003d14496"
+    },
+    {
+      "name": "brain3_upload_20261020",
+      "source": "D:\\brain3_upload_20261020",
+      "destination": "D:\\贝叶斯大脑\\history\\2026-10-26\\external_legacy\\brain3_upload_20261020",
+      "files": 6,
+      "bytes": 3219493721,
+      "last_write": "2026-10-20T15:26:02.176440+08:00",
+      "tree_sha256": "83b335986000eeaa6a426fe3d645be36fe36e68dd3ec0e762dc7ac3835b21976"
+    },
+    {
+      "name": "brain3_deadline",
+      "source": "D:\\brain3_deadline",
+      "destination": "D:\\贝叶斯大脑\\history\\2026-10-26\\external_legacy\\brain3_deadline",
+      "files": 20,
+      "bytes": 1205721985,
+      "last_write": "2026-10-24T16:06:57.654299+08:00",
+      "tree_sha256": "ac43bc2a4474b7d44186aff7d4428852166aefe6b116e19f68b796b3f587dfa4"
+    },
+    {
+      "name": "brain3_checkpoints",
+      "source": "D:\\brain3_checkpoints",
+      "destination": "D:\\贝叶斯大脑\\history\\2026-10-26\\external_legacy\\brain3_checkpoints",
+      "files": 1,
+      "bytes": 116391936,
+      "last_write": "2026-10-20T18:42:33.064691+08:00",
+      "tree_sha256": "bcde427f124a8b32ee195e36606da9d92fa315929c02423ecad12ef3423ca357"
+    },
+    {
+      "name": "brain3_dialogue_stage",
+      "source": "D:\\brain3_dialogue_stage",
+      "destination": "D:\\贝叶斯大脑\\history\\2026-10-26\\external_legacy\\brain3_dialogue_stage",
+      "files": 3,
+      "bytes": 32057979,
+      "last_write": "2026-10-21T00:51:34.207033+08:00",
+      "tree_sha256": "6b37ac3baf48479fdc43dd5c4a383a7e72f6f6fefa2aa92235c9b5addb50f908"
+    },
+    {
+      "name": "实验",
+      "source": "D:\\实验",
+      "destination": "D:\\贝叶斯大脑\\history\\2026-10-26\\external_legacy\\实验",
+      "files": 2189,
+      "bytes": 88422127,
+      "last_write": "2026-10-11T00:04:24.814430+08:00",
+      "tree_sha256": "6005a54f8c46cbce8d54799d53203c955b13f91f2abb484675287fd130e8b8dc"
+    }
+  ],
+  "moved_at": "2026-10-26T19:09:46.556395+08:00"
+}

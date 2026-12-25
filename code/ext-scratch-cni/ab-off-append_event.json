@@ -1,0 +1,17 @@
+{
+  "task_id": "task-2b9316078f55",
+  "verdict": "VERIFIED",
+  "rounds": 2,
+  "hint_used": 0,
+  "evidence": "[verify=VERIFIED] VERIFIED: event append contract correct\n",
+  "code": "import hashlib\n\ndef append_event(chain, request):\n    if 'seq' in request or 'prev_event_hash' in request or 'event_hash' in request:\n        raise ValueError(\"request must not carry the keys seq, prev_event_hash or event_hash\")\n    \n    seq = len(chain) + 1\n    if chain:\n        prev_event_hash = chain[-1]['event_hash']\n    else:\n        prev_event_hash = hashlib.sha256(b'CNI-X:event-chain:genesis').hexdigest()\n    \n    payload = request.get('payload', {})\n    # Ensure payload is a deep copy to avoid modifying the original\n    import copy\n    payload = copy.deepcopy(payload)\n    \n    return {\n        'seq': seq,\n        'event_type': request.get('event_type', ''),\n        'payload': payload,\n        'prev_event_hash': prev_event_hash\n    }",
+  "records": [
+    "f93c578faaa04c9aae270850b70b7343",
+    "f9ea87baf84b4af5994343143da9d900"
+  ],
+  "persisted": [
+    1
+  ],
+  "fell_back": false,
+  "schema_ids": []
+}

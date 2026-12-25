@@ -1,0 +1,9 @@
+{
+ "N": 40,
+ "d": 16,
+ "recovered": 40,
+ "func_err": 0.0,
+ "superposed_ripple": 0.0965920239686966,
+ "orthogonal_ripple": 0.0,
+ "orth_dims": 40
+}

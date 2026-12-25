@@ -1,0 +1,135 @@
+{
+  "id": "UNIFIED-CONDITIONAL-GATE-V1",
+  "frozenBeforeImplementation": true,
+  "date": "2026-11-28",
+  "revision": 22,
+  "revisionReason": "r16 was a valid-control REJECT. r17/r18/r19 produced control INVALIDs from ordinary random WAIT, an unreachable controlled symbol search, and an incorrect all-event-boundary assertion. r20 completed all five seeds but remained control INVALID because the content calibration made both hot candidates share the same RET output, while G10 measured >=1.44x speedup but a noisy two-point fit produced negative fixed overhead. r21 corrected the content active-pair protocol and nonnegative fixed-overhead estimate but produced a control INVALID from an object-field rename typo (fixedParallel versus parallelFixed). r22 changes no threshold, seed, candidate class, split, baseline, action/WAIT rule, probe, timing boundary, or mathematical parameter; it only fixes that metric field and authorizes exactly one r22 run in a separate _r22 namespace.",
+  "artifactNamespace": "_r22",
+  "purpose": "One joint acceptance run for the finite-WVPT corollary in spec §1.7; not an 通用智能 claim and not a collection of independently tuned subtasks.",
+  "taskClass": {
+    "alphabet": ["a", "b", "c", "d", "CALL", "RET"],
+    "visibleBoundaries": true,
+    "maxStates": 8,
+    "maxStackSymbols": 4,
+    "maxMacros": 16,
+    "candidateLibrary": "minimal seed plus 16 composite two-level stack scaffolds parameterized by inner/outer RET output labels, followed by deterministic bounded BFS using the §10.9 edit operations, capped at 128 unique canonical machines; each composite scaffold has q0/q1/q2/q3, 24 q0/S0 action rules and 16 WAIT toggle rules; the hidden program is drawn only from stack-ready composite scaffolds",
+    "world": "four objects, four positions, nine legal action codes including WAIT, visible-only observations, stochastic outcomes and marked waiting times",
+    "sources": ["PRETRAIN", "WORLD", "SELF", "REPLAY", "IDLE"],
+    "payload": "fixed-zero categorical payload; no learned softmax/ridge parameters in this acceptance class"
+  },
+  "implementationContract": {
+    "machineEncoding": {
+      "states": ["q0", "q1", "q2", "q3"],
+      "stackSymbols": ["S0", "S1"],
+      "internals": "key state|top|symbol|action -> {state,output}; symbol is a,b,c,d; action is 0..8",
+      "calls": "key state|top|action -> {state,push}",
+      "returns": "key state|top|action -> {state,output}",
+      "defaultInternalIdentity": "one bit; when true, a missing internal rule means state unchanged and output=symbol index",
+      "initialConfig": { "state": "q0", "stack": ["S0"] }
+    },
+    "seed": "q0/S0 with defaultInternalIdentity=true and no explicit rules",
+    "scaffolds": "16 stack scaffolds add q1/S1, q2/q3 clock states, two nested CALL rules and two matching RET rules with all 4x4 output pairs; at q0/S0, actions 1/2 output s, 3/4 output s+1, 5/6 output s+2, 7/8 output s+3 mod4; actions 1/2 use default identity and the other six actions use 24 explicit rules; WAIT toggles q0/S0<->q2/S0 and q1/S1<->q3/S1 for all four symbols using 16 explicit rules; each composite scaffold has codeBits=737",
+    "edits": [
+      "add q1, then q2, then q3 if absent",
+      "add S1 if absent",
+      "add one missing call rule with any legal target/push",
+      "add one missing return rule with any legal target/output",
+      "add one missing internal rule with any legal target/output"
+    ],
+    "enumeration": "BFS in deterministic edit order; state/stack labels are assigned by first addition; rule keys/values are sorted for canonical JSON; stop at 128 unique machines or queue exhaustion; assert exactly 16 stack-ready composite scaffolds",
+    "prior": "log w_h = -ln(2)*codeBits(h), normalized over the active library",
+    "codeBits": "4*(states+stackSymbols) + 16*(calls+internals+returns) + 8 + defaultInternalIdentity",
+    "runtimeAdmission": "start with seed; after at least one scored event, when predictive event NLL>ln2, admit up to 4 next code-ordered candidates, reserve 0.1 prior mass, distribute it by candidate prior, initialize each candidate by replaying the current visible task prefix, and pay each admitted machine codeBits plus log2(admitted count) search bits",
+    "payload": "FIXED_ZERO: no learned softmax bias; each WVPT candidate's explicit output rule plus fixed output noise is the complete categorical payload; no task-specific head",
+    "outputNoise": 0.1,
+    "admissionBatch": 4,
+    "readoutTopK": 2,
+    "scaffoldVariants": 16,
+    "compositeScaffoldCodeBits": 737,
+    "normalDataActions": "ordinary generated stack/world DATA streams use actions 1..8 only; WAIT action 0 is reserved for controlledWaitEvents and the explicit IDLE probe so q2/q3 clock states cannot invalidate later CALL/RET boundaries",
+    "controlledActionLayouts": "body=0 with object positions a=[0,1,2,3], b=[1,2,3,1], c=[3,2,2,2], d=[2,2,2,2]; assert observeSymbol equals the requested symbol",
+    "actionTablePretrain": "at q0/S0, cover all 4 symbols x 8 non-WAIT actions with 32 controlled repetitions each using controlledActionLayouts; reset world/config per trial; require top-1 action-table output recovery 32/32 on unseen outcome RNG streams",
+    "waitPretrain": "cover q0/S0 and q1/S1 x four symbols with 32 controlled WAIT repetitions each; WAIT rates are q0=.4, q1=.55, q2=.7, q3=.85 plus 0.1*(stackDepth-1)",
+    "visibleIds": "evidenceId=SHA256 of visible fields (streamId,taskId,eventIndex,symbol,action,outcome,wait,source,goal); streamId is generated only from public source/stream ordinal/task counters, never from hidden program or world seed; counterfactual markers and hidden seeds are audit-only",
+    "parallelBatchSizes": [8000, 16000],
+    "parallelWorkers": 8,
+    "parallelProtocol": "create persistent Workers once, send identical prebuilt hot-candidate tasks, wait ready, warm up untimed; for each batch size run five repeats; serial and parallel timing both cover submit-request-array through indexed sorted/reduced complete result; serial includes local map/kernel/sort/reduce, parallel includes postMessage/kernel/message collection/sort/reduce; cold create/compile/ready/terminate is reported separately",
+    "waitProbeDelta": 8,
+    "waitProbeDataTicks": 3,
+    "waitPrefixLengths": [0, 1, 2, 3, 5, 7],
+    "waitPrefixConfigs": ["q0/S0", "q1/S1", "q1/S1", "q1/S1", "q1/S1", "q0/S0"],
+    "waitPrefixAssertion": "sample machine configuration after exactly prefix lengths 0/1/2/3/5/7; do not assert all seven event-boundary configurations",
+    "contentProbe": "controlled calibration CALL,CALL,RET(output 0),DATA(a,action 3,outcome 1) triggers runtime admission; precheck an active composite-scaffold pair with different remote RET outputs and each posterior mass>=.01; A/B/C are independent forks and ledgers; eight independent tasks each reset config and emit CALL,CALL,RET with candidate output A, while B changes only RET output and C duplicates A; require deployed top-2 remote predictive KL>1e-12 and same-content KL=0; 27^8 is only pairwise motivation, not a global guarantee",
+    "computePriceNatsPerRowEvaluation": 0.000001,
+    "worldEvent": "visible record (streamId,taskId,eventIndex,symbol,action,outcome,wait,source,goal); hidden truth and truthDistribution are audit-only; action 0 WAIT scores waiting time and may toggle q2/q3 by explicit rule but never scores body position as categorical outcome; CALL/RET and actions 1..8 score outcomes; evidenceId deduplicates visible content while (streamId,taskId,eventIndex) detects conflicting overwrite",
+    "hiddenProgram": "drawn only from the 16 composite scaffolds that execute CALL,CALL,RET,RET from q0/S0 back to q0/S0"
+  },
+  "singleModel": {
+    "state": "S_t=(W_t,B_t,C_t), C_t=(H_t,posterior,exact_history,index,clock,cursors,optimizer,RNG)",
+    "objective": "spec §1.2/§10.6 free energy with one-time model code and per-event physical maintenance/compute prices",
+    "candidateGeneration": "surprise-triggered edit neighbors with positive prior mass and log2(search count) price",
+    "update": "exact finite-candidate Bayes/MDL update of program weights and machine configurations; fixed-zero payload has no optimization step",
+    "readout": "posterior predictive over programs and payloads; deployment readout evaluates only the two stored hot candidates while full posterior remains exact externally",
+    "memory": "append-only exact history; literal index and per-source cursors; no history deletion",
+    "actions": "external world action and internal compute activation share the decision interface but use their correct transition kernels"
+  },
+  "splits": {
+    "train": "existing 30 depth-1 plus 16 depth-2 stack tasks, plus controlled 4x8x32 action-table pretrain and 2x4x32 WAIT pretrain",
+    "compositionTrain": "16 depth-2 tasks with dataTicks=4; their ordered data-symbol sequences are sealed as seen",
+    "baselineSelection": "independent heldout split used only to choose the strongest fixed G1/G6 baseline",
+    "validation": "new bindings and surface symbols with seen components; used for MDL/growth, action-table 32/32 recovery, and probe-identifiability prechecks only",
+    "compositionTest": "16 depth-2 tasks selected from a 256-task pool whose ordered data-symbol sequences are absent from compositionTrain; the CALL/RET boundary pattern and both RET outputs are seen, while data ordering is unseen",
+    "interventionTest": "same pre-action state with all nine legal actions; goal independently uniform among the three non-body positions; 256 paired trials on an unseen world seed",
+    "retentionTest": "old-domain heldout after new-domain learning",
+    "realWorldTest": "unseen world seed; opened once after all thresholds and code are frozen"
+  },
+  "baselines": {
+    "G1StrongestFixedPool": [
+      "independent symbol/action outcome tables with exponential waiting marginals",
+      "independent observation-only (action=0) symbol outcome tables with exponential waiting marginals"
+    ],
+    "G2Control": "wrong CALL/RET composition law",
+    "G3Controls": ["independent symbol-only observation baseline", "uniform random over all nine legal actions including WAIT"],
+    "G8Ablation": "same seed and payload with runtime structure admission disabled"
+  },
+  "gates": {
+    "G1LearningGeneralization": "heldout full-posterior NLL lower than strongest fixed baseline by at least 0.02 nats/event with one-sided 95% lower bound >0; sample budget is a hard premise and sparse readout compute is evaluated separately in G6",
+    "G2Composition": "unseen ordered-combination accuracy >=0.85 and KL <=0.05; wrong-law control at least 0.20 lower; 0.85 is below the 0.90 Bayes ceiling implied by 10% output noise",
+    "G3Intervention": "action-table top-1 output recovery 32/32; model NLL at least 0.05 below observation-only baseline; 256 paired model-minus-random success differences bounded in [-1,1], empirical gain>=0.285 and one-sided 95% Hoeffding lower bound>=0.20; population oracle gain is .9-2/9=.677778",
+    "G4ContinualRetention": "old-domain CE increase <=0.02 after new-domain learning; replay benefit interpreted only as approximate optimization/recovery",
+    "G5Memory": "exact literal recall 1.000 on sealed probes; no finite-window truncation; content-index precision/recall reported",
+    "G6ComputeMemory": "full posterior remains exact externally; top-2 ranking is maintained and charged during posterior update, while readout evaluates only the two stored hot candidates; the compute control is the same model's full-active readout on the same test fork; within 0.01 outcome CE, top-2 must reduce measured row evaluations by at least 20% and hot serialized state including machine references must not exceed full-active state",
+    "G7FullHistoryContinuous": "composite-scaffold posterior mass>=.99 before WAIT probes; all six prefix wait-density KL>1e-12 and exact one-step Bayes update error<=1e-12; content precheck finds two runtime-admitted active composite candidates with different remote RET outputs and each mass>=.01; independent A/B/C forks and ledgers; eight task CALL/CALL/RET histories; deployed top-2 remote predictive KL>1e-12 and same-content KL=0; no admission during WAIT, exactly one record per WAIT, direct vs interrupted resume bit-identical",
+    "G8Growth": "Bayes marginal-evidence口径: compare total validation prequential NLL plus declared physical compute cost between growth and no-growth forks; candidate machine-code priors are already inside the exact posterior and are reported as admittedCodeBits but not charged again; the same continuation must leave growth future NLL no worse than no-growth by more than 1e-12",
+    "G9Evidence": "zero future leakage; exact source accounting; duplicate records preserved but not counted as independent evidence; conflict fail-closed; evidenceId and streamId satisfy the visible-only contract with no hidden seed or counterfactual marker",
+    "G10Parallel": "persistent 8 Workers with untimed warmup; batches 8000 and 16000, five repeats each; identical submit-to-indexed-reduced-result boundary and pure kernel; fit T_serial=B*c_s and T_parallel=O_raw+B*c_p, report O_raw and constrain O=max(0,O_raw); require c_s>1.2*c_p; at B=16000 require B>=ceil(1.2*O/(c_s-1.2*c_p)) when O>0, or B>=0 when O=0, plus measured speedup>=1.2, and per-request outcome/wait-density error<=1e-12; cold startup/compile/ready/terminate reported separately"
+  },
+  "statistics": {
+    "familyError": "0.05 for the inferential G1 task-mean bound across 5 seeds and 10 gate slots; G2-G10 are fixed finite-population measurements with no sampling extrapolation except the predeclared G3 paired bound",
+    "identificationSample": "B=0.2, d=0.02, K=1, eta=0.001; N >= ceil(2*B^2/d^2*log(2/eta)) = 1521 independent tasks; frozen test uses 2000 tasks",
+    "pairedNll": "same observations for candidate and baseline; per-task mean NLL difference clipped to [-0.2,0.2], one-sided Hoeffding bound with eta=0.001; clipping toward zero is conservative for the sign test",
+    "interventionPaired": "n=256, B=1, delta=0.05; radius=sqrt(log(2/delta)/(2n))=0.08486; require empirical gain>=0.285 and lower bound>=0.20",
+    "computeRepeats": 5,
+    "parallelBatchSizes": [8000, 16000],
+    "seeds": [11, 23, 37, 51, 73],
+    "singleAuthorityRun": true,
+    "noPostResultChanges": "no threshold, candidate class, split, baseline, seed, probe rule, timing boundary, or parameter changes after the run starts"
+  },
+  "decision": {
+    "ACCEPT": "all G1-G10 PASS and all §1.7 premises valid",
+    "REJECT": "any capability gate FAIL",
+    "INVALID": "any theoretical premise, probe-identifiability precondition, leakage/control invariant, or runtime control fails",
+    "PENDING": "only allowed before the authority run; not a post-result escape"
+  },
+  "artifacts": [
+    "source and binary SHA256",
+    "frozen candidate library and prior",
+    "train/validation/test manifests and data seals",
+    "action-table and WAIT coverage counts",
+    "exact/replay/source-index sidecars and checkpoints",
+    "per-gate raw counts, confidence bounds, operations, memory, wall-clock and fingerprints",
+    "cold startup and two-batch steady-state timing breakdown",
+    "single decision record"
+  ],
+  "boundary": "Finite WVPT/visible-boundary/exact-enumeration/fixed-zero-payload class only. Passing would establish the §1.7 finite-class corollary end to end; it would not prove natural-language semantics, unbounded grammar emergence, general nonconvex optimization, G2/G7 beyond the declared probes, digital life, or 通用智能."
+}

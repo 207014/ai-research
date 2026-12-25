@@ -1,0 +1,11 @@
+{
+  "question": "How much of the source's per-token compute is knowledge (experts) versus transformation?",
+  "active_experts_per_token": 8,
+  "knowledge_params_per_token": 1132462080,
+  "transform_params_per_token": 1621360640,
+  "total_params_per_token": 2753822720,
+  "knowledge_share": 0.4112327463112803,
+  "transform_share": 0.5887672536887196,
+  "compute_if_knowledge_fully_externalised": 0.5887672536887196,
+  "note": "Per-token multiply-accumulate counts from the extracted weight shapes: routed experts counted at 8 of 256 active, shared expert always active, mixer and hyper-connection matrices always active. Externalising knowledge to sparse memory removes the expert matmuls but not the transformation, so this share is the ceiling on compute saved by externalisation alone."
+}

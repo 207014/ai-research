@@ -1,0 +1,50 @@
+{
+ "protocol": "CNO-LESSON2-THEORY",
+ "version": 1,
+ "n_eff_formula": "1/(1-beta)",
+ "n_eff": {
+  "0.9": 10,
+  "0.99": 100,
+  "0.999": 1000
+ },
+ "loss_by_n": [
+  {
+   "n": 2,
+   "loss": 0.592811
+  },
+  {
+   "n": 3,
+   "loss": 0.567624
+  },
+  {
+   "n": 4,
+   "loss": 0.551
+  },
+  {
+   "n": 8,
+   "loss": 0.517313
+  },
+  {
+   "n": 16,
+   "loss": 0.502617
+  },
+  {
+   "n": 64,
+   "loss": 0.500402
+  },
+  {
+   "n": 100,
+   "loss": 0.500402
+  }
+ ],
+ "F_w4": 0.5509995010909378,
+ "perfect": 0.5004024235381879,
+ "prediction": {
+  "with_agreement_trace": "loss -> 0.5004 (deficit closed)",
+  "window_w4": "loss -> 0.5510"
+ },
+ "criterion": {
+  "loss_max": 0.515,
+  "vs_window": "<= F_w4 - 0.03"
+ }
+}

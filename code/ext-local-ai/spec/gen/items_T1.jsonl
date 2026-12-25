@@ -1,0 +1,50 @@
+{"prompt": "◇=a ◆=b ★=s ▽=w ★=", "expect": "s", "candidates": ["a", "b", "s", "w"], "k": 4, "id": "T1-001", "test": "T1"}
+{"prompt": "△=p ◇=c ▲=f □=t ▲=", "expect": "f", "candidates": ["p", "c", "f", "t"], "k": 4, "id": "T1-002", "test": "T1"}
+{"prompt": "◇=z ☆=m ●=b ◇=", "expect": "z", "candidates": ["z", "m", "b"], "k": 3, "id": "T1-003", "test": "T1"}
+{"prompt": "□=q ★=z ○=r □=", "expect": "q", "candidates": ["q", "z", "r"], "k": 3, "id": "T1-004", "test": "T1"}
+{"prompt": "△=i □=y ■=l ■=", "expect": "l", "candidates": ["i", "y", "l"], "k": 3, "id": "T1-005", "test": "T1"}
+{"prompt": "□=b ★=m ■=p ▽=v ■=", "expect": "p", "candidates": ["b", "m", "p", "v"], "k": 4, "id": "T1-006", "test": "T1"}
+{"prompt": "▲=k □=u ☆=i ◆=f ▲=", "expect": "k", "candidates": ["k", "u", "i", "f"], "k": 4, "id": "T1-007", "test": "T1"}
+{"prompt": "☆=n △=o ★=i △=", "expect": "o", "candidates": ["n", "o", "i"], "k": 3, "id": "T1-008", "test": "T1"}
+{"prompt": "▽=i ▲=w □=x ★=y ▽=", "expect": "i", "candidates": ["i", "w", "x", "y"], "k": 4, "id": "T1-009", "test": "T1"}
+{"prompt": "★=y ■=m ▽=n ▽=", "expect": "n", "candidates": ["y", "m", "n"], "k": 3, "id": "T1-010", "test": "T1"}
+{"prompt": "▲=t ★=k ●=l ▲=", "expect": "t", "candidates": ["t", "k", "l"], "k": 3, "id": "T1-011", "test": "T1"}
+{"prompt": "◆=v □=c ▲=m □=", "expect": "c", "candidates": ["v", "c", "m"], "k": 3, "id": "T1-012", "test": "T1"}
+{"prompt": "△=k ◇=v ■=x ★=w △=", "expect": "k", "candidates": ["k", "v", "x", "w"], "k": 4, "id": "T1-013", "test": "T1"}
+{"prompt": "☆=i ▽=c ▲=z ●=p ▽=", "expect": "c", "candidates": ["i", "c", "z", "p"], "k": 4, "id": "T1-014", "test": "T1"}
+{"prompt": "□=m △=y ▽=z ◆=d □=", "expect": "m", "candidates": ["m", "y", "z", "d"], "k": 4, "id": "T1-015", "test": "T1"}
+{"prompt": "★=n □=p ●=u ★=", "expect": "n", "candidates": ["n", "p", "u"], "k": 3, "id": "T1-016", "test": "T1"}
+{"prompt": "△=p ▲=b ◇=f ●=k △=", "expect": "p", "candidates": ["p", "b", "f", "k"], "k": 4, "id": "T1-017", "test": "T1"}
+{"prompt": "☆=q △=h ●=a ☆=", "expect": "q", "candidates": ["q", "h", "a"], "k": 3, "id": "T1-018", "test": "T1"}
+{"prompt": "□=n ☆=z ■=r ■=", "expect": "r", "candidates": ["n", "z", "r"], "k": 3, "id": "T1-019", "test": "T1"}
+{"prompt": "◆=f ◇=d △=o ▽=x ◆=", "expect": "f", "candidates": ["f", "d", "o", "x"], "k": 4, "id": "T1-020", "test": "T1"}
+{"prompt": "◇=v □=d ■=y △=c △=", "expect": "c", "candidates": ["v", "d", "y", "c"], "k": 4, "id": "T1-021", "test": "T1"}
+{"prompt": "○=f ☆=m △=q ☆=", "expect": "m", "candidates": ["f", "m", "q"], "k": 3, "id": "T1-022", "test": "T1"}
+{"prompt": "□=n ●=q ◇=b ◇=", "expect": "b", "candidates": ["n", "q", "b"], "k": 3, "id": "T1-023", "test": "T1"}
+{"prompt": "▽=s ◇=y ■=e ◆=b ◆=", "expect": "b", "candidates": ["s", "y", "e", "b"], "k": 4, "id": "T1-024", "test": "T1"}
+{"prompt": "△=s ◇=q ○=f ◇=", "expect": "q", "candidates": ["s", "q", "f"], "k": 3, "id": "T1-025", "test": "T1"}
+{"prompt": "■=q △=y ▽=l ▽=", "expect": "l", "candidates": ["q", "y", "l"], "k": 3, "id": "T1-026", "test": "T1"}
+{"prompt": "▽=h △=d ★=u ■=y △=", "expect": "d", "candidates": ["h", "d", "u", "y"], "k": 4, "id": "T1-027", "test": "T1"}
+{"prompt": "◇=a ☆=m ◆=n △=d ◆=", "expect": "n", "candidates": ["a", "m", "n", "d"], "k": 4, "id": "T1-028", "test": "T1"}
+{"prompt": "◇=e ◆=p ★=z ★=", "expect": "z", "candidates": ["e", "p", "z"], "k": 3, "id": "T1-029", "test": "T1"}
+{"prompt": "◆=z □=d ●=t ☆=n ☆=", "expect": "n", "candidates": ["z", "d", "t", "n"], "k": 4, "id": "T1-030", "test": "T1"}
+{"prompt": "☆=t ▽=o □=y □=", "expect": "y", "candidates": ["t", "o", "y"], "k": 3, "id": "T1-031", "test": "T1"}
+{"prompt": "□=u ●=z ◆=g ■=e □=", "expect": "u", "candidates": ["u", "z", "g", "e"], "k": 4, "id": "T1-032", "test": "T1"}
+{"prompt": "◇=h ●=m □=n ◇=", "expect": "h", "candidates": ["h", "m", "n"], "k": 3, "id": "T1-033", "test": "T1"}
+{"prompt": "■=l ●=y △=x △=", "expect": "x", "candidates": ["l", "y", "x"], "k": 3, "id": "T1-034", "test": "T1"}
+{"prompt": "◇=i ★=v ▽=z ◆=p ★=", "expect": "v", "candidates": ["i", "v", "z", "p"], "k": 4, "id": "T1-035", "test": "T1"}
+{"prompt": "☆=h ■=g ◇=p ■=", "expect": "g", "candidates": ["h", "g", "p"], "k": 3, "id": "T1-036", "test": "T1"}
+{"prompt": "☆=a ●=t ○=x ◆=b ●=", "expect": "t", "candidates": ["a", "t", "x", "b"], "k": 4, "id": "T1-037", "test": "T1"}
+{"prompt": "★=r ■=t ●=l ●=", "expect": "l", "candidates": ["r", "t", "l"], "k": 3, "id": "T1-038", "test": "T1"}
+{"prompt": "□=q ●=j ◆=e ☆=a ●=", "expect": "j", "candidates": ["q", "j", "e", "a"], "k": 4, "id": "T1-039", "test": "T1"}
+{"prompt": "○=w ★=p □=x ●=d ★=", "expect": "p", "candidates": ["w", "p", "x", "d"], "k": 4, "id": "T1-040", "test": "T1"}
+{"prompt": "◆=i ●=c □=d △=j △=", "expect": "j", "candidates": ["i", "c", "d", "j"], "k": 4, "id": "T1-041", "test": "T1"}
+{"prompt": "△=w ●=z ▽=b ■=s ■=", "expect": "s", "candidates": ["w", "z", "b", "s"], "k": 4, "id": "T1-042", "test": "T1"}
+{"prompt": "■=a △=s ○=z ■=", "expect": "a", "candidates": ["a", "s", "z"], "k": 3, "id": "T1-043", "test": "T1"}
+{"prompt": "◆=u ■=q ○=y ■=", "expect": "q", "candidates": ["u", "q", "y"], "k": 3, "id": "T1-044", "test": "T1"}
+{"prompt": "▲=z ○=a ▽=w ▽=", "expect": "w", "candidates": ["z", "a", "w"], "k": 3, "id": "T1-045", "test": "T1"}
+{"prompt": "□=i ■=q ▽=h ○=u □=", "expect": "i", "candidates": ["i", "q", "h", "u"], "k": 4, "id": "T1-046", "test": "T1"}
+{"prompt": "●=m ☆=k △=x △=", "expect": "x", "candidates": ["m", "k", "x"], "k": 3, "id": "T1-047", "test": "T1"}
+{"prompt": "★=v ●=p △=a □=f △=", "expect": "a", "candidates": ["v", "p", "a", "f"], "k": 4, "id": "T1-048", "test": "T1"}
+{"prompt": "▽=y △=q ■=r ■=", "expect": "r", "candidates": ["y", "q", "r"], "k": 3, "id": "T1-049", "test": "T1"}
+{"prompt": "△=n ◇=v ●=o ◇=", "expect": "v", "candidates": ["n", "v", "o"], "k": 3, "id": "T1-050", "test": "T1"}

@@ -1,0 +1,118 @@
+{
+  "gate": "A124_HEX7_D6_full_signed_mechanical_relevance",
+  "scope": "exact static D6/rigidity algebra only; no feedback/morphology/division/training/scan",
+  "sector_dimensions": {
+    "m1_structure_complex": 3,
+    "m2_structure_complex_with_center": 4,
+    "m3_structure_real": 3,
+    "mechanical_image_rank_each": 2
+  },
+  "maps": {
+    "m1": [
+      [
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "3/8 + sqrt(3)*I/8",
+        "9/8 + 3*sqrt(3)*I/8",
+        "-sqrt(3)/4 + 3*I/4"
+      ]
+    ],
+    "m2": [
+      [
+        "1",
+        "0",
+        "0",
+        "1"
+      ],
+      [
+        "1/8 + sqrt(3)*I/8",
+        "3/8 + 3*sqrt(3)*I/8",
+        "-3*sqrt(3)/4 + 3*I/4",
+        "0"
+      ]
+    ],
+    "m3": [
+      [
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "-sqrt(3)"
+      ]
+    ]
+  },
+  "mechanically_invisible_kernels": {
+    "m1": [
+      "0",
+      "-2*I/3",
+      "1"
+    ],
+    "m2": [
+      [
+        "0",
+        "-2*I",
+        "1",
+        "0"
+      ],
+      [
+        "1",
+        "-1/3",
+        "0",
+        "-1"
+      ]
+    ],
+    "m3": [
+      "0",
+      "1",
+      "0"
+    ]
+  },
+  "rigidity": {
+    "rank": 11,
+    "self_stress_dimension": 1,
+    "self_stress_spokes_then_rims": [
+      "-1",
+      "-1",
+      "-1",
+      "-1",
+      "-1",
+      "-1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1",
+      "1"
+    ],
+    "fourier_orbit_sums": {
+      "m1": "0",
+      "m2": "0",
+      "m3": "0"
+    },
+    "consequence": "m>0 nonzero edge tension cannot be the unique m0 self-stress; it produces non-rigid force/strain"
+  },
+  "checks": {
+    "rigidity_rank_11": true,
+    "only_one_self_stress": true,
+    "self_stress_is_uniform_m0": true,
+    "m1_rank_2": true,
+    "m1_kernel_dimension_1": true,
+    "m1_kernel_generator_exact": true,
+    "m2_boundary_rank_2": true,
+    "m2_full_rank_2": true,
+    "m2_full_kernel_dimension_2": true,
+    "m2_shear_kernel_exact": true,
+    "m2_center_boundary_cancel_kernel_exact": true,
+    "m3_rank_2": true,
+    "m3_kernel_dimension_1": true,
+    "m3_tangential_kernel_exact": true,
+    "all_m_gt_0_fourier_orbit_sums_zero": true
+  },
+  "passed": true
+}

@@ -1,0 +1,27 @@
+{
+  "date": "2026-10-04_forensic",
+  "dispute": "评审称 d6a7568 不是一次 gate（账本==父账本，无新运行痕迹）",
+  "evidence_parent_vs_head": {
+    "parent_e61c76a": "13 rows, 23:52:29-00:00:47",
+    "head_d6a7568": "13 rows, 00:38:10-00:46:31",
+    "method": "git show 加引号 rev 取两版 db（此前一次比较漏引号，cmd 把 ^ 吃掉，比了自己和自己——已承认作废）",
+    "conclusion": "时间戳完全不同．重 gate 真实发生（两次 halves，约 45 分钟后）"
+  },
+  "reviewer_claims": {
+    "timestamps_23:04-23:13": "FALSE——两个版本里一次都没出现",
+    "same_13_rows_same_seconds": "FALSE——同结构（名单不变正是门禁结论），不同时间",
+    "report_diff_1_line": "TRUE但无罪——同结果同名单的 JSON diff 本来就只差 gate 描述串",
+    "db_grew_no_new_rows": "FALSE——13 旧行删、13 新行进（byte 增长是 SQLite freelist 未 vacuum）",
+    "26row_state_nowhere": "TRUE但预期内——中间态只活在工作区（设计如此）；轮次间隙 2239s 可重算（父 max 00:00:47 → 首新行 00:38:10）"
+  },
+  "my_admitted_errors": [
+    "一次取证漏引号导致自比，已作废并重做（本次）",
+    "04:52 翻转后，又汇报了几次旧失败像现状（tzimport 幻觉代码等）——那些失败真实发生过（账本行行在），错的是时态，不是事实",
+    "fireteacher 绕过 FAILED 门喂了 VERIFIED 输入，产出空洞教训 fact 1011——已删除（本轮），教训：harness 脚本也要走门禁"
+  ],
+  "solved_mysteries": {
+    "10:14_fencing": "我自己的千量级回归跑（fence-1000.json），对上 47d1421 提交时间；fence-reg.json mtime 04:56 对上更早那行——两处皆有主，无幽灵",
+    "fact_1011": "输入真 VERIFIED（task1.json 当时确实已过）→教师读对了，是我喂错了；已删"
+  },
+  "canonical_final": "04:52:13 VERIFIED（P1c 脚手架＋tz＋float＋归一送达＋带码，六件齐）；verdict-ceiling-broken.json 有效；此后无 canonical 运行（账本无新行）"
+}

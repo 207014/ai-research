@@ -1,0 +1,128 @@
+{
+ "n": 8,
+ "end_hit": 0,
+ "concept_pos_hit": 2,
+ "elapsed_s": 20.7,
+ "trials": [
+  {
+   "sent": "但如果症状很重、持续时间长，或者出现高烧不退、呼吸费力这些情况，就得去看医生，因为可能不是普通感冒",
+   "concept": "医生",
+   "answer": "诊断和治疗疾病",
+   "concept_pos": 25,
+   "read_at_concept": [
+    "<pad>",
+    0.0
+   ],
+   "read_at_end": [
+    "<pad>",
+    0.0
+   ],
+   "end_hit": null
+  },
+  {
+   "sent": "所以养骨头期间，医生要求固定住、别乱动，就是为了给这个修补过程留个安稳的环境",
+   "concept": "医生",
+   "answer": "诊断和治疗疾病",
+   "concept_pos": 5,
+   "read_at_concept": [
+    "<pad>",
+    0.0
+   ],
+   "read_at_end": [
+    "<pad>",
+    0.0
+   ],
+   "end_hit": null
+  },
+  {
+   "sent": "中国版图很宽，其实跨了好几个时区，但为了全国统一方便，都用北京时间",
+   "concept": "中国",
+   "answer": "北京",
+   "concept_pos": 0,
+   "read_at_concept": [
+    "北京",
+    19.6434
+   ],
+   "read_at_end": [
+    "<pad>",
+    0.0
+   ],
+   "end_hit": false
+  },
+  {
+   "sent": "白天太阳把沙子晒得滚烫，沙子不像水那样能存住热量，吸热快，放热也快",
+   "concept": "沙子",
+   "answer": "玻璃",
+   "concept_pos": 3,
+   "read_at_concept": [
+    "<pad>",
+    0.0
+   ],
+   "read_at_end": [
+    "<pad>",
+    0.0
+   ],
+   "end_hit": false
+  },
+  {
+   "sent": "火山喷发，是地球内部的热和压力从薄弱的地方冲出来了",
+   "concept": "火山喷发",
+   "answer": "酸雨形成",
+   "concept_pos": 1,
+   "read_at_concept": [
+    "酸",
+    19.6434
+   ],
+   "read_at_end": [
+    "<pad>",
+    0.0
+   ],
+   "end_hit": null
+  },
+  {
+   "sent": "在纸普及之前，中国人写字主要用竹简和木牍，或者丝帛",
+   "concept": "中国",
+   "answer": "北京",
+   "concept_pos": 5,
+   "read_at_concept": [
+    "<pad>",
+    0.0
+   ],
+   "read_at_end": [
+    "<pad>",
+    0.0
+   ],
+   "end_hit": false
+  },
+  {
+   "sent": "丝绸之路不是一条路，而是连接中国和欧亚大陆西部的一批商道",
+   "concept": "中国",
+   "answer": "北京",
+   "concept_pos": 7,
+   "read_at_concept": [
+    "<pad>",
+    0.0
+   ],
+   "read_at_end": [
+    "<pad>",
+    0.0
+   ],
+   "end_hit": false
+  },
+  {
+   "sent": "中国这边主要输出丝绸、瓷器，西域那边传来葡萄、石榴、胡桃、良马，还有音乐和宗教",
+   "concept": "中国",
+   "answer": "北京",
+   "concept_pos": 0,
+   "read_at_concept": [
+    "北京",
+    19.6434
+   ],
+   "read_at_end": [
+    "<pad>",
+    0.0
+   ],
+   "end_hit": false
+  }
+ ]
+}

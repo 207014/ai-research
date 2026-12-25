@@ -1,0 +1,19 @@
+{
+  "device": "privateuseone:0",
+  "control_rows": 83200,
+  "shapes": {
+    "hc_ffn": [
+      260,
+      8192
+    ],
+    "hc_attn": [
+      260,
+      8192
+    ]
+  },
+  "rank50": 585,
+  "rank90": 1640,
+  "rank99": 2000,
+  "interpretation": "秩~256=共享枢纽(owner例证实,HC可压缩);秩~行数=各层独立无共享枢纽",
+  "top_eigenvalue_frac": 0.016217016117659258
+}

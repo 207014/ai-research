@@ -1,0 +1,35 @@
+{
+  "schema": "v5-neuron-functional-validation/1",
+  "date": "2026-10-29",
+  "protocol": "docs/NEURON_FUNCTIONAL_VALIDATION_PROTOCOL.md",
+  "command": "python -X utf8 tools/v5_neuron_functional_validation.py",
+  "status": "failed",
+  "results": [
+    {"seed": 1, "on_top1": 0.125, "off_top1": 0.125,
+     "m_nonzero_fraction": 1.0, "coverage": 0.984375,
+     "readout_norm_p99": 0.13187572360038757, "all_pass": false},
+    {"seed": 2, "on_top1": 0.125, "off_top1": 0.125,
+     "m_nonzero_fraction": 1.0, "coverage": 0.984375,
+     "readout_norm_p99": 0.13510523736476898, "all_pass": false},
+    {"seed": 3, "on_top1": 0.125, "off_top1": 0.125,
+     "m_nonzero_fraction": 1.0, "coverage": 1.0,
+     "readout_norm_p99": 0.10698238015174866, "all_pass": false}
+  ],
+  "pass_count": 0,
+  "passed": false,
+  "observed": {
+    "on_off_identical_top1": true,
+    "both_chance": true,
+    "coverage_ok": true,
+    "m_nonzero_ok": true,
+    "readout_norm_far_below_bound": true
+  },
+  "interpretation": {
+    "mechanism": "not proven by this run",
+    "test_validity": "invalid precondition: frozen readout was not trained to discriminate before freezing; norm 0.11-0.13, near-uniform outputs",
+    "not_tuned": true,
+    "no_rerun": true
+  },
+  "theory_fix": "add warmup quality gate: readout top1 >= 0.90 before freezing; otherwise protocol invalid, not a mechanism failure",
+  "decision": "freeze as failed/invalid; do not tune lambda/lr/config; new protocol required before any rerun"
+}

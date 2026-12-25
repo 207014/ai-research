@@ -1,0 +1,187 @@
+{
+  "schema": 1,
+  "date": "2026-11-03",
+  "previous_head": "44b3959",
+  "branch": "main",
+  "validation": {
+    "scope": "atomic input, explicit finite-history projection, unchanged feedback channel, causal teacher/device law, actual continuation, recovery and affected prior guards",
+    "initial": {
+      "passed": 18,
+      "failed": 1,
+      "exit_code": 1,
+      "failure": "test incorrectly required proof-search-frontier instead of allowing other honest finite computation frontiers"
+    },
+    "focused_repair": {
+      "passed": 1,
+      "failed": 0,
+      "exit_code": 0
+    },
+    "deterministic_continuation_optimization": {
+      "passed": 2,
+      "failed": 0,
+      "exit_code": 0
+    },
+    "unique_affected_tests_covered": 19,
+    "full_suite_rerun": false,
+    "unaffected_evidence": "receipts/future_validation.json; only dependency-affected checks were rerun"
+  },
+  "actual_subject": {
+    "reinitialized": false,
+    "before_step": 3769,
+    "after_step": 3773,
+    "before_sequence": 7540,
+    "after_sequence": 7560,
+    "checkpoint": "work\\character_subject\\checkpoint_000000007560.json",
+    "checkpoint_sha256": "bfb322fd47fa7ba7c63797eb3320e403639d8e31356243aec68741fa93fb0efe",
+    "remaining_budget": "41752/5",
+    "new_lessons": [
+      {
+        "lesson": 3770,
+        "step": 3770,
+        "command_id": "7545:2aaf47e23e534e1a",
+        "input": 66,
+        "output": 19,
+        "correct_bits": 5,
+        "score": 0.25,
+        "exact": false,
+        "stage": "AB",
+        "exploring": true,
+        "selection": {
+          "birth_rate": 0.4,
+          "birth_sampled_channels": [
+            "write.bit.0",
+            "write.bit.1",
+            "write.bit.2",
+            "write.bit.3",
+            "write.bit.4",
+            "write.bit.5",
+            "write.bit.6",
+            "write.bit.7",
+            "write.present"
+          ],
+          "node_channels": [],
+          "policy": "birth"
+        },
+        "exploration": 0.4,
+        "recovered_from_checkpoint": true
+      },
+      {
+        "lesson": 3771,
+        "step": 3771,
+        "command_id": "7549:68b4982e3e1d1bb2",
+        "input": 65,
+        "output": 150,
+        "correct_bits": 2,
+        "score": -0.5,
+        "exact": false,
+        "stage": "AB",
+        "exploring": true,
+        "selection": {
+          "policy": "birth",
+          "birth_rate": 0.4,
+          "node_channels": [],
+          "birth_sampled_channels": [
+            "write.bit.0",
+            "write.bit.1",
+            "write.bit.2",
+            "write.bit.3",
+            "write.bit.4",
+            "write.bit.5",
+            "write.bit.6",
+            "write.bit.7",
+            "write.present"
+          ]
+        },
+        "exploration": 0.4,
+        "recovered_from_checkpoint": true
+      },
+      {
+        "lesson": 3772,
+        "step": 3772,
+        "command_id": "7553:d431e46ee8416bf1",
+        "input": 66,
+        "output": 66,
+        "correct_bits": 8,
+        "score": 1.0,
+        "exact": true,
+        "stage": "AB",
+        "exploring": false,
+        "selection": {
+          "policy": "birth",
+          "birth_rate": 0.4,
+          "node_channels": [],
+          "birth_sampled_channels": []
+        },
+        "exploration": 0.4,
+        "recovered_from_checkpoint": true
+      },
+      {
+        "lesson": 3773,
+        "step": 3773,
+        "command_id": "7558:08e7cbe713931c66",
+        "input": 65,
+        "output": 65,
+        "correct_bits": 8,
+        "score": 1.0,
+        "exact": true,
+        "stage": "AB",
+        "exploring": false,
+        "selection": {
+          "policy": "birth",
+          "birth_rate": 0.4,
+          "node_channels": [],
+          "birth_sampled_channels": []
+        },
+        "exploration": 0.4,
+        "recovered_from_checkpoint": true
+      }
+    ],
+    "pending": null,
+    "ungraded": 0,
+    "search_cursor": 4,
+    "rewrite_count": 0,
+    "nodes": 16,
+    "edges": 32,
+    "actual_certificate": {
+      "proof_kind": "causal-future-prefix-intervals/1",
+      "support": {
+        "lower": "1",
+        "model_tail": "0",
+        "status": "VALID",
+        "upper": "1"
+      },
+      "keep_bounds": [
+        "0",
+        "1"
+      ],
+      "rewrite_bounds": [
+        "0",
+        "1"
+      ],
+      "frontiers": [
+        {
+          "opportunity-frontier": 1
+        },
+        {
+          "opportunity-frontier": 1
+        }
+      ],
+      "strict_improvement": false
+    },
+    "first_training_process": "stopped after lesson 3770 and durable feedback, during pure certificate work; recovery logged that lesson without replay; final current implementation completed lessons 3771-3773"
+  },
+  "boundaries": [
+    "This explicitly finite teacher and passive-device model is not an arbitrary-world model.",
+    "Finite proof work may retain [0,1]; no unsupported permanent rewrite was accepted.",
+    "Four lessons and two exact normal actions do not demonstrate mastery, transfer, self evolution or 通用智能."
+  ],
+  "source_sha256": {
+    "mind_seed/future.py": "997acb3ffa4af0aa32d56682b33a081e144ec2ee523efa104b4973dd0648a788",
+    "mind_seed/gate.py": "3fc748ebad51b58bad465b1525b4bfa2819878f0ebd204ba398fcdc1e9d2e83c",
+    "mind_seed/machine.py": "5cb104db8a63f71b48c38af1135fb9a4d5e53a929e8733cf04146f27a32e85f2",
+    "mind_seed/organ.py": "3b29192291c0c0ab0bbc7a5c3327f3ad3fbf6be0d462d75c4e6f965e1f5d3f62",
+    "mind_seed/runtime.py": "204ef11ac1e68d1568da1f7d92851b8856de2d35c12c781457e7de7326aff0bd",
+    "scripts/teach.py": "f99762cb5b4557f0f8b84e8876644d61dcb7bd669000c7526ef0f5e844230509",
+    "tests/test_teaching.py": "40e87e2ac53c331fda5d90b61a5e0ed4bb7e1de01379d76cb9abe33fb7b17d9e"
+  }
+}

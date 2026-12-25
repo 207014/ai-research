@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "date": "2026-11-04",
+  "branch": "main",
+  "corrects": "receipts/teaching_round_20261104_0312.json and the 128-lesson STATUS wording",
+  "error": "The earlier diagnosis described D->'@' as a zero-score output and the 50% exact rate as absence of useful feedback.",
+  "arithmetic": {
+    "rule": "absent=-1; emitted=correct_bits/4-1",
+    "C_67_to_B_66": {"xor_bits": 1, "correct_bits": 7, "score": "3/4"},
+    "D_68_to_at_64": {"xor_bits": 1, "correct_bits": 7, "score": "3/4"},
+    "D_68_to_B_66": {"xor_bits": 2, "correct_bits": 6, "score": "1/2"},
+    "D_68_to_A_65": {"xor_bits": 2, "correct_bits": 6, "score": "1/2"},
+    "D_68_to_R_82": {"xor_bits": 4, "correct_bits": 4, "score": "0"},
+    "C_mean_score": "3/4",
+    "D_outputs": {"@": 18, "B": 8, "A": 5, "R": 1},
+    "D_mean_score": "0.625",
+    "overall_mean_score": "0.84375"
+  },
+  "implication": "The Core receives informative partial feedback and settles at local high scores: C->B is 0.75 and D mostly maps to '@' for 0.75. The 50% exact rate is not a zero score; it is a local optimum that never emits the target symbols C or D. The next test must separate exploration/credit assignment from representation or learning-rule limits.",
+  "source": "scripts/teach.py actual_score and the 128 ABCD rows recorded in receipts/teaching_round_20261104_0312.json"
+}

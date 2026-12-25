@@ -1,0 +1,26 @@
+{
+  "criterion": "per-token dense compute; memory footprint is not a constraint",
+  "life_s1_total_params": 170398444,
+  "life_s1_dense_params": 36180716,
+  "life_s1_pkm_values_read_per_token": 65536,
+  "source_active_params_per_token": 3000000000,
+  "source_total_params": 35000000000,
+  "configs": {
+    "life_s1_now(d512,8块)": {
+      "dense_params_per_token": 36180716,
+      "flops_per_token": 72361432,
+      "relative_to_source": 0.012060238666666667
+    },
+    "life(d2048,8块)": {
+      "dense_params_per_token": 578891456,
+      "flops_per_token": 1157782912,
+      "relative_to_source": 0.19296381866666668
+    },
+    "life(d2048,40块)": {
+      "dense_params_per_token": 2894457280,
+      "flops_per_token": 5788914560,
+      "relative_to_source": 0.9648190933333334
+    }
+  },
+  "note": "Dense projections scale as d^2; the source is already sparse (3B active of 35B), so a lossless life that mirrors every layer costs about the same compute as the source. Any compute saving must come from not mirroring computation that capability does not need, not from smaller memory."
+}

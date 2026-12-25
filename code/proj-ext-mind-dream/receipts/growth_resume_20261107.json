@@ -1,0 +1,384 @@
+{
+  "recorded_at": "2026-11-07T07:36:37.991744+00:00",
+  "status": "training_resumed",
+  "baseline_commit": "1675e49",
+  "batch_id": "presence-c1-batch-002",
+  "subject": "D:\\幻梦\\work\\character_subject",
+  "repairs": {
+    "invalid_proposal": "Parsing or executing an invalid learned proposal now continues the existing grammar and short-code paths; legal proposal priority and cursor unchanged.",
+    "archive": "encoding_capacity applies to stored Core encoding; DEFLATE decoded-format bound is compressed bytes * 1032; integrity checks retained.",
+    "source_continuation": "Explicit source transition preserves original course request, authorization, input table, identities, settled rows and budget; attempts stored separately."
+  },
+  "source_manifest": [
+    {
+      "path": "mind_seed/__init__.py",
+      "sha256": "ee8286d24817ecb5874a8bd410a57df6fff91e98e9bb309f4653f7fe6bbe6a8b"
+    },
+    {
+      "path": "mind_seed/checkpoint.py",
+      "sha256": "ac238098eb49a24ecc6c88ef5dfe1f98e9825519ef00998996d36103a2eda6c9"
+    },
+    {
+      "path": "mind_seed/cli.py",
+      "sha256": "96baf3e70b7f8f6cf7b3ea8b8e2a93b12d1336c96915189d973c6af56d5e1912"
+    },
+    {
+      "path": "mind_seed/core.py",
+      "sha256": "e9571e996ebd9f2393804858f09eb91068849233792639a8a89b0e3ccc32e628"
+    },
+    {
+      "path": "mind_seed/experience.py",
+      "sha256": "b7dcadf8596e30c4ea32437195aaa27e02abd2090454d749609e95106fa4ce39"
+    },
+    {
+      "path": "mind_seed/future.py",
+      "sha256": "e357b5e2d731a572aabe1cc6b74524a6fb7e98fe48fc7a28c60cc27b9b3c1a83"
+    },
+    {
+      "path": "mind_seed/gate.py",
+      "sha256": "2ab7efbce7b5016a84dd5f7a48b303af994281e50f0f3bcb032123462fad2e4e"
+    },
+    {
+      "path": "mind_seed/machine.py",
+      "sha256": "0ba8b223d2b570eeb4c67a1c04f7162e0bc3e8b1470129d1c200048cc2ea02ff"
+    },
+    {
+      "path": "mind_seed/organ.py",
+      "sha256": "f6a160a610bfbb9e162ececa5c58a176d7d4e14dd53c5153c9d3d2c7faa23d0d"
+    },
+    {
+      "path": "mind_seed/runtime.py",
+      "sha256": "a6dd5edf560a4aba1fecf26981a66f16f8b8c2d4705e93485816f14530b6db16"
+    },
+    {
+      "path": "mind_seed/schema.py",
+      "sha256": "49de15cff0dbd01d812a4c8c6b3d07a0dbf3f602c2716a1df9a841743ed9c5c2"
+    },
+    {
+      "path": "scripts/teach.py",
+      "sha256": "888e684693cc29a4bfda3baf13f07dd8667847aca7c347d877e0b9c34a243aed"
+    }
+  ],
+  "source_digest": "8f1bfc770b6dbf3f9ef7c45e04011d2a97c96f1f8bff693386a078709836addf",
+  "tests": [
+    {
+      "command": "python -X utf8 -m pytest tests/test_core_learning_paths.py -q",
+      "passed": 25,
+      "seconds": 0.4
+    },
+    {
+      "command": "python -X utf8 -m pytest -q tests/test_organism.py -k 'event_memory_reorganizes or packed_history or event_archive_rejects'",
+      "passed": 4,
+      "deselected": 19,
+      "seconds": 0.44
+    },
+    {
+      "command": "python -X utf8 -m pytest tests/test_presence_source_transition.py tests/test_teaching.py -q -k presence",
+      "passed": 21,
+      "deselected": 81,
+      "seconds": 18.85
+    }
+  ],
+  "test_evidence": "Subagent tool results reviewed; each affected group run once. No full-suite rerun.",
+  "failed_state_archive_readback": {
+    "source_state_digest": "2e4e8a1d56f2fee0115bbf0567bd4b10cc15b38e9a890e48db8ddc7e31a45efc",
+    "source_meta": {
+      "chain_digest": "ca15b914834fa1ef4935327568bc74903f3381b9b126810837cb60f6f70a9ea3",
+      "commit_id": 14621,
+      "payload_bytes": 9769573,
+      "payload_sha256": "223977b5af2b70ba9c0c5c362bac9439790cf645526d18808c029c7deae7a2fd",
+      "schema": 2,
+      "step": 15560,
+      "snapshot_commit_id": 14610,
+      "state_sha256": "2e4e8a1d56f2fee0115bbf0567bd4b10cc15b38e9a890e48db8ddc7e31a45efc"
+    },
+    "step": 5717,
+    "events": 20479,
+    "history_bytes": 8563473,
+    "core_bytes_before": 3122311,
+    "core_bytes_after_pack": 1454289,
+    "history_digest_before": "00ee74eacaaed023974822efa1bae3b401d80f74e16745e4ca80a315c4d1ec2e",
+    "history_digest_after": "00ee74eacaaed023974822efa1bae3b401d80f74e16745e4ca80a315c4d1ec2e",
+    "elapsed_seconds": 5.187141099944711,
+    "operation": "read-only clone pack/restore on exact failed durable state",
+    "formal_subject_written": false
+  },
+  "transition": {
+    "run_id": "presence-c1-002",
+    "contract_digest": "b33b7d421dfc82910be7626515e6289e72f19e40cc0bc08fc12c6aa7471e04fd",
+    "previous_digest": null,
+    "from_manifest": [
+      {
+        "path": "mind_seed/__init__.py",
+        "sha256": "ee8286d24817ecb5874a8bd410a57df6fff91e98e9bb309f4653f7fe6bbe6a8b"
+      },
+      {
+        "path": "mind_seed/checkpoint.py",
+        "sha256": "ac238098eb49a24ecc6c88ef5dfe1f98e9825519ef00998996d36103a2eda6c9"
+      },
+      {
+        "path": "mind_seed/cli.py",
+        "sha256": "96baf3e70b7f8f6cf7b3ea8b8e2a93b12d1336c96915189d973c6af56d5e1912"
+      },
+      {
+        "path": "mind_seed/core.py",
+        "sha256": "7a257d2101ae3d78b97ed9c6fbafe192dc669b4ac1e95758ab30b28245eabc41"
+      },
+      {
+        "path": "mind_seed/experience.py",
+        "sha256": "b7dcadf8596e30c4ea32437195aaa27e02abd2090454d749609e95106fa4ce39"
+      },
+      {
+        "path": "mind_seed/future.py",
+        "sha256": "e357b5e2d731a572aabe1cc6b74524a6fb7e98fe48fc7a28c60cc27b9b3c1a83"
+      },
+      {
+        "path": "mind_seed/gate.py",
+        "sha256": "2ab7efbce7b5016a84dd5f7a48b303af994281e50f0f3bcb032123462fad2e4e"
+      },
+      {
+        "path": "mind_seed/machine.py",
+        "sha256": "0ba8b223d2b570eeb4c67a1c04f7162e0bc3e8b1470129d1c200048cc2ea02ff"
+      },
+      {
+        "path": "mind_seed/organ.py",
+        "sha256": "f6a160a610bfbb9e162ececa5c58a176d7d4e14dd53c5153c9d3d2c7faa23d0d"
+      },
+      {
+        "path": "mind_seed/runtime.py",
+        "sha256": "a6dd5edf560a4aba1fecf26981a66f16f8b8c2d4705e93485816f14530b6db16"
+      },
+      {
+        "path": "mind_seed/schema.py",
+        "sha256": "49de15cff0dbd01d812a4c8c6b3d07a0dbf3f602c2716a1df9a841743ed9c5c2"
+      },
+      {
+        "path": "scripts/teach.py",
+        "sha256": "042883b6a9c69f7ae54a1e4c652614711fa300cf7750cdc2489436b959fbd99f"
+      }
+    ],
+    "from_digest": "737d5742202f15cd44e6cacbeeaa60de7c2f3de1cfc25b4d2d58a768023c9f17",
+    "to_manifest": [
+      {
+        "path": "mind_seed/__init__.py",
+        "sha256": "ee8286d24817ecb5874a8bd410a57df6fff91e98e9bb309f4653f7fe6bbe6a8b"
+      },
+      {
+        "path": "mind_seed/checkpoint.py",
+        "sha256": "ac238098eb49a24ecc6c88ef5dfe1f98e9825519ef00998996d36103a2eda6c9"
+      },
+      {
+        "path": "mind_seed/cli.py",
+        "sha256": "96baf3e70b7f8f6cf7b3ea8b8e2a93b12d1336c96915189d973c6af56d5e1912"
+      },
+      {
+        "path": "mind_seed/core.py",
+        "sha256": "e9571e996ebd9f2393804858f09eb91068849233792639a8a89b0e3ccc32e628"
+      },
+      {
+        "path": "mind_seed/experience.py",
+        "sha256": "b7dcadf8596e30c4ea32437195aaa27e02abd2090454d749609e95106fa4ce39"
+      },
+      {
+        "path": "mind_seed/future.py",
+        "sha256": "e357b5e2d731a572aabe1cc6b74524a6fb7e98fe48fc7a28c60cc27b9b3c1a83"
+      },
+      {
+        "path": "mind_seed/gate.py",
+        "sha256": "2ab7efbce7b5016a84dd5f7a48b303af994281e50f0f3bcb032123462fad2e4e"
+      },
+      {
+        "path": "mind_seed/machine.py",
+        "sha256": "0ba8b223d2b570eeb4c67a1c04f7162e0bc3e8b1470129d1c200048cc2ea02ff"
+      },
+      {
+        "path": "mind_seed/organ.py",
+        "sha256": "f6a160a610bfbb9e162ececa5c58a176d7d4e14dd53c5153c9d3d2c7faa23d0d"
+      },
+      {
+        "path": "mind_seed/runtime.py",
+        "sha256": "a6dd5edf560a4aba1fecf26981a66f16f8b8c2d4705e93485816f14530b6db16"
+      },
+      {
+        "path": "mind_seed/schema.py",
+        "sha256": "49de15cff0dbd01d812a4c8c6b3d07a0dbf3f602c2716a1df9a841743ed9c5c2"
+      },
+      {
+        "path": "scripts/teach.py",
+        "sha256": "888e684693cc29a4bfda3baf13f07dd8667847aca7c347d877e0b9c34a243aed"
+      }
+    ],
+    "to_digest": "8f1bfc770b6dbf3f9ef7c45e04011d2a97c96f1f8bff693386a078709836addf",
+    "reason": "修复无效学习提案提前返回及事件归档解压额度口径故障",
+    "authorization": "用户授权修复两处根因并续接原512次C1：原002/003两窗口各256次、resource_limit=2048、grant=0、trial_feedbacks=4；不追加第三窗口",
+    "boundary": {
+      "state_digest": "2e4e8a1d56f2fee0115bbf0567bd4b10cc15b38e9a890e48db8ddc7e31a45efc",
+      "commit_id": 14621,
+      "chain_digest": "ca15b914834fa1ef4935327568bc74903f3381b9b126810837cb60f6f70a9ea3",
+      "next_index": 229,
+      "current": {
+        "evaluation_id": "evaluation.presence.presence-c1-002.C1.229",
+        "index": 229,
+        "lesson_id": "presence.presence-c1-002.C1.229",
+        "stage": "receive"
+      },
+      "settled_prefix_digest": "191a81c6a000f2b4bf6cf081fddafbf799b91645d76a6d5d3b1bb2eefda86809",
+      "starting_budget": "6585345129/655360",
+      "remaining_budget": "12432814147/1310720"
+    }
+  },
+  "old_batch_files_sha256": {
+    "request.json": "8d7eb30d9c7ccdb4ecee21db3708e09006ec6d18a8dc59a8a141a637c973887f",
+    "failure.json": "0363498bb018669548dad597bac298b215ca9aac5073941ede703bc50f5c3f37",
+    "run_training.py": "ac906cedf46fb52648f14db7c6f72aa5640fedbabef620e9ab5933c8984ad91b",
+    "progress.json": "0363498bb018669548dad597bac298b215ca9aac5073941ede703bc50f5c3f37",
+    "progress.jsonl": "de24b99a8d1fe8c7965802d654e661011361751c1e748879a7564f9f2d98fc80"
+  },
+  "at_repair_boundary": {
+    "settled": 229,
+    "correct": 204,
+    "score_sum": 179,
+    "input_correct": 95,
+    "input_count": 115,
+    "empty_correct": 109,
+    "empty_count": 114,
+    "nodes": 16,
+    "rewrite_count": 25,
+    "search_cursor": 1014,
+    "step": 5717,
+    "remaining_interactions": 283
+  },
+  "resume": {
+    "observed_at": "2026-11-07T15:39:09.106631+08:00",
+    "pid": 74356,
+    "launch": {
+      "pid": 74356,
+      "started_at": "2026-11-07T15:36:52.5436316+08:00",
+      "stdout": "D:\\幻梦\\work\\presence_learning\\presence-c1-batch-002\\resume_20261107T153652.stdout.txt",
+      "stderr": "D:\\幻梦\\work\\presence_learning\\presence-c1-batch-002\\resume_20261107T153652.stderr.txt",
+      "runner": "D:/幻梦/work/presence_learning/presence-c1-batch-002/resume_training.py",
+      "source_transition": "D:/幻梦/work/presence_learning/presence-c1-batch-002/source_transition.json"
+    },
+    "next_index": 232,
+    "correct": 207,
+    "score_sum": 182.0,
+    "current": {
+      "action_result_digest": "8c25adf9fd144eb5e30d552fc110d8bbc383406f74e6d3bfd4a0092598513d17",
+      "actual_action": -1.0,
+      "command_id": "15572:e5fdf49b82d6c7b6",
+      "condition": "empty",
+      "evaluation_id": "evaluation.presence.presence-c1-002.C1.232",
+      "feedback": 1.0,
+      "index": 232,
+      "lesson_id": "presence.presence-c1-002.C1.232",
+      "payload": [],
+      "saved_actions": {
+        "write.bit.0": -1.0,
+        "write.bit.1": -1.0,
+        "write.bit.2": -1.0,
+        "write.bit.3": -1.0,
+        "write.bit.4": -1.0,
+        "write.bit.5": -1.0,
+        "write.bit.6": -1.0,
+        "write.bit.7": -1.0,
+        "write.present": -1.0
+      },
+      "saved_context": {
+        "actions": {
+          "write.bit.0": -1.0,
+          "write.bit.1": -1.0,
+          "write.bit.2": -1.0,
+          "write.bit.3": -1.0,
+          "write.bit.4": -1.0,
+          "write.bit.5": -1.0,
+          "write.bit.6": -1.0,
+          "write.bit.7": -1.0,
+          "write.present": -1.0
+        },
+        "observations": {
+          "read.bit.0": -1.0,
+          "read.bit.1": -1.0,
+          "read.bit.2": -1.0,
+          "read.bit.3": -1.0,
+          "read.bit.4": -1.0,
+          "read.bit.5": -1.0,
+          "read.bit.6": -1.0,
+          "read.bit.7": -1.0,
+          "read.present": -1.0
+        },
+        "previous": [
+          -0.49510916115181747,
+          0.6870350371609926,
+          0.4949084354717669,
+          -0.7975049679366933,
+          0.7194340010869674,
+          -0.41407348144950445,
+          -0.8810409423817062,
+          -0.07109666008227175,
+          -0.3749732368180277,
+          -0.3602402180688885,
+          0.7136342171528246,
+          0.7945123689235547,
+          0.38097612701492656,
+          -0.6301320552115951,
+          -0.6087714296430149,
+          -0.3588722664640345
+        ],
+        "states": [
+          0.2046711627889283,
+          0.7762469428133046,
+          0.7834428669224159,
+          -0.8215113006256746,
+          -0.07593766244650617,
+          -0.6380027666620107,
+          -0.8973985665200026,
+          -0.5951341278319973,
+          -0.7894385338703903,
+          -0.9367216926003777,
+          0.6394654177176736,
+          0.38777276522225923,
+          -0.3747256846975007,
+          -0.8719088370392042,
+          -0.6979873660760224,
+          -0.8563104005395481
+        ]
+      },
+      "saved_context_digest": "b7779ea898837cd71cba704cf3b58c81c47c9d6f834617e917e08d3f74ed936f",
+      "saved_observations": {
+        "read.bit.0": -1.0,
+        "read.bit.1": -1.0,
+        "read.bit.2": -1.0,
+        "read.bit.3": -1.0,
+        "read.bit.4": -1.0,
+        "read.bit.5": -1.0,
+        "read.bit.6": -1.0,
+        "read.bit.7": -1.0,
+        "read.present": -1.0
+      },
+      "stage": "feedback",
+      "target": -1.0,
+      "transition_digest": "cf8363c2fa3f49c083157e807e5c6e7ba03d05fea3332e95e9cffdd0fcc95faf"
+    },
+    "new_settlements": 3,
+    "new_feedback": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "source_transitions": 1,
+    "transition_digest": "734df496df148ff0b823baf0d4cb2067260ce18ed4093723d555e0d90f0827b8",
+    "old_batch_files_unchanged": true,
+    "old_229_rows_unchanged": true,
+    "attempts": [
+      "work\\presence_learning\\presence-c1-batch-002\\resume_attempts\\7e482db259b3437baa70bd5d80228094"
+    ]
+  },
+  "reviewed_files_sha256": {
+    "mind_seed/core.py": "e9571e996ebd9f2393804858f09eb91068849233792639a8a89b0e3ccc32e628",
+    "scripts/teach.py": "888e684693cc29a4bfda3baf13f07dd8667847aca7c347d877e0b9c34a243aed",
+    "tests/test_core_learning_paths.py": "8c94a86815c09809783aa5a980f386a7ecdd088ee6d7665fda7c772e6891c45e",
+    "tests/test_organism.py": "af4063ab6fc1a1f6a8cd03231d6534d08167937060a9258251e1590ad76a2317",
+    "tests/test_presence_source_transition.py": "7d94291d7dafb4bc0869bbfff7bcba7d8f89070c6aa21600d645a1161c0b0022",
+    "work/presence_learning/presence-c1-batch-002/resume_training.py": "7c36f68715d749118e3e20397443b4a2a26369a9584e9cac907ca1f8d0819f5c"
+  }
+}

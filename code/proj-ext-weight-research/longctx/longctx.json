@@ -1,0 +1,166 @@
+{
+ "results": [
+  {
+   "length": 50,
+   "position": "start",
+   "answer": "42",
+   "correct": true,
+   "entropy": 0.193,
+   "top1": 0.968,
+   "ctx_tokens": 100
+  },
+  {
+   "length": 50,
+   "position": "middle",
+   "answer": "42",
+   "correct": true,
+   "entropy": 1.371,
+   "top1": 0.607,
+   "ctx_tokens": 99
+  },
+  {
+   "length": 50,
+   "position": "end",
+   "answer": "42",
+   "correct": true,
+   "entropy": 1.805,
+   "top1": 0.32,
+   "ctx_tokens": 99
+  },
+  {
+   "length": 200,
+   "position": "start",
+   "answer": "42",
+   "correct": true,
+   "entropy": 0.194,
+   "top1": 0.968,
+   "ctx_tokens": 249
+  },
+  {
+   "length": 200,
+   "position": "middle",
+   "answer": "42",
+   "correct": true,
+   "entropy": 1.496,
+   "top1": 0.564,
+   "ctx_tokens": 249
+  },
+  {
+   "length": 200,
+   "position": "end",
+   "answer": "42",
+   "correct": true,
+   "entropy": 0.764,
+   "top1": 0.833,
+   "ctx_tokens": 249
+  },
+  {
+   "length": 500,
+   "position": "start",
+   "answer": "42",
+   "correct": true,
+   "entropy": 0.117,
+   "top1": 0.982,
+   "ctx_tokens": 550
+  },
+  {
+   "length": 500,
+   "position": "middle",
+   "answer": "42",
+   "correct": true,
+   "entropy": 1.587,
+   "top1": 0.526,
+   "ctx_tokens": 550
+  },
+  {
+   "length": 500,
+   "position": "end",
+   "answer": "42",
+   "correct": true,
+   "entropy": 0.812,
+   "top1": 0.813,
+   "ctx_tokens": 549
+  },
+  {
+   "length": 1000,
+   "position": "start",
+   "answer": "42",
+   "correct": true,
+   "entropy": 0.08,
+   "top1": 0.988,
+   "ctx_tokens": 1049
+  },
+  {
+   "length": 1000,
+   "position": "middle",
+   "answer": "42",
+   "correct": true,
+   "entropy": 0.39,
+   "top1": 0.92,
+   "ctx_tokens": 1049
+  },
+  {
+   "length": 1000,
+   "position": "end",
+   "answer": "42",
+   "correct": true,
+   "entropy": 0.87,
+   "top1": 0.786,
+   "ctx_tokens": 1049
+  },
+  {
+   "length": 2000,
+   "position": "start",
+   "answer": "42",
+   "correct": true,
+   "entropy": 0.158,
+   "top1": 0.971,
+   "ctx_tokens": 2049
+  },
+  {
+   "length": 2000,
+   "position": "middle",
+   "answer": "4",
+   "correct": false,
+   "entropy": 0.696,
+   "top1": 0.854,
+   "ctx_tokens": 2049
+  },
+  {
+   "length": 2000,
+   "position": "end",
+   "answer": "42",
+   "correct": true,
+   "entropy": 0.812,
+   "top1": 0.78,
+   "ctx_tokens": 2049
+  }
+ ],
+ "by_length": [
+  {
+   "length": 50,
+   "correct_rate": 1.0,
+   "entropy": 1.123
+  },
+  {
+   "length": 200,
+   "correct_rate": 1.0,
+   "entropy": 0.818
+  },
+  {
+   "length": 500,
+   "correct_rate": 1.0,
+   "entropy": 0.839
+  },
+  {
+   "length": 1000,
+   "correct_rate": 1.0,
+   "entropy": 0.447
+  },
+  {
+   "length": 2000,
+   "correct_rate": 0.67,
+   "entropy": 0.555
+  }
+ ]
+}

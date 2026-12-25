@@ -1,0 +1,97 @@
+{
+  "id": "LATENT-PROGRAM-INDUCTION-V1",
+  "frozenBeforeImplementation": true,
+  "date": "2026-11-27",
+  "purpose": "Test query-level latent program induction without z labels in one joint likelihood; not real-language semantics, composition, G2/G7, digital life, or 通用智能.",
+  "data": {
+    "latentPrograms": 2,
+    "outcomeLabels": 4,
+    "featureDim": 3,
+    "contextMean": { "z0": 0.2, "z1": 0.8 },
+    "contextNoiseStd": 0.8,
+    "contextFeatureCenter": 0.5,
+    "nuisanceDim": 2,
+    "programOutcomeProbabilities": {
+      "z0": [0.45, 0.35, 0.1, 0.1],
+      "z1": [0.1, 0.1, 0.35, 0.45]
+    },
+    "trainQueries": 200,
+    "testQueries": 200,
+    "repeatsPerQuery": 20,
+    "seeds": [11, 23, 37, 51, 73],
+    "trainSurfaceMetadata": ["s1", "s2"],
+    "testSurfaceMetadata": "s3",
+    "surfaceEnteringModelFeatures": false,
+    "testFeatureConstruction": "midpoint of two train features with the same latent program; surface metadata s3 is not an input feature",
+    "history": "all 20 outcomes are generated per query; online scoring uses prefixes of the same query"
+  },
+  "model": {
+    "queryLevelLatent": true,
+    "gating": "pi(z|x)=softmax([g*x,0]) with canonical g in R^3",
+    "programHead": "P_z=softmax([b_z,0]) with canonical b_z in R^3",
+    "queryLikelihood": "sum_z pi(z|x) * product_t P_z(y_t)",
+    "trainingLabels": "x and y only; z is never an input",
+    "em": {
+      "maxIterations": 100,
+      "responsibilityPerQuery": true,
+      "deterministicRestarts": 3,
+      "restartSelection": "lowest training query NLL; all runs reported",
+      "collapseDefinition": "one component receives less than 1% total posterior mass or component KL < 1e-6"
+    },
+    "initializations": [
+      "two farthest query empirical outcome distributions in Hellinger distance",
+      "split query empirical distributions by below/above median context",
+      "overall empirical distribution plus/minus largest empirical principal direction"
+    ]
+  },
+  "baselines": {
+    "directMarginal": "exact same marginal function class p(y|x)=pi(x)P0+(1-pi(x))P1, optimized by deterministic gradient descent with backtracking; query NLL assumes conditional independence",
+    "adaptiveNonlatent": "Dirichlet posterior per query initialized from directMarginal p(y|x), strength=5; updates only from that query prefix",
+    "linearIndependent": "single softmax(B*x), secondary capacity baseline only",
+    "bayesRisk": "true-parameter marginal query model with online posterior; true z used only by evaluator",
+    "conditionalEntropy": "true-z conditional outcome entropy, lower bound only"
+  },
+  "identifiability": {
+    "trainingFeatureRankRequired": 3,
+    "componentSeparationKlMin": 0.01,
+    "bothComponentPosteriorMassMin": 0.01,
+    "labelPermutation": "recovery accuracy is max over the two label permutations",
+    "unitOfStatistics": "query, not repeated outcome"
+  },
+  "gates": {
+    "Induction": {
+      "meanLatentRecoveryMin": 0.8,
+      "collapseRateMax": 0.0,
+      "allRestartsReported": true
+    },
+    "SequenceFit": {
+      "latentQueryNllMustBeatDirectMarginal": true,
+      "meanMdlGainMin": 0.001,
+      "allSeedMdlGainsPositive": true
+    },
+    "OnlinePrediction": {
+      "meanNllGainVsDirectMarginalMin": 0.02,
+      "meanNllGainVsAdaptiveMin": 0.01,
+      "allSeedGainsPositive": true,
+      "meanGapToBayesRiskMax": 0.1
+    },
+    "Leakage": {
+      "zNotInFeatures": true,
+      "surfaceNotInFeatures": true,
+      "testFeaturesInTrainConvexHullByConstruction": true,
+      "trueParametersNotUsedForFitOrRestartSelection": true,
+      "trueZUsedOnlyForEvaluation": true
+    },
+    "Overall": "Induction and SequenceFit and OnlinePrediction and Leakage must all pass; no post-result parameter or threshold changes."
+  },
+  "mdl": {
+    "quantizationBitsPerParameter": 16,
+    "selectionBits": 1,
+    "latentParameterCount": 9,
+    "directMarginalParameterCount": 9,
+    "adaptiveParameterCount": 9,
+    "linearIndependentParameterCount": 9,
+    "costUnit": "bits converted to nats and amortized over train queries"
+  },
+  "boundary": "Synthetic query-level latent induction only. It does not prove latent program algebra, unseen composition, real semantics, G2/G7, digital life, or 通用智能."
+}

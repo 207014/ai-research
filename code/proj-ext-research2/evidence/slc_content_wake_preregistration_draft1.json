@@ -1,0 +1,46 @@
+{
+  "id": "SLC-CONTENT-WAKE-V1",
+  "frozenBeforeImplementation": true,
+  "date": "2026-11-28",
+  "purpose": "Add an exact literal context index and causal top-k wake query to SLC v5; not semantic retrieval, state-similarity retrieval, prediction integration, or continual-learning capability.",
+  "index": {
+    "key": "exact 16-byte context array",
+    "value": "append-only global event ordinals in increasing order",
+    "storage": "in-memory HashMap rebuilt deterministically from the committed exact prefix on load; no new checkpoint schema or sidecar",
+    "complexity": "record O(1) expected hash insertion; load O(N); wake O(1) expected bucket lookup plus O(k) scan from newest",
+    "query": "wake(context,k,before_event_count) returns at most k matching ordinals strictly below before_event_count, newest first",
+    "empty": "no match returns an empty vector; k=0 returns empty"
+  },
+  "causality": {
+    "snapshot": "caller supplies a decision-time event bound; default LIFE probe uses window_start_event_count",
+    "future": "ordinals >= before_event_count are never returned",
+    "source": "all exact sources are eligible; Replay clones are not in exact events; Idle remains explicitly filterable by caller",
+    "noLearning": "wake results do not update model parameters, gate, cursor, or exact history"
+  },
+  "tests": {
+    "ExactMatch": "only identical 16-byte contexts share a bucket",
+    "TopKOrder": "returns newest k ordinals in decreasing order",
+    "FutureBound": "records at or after the bound are excluded",
+    "EmptyAndZero": "missing key and k=0 return empty",
+    "CheckpointRebuild": "save/load rebuilds identical buckets and wake results",
+    "InterleavedSources": "World/Idle/SelfOutput records with the same context are all indexed and source remains available in the exact record",
+    "ExistingRegression": "all 18 SLC v5 tests remain PASS"
+  },
+  "smoke": {
+    "ticks": 1000,
+    "seed": 13,
+    "expectedEvents": 30000,
+    "expectedUpdates": 117,
+    "expectedReplayUpdates": 116,
+    "directResumeEquivalence": "fingerprint and checkpoint SHA must remain identical because the index is derived and not serialized",
+    "reported": "content_index_entries and a causal wake probe count at the final window boundary"
+  },
+  "gates": {
+    "Unit": "all new and existing tests PASS",
+    "Causality": "future-bound and checkpoint-rebuild tests PASS",
+    "Smoke": "1000-tick direct/resume equivalence and 117/116 update counts remain PASS",
+    "Boundary": "documentation states literal exact matching only, no semantic/state similarity, no prediction integration, no G2/G7 or 通用智能 claim",
+    "Overall": "Unit and Causality and Smoke and Boundary must all PASS"
+  },
+  "boundary": "Exact literal content-addressing only. It does not prove semantic candidate generation, continuous-state similarity, integrated retrieval-augmented prediction, old-task retention, G2/G7, digital life, or 通用智能."
+}

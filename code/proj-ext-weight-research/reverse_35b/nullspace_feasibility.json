@@ -1,0 +1,9 @@
+{
+ "n_fact_cells": 2613,
+ "n_shared": 1009,
+ "D": 256,
+ "readout_rank_median": 256,
+ "readout_rank_max": 256,
+ "null_dim_median": 0,
+ "null_dim_min": 0
+}

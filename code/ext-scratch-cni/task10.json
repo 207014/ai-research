@@ -1,0 +1,19 @@
+{
+  "task_id": "task-f0eec82c27d0",
+  "verdict": "VERIFIED",
+  "rounds": 1,
+  "hint_used": 1,
+  "evidence": "[verify=VERIFIED] VERIFIED: snapshot correct\n",
+  "code": "from ref_canonical import canonical\nimport hashlib\n\n# Define the genesis hash\nGENESIS_HASH = hashlib.sha256(b\"CNI-X:event-chain:genesis\").hexdigest()\n\ndef snapshot_at(events, seq):\n    \"\"\"\n    Returns a snapshot dict of the first 'seq' events in the events list.\n    \n    Args:\n        events (list of dict): List of event dictionaries with keys 'seq', 'event_hash', 'event_type'.\n        seq (int): The number of events to include in the snapshot. Must be an integer (not a boolean).\n    \n    Returns:\n        dict: A snapshot with:\n            - 'seq': number of events in the snapshot\n            - 'count': number of events in the snapshot\n            - 'by_type': dictionary of event types and their counts\n            - 'last_hash': event_hash of the last event in the snapshot or None if empty\n            - 'anchor': tuple of (seq, last_hash)\n    \n    Raises:\n        ValueError: If seq is not an integer or is out of bounds.\n    \"\"\"\n    # Validate seq is an integer\n    if not isinstance(seq, int):\n        raise ValueError(\"seq must be an integer\")\n    \n    # Validate seq is within bounds\n    if seq < 0 or seq > len(events):\n        raise ValueError(\"seq must be between 0 and len(events), inclusive\")\n\n    # Special case: seq 0 is only valid for an empty list\n    if seq == 0 and events:\n        raise ValueError(\"seq 0 is only valid for an empty list\")\n\n    # Get the first 'seq' events\n    if seq == 0:\n        snapshot_events = []\n    else:\n        snapshot_events = events[:seq]\n\n    # Count the number of events\n    count = len(snapshot_events)\n\n    # Count event types\n    by_type = {}\n    for event in snapshot_events:\n        event_type = event['event_type']\n        by_type[event_type] = by_type.get(event_type, 0) + 1\n\n    # Get the last event's hash\n    last_hash = snapshot_events[-1]['event_hash'] if count > 0 else None\n\n    # Build the anchor tuple\n    anchor = (seq, last_hash)\n\n    return {\n        'seq': seq,\n        'count': count,\n        'by_type': by_type,\n        'last_hash': last_hash,\n        'anchor': anchor\n    }",
+  "records": [
+    "ebc912d4ed54473cb61db723cafd6c66"
+  ],
+  "persisted": [
+    12
+  ],
+  "fell_back": false,
+  "schema_ids": [
+    1
+  ],
+  "trial_ids": []
+}

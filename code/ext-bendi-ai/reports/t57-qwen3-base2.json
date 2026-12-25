@@ -1,0 +1,65 @@
+{
+  "rows": [
+    {
+      "id": "py-quicksort",
+      "pass": true,
+      "msg": ""
+    },
+    {
+      "id": "py-binary-search",
+      "pass": true,
+      "msg": ""
+    },
+    {
+      "id": "py-lru-cache",
+      "pass": true,
+      "msg": ""
+    },
+    {
+      "id": "py-csv-topn",
+      "pass": false,
+      "msg": "assert: "
+    },
+    {
+      "id": "py-retry",
+      "pass": true,
+      "msg": ""
+    },
+    {
+      "id": "py-deep-merge",
+      "pass": false,
+      "msg": "assert: "
+    },
+    {
+      "id": "py-sliding-max",
+      "pass": true,
+      "msg": ""
+    },
+    {
+      "id": "py-flatten",
+      "pass": true,
+      "msg": ""
+    },
+    {
+      "id": "ts-debounce",
+      "pass": true,
+      "msg": ""
+    },
+    {
+      "id": "ts-deep-clone",
+      "pass": true,
+      "msg": ""
+    },
+    {
+      "id": "ts-throttle",
+      "pass": false,
+      "msg": "throttle is not defined"
+    },
+    {
+      "id": "ts-chunk",
+      "pass": true,
+      "msg": ""
+    }
+  ],
+  "pass_rate": 0.75
+}

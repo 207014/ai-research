@@ -1,0 +1,2138 @@
+{
+  "kind": "actual_teaching",
+  "rule": "absent=-1; emitted=correct_bits/4-1",
+  "status": "paused",
+  "subject_reinitialized": false,
+  "before": {
+    "step": 4875,
+    "sequence": 12911,
+    "core_digest": "eaf31ff32c023373ed9e546e3d2ab45967d36e131fdbb7d3807860e490deb707",
+    "search_cursor": 779,
+    "rewrite_count": 2
+  },
+  "after": {
+    "step": 4975,
+    "sequence": 13256,
+    "core_digest": "9cb374d0f5ace135574912a12bd53ceffc6aa27c10c1e607c9f415f3c59f20d6",
+    "remaining_budget": "2760676373/131072",
+    "checkpoint": "checkpoint_000000013251.json",
+    "journal": "journal",
+    "search_cursor": 792,
+    "rewrite_count": 2,
+    "nodes": 16,
+    "edges": 32,
+    "exploration": 0.0
+  },
+  "goal_count": 8,
+  "segment_evaluations": 2,
+  "stage": "ABCD",
+  "stop_reason": "ABCD_ready_for_sequences",
+  "statistics": {
+    "count": 100,
+    "exact": 100,
+    "exact_rate": 1.0,
+    "mean_bits": 8.0,
+    "absent_rate": 0.0,
+    "normal_choice": {
+      "count": 0,
+      "exact": 0,
+      "exact_rate": 0,
+      "mean_bits": 0,
+      "absent_rate": 0
+    },
+    "exploration": {
+      "count": 0,
+      "exact": 0,
+      "exact_rate": 0,
+      "mean_bits": 0,
+      "absent_rate": 0
+    },
+    "core_controlled": {
+      "count": 100,
+      "exact": 100,
+      "exact_rate": 1.0,
+      "mean_bits": 8.0,
+      "absent_rate": 0.0
+    }
+  },
+  "recent": {
+    "count": 256,
+    "exact": 256,
+    "exact_rate": 1.0,
+    "mean_bits": 8.0,
+    "absent_rate": 0.0,
+    "normal_choice": {
+      "count": 0,
+      "exact": 0,
+      "exact_rate": 0,
+      "mean_bits": 0,
+      "absent_rate": 0
+    },
+    "exploration": {
+      "count": 0,
+      "exact": 0,
+      "exact_rate": 0,
+      "mean_bits": 0,
+      "absent_rate": 0
+    },
+    "core_controlled": {
+      "count": 256,
+      "exact": 256,
+      "exact_rate": 1.0,
+      "mean_bits": 8.0,
+      "absent_rate": 0.0
+    }
+  },
+  "transitions": [
+    {
+      "stage": "ABCD",
+      "step": 4975,
+      "statistics": {
+        "count": 512,
+        "exact": 490,
+        "exact_rate": 0.95703125,
+        "mean_bits": 7.955078125,
+        "absent_rate": 0.0,
+        "normal_choice": {
+          "count": 38,
+          "exact": 19,
+          "exact_rate": 0.5,
+          "mean_bits": 7.473684210526316,
+          "absent_rate": 0.0
+        },
+        "exploration": {
+          "count": 0,
+          "exact": 0,
+          "exact_rate": 0,
+          "mean_bits": 0,
+          "absent_rate": 0
+        },
+        "core_controlled": {
+          "count": 474,
+          "exact": 471,
+          "exact_rate": 0.9936708860759493,
+          "mean_bits": 7.993670886075949,
+          "absent_rate": 0.0
+        }
+      }
+    }
+  ],
+  "goal_epoch": {
+    "number": 451,
+    "authority": "owner",
+    "goal_digest": "69e69a7f439a09cdc1d45cbf1a47bd79bc9e17e2871b9479a49e3274976c7370"
+  },
+  "future_authorized": true,
+  "posterior": [
+    {
+      "lower": "1",
+      "upper": "1",
+      "model_tail": "0",
+      "status": "VALID"
+    }
+  ],
+  "rewrite_status": null,
+  "lessons": [
+    {
+      "lesson": 4876,
+      "step": 4876,
+      "command_id": "12913:89c48183bbd071fc",
+      "input": 68,
+      "output": 68,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4877,
+      "step": 4877,
+      "command_id": "12916:08e7cbe713931c66",
+      "input": 65,
+      "output": 65,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4878,
+      "step": 4878,
+      "command_id": "12922:d431e46ee8416bf1",
+      "input": 66,
+      "output": 66,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4879,
+      "step": 4879,
+      "command_id": "12925:26c54146f2e99649",
+      "input": 67,
+      "output": 67,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4880,
+      "step": 4880,
+      "command_id": "12928:89c48183bbd071fc",
+      "input": 68,
+      "output": 68,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4881,
+      "step": 4881,
+      "command_id": "12931:08e7cbe713931c66",
+      "input": 65,
+      "output": 65,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4882,
+      "step": 4882,
+      "command_id": "12934:d431e46ee8416bf1",
+      "input": 66,
+      "output": 66,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4883,
+      "step": 4883,
+      "command_id": "12937:26c54146f2e99649",
+      "input": 67,
+      "output": 67,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4884,
+      "step": 4884,
+      "command_id": "12940:89c48183bbd071fc",
+      "input": 68,
+      "output": 68,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4885,
+      "step": 4885,
+      "command_id": "12943:08e7cbe713931c66",
+      "input": 65,
+      "output": 65,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4886,
+      "step": 4886,
+      "command_id": "12950:d431e46ee8416bf1",
+      "input": 66,
+      "output": 66,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4887,
+      "step": 4887,
+      "command_id": "12953:26c54146f2e99649",
+      "input": 67,
+      "output": 67,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4888,
+      "step": 4888,
+      "command_id": "12956:89c48183bbd071fc",
+      "input": 68,
+      "output": 68,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4889,
+      "step": 4889,
+      "command_id": "12959:08e7cbe713931c66",
+      "input": 65,
+      "output": 65,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4890,
+      "step": 4890,
+      "command_id": "12962:d431e46ee8416bf1",
+      "input": 66,
+      "output": 66,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4891,
+      "step": 4891,
+      "command_id": "12965:26c54146f2e99649",
+      "input": 67,
+      "output": 67,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4892,
+      "step": 4892,
+      "command_id": "12968:89c48183bbd071fc",
+      "input": 68,
+      "output": 68,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4893,
+      "step": 4893,
+      "command_id": "12971:08e7cbe713931c66",
+      "input": 65,
+      "output": 65,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4894,
+      "step": 4894,
+      "command_id": "12977:d431e46ee8416bf1",
+      "input": 66,
+      "output": 66,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4895,
+      "step": 4895,
+      "command_id": "12980:26c54146f2e99649",
+      "input": 67,
+      "output": 67,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4896,
+      "step": 4896,
+      "command_id": "12983:89c48183bbd071fc",
+      "input": 68,
+      "output": 68,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4897,
+      "step": 4897,
+      "command_id": "12986:08e7cbe713931c66",
+      "input": 65,
+      "output": 65,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4898,
+      "step": 4898,
+      "command_id": "12989:d431e46ee8416bf1",
+      "input": 66,
+      "output": 66,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4899,
+      "step": 4899,
+      "command_id": "12992:26c54146f2e99649",
+      "input": 67,
+      "output": 67,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4900,
+      "step": 4900,
+      "command_id": "12995:89c48183bbd071fc",
+      "input": 68,
+      "output": 68,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4901,
+      "step": 4901,
+      "command_id": "12998:08e7cbe713931c66",
+      "input": 65,
+      "output": 65,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4902,
+      "step": 4902,
+      "command_id": "13005:d431e46ee8416bf1",
+      "input": 66,
+      "output": 66,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4903,
+      "step": 4903,
+      "command_id": "13008:26c54146f2e99649",
+      "input": 67,
+      "output": 67,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4904,
+      "step": 4904,
+      "command_id": "13011:89c48183bbd071fc",
+      "input": 68,
+      "output": 68,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4905,
+      "step": 4905,
+      "command_id": "13014:08e7cbe713931c66",
+      "input": 65,
+      "output": 65,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4906,
+      "step": 4906,
+      "command_id": "13017:d431e46ee8416bf1",
+      "input": 66,
+      "output": 66,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4907,
+      "step": 4907,
+      "command_id": "13020:26c54146f2e99649",
+      "input": 67,
+      "output": 67,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4908,
+      "step": 4908,
+      "command_id": "13023:89c48183bbd071fc",
+      "input": 68,
+      "output": 68,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4909,
+      "step": 4909,
+      "command_id": "13026:08e7cbe713931c66",
+      "input": 65,
+      "output": 65,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4910,
+      "step": 4910,
+      "command_id": "13032:d431e46ee8416bf1",
+      "input": 66,
+      "output": 66,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4911,
+      "step": 4911,
+      "command_id": "13035:26c54146f2e99649",
+      "input": 67,
+      "output": 67,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4912,
+      "step": 4912,
+      "command_id": "13038:89c48183bbd071fc",
+      "input": 68,
+      "output": 68,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4913,
+      "step": 4913,
+      "command_id": "13041:08e7cbe713931c66",
+      "input": 65,
+      "output": 65,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4914,
+      "step": 4914,
+      "command_id": "13044:d431e46ee8416bf1",
+      "input": 66,
+      "output": 66,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4915,
+      "step": 4915,
+      "command_id": "13047:26c54146f2e99649",
+      "input": 67,
+      "output": 67,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4916,
+      "step": 4916,
+      "command_id": "13050:89c48183bbd071fc",
+      "input": 68,
+      "output": 68,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4917,
+      "step": 4917,
+      "command_id": "13053:08e7cbe713931c66",
+      "input": 65,
+      "output": 65,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4918,
+      "step": 4918,
+      "command_id": "13060:d431e46ee8416bf1",
+      "input": 66,
+      "output": 66,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4919,
+      "step": 4919,
+      "command_id": "13063:26c54146f2e99649",
+      "input": 67,
+      "output": 67,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4920,
+      "step": 4920,
+      "command_id": "13066:89c48183bbd071fc",
+      "input": 68,
+      "output": 68,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4921,
+      "step": 4921,
+      "command_id": "13069:08e7cbe713931c66",
+      "input": 65,
+      "output": 65,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4922,
+      "step": 4922,
+      "command_id": "13072:d431e46ee8416bf1",
+      "input": 66,
+      "output": 66,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4923,
+      "step": 4923,
+      "command_id": "13075:26c54146f2e99649",
+      "input": 67,
+      "output": 67,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4924,
+      "step": 4924,
+      "command_id": "13078:89c48183bbd071fc",
+      "input": 68,
+      "output": 68,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4925,
+      "step": 4925,
+      "command_id": "13081:08e7cbe713931c66",
+      "input": 65,
+      "output": 65,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4926,
+      "step": 4926,
+      "command_id": "13087:d431e46ee8416bf1",
+      "input": 66,
+      "output": 66,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4927,
+      "step": 4927,
+      "command_id": "13090:26c54146f2e99649",
+      "input": 67,
+      "output": 67,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4928,
+      "step": 4928,
+      "command_id": "13093:89c48183bbd071fc",
+      "input": 68,
+      "output": 68,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4929,
+      "step": 4929,
+      "command_id": "13096:08e7cbe713931c66",
+      "input": 65,
+      "output": 65,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4930,
+      "step": 4930,
+      "command_id": "13099:d431e46ee8416bf1",
+      "input": 66,
+      "output": 66,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4931,
+      "step": 4931,
+      "command_id": "13102:26c54146f2e99649",
+      "input": 67,
+      "output": 67,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4932,
+      "step": 4932,
+      "command_id": "13105:89c48183bbd071fc",
+      "input": 68,
+      "output": 68,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4933,
+      "step": 4933,
+      "command_id": "13108:08e7cbe713931c66",
+      "input": 65,
+      "output": 65,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4934,
+      "step": 4934,
+      "command_id": "13115:d431e46ee8416bf1",
+      "input": 66,
+      "output": 66,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4935,
+      "step": 4935,
+      "command_id": "13118:26c54146f2e99649",
+      "input": 67,
+      "output": 67,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4936,
+      "step": 4936,
+      "command_id": "13121:89c48183bbd071fc",
+      "input": 68,
+      "output": 68,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4937,
+      "step": 4937,
+      "command_id": "13124:08e7cbe713931c66",
+      "input": 65,
+      "output": 65,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4938,
+      "step": 4938,
+      "command_id": "13127:d431e46ee8416bf1",
+      "input": 66,
+      "output": 66,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4939,
+      "step": 4939,
+      "command_id": "13130:26c54146f2e99649",
+      "input": 67,
+      "output": 67,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4940,
+      "step": 4940,
+      "command_id": "13133:89c48183bbd071fc",
+      "input": 68,
+      "output": 68,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4941,
+      "step": 4941,
+      "command_id": "13136:08e7cbe713931c66",
+      "input": 65,
+      "output": 65,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4942,
+      "step": 4942,
+      "command_id": "13142:d431e46ee8416bf1",
+      "input": 66,
+      "output": 66,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4943,
+      "step": 4943,
+      "command_id": "13145:26c54146f2e99649",
+      "input": 67,
+      "output": 67,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4944,
+      "step": 4944,
+      "command_id": "13148:89c48183bbd071fc",
+      "input": 68,
+      "output": 68,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4945,
+      "step": 4945,
+      "command_id": "13151:08e7cbe713931c66",
+      "input": 65,
+      "output": 65,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4946,
+      "step": 4946,
+      "command_id": "13154:d431e46ee8416bf1",
+      "input": 66,
+      "output": 66,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4947,
+      "step": 4947,
+      "command_id": "13157:26c54146f2e99649",
+      "input": 67,
+      "output": 67,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4948,
+      "step": 4948,
+      "command_id": "13160:89c48183bbd071fc",
+      "input": 68,
+      "output": 68,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4949,
+      "step": 4949,
+      "command_id": "13163:08e7cbe713931c66",
+      "input": 65,
+      "output": 65,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4950,
+      "step": 4950,
+      "command_id": "13170:d431e46ee8416bf1",
+      "input": 66,
+      "output": 66,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4951,
+      "step": 4951,
+      "command_id": "13173:26c54146f2e99649",
+      "input": 67,
+      "output": 67,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4952,
+      "step": 4952,
+      "command_id": "13176:89c48183bbd071fc",
+      "input": 68,
+      "output": 68,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4953,
+      "step": 4953,
+      "command_id": "13179:08e7cbe713931c66",
+      "input": 65,
+      "output": 65,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4954,
+      "step": 4954,
+      "command_id": "13182:d431e46ee8416bf1",
+      "input": 66,
+      "output": 66,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4955,
+      "step": 4955,
+      "command_id": "13185:26c54146f2e99649",
+      "input": 67,
+      "output": 67,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4956,
+      "step": 4956,
+      "command_id": "13188:89c48183bbd071fc",
+      "input": 68,
+      "output": 68,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4957,
+      "step": 4957,
+      "command_id": "13191:08e7cbe713931c66",
+      "input": 65,
+      "output": 65,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4958,
+      "step": 4958,
+      "command_id": "13197:d431e46ee8416bf1",
+      "input": 66,
+      "output": 66,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4959,
+      "step": 4959,
+      "command_id": "13200:26c54146f2e99649",
+      "input": 67,
+      "output": 67,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4960,
+      "step": 4960,
+      "command_id": "13203:89c48183bbd071fc",
+      "input": 68,
+      "output": 68,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4961,
+      "step": 4961,
+      "command_id": "13206:08e7cbe713931c66",
+      "input": 65,
+      "output": 65,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4962,
+      "step": 4962,
+      "command_id": "13209:d431e46ee8416bf1",
+      "input": 66,
+      "output": 66,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4963,
+      "step": 4963,
+      "command_id": "13212:26c54146f2e99649",
+      "input": 67,
+      "output": 67,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4964,
+      "step": 4964,
+      "command_id": "13215:89c48183bbd071fc",
+      "input": 68,
+      "output": 68,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4965,
+      "step": 4965,
+      "command_id": "13218:08e7cbe713931c66",
+      "input": 65,
+      "output": 65,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4966,
+      "step": 4966,
+      "command_id": "13225:d431e46ee8416bf1",
+      "input": 66,
+      "output": 66,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4967,
+      "step": 4967,
+      "command_id": "13228:26c54146f2e99649",
+      "input": 67,
+      "output": 67,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4968,
+      "step": 4968,
+      "command_id": "13231:89c48183bbd071fc",
+      "input": 68,
+      "output": 68,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4969,
+      "step": 4969,
+      "command_id": "13234:08e7cbe713931c66",
+      "input": 65,
+      "output": 65,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4970,
+      "step": 4970,
+      "command_id": "13237:d431e46ee8416bf1",
+      "input": 66,
+      "output": 66,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4971,
+      "step": 4971,
+      "command_id": "13240:26c54146f2e99649",
+      "input": 67,
+      "output": 67,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4972,
+      "step": 4972,
+      "command_id": "13243:89c48183bbd071fc",
+      "input": 68,
+      "output": 68,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4973,
+      "step": 4973,
+      "command_id": "13246:08e7cbe713931c66",
+      "input": 65,
+      "output": 65,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4974,
+      "step": 4974,
+      "command_id": "13252:d431e46ee8416bf1",
+      "input": 66,
+      "output": 66,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    },
+    {
+      "lesson": 4975,
+      "step": 4975,
+      "command_id": "13255:26c54146f2e99649",
+      "input": 67,
+      "output": 67,
+      "correct_bits": 8,
+      "score": 1.0,
+      "exact": true,
+      "stage": "ABCD",
+      "exploring": null,
+      "selection": {
+        "policy": "selection",
+        "birth_rate": 0.0,
+        "node_channels": [],
+        "birth_sampled_channels": []
+      },
+      "exploration": 0.0,
+      "recovered_from_checkpoint": true
+    }
+  ],
+  "limitations": "Finite authorized teacher/device model; unexpanded future proof search keeps an interval; no general growth or 通用智能 claim"
+}

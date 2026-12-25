@@ -1,0 +1,29 @@
+{
+  "gate": "A124_remote_cross_material_coordination_sign_theorem",
+  "scope": "exact hypotheses only; theorem gives D_{S_-x,T}^+ g_{+x,T}>0; no numeric lifetime scan or morphology",
+  "witness": {
+    "persistent_material": "-x arm",
+    "probe_material": "+x arm",
+    "direction": "tangential"
+  },
+  "theorem_chain": [
+    "tangential structures exert zero mechanical force -> geometry fixed",
+    "resource tangent source state remains zero -> 9-state env/material Metzler system",
+    "irreducible Metzler semigroup is strictly positive for t>0",
+    "inventory debit and maintenance forcing make each first resource tangent strictly negative at every env/material node for t>0",
+    "phi_prime(e)>0 and maintenance_rate>0 make the mixed resource forcing strictly positive on the two structure-support nodes",
+    "positive semigroup makes mixed +x material-resource tangent strictly positive for t>0",
+    "rho^2 integral exp(-rho t) Z_e,+x dt is therefore strictly positive"
+  ],
+  "checks": {
+    "reduced_resource_generator_Metzler": true,
+    "reduced_env_material_graph_irreducible": true,
+    "plus_minus_x_tangential_active_force_exactly_zero": true,
+    "persistent_and_probe_are_different_material_units": true,
+    "maintenance_rate_strictly_positive": true,
+    "inventory_kappa_strictly_positive": true,
+    "baseline_material_resources_strictly_positive_initially": true,
+    "source_tangent_decoupled_from_structure_perturbations": true
+  },
+  "passed": true
+}

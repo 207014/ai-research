@@ -1,0 +1,14 @@
+{
+  "question": "Can one expert be decoded into (detector, output) primitives and rewritten in life's FFN?",
+  "layer": 38,
+  "expert": 206,
+  "primitives": 512,
+  "construction": "w1 row i = gate[i] @ Pin.T, w2 row i = up[i] @ Pin.T, w3 column i = Pout @ down[:,i]",
+  "input_basis": "top-512 right singular vectors of [gate; up]",
+  "output_basis": "top-512 left singular vectors of down (transposed to 512x2048)",
+  "cos_mean": 0.9788991252246304,
+  "cos_min": 0.9621066538478018,
+  "rel_l2_mean": 0.2189358127353605,
+  "trials": 64,
+  "note": "Inputs are random directions in the source 2048-space, projected by the expert's own read basis. This verifies the primitive decomposition and rewrite, not behaviour on real text."
+}

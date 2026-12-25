@@ -1,0 +1,15 @@
+{
+  "directory": "C:\\权重研究\\reverse_35b\\activations_diverse2",
+  "manifest_sha256": "814fbcc4d78289b1d49dcb4b75bef25e48dfb593cf012f99085503ec47c1e012",
+  "records": 3536,
+  "unique_binary_files": 442,
+  "counter_resets": 7,
+  "size_mismatches": 3024,
+  "status": "invalid",
+  "errors": [
+    "Reused binary filenames: 442",
+    "Process counter resets: 7",
+    "Missing or size-mismatched records: 3024"
+  ],
+  "note": "Structural validation does not establish model capability or prompt provenance."
+}

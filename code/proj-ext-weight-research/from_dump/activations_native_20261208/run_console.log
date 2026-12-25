@@ -1,0 +1,107 @@
+[2/54] prompt_001_dialogue_01 (63 chars)
+    -> captured in 65.2s, tokens=46, free=23328MB
+[3/54] prompt_002_dialogue_02 (73 chars)
+    -> captured in 70.34s, tokens=45, free=23170MB
+[4/54] prompt_003_dialogue_03 (95 chars)
+    -> captured in 62.03s, tokens=69, free=23071MB
+[5/54] prompt_004_dialogue_04 (119 chars)
+[8/54] prompt_007_dialogue_07 (151 chars)
+    -> captured in 98.52s, tokens=99, free=23435MB
+[9/54] prompt_008_dialogue_08 (172 chars)
+    -> captured in 67.77s, tokens=116, free=23478MB
+[10/54] prompt_009_knowledge_00 (8 chars)
+    -> captured in 65.86s, tokens=4, free=23365MB
+[11/54] prompt_010_knowledge_01 (18 chars)
+    -> captured in 68.03s, tokens=11, free=22972MB
+[12/54] prompt_011_knowledge_02 (23 chars)
+    -> captured in 69.19s, tokens=13, free=23406MB
+[13/54] prompt_012_knowledge_03 (31 chars)
+    -> captured in 65.23s, tokens=17, free=22617MB
+[14/54] prompt_013_knowledge_04 (221 chars)
+    -> captured in 76.2s, tokens=119, free=23893MB
+[15/54] prompt_014_knowledge_05 (268 chars)
+    -> captured in 58.59s, tokens=141, free=23834MB
+[16/54] prompt_015_knowledge_06 (270 chars)
+    -> captured in 74.75s, tokens=142, free=23630MB
+[17/54] prompt_016_knowledge_07 (307 chars)
+    -> captured in 70.8s, tokens=231, free=24385MB
+[18/54] prompt_017_knowledge_08 (73 chars)
+    -> captured in 57.19s, tokens=41, free=24310MB
+[19/54] prompt_018_reasoning_00 (7 chars)
+    -> captured in 54.48s, tokens=6, free=24259MB
+[20/54] prompt_019_reasoning_01 (15 chars)
+    -> captured in 63.58s, tokens=10, free=23163MB
+[21/54] prompt_020_reasoning_02 (27 chars)
+    -> captured in 62.89s, tokens=17, free=22773MB
+[22/54] prompt_021_reasoning_03 (30 chars)
+    -> captured in 68.23s, tokens=23, free=23953MB
+[23/54] prompt_022_reasoning_04 (33 chars)
+    -> captured in 55.88s, tokens=27, free=24304MB
+[24/54] prompt_023_reasoning_05 (50 chars)
+    -> captured in 55.55s, tokens=32, free=24534MB
+[25/54] prompt_024_reasoning_06 (47 chars)
+    -> captured in 59.09s, tokens=30, free=23675MB
+[26/54] prompt_025_reasoning_07 (63 chars)
+    -> captured in 64.75s, tokens=36, free=24167MB
+[27/54] prompt_026_reasoning_08 (69 chars)
+    -> captured in 58.06s, tokens=52, free=22871MB
+[28/54] prompt_027_code_00 (31 chars)
+    -> captured in 70.45s, tokens=12, free=23332MB
+[29/54] prompt_028_code_01 (28 chars)
+    -> captured in 56.16s, tokens=14, free=20973MB
+[30/54] prompt_029_code_02 (44 chars)
+    -> captured in 50.17s, tokens=19, free=23933MB
+[31/54] prompt_030_code_03 (54 chars)
+    -> captured in 60.3s, tokens=31, free=24162MB
+[32/54] prompt_031_code_04 (73 chars)
+    -> captured in 55.05s, tokens=42, free=24185MB
+[33/54] prompt_032_code_05 (76 chars)
+    -> captured in 54.58s, tokens=36, free=24172MB
+[34/54] prompt_033_code_06 (118 chars)
+    -> captured in 53.95s, tokens=55, free=24141MB
+[35/54] prompt_034_code_07 (86 chars)
+    -> captured in 55.47s, tokens=39, free=24224MB
+[36/54] prompt_035_code_08 (389 chars)
+    -> captured in 56.89s, tokens=132, free=24271MB
+[37/54] prompt_036_instruction_00 (13 chars)
+    -> captured in 51.53s, tokens=8, free=24254MB
+[38/54] prompt_037_instruction_01 (18 chars)
+    -> captured in 53.75s, tokens=12, free=24227MB
+[39/54] prompt_038_instruction_02 (23 chars)
+    -> captured in 57.55s, tokens=13, free=24338MB
+[40/54] prompt_039_instruction_03 (29 chars)
+    -> captured in 51.28s, tokens=19, free=24293MB
+[41/54] prompt_040_instruction_04 (55 chars)
+    -> captured in 53.33s, tokens=31, free=24366MB
+[42/54] prompt_041_instruction_05 (69 chars)
+    -> captured in 55.55s, tokens=45, free=24227MB
+[43/54] prompt_042_instruction_06 (215 chars)
+    -> captured in 65.05s, tokens=121, free=23523MB
+[44/54] prompt_043_instruction_07 (258 chars)
+    -> captured in 68.45s, tokens=136, free=23807MB
+[45/54] prompt_044_instruction_08 (289 chars)
+    -> captured in 72.16s, tokens=155, free=23878MB
+[46/54] prompt_045_continuation_00 (13 chars)
+    -> captured in 61.11s, tokens=8, free=24215MB
+[47/54] prompt_046_continuation_01 (29 chars)
+    -> captured in 59.05s, tokens=17, free=22057MB
+[48/54] prompt_047_continuation_02 (53 chars)
+    -> captured in 70.59s, tokens=28, free=23876MB
+[49/54] prompt_048_continuation_03 (222 chars)
+    -> captured in 69.83s, tokens=130, free=24288MB
+[50/54] prompt_049_continuation_04 (218 chars)
+    -> captured in 66.39s, tokens=170, free=23948MB
+[51/54] prompt_050_continuation_05 (339 chars)
+    -> captured in 68.39s, tokens=188, free=24664MB
+[52/54] prompt_051_continuation_06 (277 chars)
+    -> captured in 71.36s, tokens=158, free=21767MB
+[53/54] prompt_052_continuation_07 (319 chars)
+    -> captured in 73.27s, tokens=225, free=23167MB
+[54/54] prompt_053_continuation_08 (296 chars)
+    -> captured in 58.81s, tokens=162, free=24286MB
+Traceback (most recent call last):
+  File "C:\权重研究\tmp_psi\run_native_dump.py", line 311, in <module>
+    raise SystemExit(main())
+  File "C:\权重研究\tmp_psi\run_native_dump.py", line 301, in main
+    raise RuntimeError("summary already exists; refusing to overwrite")
+RuntimeError: summary already exists; refusing to overwrite

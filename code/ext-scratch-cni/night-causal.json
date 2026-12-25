@@ -1,0 +1,19 @@
+{
+  "task_id": "task-e75481d1dc80",
+  "verdict": "VERIFIED",
+  "rounds": 1,
+  "hint_used": 1,
+  "evidence": "[verify=VERIFIED] VERIFIED: causation chain correct\n",
+  "code": "def link_cause(parent, new_id):\n    \"\"\"\n    Returns a new event dictionary with the given new_id, and causation_id set to parent's event_id,\n    and correlation_id set to parent's correlation_id. Does not modify the parent dictionary.\n\n    Args:\n        parent (dict): A dictionary containing 'event_id' and 'correlation_id'.\n        new_id (str or int): The new event_id for the new event.\n\n    Returns:\n        dict: A new event dictionary with:\n            - 'event_id': new_id\n            - 'correlation_id': parent['correlation_id']\n            - 'causation_id': parent['event_id']\n\n    Raises:\n        KeyError: If parent is missing 'event_id' or 'correlation_id'.\n        TypeError: If new_id is not a string or integer.\n    \"\"\"\n    # Check if parent has the required keys\n    if 'event_id' not in parent or 'correlation_id' not in parent:\n        raise KeyError(\"Parent dictionary must contain 'event_id' and 'correlation_id'\")\n\n    # Check if new_id is a string or integer\n    if not isinstance(new_id, (str, int)):\n        raise TypeError(\"new_id must be a string or integer\")\n\n    # Create and return the new event dictionary\n    return {\n        'event_id': new_id,\n        'correlation_id': parent['correlation_id'],\n        'causation_id': parent['event_id']\n    }",
+  "records": [
+    "26e1a255fba545d2ab586295fe76c737"
+  ],
+  "persisted": [
+    16
+  ],
+  "fell_back": false,
+  "schema_ids": [
+    1
+  ],
+  "trial_ids": []
+}

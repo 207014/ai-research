@@ -1,0 +1,28 @@
+{
+  "gate": "A124_actual_m3_exact_dual_evaluator_identity",
+  "proof_status": "PASSED",
+  "scope": "pointwise implementation identity at actual finite probe u=1/2, theta=0; exact canonical dual evaluator versus runtime objective_causal_rates forward JVP; not a finite-time or sign certificate",
+  "descriptor": {
+    "u": 0.5,
+    "theta": 0.0,
+    "actual_amplitude": 0.1111111111111111
+  },
+  "directions": [
+    "Hhat_sum",
+    "Hhat_diff"
+  ],
+  "max_abs_errors": {
+    "fast_base": 1.8460441789282202e-14,
+    "fast_Hhat_sum": 3.4854118289434632e-15,
+    "fast_Hhat_diff": 6.909078344163877e-16,
+    "owner_probe_DO_base_rate": 0.0,
+    "owner_probe_DO_sum_rate": 0.0,
+    "owner_probe_DO_diff_rate": 0.0,
+    "persistent_diff_DO_rate": 1.0657273674663514e-14,
+    "persistent_sum_corotation_should_zero": 0.0,
+    "nonowner_probe_rate_should_zero": 0.0
+  },
+  "roundoff_budget_not_a_proof_tolerance": 3.637978807091713e-12,
+  "strict_sign_dependency": false,
+  "passed": true
+}

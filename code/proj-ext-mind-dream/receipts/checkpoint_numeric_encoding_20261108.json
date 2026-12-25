@@ -1,0 +1,273 @@
+{
+  "date": "2026-11-08T15:36:12.040690+00:00",
+  "kind": "exact_numeric_encoding_recovery",
+  "batch_id": "byte-copy-batch-002",
+  "failure": "resumed machine program or input changed",
+  "root_cause": "Journal delta used Python numerical equality, losing exact JSON distinctions 0 vs 0.0 and negative zero although VM hashes bind exact JSON.",
+  "old_state_sha256": "e6f1ffd06fb724ff6f39ea35421fb5030e8584303b11e3ae6c6eaca96e6dd81a",
+  "corrected_state_sha256": "7f87ef229f85e6a9d654f493dd22e32387ac08c727cdd835f87350278df7a12f",
+  "step": 7664,
+  "sequence": 22130,
+  "changes": [
+    {
+      "frame": "node.2",
+      "binding_restored": "3701be965d1162a13659dae9fb2916e7d383f2322dcf19dedddcc91d700d5343",
+      "input_changes": {
+        "growth.last.delta": {
+          "before": "0",
+          "after": "0.0"
+        },
+        "growth.recent.1.after": {
+          "before": "0.0",
+          "after": "0"
+        },
+        "growth.recent.1.before": {
+          "before": "0.0",
+          "after": "0"
+        }
+      }
+    },
+    {
+      "frame": "node.3",
+      "binding_restored": "3c1ed817a072a95ea0c5871c66e873b7f16f0ea7b8feba1a2783d798b08241ff",
+      "input_changes": {
+        "growth.last.delta": {
+          "before": "0",
+          "after": "0.0"
+        },
+        "growth.recent.1.after": {
+          "before": "0.0",
+          "after": "0"
+        },
+        "growth.recent.1.before": {
+          "before": "0.0",
+          "after": "0"
+        }
+      }
+    },
+    {
+      "frame": "node.5",
+      "binding_restored": "9513c6251e9a86333afa429412ce4d780f2a39a0e49513733e8b4732c78af05c",
+      "input_changes": {
+        "growth.last.delta": {
+          "before": "0",
+          "after": "0.0"
+        },
+        "growth.recent.1.after": {
+          "before": "0.0",
+          "after": "0"
+        },
+        "growth.recent.1.before": {
+          "before": "0.0",
+          "after": "0"
+        }
+      }
+    },
+    {
+      "frame": "node.9",
+      "binding_restored": "c71715de70ea013077bf93c203294ba7be11e1e6155d04229876af68568977ce",
+      "input_changes": {
+        "growth.last.delta": {
+          "before": "0",
+          "after": "0.0"
+        },
+        "growth.recent.1.after": {
+          "before": "0.0",
+          "after": "0"
+        },
+        "growth.recent.1.before": {
+          "before": "0.0",
+          "after": "0"
+        }
+      }
+    },
+    {
+      "frame": "learning",
+      "binding_restored": "84c5cc88756c4fcd47a69eccdf870105dd274e086bb456fba9bac050af2d30bb",
+      "input_changes": {
+        "growth.last.delta": {
+          "before": "0",
+          "after": "0.0"
+        },
+        "growth.recent.1.after": {
+          "before": "0.0",
+          "after": "0"
+        },
+        "growth.recent.1.before": {
+          "before": "0.0",
+          "after": "0"
+        }
+      }
+    }
+  ],
+  "journal_delta": [
+    {
+      "op": "set",
+      "path": [
+        "core",
+        "learning_inputs",
+        "growth.last.delta"
+      ],
+      "value": 0.0
+    },
+    {
+      "op": "set",
+      "path": [
+        "core",
+        "learning_inputs",
+        "growth.recent.1.after"
+      ],
+      "value": 0
+    },
+    {
+      "op": "set",
+      "path": [
+        "core",
+        "learning_inputs",
+        "growth.recent.1.before"
+      ],
+      "value": 0
+    },
+    {
+      "op": "set",
+      "path": [
+        "core",
+        "nodes",
+        2,
+        "machine_inputs",
+        "growth.last.delta"
+      ],
+      "value": 0.0
+    },
+    {
+      "op": "set",
+      "path": [
+        "core",
+        "nodes",
+        2,
+        "machine_inputs",
+        "growth.recent.1.after"
+      ],
+      "value": 0
+    },
+    {
+      "op": "set",
+      "path": [
+        "core",
+        "nodes",
+        2,
+        "machine_inputs",
+        "growth.recent.1.before"
+      ],
+      "value": 0
+    },
+    {
+      "op": "set",
+      "path": [
+        "core",
+        "nodes",
+        3,
+        "machine_inputs",
+        "growth.last.delta"
+      ],
+      "value": 0.0
+    },
+    {
+      "op": "set",
+      "path": [
+        "core",
+        "nodes",
+        3,
+        "machine_inputs",
+        "growth.recent.1.after"
+      ],
+      "value": 0
+    },
+    {
+      "op": "set",
+      "path": [
+        "core",
+        "nodes",
+        3,
+        "machine_inputs",
+        "growth.recent.1.before"
+      ],
+      "value": 0
+    },
+    {
+      "op": "set",
+      "path": [
+        "core",
+        "nodes",
+        5,
+        "machine_inputs",
+        "growth.last.delta"
+      ],
+      "value": 0.0
+    },
+    {
+      "op": "set",
+      "path": [
+        "core",
+        "nodes",
+        5,
+        "machine_inputs",
+        "growth.recent.1.after"
+      ],
+      "value": 0
+    },
+    {
+      "op": "set",
+      "path": [
+        "core",
+        "nodes",
+        5,
+        "machine_inputs",
+        "growth.recent.1.before"
+      ],
+      "value": 0
+    },
+    {
+      "op": "set",
+      "path": [
+        "core",
+        "nodes",
+        9,
+        "machine_inputs",
+        "growth.last.delta"
+      ],
+      "value": 0.0
+    },
+    {
+      "op": "set",
+      "path": [
+        "core",
+        "nodes",
+        9,
+        "machine_inputs",
+        "growth.recent.1.after"
+      ],
+      "value": 0
+    },
+    {
+      "op": "set",
+      "path": [
+        "core",
+        "nodes",
+        9,
+        "machine_inputs",
+        "growth.recent.1.before"
+      ],
+      "value": 0
+    }
+  ],
+  "preserved": "All numerical values, programs, VM frames and bindings, parameters, node identities, history, scores and budget. Only 15 lost numeric representations restored to their original VM hashes.",
+  "verification": "7 focused checks passed once; corrected real Core parsed with all original VM binding checks enabled.",
+  "status": "applied",
+  "commit": {
+    "commit_id": 30928,
+    "step": 22130,
+    "chain_digest": "f6259dac87db3dab65b19047b8c328465e4929c17318c974f2066b737b3e467d",
+    "snapshot_commit_id": 30898
+  }
+}

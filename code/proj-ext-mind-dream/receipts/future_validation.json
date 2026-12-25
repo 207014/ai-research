@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "date": "2026-11-03",
+  "repository": "D:\\幻梦",
+  "branch": "main",
+  "git_head_before_commit": "a63c19a1b501dfcaf93ffd544e2facbe4c713e1c",
+  "validation": {
+    "method": "reuse unaffected earlier evidence; run only changed test functions, then only two failing cases",
+    "affected_run": {
+      "command": [
+        "C:\\Users\\Yangx\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-m",
+        "pytest",
+        "-q",
+        "--basetemp=work/future_acceptance/affected",
+        "tests/test_character.py::test_character_experience_changes_parameters_and_reload_continues_same_subject",
+        "tests/test_character.py::test_character_cli_resumes_all_state_without_replaying_input",
+        "tests/test_character.py::test_receipt_and_output_retirement_waits_for_durable_result",
+        "tests/test_character.py::test_legacy_lifetime_state_migrates_without_changing_core_or_unrated_context",
+        "tests/test_character.py::test_capacity_rejection_happens_before_preparing_an_external_effect",
+        "tests/test_character.py::test_explicit_not_executed_cancellation_preserves_subject_and_input",
+        "tests/test_character.py::test_character_cli_reports_each_output_and_silence_after_retirement",
+        "tests/test_life.py::test_empty_goal_waits_without_action_or_feedback",
+        "tests/test_life.py::test_text_cannot_create_a_trusted_evaluation_or_replenish_resources",
+        "tests/test_life.py::test_authorized_resource_supply_and_lossless_repacking_preserve_same_subject",
+        "tests/test_life.py::test_old_subject_is_migrated_with_explicit_birth_without_resetting_its_weights",
+        "tests/test_life.py::test_gate_rejection_uses_the_finite_birth_fallback_without_learning",
+        "tests/test_organism.py::test_pending_action_is_durable_before_effect_and_unknown_never_replays",
+        "tests/test_organism.py::test_crash_after_effect_is_reconciled_from_external_receipt_without_reexecution",
+        "tests/test_organism.py::test_arbitrary_event_port_uses_same_runtime_and_preserves_raw_experience",
+        "tests/test_organism.py::test_node_program_actions_still_pass_the_single_gate",
+        "tests/test_organism.py::test_real_result_updates_the_authorized_finite_prior_in_the_same_runtime",
+        "tests/test_seed.py::test_restore_continues_identical_event_trajectory",
+        "tests/test_seed.py::test_semantically_invalid_checkpoint_does_not_mutate_runtime",
+        "tests/test_seed.py::test_budget_rejection_does_not_advance_core_or_organ",
+        "tests/test_seed.py::test_invalid_observation_is_rejected_without_advancement",
+        "tests/test_seed.py::test_organ_failure_latches_halt_and_never_retries",
+        "tests/test_seed.py::test_new_organ_channels_bind_without_core_code_changes_and_preserve_state",
+        "tests/test_seed.py::test_cli_process_resume_matches_uninterrupted_run_and_refuses_cold_start"
+      ],
+      "exit_code": 1,
+      "passed": 28,
+      "failed": 2
+    },
+    "repair_run": {
+      "command": [
+        "python",
+        "-m",
+        "pytest",
+        "-q",
+        "--basetemp=work/future_acceptance/repair",
+        "tests/test_character.py::test_legacy_lifetime_state_migrates_without_changing_core_or_unrated_context",
+        "tests/test_seed.py::test_new_organ_channels_bind_without_core_code_changes_and_preserve_state"
+      ],
+      "exit_code": 0,
+      "passed": 2,
+      "failed": 0
+    },
+    "affected_cases_covered": 30,
+    "unaffected_prior_passes_retained": 73,
+    "full_suite_rerun": false,
+    "future_path_tests": "8 passed in initial run; future.py and those tests unchanged since that run",
+    "repairs": [
+      "legacy migration fixture must represent one actual historical format",
+      "organ reattachment carries the current authorized goal into its capability contract"
+    ],
+    "diff_check_command": "git diff --check; git diff --cached --check",
+    "diff_check_exit_code": 0,
+    "reproduction_script": "updated CLI authorizations; AST parsed; numeric and algebra experiments not rerun"
+  },
+  "source_sha256": {
+    "AGENTS.md": "8b9db031a89183d642f1f583e0d4b904a692d2fc5721a570d1ce64513988b25a",
+    "README.md": "a5280a6e5cc24fc0b160aa8ba34e201458cf644cd5b4710aaf0e3d6a17e51f86",
+    "mind_seed/__init__.py": "aeb8705cb54ef415ba3ec4f6b80149e357e85ec59ea8a7221686edbe1dfa69bf",
+    "mind_seed/cli.py": "a09f7e7fc5ac6a06e865d5e0632eba6d9a9d1b8fd11c88cc2d67fd52f99422c4",
+    "mind_seed/core.py": "3dfe2dacb836ea75787388cba3d76ade82fead88804a4059acaf1bca7cf7161d",
+    "mind_seed/future.py": "8063d9da4963ef188ac1791b4cdfff108fd3a17f328f675c20b9e4342a13bcd8",
+    "mind_seed/runtime.py": "b671f98c4bfbb7b8b4069eefcec2900bf7a04ecbcc59ad73f1b53ecbe50bad9c",
+    "docs/IMPLEMENTATION_PLAN.md": "976e083be18e3b04f86097cba063bd988545c2794a2ed04d95022e6816ee47f7",
+    "docs/SEED_CORE_SPEC.md": "5e625e84050bd2330001957c2040dbdcec4382aa5991163080322da9aac14dd2",
+    "docs/STATUS.md": "f04e5158b5c96a0a83906f3c77bbe97d21e5cd446f6f52d1b741b180c6e28951",
+    "scripts/verify_seed.py": "f4e5aea67f060d451aa41cd7ccf06dce86d1cc650f83b3b5cac470eee6d12463",
+    "tests/test_character.py": "486b4212a0c1401a91687d0e1534750b4d8e717f524a3a883620e3ffcf5d6d9c",
+    "tests/test_future.py": "2bebf2a05469251ac126a0eee37e87847a009e85affdc071a0064fc22feb7552",
+    "tests/test_life.py": "72b8480ea9a970c924e32f19fba0799a675f2ac4857c249e5c81d51c0e00a554",
+    "tests/test_organism.py": "300c86e34aa49004a0e67e8b2634d02bb860feea876294c39e843d154b693027",
+    "tests/test_seed.py": "f44229c95ec0acb16652b255c3b59ab2c51c729bf5154eac851029a0413b8b73"
+  },
+  "scope": [
+    "causal PriorSpec and posterior support bounds",
+    "future continuation and conservative J_G prefix intervals",
+    "independent ValueCert checking",
+    "strict L_rewrite > U_keep atomic rewrite",
+    "finite Reference Solver and explicit INCOMPLETE prefix result",
+    "causal journal persistence without duplicate pending entries",
+    "future authorization retained in live Runtime state"
+  ],
+  "exclusions": [
+    "original training checkpoint not loaded, migrated, or modified",
+    "no second subject, branch, backup, or architecture",
+    "no 通用智能 claim",
+    "no claim of real self-improvement from this receipt"
+  ],
+  "initial_validation": {
+    "command": "PYTHONUTF8=1 PYTHONDONTWRITEBYTECODE=1 python -m pytest -q --basetemp=work/future_acceptance/pytest",
+    "exit_code": 1,
+    "passed": 83,
+    "failed": 20,
+    "future_path_tests": "tests/test_future.py: 8 passed",
+    "legacy_failures": "20 existing tests still assume an implicit actionable goal or an older private call signature; current GoalSpec.none rule is WAITING_AUTHORIZATION",
+    "diff_check_command": "git diff --check",
+    "diff_check_exit_code": 0,
+    "source_sha256": {
+      "mind_seed/future.py": "8063d9da4963ef188ac1791b4cdfff108fd3a17f328f675c20b9e4342a13bcd8",
+      "mind_seed/runtime.py": "b4e4cb35b56d4347ac8053e3f197bb677b91d1de878f33d9f463a94f86382275",
+      "mind_seed/core.py": "3dfe2dacb836ea75787388cba3d76ade82fead88804a4059acaf1bca7cf7161d",
+      "mind_seed/cli.py": "a09f7e7fc5ac6a06e865d5e0632eba6d9a9d1b8fd11c88cc2d67fd52f99422c4",
+      "mind_seed/__init__.py": "aeb8705cb54ef415ba3ec4f6b80149e357e85ec59ea8a7221686edbe1dfa69bf",
+      "tests/test_future.py": "2bebf2a05469251ac126a0eee37e87847a009e85affdc071a0064fc22feb7552",
+      "docs/SEED_CORE_SPEC.md": "5e625e84050bd2330001957c2040dbdcec4382aa5991163080322da9aac14dd2",
+      "docs/IMPLEMENTATION_PLAN.md": "8482f5c1f2108f263604b90b72e66352322efbf011853b9faee296cf8911b04c",
+      "docs/STATUS.md": "d0a75c9ec133e8ff76e9ed7e31c3e3ed858d74c04ddb3dd6d57625d24ae9ddb1",
+      "README.md": "592f2a33a42cb2ee53d95e683010a4025f5981f61be9fb0c97d9333e315099a7"
+    }
+  },
+  "maintenance": "main only; one current implementation; prior source states in Git; no archived code copies",
+  "cleanup": "Acceptance scratch checkpoints and Python/pytest caches moved to system Recycle Bin; training subject and historical receipts retained; no project archive copy created."
+}

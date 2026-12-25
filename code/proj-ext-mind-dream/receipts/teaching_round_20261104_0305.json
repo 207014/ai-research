@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "date": "2026-11-04",
+  "branch": "main",
+  "head_before_commit": "9266899a428c200c1eabbdabd5d9b589665396ad",
+  "scope": "64-lesson actual teaching round with the settle hot-path and accepted-rewrite audit fixes; AB to ABCD promotion and the first ten ABCD lessons",
+  "source_sha256": {
+    "mind_seed/runtime.py": "11e4f2555c8711735290694c08c8a296be0eb25e584d495b2f931bd3a0530a3d",
+    "mind_seed/checkpoint.py": "e8ef3d67e1453c137489248cffdac7f65861e904bdd0a205d11a6357e5d7e0ed",
+    "mind_seed/future.py": "6d9b2bae296d93d05a5b887f091186c84e00b98e08ef1bfc83e8f355c756c31b",
+    "scripts/teach.py": "781e651628e286093efd8cdd30ba101782b79e0668fdcdac5f9bce6c9c08304b"
+  },
+  "actual_subject": {
+    "reinitialized": false,
+    "before_step": 4309,
+    "after_step": 4373,
+    "before_sequence": 10373,
+    "after_sequence": 10790,
+    "checkpoint": "work/character_subject/checkpoint_000000010785.json",
+    "checkpoint_sha256": "e961fb4d97c0f4c054fb1ccb8a053e539aead46b80addc0b95e9779354621268",
+    "training_log": "work/character_subject/training.jsonl",
+    "training_log_sha256": "6b1214921b9a76f4cd6cd09180948513acae7f02778e17f723de05e124491c3e",
+    "nodes": 16,
+    "edges": 32,
+    "rewrite_count": 1,
+    "search_cursor": 604,
+    "exploration": 0.0,
+    "remaining_budget": "18056030153/1310720",
+    "remaining_budget_decimal": "13775.65777053833",
+    "pending_effect": null,
+    "halted": null
+  },
+  "round": {
+    "lessons": 64,
+    "exact": 59,
+    "exact_rate": 0.921875,
+    "absent": 0,
+    "ab_lessons": 54,
+    "abcd_lessons": 10,
+    "promotion": {
+      "stage": "AB",
+      "step": 4363,
+      "window": 256,
+      "exact": 245,
+      "exact_rate": 0.95703125,
+      "normal_choice_exact": 245,
+      "normal_choice_count": 245,
+      "exploration_rows": 11,
+      "exploration_exact": 0
+    },
+    "abcd_first_ten": {
+      "exact": 5,
+      "count": 10,
+      "note": "A and B remain exact; C and D mostly map to A or B and are not learned in ten lessons"
+    },
+    "budget_used_nominal": 8276.8,
+    "search_cost_per_lesson": 129.3,
+    "source": "scripts/teach.py --lessons 64 --budget 10000"
+  },
+  "state": {
+    "checkpoint_bytes": 4636838,
+    "artifacts_dir": "work/character_subject/artifacts",
+    "artifacts_count": 0,
+    "note": "No new rewrite was accepted in this round; the audit artifact path is therefore empty. The settle hot path kept the causal journal from repeating lifetime command IDs."
+  },
+  "validation": {
+    "full_suite_passed": 120,
+    "full_suite_failed": 0,
+    "rerun_during_this_round": false,
+    "source_unchanged_since_commit": "9266899a428c200c1eabbdabd5d9b589665396ad"
+  },
+  "boundaries": [
+    "AB to ABCD promotion is a curriculum transition, not mastery or transfer.",
+    "Ten ABCD lessons are insufficient to judge C/D learning; the ready rule uses a 512-row window.",
+    "No second rewrite was accepted; rewrite_count remains 1.",
+    "At about 129 logical units per lesson, filling the remaining 502 ABCD rows would need about 65k units; the current 13.8k remaining is insufficient without an explicit owner grant.",
+    "Tests were not rerun for this training round because no source changed after commit 9266899."
+  ]
+}

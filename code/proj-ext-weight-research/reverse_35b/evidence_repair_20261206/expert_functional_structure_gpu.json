@@ -1,0 +1,250 @@
+{
+  "device": "privateuseone:0",
+  "inputs": 256,
+  "functional_rank90_median": 229.0,
+  "functional_rank99_median": 253.0,
+  "high_sim_pair_frac_median": 0.0,
+  "interpretation": "功能秩<<256且高相似对多=专家函数聚成少数可复用模板,程序生成路线有结构基础;秩~256=各专家独立无共享模板",
+  "layers": {
+    "0": {
+      "functional_rank90": 228,
+      "functional_rank99": 253,
+      "high_sim_pair_frac": 0.0,
+      "max_offdiag_sim": 0.1167144924402237
+    },
+    "1": {
+      "functional_rank90": 229,
+      "functional_rank99": 253,
+      "high_sim_pair_frac": 0.0,
+      "max_offdiag_sim": 0.08077776432037354
+    },
+    "2": {
+      "functional_rank90": 229,
+      "functional_rank99": 253,
+      "high_sim_pair_frac": 0.0,
+      "max_offdiag_sim": 0.07503125071525574
+    },
+    "3": {
+      "functional_rank90": 229,
+      "functional_rank99": 253,
+      "high_sim_pair_frac": 0.0,
+      "max_offdiag_sim": 0.0480482317507267
+    },
+    "4": {
+      "functional_rank90": 228,
+      "functional_rank99": 253,
+      "high_sim_pair_frac": 0.0,
+      "max_offdiag_sim": 0.31258875131607056
+    },
+    "5": {
+      "functional_rank90": 229,
+      "functional_rank99": 253,
+      "high_sim_pair_frac": 0.0,
+      "max_offdiag_sim": 0.10316655039787292
+    },
+    "6": {
+      "functional_rank90": 228,
+      "functional_rank99": 253,
+      "high_sim_pair_frac": 0.0,
+      "max_offdiag_sim": 0.1297491192817688
+    },
+    "7": {
+      "functional_rank90": 228,
+      "functional_rank99": 253,
+      "high_sim_pair_frac": 0.0,
+      "max_offdiag_sim": 0.09197571873664856
+    },
+    "8": {
+      "functional_rank90": 229,
+      "functional_rank99": 253,
+      "high_sim_pair_frac": 0.0,
+      "max_offdiag_sim": 0.0641004741191864
+    },
+    "9": {
+      "functional_rank90": 229,
+      "functional_rank99": 253,
+      "high_sim_pair_frac": 0.0,
+      "max_offdiag_sim": 0.11105519533157349
+    },
+    "10": {
+      "functional_rank90": 228,
+      "functional_rank99": 253,
+      "high_sim_pair_frac": 0.0,
+      "max_offdiag_sim": 0.11811190843582153
+    },
+    "11": {
+      "functional_rank90": 228,
+      "functional_rank99": 253,
+      "high_sim_pair_frac": 0.0,
+      "max_offdiag_sim": 0.4235917925834656
+    },
+    "12": {
+      "functional_rank90": 229,
+      "functional_rank99": 253,
+      "high_sim_pair_frac": 0.0,
+      "max_offdiag_sim": 0.0783502608537674
+    },
+    "13": {
+      "functional_rank90": 229,
+      "functional_rank99": 253,
+      "high_sim_pair_frac": 0.0,
+      "max_offdiag_sim": 0.08632108569145203
+    },
+    "14": {
+      "functional_rank90": 229,
+      "functional_rank99": 253,
+      "high_sim_pair_frac": 0.0,
+      "max_offdiag_sim": 0.23136456310749054
+    },
+    "15": {
+      "functional_rank90": 229,
+      "functional_rank99": 253,
+      "high_sim_pair_frac": 0.0,
+      "max_offdiag_sim": 0.11908942461013794
+    },
+    "16": {
+      "functional_rank90": 229,
+      "functional_rank99": 253,
+      "high_sim_pair_frac": 0.0,
+      "max_offdiag_sim": 0.06832669675350189
+    },
+    "17": {
+      "functional_rank90": 229,
+      "functional_rank99": 253,
+      "high_sim_pair_frac": 0.0,
+      "max_offdiag_sim": 0.0505455881357193
+    },
+    "18": {
+      "functional_rank90": 229,
+      "functional_rank99": 253,
+      "high_sim_pair_frac": 0.0,
+      "max_offdiag_sim": 0.03939390927553177
+    },
+    "19": {
+      "functional_rank90": 229,
+      "functional_rank99": 253,
+      "high_sim_pair_frac": 0.0,
+      "max_offdiag_sim": 0.06141435727477074
+    },
+    "20": {
+      "functional_rank90": 229,
+      "functional_rank99": 253,
+      "high_sim_pair_frac": 0.0,
+      "max_offdiag_sim": 0.0687563419342041
+    },
+    "21": {
+      "functional_rank90": 229,
+      "functional_rank99": 253,
+      "high_sim_pair_frac": 0.0,
+      "max_offdiag_sim": 0.04950807988643646
+    },
+    "22": {
+      "functional_rank90": 229,
+      "functional_rank99": 253,
+      "high_sim_pair_frac": 0.0,
+      "max_offdiag_sim": 0.13330839574337006
+    },
+    "23": {
+      "functional_rank90": 229,
+      "functional_rank99": 253,
+      "high_sim_pair_frac": 0.0,
+      "max_offdiag_sim": 0.07999300211668015
+    },
+    "24": {
+      "functional_rank90": 229,
+      "functional_rank99": 253,
+      "high_sim_pair_frac": 0.0,
+      "max_offdiag_sim": 0.07017138600349426
+    },
+    "25": {
+      "functional_rank90": 229,
+      "functional_rank99": 253,
+      "high_sim_pair_frac": 0.0,
+      "max_offdiag_sim": 0.0493544302880764
+    },
+    "26": {
+      "functional_rank90": 229,
+      "functional_rank99": 253,
+      "high_sim_pair_frac": 0.0,
+      "max_offdiag_sim": 0.05865074694156647
+    },
+    "27": {
+      "functional_rank90": 229,
+      "functional_rank99": 253,
+      "high_sim_pair_frac": 0.0,
+      "max_offdiag_sim": 0.046999383717775345
+    },
+    "28": {
+      "functional_rank90": 229,
+      "functional_rank99": 253,
+      "high_sim_pair_frac": 0.0,
+      "max_offdiag_sim": 0.05074446648359299
+    },
+    "29": {
+      "functional_rank90": 229,
+      "functional_rank99": 253,
+      "high_sim_pair_frac": 0.0,
+      "max_offdiag_sim": 0.050497811287641525
+    },
+    "30": {
+      "functional_rank90": 229,
+      "functional_rank99": 253,
+      "high_sim_pair_frac": 0.0,
+      "max_offdiag_sim": 0.030891189351677895
+    },
+    "31": {
+      "functional_rank90": 229,
+      "functional_rank99": 253,
+      "high_sim_pair_frac": 0.0,
+      "max_offdiag_sim": 0.034986212849617004
+    },
+    "32": {
+      "functional_rank90": 229,
+      "functional_rank99": 253,
+      "high_sim_pair_frac": 0.0,
+      "max_offdiag_sim": 0.13581594824790955
+    },
+    "33": {
+      "functional_rank90": 229,
+      "functional_rank99": 253,
+      "high_sim_pair_frac": 0.0,
+      "max_offdiag_sim": 0.11835063248872757
+    },
+    "34": {
+      "functional_rank90": 229,
+      "functional_rank99": 253,
+      "high_sim_pair_frac": 0.0,
+      "max_offdiag_sim": 0.08321623504161835
+    },
+    "35": {
+      "functional_rank90": 229,
+      "functional_rank99": 253,
+      "high_sim_pair_frac": 0.0,
+      "max_offdiag_sim": 0.05756773427128792
+    },
+    "36": {
+      "functional_rank90": 229,
+      "functional_rank99": 253,
+      "high_sim_pair_frac": 0.0,
+      "max_offdiag_sim": 0.0932760238647461
+    },
+    "37": {
+      "functional_rank90": 229,
+      "functional_rank99": 253,
+      "high_sim_pair_frac": 0.0,
+      "max_offdiag_sim": 0.17790308594703674
+    },
+    "38": {
+      "functional_rank90": 229,
+      "functional_rank99": 253,
+      "high_sim_pair_frac": 0.0,
+      "max_offdiag_sim": 0.2116999477148056
+    },
+    "39": {
+      "functional_rank90": 228,
+      "functional_rank99": 253,
+      "high_sim_pair_frac": 0.0,
+      "max_offdiag_sim": 0.17026975750923157
+    }
+  }
+}

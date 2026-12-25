@@ -1,0 +1,11 @@
+{
+ "Embedding+Readout": true,
+ "AttnHead": true,
+ "GDN_Delta": true,
+ "MoE": true,
+ "Engram": true,
+ "HyperConnect": true,
+ "FFN": true,
+ "TrigProduct": true,
+ "InductionHead": true
+}

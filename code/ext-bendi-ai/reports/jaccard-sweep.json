@@ -1,0 +1,299 @@
+{
+ "pairs": [
+  {
+   "a": "Task:\nReport a counter to our internal metrics system: function report_signups(n) records n new signups under the name signups. Use the internal metrics API.\nSolved with:\nfrom internal import metrics\n\ndef report_signups(n):\n    metrics.emit_counter('signups', n, {})\nEvidence:\n[gate=VERIFIED] PASS",
+   "b": "Task:\nReport a counter to our internal metrics system: function report_signups(n) records n new signups under the name signups. Use the internal metrics API.\nSolved with:\nfrom internal import metrics\n\ndef report_signups(n):\n    metrics.emit_counter('signups', n, {})\nEvidence:\n[gate=VERIFIED] PASS\n# note",
+   "dup": true,
+   "why": "append-comment",
+   "j": 0.9677
+  },
+  {
+   "a": "Task:\nReport a counter to our internal metrics system: function report_signups(n) records n new signups under the name signups. Use the internal metrics API.\nSolved with:\nfrom internal import metrics\n\ndef report_signups(n):\n    metrics.emit_counter('signups', n, {})\nEvidence:\n[gate=VERIFIED] PASS",
+   "b": "Task:\nReport a counter to our internal metrics system: function report_signups(n) records n new signups under THE name signups. Use the internal metrics API.\nSolved with:\nfrom internal import metrics\n\ndef report_signups(n):\n    metrics.emit_counter('signups', n, {})\nEvidence:\n[gate=VERIFIED] PASS",
+   "dup": true,
+   "why": "case/space-noise",
+   "j": 1
+  },
+  {
+   "a": "Task:\nReport a counter to our internal metrics system: function report_signups(n) records n new signups under the name signups. Use the internal metrics API.\nSolved with:\nfrom internal import metrics\n\ndef report_signups(n):\n    metrics.emit_counter('signups', n, {})\nEvidence:\n[gate=VERIFIED] PASS",
+   "b": "Task: Report a counter to our internal metrics system: function report_signups(n) records n new signups under the name signups. also Use the internal metrics API. Solved with: from internal import metrics def report_signups(n): metrics.emit_counter('signups', n, {}) Evidence: [gate=VERIFIED] PASS",
+   "dup": true,
+   "why": "one-word-insert",
+   "j": 0.9677
+  },
+  {
+   "a": "Task:\nCache a user profile dict for one hour then read it back: function cache_profile(uid, profile) stores profile under key user:uid for 3600 seconds and returns the profile as read back.\nSolved with:\nfrom internal import kvstore\n\ndef cache_profile(uid, profile):\n    key = f'user:{uid}'\n    kvstore.put_json(key, profile, 3600)\n    return kvstore.get_json(key)\nEvidence:\n[gate=VERIFIED] PASS",
+   "b": "Task:\nCache a user profile dict for one hour then read it back: function cache_profile(uid, profile) stores profile under key user:uid for 3600 seconds and returns the profile as read back.\nSolved with:\nfrom internal import kvstore\n\ndef cache_profile(uid, profile):\n    key = f'user:{uid}'\n    kvstore.put_json(key, profile, 3600)\n    return kvstore.get_json(key)\nEvidence:\n[gate=VERIFIED] PASS\n# note",
+   "dup": true,
+   "why": "append-comment",
+   "j": 0.9756
+  },
+  {
+   "a": "Task:\nCache a user profile dict for one hour then read it back: function cache_profile(uid, profile) stores profile under key user:uid for 3600 seconds and returns the profile as read back.\nSolved with:\nfrom internal import kvstore\n\ndef cache_profile(uid, profile):\n    key = f'user:{uid}'\n    kvstore.put_json(key, profile, 3600)\n    return kvstore.get_json(key)\nEvidence:\n[gate=VERIFIED] PASS",
+   "b": "Task:\nCache a user profile dict for one hour THEn read it back: function cache_profile(uid, profile) stores profile under key user:uid for 3600 seconds and returns the profile as read back.\nSolved with:\nfrom internal import kvstore\n\ndef cache_profile(uid, profile):\n    key = f'user:{uid}'\n    kvstore.put_json(key, profile, 3600)\n    return kvstore.get_json(key)\nEvidence:\n[gate=VERIFIED] PASS",
+   "dup": true,
+   "why": "case/space-noise",
+   "j": 1
+  },
+  {
+   "a": "Task:\nCache a user profile dict for one hour then read it back: function cache_profile(uid, profile) stores profile under key user:uid for 3600 seconds and returns the profile as read back.\nSolved with:\nfrom internal import kvstore\n\ndef cache_profile(uid, profile):\n    key = f'user:{uid}'\n    kvstore.put_json(key, profile, 3600)\n    return kvstore.get_json(key)\nEvidence:\n[gate=VERIFIED] PASS",
+   "b": "Task: Cache a user profile dict for one hour then read it back: function cache_profile(uid, profile) stores profile under key user:uid for 3600 seconds and also returns the profile as read back. Solved with: from internal import kvstore def cache_profile(uid, profile): key = f'user:{uid}' kvstore.put_json(key, profile, 3600) return kvstore.get_json(key) Evidence: [gate=VERIFIED] PASS",
+   "dup": true,
+   "why": "one-word-insert",
+   "j": 0.9756
+  },
+  {
+   "a": "Task:\nGenerate our site API signature: function sign_request(secret, path, timestamp) returns the signature string.\nSolved with:\nimport hashlib\n\ndef sign_request(secret, path, timestamp):\n    timestamp_str = str(timestamp)\n    combined = secret + path + timestamp_str\n    return hashlib.sha256(combined.encode()).hexdigest()\nEvidence:\n[gate=VERIFIED] PASS",
+   "b": "Task:\nGenerate our site API signature: function sign_request(secret, path, timestamp) returns the signature string.\nSolved with:\nimport hashlib\n\ndef sign_request(secret, path, timestamp):\n    timestamp_str = str(timestamp)\n    combined = secret + path + timestamp_str\n    return hashlib.sha256(combined.encode()).hexdigest()\nEvidence:\n[gate=VERIFIED] PASS\n# note",
+   "dup": true,
+   "why": "append-comment",
+   "j": 0.9677
+  },
+  {
+   "a": "Task:\nGenerate our site API signature: function sign_request(secret, path, timestamp) returns the signature string.\nSolved with:\nimport hashlib\n\ndef sign_request(secret, path, timestamp):\n    timestamp_str = str(timestamp)\n    combined = secret + path + timestamp_str\n    return hashlib.sha256(combined.encode()).hexdigest()\nEvidence:\n[gate=VERIFIED] PASS",
+   "b": "Task:\nGenerate our site API signature: function sign_request(secret, path, timestamp) returns THE signature string.\nSolved with:\nimport hashlib\n\ndef sign_request(secret, path, timestamp):\n    timestamp_str = str(timestamp)\n    combined = secret + path + timestamp_str\n    return hashlib.sha256(combined.encode()).hexdigest()\nEvidence:\n[gate=VERIFIED] PASS",
+   "dup": true,
+   "why": "case/space-noise",
+   "j": 1
+  },
+  {
+   "a": "Task:\nGenerate our site API signature: function sign_request(secret, path, timestamp) returns the signature string.\nSolved with:\nimport hashlib\n\ndef sign_request(secret, path, timestamp):\n    timestamp_str = str(timestamp)\n    combined = secret + path + timestamp_str\n    return hashlib.sha256(combined.encode()).hexdigest()\nEvidence:\n[gate=VERIFIED] PASS",
+   "b": "Task: Generate our site API signature: function sign_request(secret, path, timestamp) returns the signature string. Solved with: import hashlib also def sign_request(secret, path, timestamp): timestamp_str = str(timestamp) combined = secret + path + timestamp_str return hashlib.sha256(combined.encode()).hexdigest() Evidence: [gate=VERIFIED] PASS",
+   "dup": true,
+   "why": "one-word-insert",
+   "j": 0.9677
+  },
+  {
+   "a": "When a task refers to an internal or company-specific API, use exactly the function the memory names (import the module, call the named function). Never substitute a well-known framework or protocol instead: substituting Flask, SQLAlchemy, sqlite3, or a raw SQL query when the task supplies its own store is a known failure mode.",
+   "b": "When a task refers to an internal or company-specific API, use exactly the function the memory names (import the module, call the named function). Never substitute a well-known framework or protocol instead: substituting Flask, SQLAlchemy, sqlite3, or a raw SQL query when the task supplies its own store is a known failure mode.\n# note",
+   "dup": true,
+   "why": "append-comment",
+   "j": 0.9767
+  },
+  {
+   "a": "When a task refers to an internal or company-specific API, use exactly the function the memory names (import the module, call the named function). Never substitute a well-known framework or protocol instead: substituting Flask, SQLAlchemy, sqlite3, or a raw SQL query when the task supplies its own store is a known failure mode.",
+   "b": "When a task refers to an internal or company-specific API, use exactly THE function the memory names (import the module, call the named function). Never substitute a well-known framework or protocol instead: substituting Flask, SQLAlchemy, sqlite3, or a raw SQL query when the task supplies its own store is a known failure mode.",
+   "dup": true,
+   "why": "case/space-noise",
+   "j": 1
+  },
+  {
+   "a": "When a task refers to an internal or company-specific API, use exactly the function the memory names (import the module, call the named function). Never substitute a well-known framework or protocol instead: substituting Flask, SQLAlchemy, sqlite3, or a raw SQL query when the task supplies its own store is a known failure mode.",
+   "b": "When a task refers to an internal or company-specific API, use exactly the function the memory names (import the module, call the named function). Never substitute also a well-known framework or protocol instead: substituting Flask, SQLAlchemy, sqlite3, or a raw SQL query when the task supplies its own store is a known failure mode.",
+   "dup": true,
+   "why": "one-word-insert",
+   "j": 0.9767
+  },
+  {
+   "a": "A memory fragment that shows an exact call line is meant to be copied verbatim (same import, same function name, same argument order and arity). Rewriting it into a similar-looking call is a failure mode; copying it exactly is a proven success mode.",
+   "b": "A memory fragment that shows an exact call line is meant to be copied verbatim (same import, same function name, same argument order and arity). Rewriting it into a similar-looking call is a failure mode; copying it exactly is a proven success mode.\n# note",
+   "dup": true,
+   "why": "append-comment",
+   "j": 0.9714
+  },
+  {
+   "a": "A memory fragment that shows an exact call line is meant to be copied verbatim (same import, same function name, same argument order and arity). Rewriting it into a similar-looking call is a failure mode; copying it exactly is a proven success mode.",
+   "b": "A memory fragment that shows an exact call line is meant to be copied verbatim (same import, same function name, same argument order and arity). Rewriting it into a similar-looking call is a failure mode; copying it exactly is a proven success mode. ",
+   "dup": true,
+   "why": "case/space-noise",
+   "j": 1
+  },
+  {
+   "a": "A memory fragment that shows an exact call line is meant to be copied verbatim (same import, same function name, same argument order and arity). Rewriting it into a similar-looking call is a failure mode; copying it exactly is a proven success mode.",
+   "b": "A memory fragment that shows an exact call line is meant to be copied verbatim (same import, same function name, same also argument order and arity). Rewriting it into a similar-looking call is a failure mode; copying it exactly is a proven success mode.",
+   "dup": true,
+   "why": "one-word-insert",
+   "j": 0.9714
+  },
+  {
+   "a": "When memory gives an explicit mapping table, implement every entry exactly as written even when a value looks unusual (for example a symbol that means workday rather than calendar week, or a non-standard unit). Silently dropping entries you assume are wrong is a known failure mode.",
+   "b": "When memory gives an explicit mapping table, implement every entry exactly as written even when a value looks unusual (for example a symbol that means workday rather than calendar week, or a non-standard unit). Silently dropping entries you assume are wrong is a known failure mode.\n# note",
+   "dup": true,
+   "why": "append-comment",
+   "j": 0.9773
+  },
+  {
+   "a": "When memory gives an explicit mapping table, implement every entry exactly as written even when a value looks unusual (for example a symbol that means workday rather than calendar week, or a non-standard unit). Silently dropping entries you assume are wrong is a known failure mode.",
+   "b": "When memory gives an explicit mapping table, implement every entry exactly as written even when a value looks unusual (for example a symbol that means workday raTHEr than calendar week, or a non-standard unit). Silently dropping entries you assume are wrong is a known failure mode.",
+   "dup": true,
+   "why": "case/space-noise",
+   "j": 1
+  },
+  {
+   "a": "When memory gives an explicit mapping table, implement every entry exactly as written even when a value looks unusual (for example a symbol that means workday rather than calendar week, or a non-standard unit). Silently dropping entries you assume are wrong is a known failure mode.",
+   "b": "When memory gives an explicit mapping table, implement every entry exactly as written even when a value looks unusual (for example a symbol also that means workday rather than calendar week, or a non-standard unit). Silently dropping entries you assume are wrong is a known failure mode.",
+   "dup": true,
+   "why": "one-word-insert",
+   "j": 0.9773
+  },
+  {
+   "a": "Before writing logic, pin the contract shape from memory: return shape (tuple vs list vs dict), parameter names and order, and the empty/terminal value. Getting the shape wrong fails every hidden test regardless of how correct the inner logic is.",
+   "b": "Before writing logic, pin the contract shape from memory: return shape (tuple vs list vs dict), parameter names and order, and the empty/terminal value. Getting the shape wrong fails every hidden test regardless of how correct the inner logic is.\n# note",
+   "dup": true,
+   "why": "append-comment",
+   "j": 0.9706
+  },
+  {
+   "a": "Before writing logic, pin the contract shape from memory: return shape (tuple vs list vs dict), parameter names and order, and the empty/terminal value. Getting the shape wrong fails every hidden test regardless of how correct the inner logic is.",
+   "b": "Before writing logic, pin THE contract shape from memory: return shape (tuple vs list vs dict), parameter names and order, and the empty/terminal value. Getting the shape wrong fails every hidden test regardless of how correct the inner logic is.",
+   "dup": true,
+   "why": "case/space-noise",
+   "j": 1
+  },
+  {
+   "a": "Before writing logic, pin the contract shape from memory: return shape (tuple vs list vs dict), parameter names and order, and the empty/terminal value. Getting the shape wrong fails every hidden test regardless of how correct the inner logic is.",
+   "b": "Before writing logic, pin the contract shape from memory: return shape (tuple vs list vs dict), parameter names and order, also and the empty/terminal value. Getting the shape wrong fails every hidden test regardless of how correct the inner logic is.",
+   "dup": true,
+   "why": "one-word-insert",
+   "j": 0.9706
+  },
+  {
+   "a": "When a task refers to an internal or company-specific API, use exactly the function the memory names (import the module, call the named function). Never substitute a well-known framework or protocol instead: substituting Flask, SQLAlchemy, sqlite3, or a raw SQL query when the task supplies its own store is a known failure mode.",
+   "b": "A memory fragment that shows an exact call line is meant to be copied verbatim (same import, same function name, same argument order and arity). Rewriting it into a similar-looking call is a failure mode; copying it exactly is a proven success mode.",
+   "dup": false,
+   "why": "different-tasks",
+   "j": 0.1692
+  },
+  {
+   "a": "When a task refers to an internal or company-specific API, use exactly the function the memory names (import the module, call the named function). Never substitute a well-known framework or protocol instead: substituting Flask, SQLAlchemy, sqlite3, or a raw SQL query when the task supplies its own store is a known failure mode.",
+   "b": "When memory gives an explicit mapping table, implement every entry exactly as written even when a value looks unusual (for example a symbol that means workday rather than calendar week, or a non-standard unit). Silently dropping entries you assume are wrong is a known failure mode.",
+   "dup": false,
+   "why": "different-tasks",
+   "j": 0.1333
+  },
+  {
+   "a": "When a task refers to an internal or company-specific API, use exactly the function the memory names (import the module, call the named function). Never substitute a well-known framework or protocol instead: substituting Flask, SQLAlchemy, sqlite3, or a raw SQL query when the task supplies its own store is a known failure mode.",
+   "b": "Before writing logic, pin the contract shape from memory: return shape (tuple vs list vs dict), parameter names and order, and the empty/terminal value. Getting the shape wrong fails every hidden test regardless of how correct the inner logic is.",
+   "dup": false,
+   "why": "different-tasks",
+   "j": 0.0563
+  },
+  {
+   "a": "When a task refers to an internal or company-specific API, use exactly the function the memory names (import the module, call the named function). Never substitute a well-known framework or protocol instead: substituting Flask, SQLAlchemy, sqlite3, or a raw SQL query when the task supplies its own store is a known failure mode.",
+   "b": "Internal metrics API: from internal import metrics; call metrics.emit_counter(name, value, labels) with labels optional dict, e.g. metrics.emit_counter('signups', n, {}). Example: a function report_logins(m) contains the line metrics.emit_counter('logins', m, {}).",
+   "dup": false,
+   "why": "different-tasks",
+   "j": 0.1148
+  },
+  {
+   "a": "When a task refers to an internal or company-specific API, use exactly the function the memory names (import the module, call the named function). Never substitute a well-known framework or protocol instead: substituting Flask, SQLAlchemy, sqlite3, or a raw SQL query when the task supplies its own store is a known failure mode.",
+   "b": "Internal KV API: from internal import kvstore; kvstore.put_json(key, obj, ttl_seconds) stores with TTL; kvstore.get_json(key) reads back (None if missing).",
+   "dup": false,
+   "why": "different-tasks",
+   "j": 0.0517
+  },
+  {
+   "a": "A memory fragment that shows an exact call line is meant to be copied verbatim (same import, same function name, same argument order and arity). Rewriting it into a similar-looking call is a failure mode; copying it exactly is a proven success mode.",
+   "b": "When memory gives an explicit mapping table, implement every entry exactly as written even when a value looks unusual (for example a symbol that means workday rather than calendar week, or a non-standard unit). Silently dropping entries you assume are wrong is a known failure mode.",
+   "dup": false,
+   "why": "different-tasks",
+   "j": 0.1159
+  },
+  {
+   "a": "A memory fragment that shows an exact call line is meant to be copied verbatim (same import, same function name, same argument order and arity). Rewriting it into a similar-looking call is a failure mode; copying it exactly is a proven success mode.",
+   "b": "Before writing logic, pin the contract shape from memory: return shape (tuple vs list vs dict), parameter names and order, and the empty/terminal value. Getting the shape wrong fails every hidden test regardless of how correct the inner logic is.",
+   "dup": false,
+   "why": "different-tasks",
+   "j": 0.0635
+  },
+  {
+   "a": "A memory fragment that shows an exact call line is meant to be copied verbatim (same import, same function name, same argument order and arity). Rewriting it into a similar-looking call is a failure mode; copying it exactly is a proven success mode.",
+   "b": "Internal metrics API: from internal import metrics; call metrics.emit_counter(name, value, labels) with labels optional dict, e.g. metrics.emit_counter('signups', n, {}). Example: a function report_logins(m) contains the line metrics.emit_counter('logins', m, {}).",
+   "dup": false,
+   "why": "different-tasks",
+   "j": 0.1111
+  },
+  {
+   "a": "A memory fragment that shows an exact call line is meant to be copied verbatim (same import, same function name, same argument order and arity). Rewriting it into a similar-looking call is a failure mode; copying it exactly is a proven success mode.",
+   "b": "Internal KV API: from internal import kvstore; kvstore.put_json(key, obj, ttl_seconds) stores with TTL; kvstore.get_json(key) reads back (None if missing).",
+   "dup": false,
+   "why": "different-tasks",
+   "j": 0.0192
+  },
+  {
+   "a": "When memory gives an explicit mapping table, implement every entry exactly as written even when a value looks unusual (for example a symbol that means workday rather than calendar week, or a non-standard unit). Silently dropping entries you assume are wrong is a known failure mode.",
+   "b": "Before writing logic, pin the contract shape from memory: return shape (tuple vs list vs dict), parameter names and order, and the empty/terminal value. Getting the shape wrong fails every hidden test regardless of how correct the inner logic is.",
+   "dup": false,
+   "why": "different-tasks",
+   "j": 0.0704
+  },
+  {
+   "a": "When memory gives an explicit mapping table, implement every entry exactly as written even when a value looks unusual (for example a symbol that means workday rather than calendar week, or a non-standard unit). Silently dropping entries you assume are wrong is a known failure mode.",
+   "b": "Internal metrics API: from internal import metrics; call metrics.emit_counter(name, value, labels) with labels optional dict, e.g. metrics.emit_counter('signups', n, {}). Example: a function report_logins(m) contains the line metrics.emit_counter('logins', m, {}).",
+   "dup": false,
+   "why": "different-tasks",
+   "j": 0.0455
+  },
+  {
+   "a": "When memory gives an explicit mapping table, implement every entry exactly as written even when a value looks unusual (for example a symbol that means workday rather than calendar week, or a non-standard unit). Silently dropping entries you assume are wrong is a known failure mode.",
+   "b": "Internal KV API: from internal import kvstore; kvstore.put_json(key, obj, ttl_seconds) stores with TTL; kvstore.get_json(key) reads back (None if missing).",
+   "dup": false,
+   "why": "different-tasks",
+   "j": 0
+  },
+  {
+   "a": "Before writing logic, pin the contract shape from memory: return shape (tuple vs list vs dict), parameter names and order, and the empty/terminal value. Getting the shape wrong fails every hidden test regardless of how correct the inner logic is.",
+   "b": "Internal metrics API: from internal import metrics; call metrics.emit_counter(name, value, labels) with labels optional dict, e.g. metrics.emit_counter('signups', n, {}). Example: a function report_logins(m) contains the line metrics.emit_counter('logins', m, {}).",
+   "dup": false,
+   "why": "different-tasks",
+   "j": 0.0727
+  },
+  {
+   "a": "Before writing logic, pin the contract shape from memory: return shape (tuple vs list vs dict), parameter names and order, and the empty/terminal value. Getting the shape wrong fails every hidden test regardless of how correct the inner logic is.",
+   "b": "Internal KV API: from internal import kvstore; kvstore.put_json(key, obj, ttl_seconds) stores with TTL; kvstore.get_json(key) reads back (None if missing).",
+   "dup": false,
+   "why": "different-tasks",
+   "j": 0.0196
+  },
+  {
+   "a": "Internal metrics API: from internal import metrics; call metrics.emit_counter(name, value, labels) with labels optional dict, e.g. metrics.emit_counter('signups', n, {}). Example: a function report_logins(m) contains the line metrics.emit_counter('logins', m, {}).",
+   "b": "Internal KV API: from internal import kvstore; kvstore.put_json(key, obj, ttl_seconds) stores with TTL; kvstore.get_json(key) reads back (None if missing).",
+   "dup": false,
+   "why": "different-tasks",
+   "j": 0.125
+  },
+  {
+   "a": "def total(xs):\n    return sum(xs)",
+   "b": "def total(xs):\n    return len(xs)",
+   "dup": false,
+   "why": "same-task-diff-solution",
+   "j": 0.6667
+  },
+  {
+   "a": "Task:\nReport a counter to our internal metrics system: function report_signups(n) records n new signups under the name signups. Use the internal metrics API.\nSolved with:\nfrom internal import metrics\n\ndef report_signups(n):\n    metrics.emit_counter('signups', n, {})\nEvidence:\n[gate=VERIFIED] PASS",
+   "b": "Internal KV API: from internal import kvstore; kvstore.put_json(key, obj, ttl_seconds) stores with TTL; kvstore.get_json(key) reads back (None if missing).",
+   "dup": false,
+   "why": "lesson-vs-unrelated",
+   "j": 0.1136
+  }
+ ],
+ "sweep": {
+  "0.8": {
+   "false_merge": 0,
+   "miss": 0,
+   "total_err": 0
+  },
+  "0.85": {
+   "false_merge": 0,
+   "miss": 0,
+   "total_err": 0
+  },
+  "0.9": {
+   "false_merge": 0,
+   "miss": 0,
+   "total_err": 0
+  },
+  "0.95": {
+   "false_merge": 0,
+   "miss": 0,
+   "total_err": 0
+  }
+ },
+ "n_pos": 21,
+ "n_neg": 17,
+ "meta": {
+  "decision": "NEAR_DUP_JACCARD=0.9：零错分间隔(0.667,0.968)中点偏高；误删代价>漏删，故偏高取",
+  "limitation": "正样本=编辑噪声（加注释/改大小写/插词），意译级复述未覆盖；n=38 单薄，待生产数据复核",
+  "method": "仓库真函数 token_jaccard， pairs 见本文件"
+ }
+}

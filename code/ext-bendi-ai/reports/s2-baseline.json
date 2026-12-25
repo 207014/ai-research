@@ -1,0 +1,40 @@
+{
+  "configs": [
+    {
+      "label": "2K",
+      "est_tokens": 1988,
+      "decode_tps_p50": 1.703034371249872,
+      "prefill_tps_p50": 4.727895766208729,
+      "finish_reasons": [
+        "length"
+      ]
+    },
+    {
+      "label": "8K",
+      "est_tokens": 7973,
+      "decode_tps_p50": 1.5218932068724642,
+      "prefill_tps_p50": 3.520609195770489,
+      "finish_reasons": [
+        "length"
+      ]
+    }
+  ],
+  "res_before": {
+    "gpu_dedicated_gb": [
+      9.04
+    ],
+    "free_ram_gb": 0.0,
+    "llama_workingset_gb": [
+      16.62
+    ]
+  },
+  "res_after": {
+    "gpu_dedicated_gb": [
+      9.16
+    ],
+    "free_ram_gb": 0.0,
+    "llama_workingset_gb": [
+      16.4
+    ]
+  }
+}

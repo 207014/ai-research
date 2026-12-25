@@ -1,0 +1,932 @@
+{
+  "schema": "brain3-archive-cleanup/1",
+  "at": "2026-10-26T18:17:22.665517+08:00",
+  "source_commit": "59f2093d10862877e9985a8b3f4bf7a34eef5231",
+  "status": "COMPLETE",
+  "moves": [
+    {
+      "source": "tools/chat_current.py",
+      "destination": "history/2026-10-26/retired_source/tools/chat_current.py.txt",
+      "reason": "Unused historical implementation; non-executable archive",
+      "bytes": 3656,
+      "mtime_ns": 1792035832609542500,
+      "sha256": "7c7ae5af8bbc366561acc7afcbb85b531e0a3a672067b38032c31df88e7bb59a",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "tools/admission_check.py",
+      "destination": "history/2026-10-26/retired_source/tools/admission_check.py.txt",
+      "reason": "Unused historical implementation; non-executable archive",
+      "bytes": 11038,
+      "mtime_ns": 1792951501534146600,
+      "sha256": "2f8296a5468e22b81ff6435ebce5157060d73014e8b2eacc58cc2ef2f86313ad",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "experiments/analysis/contextual_local_key_probe.py",
+      "destination": "history/2026-10-26/retired_source/experiments/analysis/contextual_local_key_probe.py.txt",
+      "reason": "Unused historical implementation; non-executable archive",
+      "bytes": 6735,
+      "mtime_ns": 1791982902195421000,
+      "sha256": "c868957c22c9b430e30efef408e57773480e0a35f80c21511168a54f1007d0f2",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "experiments/analysis/current_depth_gradient_angles.py",
+      "destination": "history/2026-10-26/retired_source/experiments/analysis/current_depth_gradient_angles.py.txt",
+      "reason": "Unused historical implementation; non-executable archive",
+      "bytes": 7445,
+      "mtime_ns": 1791982274683427200,
+      "sha256": "67f9bb61f8672bc5524a445e18daaa22ef4ab29fcdf97c9757247e2888dc862f",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "experiments/analysis/depth_stop_signal_gate.py",
+      "destination": "history/2026-10-26/retired_source/experiments/analysis/depth_stop_signal_gate.py.txt",
+      "reason": "Unused historical implementation; non-executable archive",
+      "bytes": 6939,
+      "mtime_ns": 1792260445090677700,
+      "sha256": "e0b59f224ab3d3ec59645688fa2666c1a4d96b464de0c00b92246e9c1bc9c40d",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "experiments/analysis/depth_tick_signal_probe.py",
+      "destination": "history/2026-10-26/retired_source/experiments/analysis/depth_tick_signal_probe.py.txt",
+      "reason": "Unused historical implementation; non-executable archive",
+      "bytes": 9110,
+      "mtime_ns": 1792255302321459000,
+      "sha256": "26bcee9277c437d3c8436e9ad2e4da3516d753284e5c1a2a84142a341058eeb2",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "experiments/analysis/retrieval_binding_ablation.py",
+      "destination": "history/2026-10-26/retired_source/experiments/analysis/retrieval_binding_ablation.py.txt",
+      "reason": "Unused historical implementation; non-executable archive",
+      "bytes": 4257,
+      "mtime_ns": 1791982114980306900,
+      "sha256": "95d204d668a72506db63b5f4f1ed613c42f9f5bcc831a8ed3d59a83cc16d417f",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "experiments/analysis/shadow_recurrent_ablation.py",
+      "destination": "history/2026-10-26/retired_source/experiments/analysis/shadow_recurrent_ablation.py.txt",
+      "reason": "Unused historical implementation; non-executable archive",
+      "bytes": 10928,
+      "mtime_ns": 1791981969497939100,
+      "sha256": "2781b23eda19d5f9aa063a1bb1b0b34e03847a479c9c7208670279cb3dfac126",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "docs/admission_hardware_probe_20261026.json",
+      "destination": "docs/history/2026-10-26/admission_hardware_probe_20261026.json",
+      "reason": "Three-event zero-update probe; not current admission evidence",
+      "bytes": 961,
+      "mtime_ns": 1792951492158428600,
+      "sha256": "096e7f7b7361ad9c61ad982c217bef16dd0bffa833ff53149d122e44a5de7f27",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "docs/HISTORY_20261026.md",
+      "destination": "docs/history/2026-10-26/HISTORY_20261026.md",
+      "reason": "Historical training and repair record; original bytes will follow an archival notice",
+      "bytes": 8485,
+      "mtime_ns": 1792986704240069300,
+      "sha256": "b8e5d33efa4a4188d020d8db063be2d5ab458c28d1fe356f20547f4cffc3c94e",
+      "verification": "sha256_of_original_bytes_after_archival_notice",
+      "notice_prefix_bytes": 356
+    },
+    {
+      "source": "eval/audit_memory_closure_20261011_n128_s637911.json",
+      "destination": "history/2026-10-26/eval/audit_memory_closure_20261011_n128_s637911.json",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 5136,
+      "mtime_ns": 1791715615437852700,
+      "sha256": "5d8feb6c898dc7681500b5428c83df861b077dc0c165142f963dc2020ea354f3",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/audit_memory_closure_20261011_n128_s637911.log",
+      "destination": "history/2026-10-26/eval/audit_memory_closure_20261011_n128_s637911.log",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 4134,
+      "mtime_ns": 1791715615437852700,
+      "sha256": "3eb92eb20a057dd5c3d16075c0c29b46badf6d0d6fd0befd67e88d5d0bbd3ce6",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/audit_memory_closure_smoke_20261011_s527311.json",
+      "destination": "history/2026-10-26/eval/audit_memory_closure_smoke_20261011_s527311.json",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 5096,
+      "mtime_ns": 1791715570107551000,
+      "sha256": "c1185a1eac3cf16f1dd291bafad44a9f6c75fc4fdd9b1d0c43ff14163d704e42",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/audit_pattern_sep_paired_20261011_n256_s527311.json",
+      "destination": "history/2026-10-26/eval/audit_pattern_sep_paired_20261011_n256_s527311.json",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 6417,
+      "mtime_ns": 1791715589544186100,
+      "sha256": "bf693f075a4c3518bcbf92232491ec0400469a6a492fb98034bc722413c7141b",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/audit_pattern_sep_paired_20261011_n256_s527311.log",
+      "destination": "history/2026-10-26/eval/audit_pattern_sep_paired_20261011_n256_s527311.log",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 5684,
+      "mtime_ns": 1791715589544186100,
+      "sha256": "adba71f8e86293cedc782eae0aae81cef95e8d780ee0378859d2b1005c9f8522",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/audit_pattern_sep_smoke_20261011_s527311.json",
+      "destination": "history/2026-10-26/eval/audit_pattern_sep_smoke_20261011_s527311.json",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 6298,
+      "mtime_ns": 1791715467124635200,
+      "sha256": "f8f315c0d93ddb6615953fd0b32ba840ff17ca51f2fb96e88a9c7e70c1f8989c",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/bounded_memory_jump_s0_400.json",
+      "destination": "history/2026-10-26/eval/bounded_memory_jump_s0_400.json",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 4438,
+      "mtime_ns": 1791704961256748800,
+      "sha256": "23479c4e0185e9028f6b7457b236534501b1070678ba3d7edc002e60a175f436",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/brain3_bridge_manifest_d128_20261011.json",
+      "destination": "history/2026-10-26/eval/brain3_bridge_manifest_d128_20261011.json",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 7033,
+      "mtime_ns": 1791717224219950200,
+      "sha256": "eaf1cbad3c3966c4259151b4f1057207b98adcfc6b54ce4f1520897dd7002342",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/brain3_delayed_recall_20261011_s20261119_n128.json",
+      "destination": "history/2026-10-26/eval/brain3_delayed_recall_20261011_s20261119_n128.json",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 406841,
+      "mtime_ns": 1791721738002639500,
+      "sha256": "5ded6a7d3217949d6b5a57bd69909a4d3914856d9b81e024d5cfa68f17dc15f5",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/brain3_delayed_recall_smoke_20261011_s20261031_n8.json",
+      "destination": "history/2026-10-26/eval/brain3_delayed_recall_smoke_20261011_s20261031_n8.json",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 56358,
+      "mtime_ns": 1791721723712935800,
+      "sha256": "27fe2b6c7610605080a7154779f9e5ec7a8addad59707445d32e2bd1deae489c",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/brain3_depth_blind_counterexamples_20261011_s997743_n128.json",
+      "destination": "history/2026-10-26/eval/brain3_depth_blind_counterexamples_20261011_s997743_n128.json",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 30848,
+      "mtime_ns": 1791720783550576100,
+      "sha256": "acf96e735aa92217f8d34e775fff6d5a3cbac2478f10950f154eb3ec3b4d8449",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/brain3_depth_blind_counterexamples_smoke_20261011_s993731_n16.json",
+      "destination": "history/2026-10-26/eval/brain3_depth_blind_counterexamples_smoke_20261011_s993731_n16.json",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 19469,
+      "mtime_ns": 1791720767853332900,
+      "sha256": "88d8dcac13f77beb4da01101c855b0e65925a654250499f386f921dc51c08e9d",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/brain3_depth_blind_memory_20261011_s982331_n128.json",
+      "destination": "history/2026-10-26/eval/brain3_depth_blind_memory_20261011_s982331_n128.json",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 966586,
+      "mtime_ns": 1791720655316613000,
+      "sha256": "db714db96f6929c7ee592d5e6ccd13e33b6e33ea466d57a6dc8bbfc321389a62",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/brain3_depth_blind_memory_smoke_20261011_s981131_n4.json",
+      "destination": "history/2026-10-26/eval/brain3_depth_blind_memory_smoke_20261011_s981131_n4.json",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 93866,
+      "mtime_ns": 1791720603698469200,
+      "sha256": "fed364700e646ed33efea1f1938467d241822a186ca99351b9c9a017db57b4d5",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/brain3_episodic_write_20261011_s20261103_n256.json",
+      "destination": "history/2026-10-26/eval/brain3_episodic_write_20261011_s20261103_n256.json",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 753757,
+      "mtime_ns": 1791719483988174300,
+      "sha256": "b7803cc2712db62f6481838fdccdc3602aba9facb6b59704700ed65a83ec1379",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/brain3_episodic_write_smoke_20261011_s20261019_n16.json",
+      "destination": "history/2026-10-26/eval/brain3_episodic_write_smoke_20261011_s20261019_n16.json",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 69514,
+      "mtime_ns": 1791719468833678500,
+      "sha256": "459f4fd198aa035e0b1745db5272d8bec935f76d2dec8351b48773428135e3f3",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/brain3_goal_cued_episodic_20261011_s20261223_n128.json",
+      "destination": "history/2026-10-26/eval/brain3_goal_cued_episodic_20261011_s20261223_n128.json",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 488869,
+      "mtime_ns": 1791722435382846600,
+      "sha256": "4ce73aa438b73beb4b148fc3924adc212a429fc340b8df2809ca572322e66e5c",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/brain3_goal_cued_episodic_smoke_20261011_s20261203_n8.json",
+      "destination": "history/2026-10-26/eval/brain3_goal_cued_episodic_smoke_20261011_s20261203_n8.json",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 65871,
+      "mtime_ns": 1791722416736606200,
+      "sha256": "599190b54ed9b6976b8c26f9da588fd1b739e0bd19b851e62c025eadea6f3106",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/brain3_memory_interventions_20261011_n512_s930711.json",
+      "destination": "history/2026-10-26/eval/brain3_memory_interventions_20261011_n512_s930711.json",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 1580,
+      "mtime_ns": 1791716700451994500,
+      "sha256": "4fa819a5a2cfb899058eb9878762ffe7463821ab998ac7e743dcf622f4d1262c",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/brain3_memory_ood_20261011_n512_s940611.json",
+      "destination": "history/2026-10-26/eval/brain3_memory_ood_20261011_n512_s940611.json",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 37922,
+      "mtime_ns": 1791716617602899000,
+      "sha256": "677ac9d1ad36cb17a339ef2e80b4d5242ff99bdb1eef32451f8f77c51f135b08",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/brain3_memory_ood_20261011_n512_s940611.log",
+      "destination": "history/2026-10-26/eval/brain3_memory_ood_20261011_n512_s940611.log",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 4328,
+      "mtime_ns": 1791716617604907400,
+      "sha256": "15b3e4d6598160984b8413a894e4a7c6408c58a784b1709d9099e236d6d3ab17",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/brain3_missing_goal_counterfactual_20261011_s20261123_n128.json",
+      "destination": "history/2026-10-26/eval/brain3_missing_goal_counterfactual_20261011_s20261123_n128.json",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 32090,
+      "mtime_ns": 1791721857035155300,
+      "sha256": "e177366f81331c30edf99bf1c4fbccedcd799803dac699d8fda1a4d79d900989",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/brain3_ood_smoke_20261011_s830611.json",
+      "destination": "history/2026-10-26/eval/brain3_ood_smoke_20261011_s830611.json",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 37586,
+      "mtime_ns": 1791716534272185600,
+      "sha256": "2d0e4324634d5d210a2af60e33d965080d4abfa3ba8e4a6b0cfd0c2d76149dd5",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/brain3_premature_episodic_20261011_s20261104_n256.json",
+      "destination": "history/2026-10-26/eval/brain3_premature_episodic_20261011_s20261104_n256.json",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 173976,
+      "mtime_ns": 1791719579132981100,
+      "sha256": "f1b192084fdf69b35adee160699d08cda26e09ea99a87546a706a5a187bcb62b",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/brain3_terminal_reentry_20261011_n128_s984331.json",
+      "destination": "history/2026-10-26/eval/brain3_terminal_reentry_20261011_n128_s984331.json",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 69106,
+      "mtime_ns": 1791718787844103200,
+      "sha256": "e75851b1917b0544dc448827272b3fbdbfd2796fe506112238bf4c16615dd4b9",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/brain3_terminal_reentry_smoke_20261011_n16_s972113.json",
+      "destination": "history/2026-10-26/eval/brain3_terminal_reentry_smoke_20261011_n16_s972113.json",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 16571,
+      "mtime_ns": 1791718771460849600,
+      "sha256": "76a7c8e8ce88b94acb0542efacc60a9abdceaefbee8565a0772e2d36b72be107",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/contextual_local_key_probe_step332218.json",
+      "destination": "history/2026-10-26/eval/contextual_local_key_probe_step332218.json",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 4148,
+      "mtime_ns": 1791982917097191300,
+      "sha256": "257405b82cddf6d03f78624161ccd147870182b7735fe785ced4c4877e48b053",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/current_depth_gradient_angles_detail_step332218.json",
+      "destination": "history/2026-10-26/eval/current_depth_gradient_angles_detail_step332218.json",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 26849,
+      "mtime_ns": 1791982293374722900,
+      "sha256": "2ed6a7e0336af9d711bbb62458b3146cada976f5e327902c07a11788d74a116c",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/current_depth_gradient_angles_step332218.json",
+      "destination": "history/2026-10-26/eval/current_depth_gradient_angles_step332218.json",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 13150,
+      "mtime_ns": 1791982220188217300,
+      "sha256": "aa367d1193fdd4caf664ad71da7ff58b8c6e87b73813991f2807e8b19c5c202b",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/denoising_path_seed0_n0p03.pt",
+      "destination": "history/2026-10-26/eval/denoising_path_seed0_n0p03.pt",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 465090,
+      "mtime_ns": 1791710301802499100,
+      "sha256": "45e5acf94aabf41aa223219e526ad15914d324b78be6da6ad4f8f4f2e8b1a1ef",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/denoising_path_seed1_n0p03.pt",
+      "destination": "history/2026-10-26/eval/denoising_path_seed1_n0p03.pt",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 465090,
+      "mtime_ns": 1791710445787884800,
+      "sha256": "b3d2606f407d37281f2b90bdc10d6c217dfd366ccc488cdd90c42c4ce935b44f",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/depth_extrapolation_seed0.json",
+      "destination": "history/2026-10-26/eval/depth_extrapolation_seed0.json",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 2964,
+      "mtime_ns": 1791701437137063600,
+      "sha256": "f55ce1e2ec545a388ce6c85ba70359172f4b75464a404f40d043640d07f8d224",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/depth_extrapolation_seed0.pt",
+      "destination": "history/2026-10-26/eval/depth_extrapolation_seed0.pt",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 466236,
+      "mtime_ns": 1791701437147134800,
+      "sha256": "f797c9dc791740fbffbc58a8bab74450a3ded7fecc723f0564859ca60d4fbb8d",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/depth_extrapolation_smoke.json",
+      "destination": "history/2026-10-26/eval/depth_extrapolation_smoke.json",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 2974,
+      "mtime_ns": 1791701368900450200,
+      "sha256": "dafdeb5feef051e6129bf7822db54841e0f909fc995a6966e5556a7efb27f5f4",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/depth_extrapolation_smoke.pt",
+      "destination": "history/2026-10-26/eval/depth_extrapolation_smoke.pt",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 466236,
+      "mtime_ns": 1791701368904472500,
+      "sha256": "35bf3b74e49e51fd4ed41fad7535dee8c6fc2acf92fe47930ab17eedeebfcaab",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/depth_extrapolation_variable_seed0.json",
+      "destination": "history/2026-10-26/eval/depth_extrapolation_variable_seed0.json",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 2924,
+      "mtime_ns": 1791702692395158200,
+      "sha256": "870554a2a36056e5f6b83a1c85c44b80c07d0ca1923aac205f64324592d238b0",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/depth_extrapolation_variable_seed0.pt",
+      "destination": "history/2026-10-26/eval/depth_extrapolation_variable_seed0.pt",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 466300,
+      "mtime_ns": 1791702692401568100,
+      "sha256": "ce7b8bca9e5cbc0f686cfc261183ba8c5142bb1187139999b7c2c769c238446e",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/fixed_memory_depth_seed0.json",
+      "destination": "history/2026-10-26/eval/fixed_memory_depth_seed0.json",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 3060,
+      "mtime_ns": 1791704276523318600,
+      "sha256": "ba2ad4caafc187f15797dd1d9d28abc3e0e3e5eb37c3cc1348d3cac9121ef601",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/fixed_memory_depth_seed0.pt",
+      "destination": "history/2026-10-26/eval/fixed_memory_depth_seed0.pt",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 466428,
+      "mtime_ns": 1791704276529833000,
+      "sha256": "5d7dfc1c1fb9a0598e7edb288a604dae2987c24e47cbd3510caf5aec17780b12",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/fixed_memory_depth_smoke.json",
+      "destination": "history/2026-10-26/eval/fixed_memory_depth_smoke.json",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 3145,
+      "mtime_ns": 1791704067662647300,
+      "sha256": "f10fc0a3864f92e0601909adafdfa37d8d700308a8b983e95374c93d04599fae",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/fixed_memory_depth_smoke.pt",
+      "destination": "history/2026-10-26/eval/fixed_memory_depth_smoke.pt",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 466428,
+      "mtime_ns": 1791704067712133900,
+      "sha256": "6048de6c4345bbfdf5c3c8b508c68f595d7eecf436de9a259fe6d27d235e92a5",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/memory_algebra_closure_s0_400.json",
+      "destination": "history/2026-10-26/eval/memory_algebra_closure_s0_400.json",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 1709,
+      "mtime_ns": 1791705146790350000,
+      "sha256": "1a11417b9e2aba455842c73c0917746489c0289f52642fff9853e8f75ade58da",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/memory_algebra_closure_s0_400.pt",
+      "destination": "history/2026-10-26/eval/memory_algebra_closure_s0_400.pt",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 688480,
+      "mtime_ns": 1791705146800827100,
+      "sha256": "d5cdb5bb59fe1521048455c14f4bebbdaaeb6e3f3d69e3c33c0ff9ba21f476c5",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/memory_algebra_closure_w1_s0_400.json",
+      "destination": "history/2026-10-26/eval/memory_algebra_closure_w1_s0_400.json",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 1579,
+      "mtime_ns": 1791705244304443700,
+      "sha256": "7e6af31c5820d632f07861d0ce4c509cffb71e7e3b0928c508b313a6ebdf0aae",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/memory_algebra_closure_w1_s0_400.pt",
+      "destination": "history/2026-10-26/eval/memory_algebra_closure_w1_s0_400.pt",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 685700,
+      "mtime_ns": 1791705244315520700,
+      "sha256": "dc0ce6384bd7c795f1db2d55de6fe67955d7a2b5c717f47d28030de64cbf7b94",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/memory_algebra_closure_w1_s1_400.json",
+      "destination": "history/2026-10-26/eval/memory_algebra_closure_w1_s1_400.json",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 1576,
+      "mtime_ns": 1791705292996988600,
+      "sha256": "1c820e506affdc2a5da059b3e09e9fb5b2aa2495d7de05e4b5b54d9b06576fc3",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/pattern_sep_v2_seed0_w0p2.pt",
+      "destination": "history/2026-10-26/eval/pattern_sep_v2_seed0_w0p2.pt",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 465056,
+      "mtime_ns": 1791711360857018400,
+      "sha256": "ddccf3cab7a39ec5eaab109b4ccf22f5beffd86b7d4322019dab50d97656baa8",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/retrieval_binding_ablation_step332218.json",
+      "destination": "history/2026-10-26/eval/retrieval_binding_ablation_step332218.json",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 2152,
+      "mtime_ns": 1791982132876775800,
+      "sha256": "631b9ed673eb46b0103da6c724e9207f1f83c56273dd2c1624b05d71550ac966",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/retrieval_path_seed0_saved.pt",
+      "destination": "history/2026-10-26/eval/retrieval_path_seed0_saved.pt",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 464822,
+      "mtime_ns": 1791709698417918200,
+      "sha256": "42798732d89bf9956e68a0315a49bebb1dc8019025f82114c574e2432941ff13",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/retrieval_path_seed1.pt",
+      "destination": "history/2026-10-26/eval/retrieval_path_seed1.pt",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 464822,
+      "mtime_ns": 1791709942478353700,
+      "sha256": "4a448686f5558167761cacf921e3ac954bf0230ec40325b0b4130b5fde3e510f",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/shadow_recurrent_ablation_step332218.json",
+      "destination": "history/2026-10-26/eval/shadow_recurrent_ablation_step332218.json",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 15369,
+      "mtime_ns": 1791981987691423000,
+      "sha256": "998d4247b0b70e7a504e1d814ade78f4a0c32dd25ca703ededaeed91c1a5162d",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/stationary_transition_upper_bound_s0_1200.json",
+      "destination": "history/2026-10-26/eval/stationary_transition_upper_bound_s0_1200.json",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 1103,
+      "mtime_ns": 1791704826256671500,
+      "sha256": "74a9ffb22a1409245b9eb665219936608ba249aa289bf4b9c7660cb06a38c912",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/stationary_transition_upper_bound_s0_1200.pt",
+      "destination": "history/2026-10-26/eval/stationary_transition_upper_bound_s0_1200.pt",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 690848,
+      "mtime_ns": 1791704826263812300,
+      "sha256": "4418403cbdf4e4c45d6146da8e1aebbd215fc8165e5c4483cdae158d1b0483d8",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/stationary_transition_upper_bound_s0_400.json",
+      "destination": "history/2026-10-26/eval/stationary_transition_upper_bound_s0_400.json",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 1122,
+      "mtime_ns": 1791704767329276200,
+      "sha256": "53187ec8cd20382f8fb3e8d853e6fcb1c2d974dd7216293727a81204d8f3a727",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/stationary_transition_upper_bound_s0_400.pt",
+      "destination": "history/2026-10-26/eval/stationary_transition_upper_bound_s0_400.pt",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 688608,
+      "mtime_ns": 1791704767336324700,
+      "sha256": "ab2a62ef35711c6ed87910ccf66b56dce80f246c12ccf77b1af4a53a15afa937",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/stepwise_recurrence_seed0.pt",
+      "destination": "history/2026-10-26/eval/stepwise_recurrence_seed0.pt",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 465056,
+      "mtime_ns": 1791709465110816700,
+      "sha256": "cf87fe57e641f65d7b7203ccb2c7ed9dbc4bc1351ed3fb7059306213535d8f4b",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/tick_scaling_matrix_s0_800.json",
+      "destination": "history/2026-10-26/eval/tick_scaling_matrix_s0_800.json",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 1142,
+      "mtime_ns": 1791699327654367900,
+      "sha256": "9b56d4097c46fdb9afed921eb560a8b202c28d1f0950bdac66387786b931f61c",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/tick_scaling_matrix_s0_800.pt",
+      "destination": "history/2026-10-26/eval/tick_scaling_matrix_s0_800.pt",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 431548,
+      "mtime_ns": 1791699327668232400,
+      "sha256": "f0f6cd1c41444cf44ef0fc812742c7109f787b46a83d2f734a96a6557b573091",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/tick_scaling_role_s0_800.json",
+      "destination": "history/2026-10-26/eval/tick_scaling_role_s0_800.json",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 1152,
+      "mtime_ns": 1791699523250643200,
+      "sha256": "8bb4714921ce0e6a03858eb1516cfed2104fbd2e412fc6140284304662052593",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/tick_scaling_role_s0_800.pt",
+      "destination": "history/2026-10-26/eval/tick_scaling_role_s0_800.pt",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 464828,
+      "mtime_ns": 1791699523256896500,
+      "sha256": "ffd205905764d3a93de5c7423ce0047f26563abbdbe73c12510c92b30d8c435f",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/tick_scaling_role_s1_800.json",
+      "destination": "history/2026-10-26/eval/tick_scaling_role_s1_800.json",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 1152,
+      "mtime_ns": 1791699571579659500,
+      "sha256": "fe12355c29e28bf6494cd906c29297b3cc15f67679bb1d4ff5b476067e52e1bd",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/tick_scaling_role_s1_800.pt",
+      "destination": "history/2026-10-26/eval/tick_scaling_role_s1_800.pt",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 464828,
+      "mtime_ns": 1791699571586754100,
+      "sha256": "a7288a957b7f42a8ec8801436664660351d8abdaae1d973aeb4c39f779d65fb3",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/tick_scaling_s0.json",
+      "destination": "history/2026-10-26/eval/tick_scaling_s0.json",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 567,
+      "mtime_ns": 1791699067232886600,
+      "sha256": "55b07c8a80841359d7b2971b28960e6c5079bd4d0f1650061cb1a3e8b01896fd",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/tick_scaling_s0_800.json",
+      "destination": "history/2026-10-26/eval/tick_scaling_s0_800.json",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 581,
+      "mtime_ns": 1791699125343200300,
+      "sha256": "d4ab1f9482e7df33281865bdb420914d4ec02f155f8094d7b43824d8af31a06b",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/tick_scaling_smoke.json",
+      "destination": "history/2026-10-26/eval/tick_scaling_smoke.json",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 623,
+      "mtime_ns": 1791699034290760900,
+      "sha256": "5b6ad40984bdb35d463a11c7660c27d5ab2a5f4aa9f623def4516dd1e2c21aad",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/tick_scaling_unified_seed0.json",
+      "destination": "history/2026-10-26/eval/tick_scaling_unified_seed0.json",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 1202,
+      "mtime_ns": 1791701058081529700,
+      "sha256": "d91d427cec2d6f1c64811e716d2881754df233e1df8640eb3e0c9deec9790b0e",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/tick_scaling_unified_seed0.pt",
+      "destination": "history/2026-10-26/eval/tick_scaling_unified_seed0.pt",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 464892,
+      "mtime_ns": 1791701058088585700,
+      "sha256": "554a5ef76aa116588c430b32cfc9f206623e1846c0ddda6893385fa63f85da5d",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/tick_scaling_unified_seed1.json",
+      "destination": "history/2026-10-26/eval/tick_scaling_unified_seed1.json",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 1190,
+      "mtime_ns": 1791701119359923900,
+      "sha256": "a0112f4c84f2c23ee691799c8484a9de3771fabf5a8647043a0253eb79d77bf0",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/tick_scaling_unified_seed1.pt",
+      "destination": "history/2026-10-26/eval/tick_scaling_unified_seed1.pt",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 464892,
+      "mtime_ns": 1791701119363331800,
+      "sha256": "eda9f3f859c33fdb49cfe816dad2274ed23da39fb424248b79fb5162fa62178d",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/transition_closure_upper_bound_s0_1200.json",
+      "destination": "history/2026-10-26/eval/transition_closure_upper_bound_s0_1200.json",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 1096,
+      "mtime_ns": 1791704686607844900,
+      "sha256": "20d44a398f63fccb11c89d685fa3595d5147ac7f812281ab2b8c67b00aa99792",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/transition_closure_upper_bound_s0_1200.log",
+      "destination": "history/2026-10-26/eval/transition_closure_upper_bound_s0_1200.log",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 2464,
+      "mtime_ns": 1791704686606840700,
+      "sha256": "3f6689bf010e30b858085af804fb487009e95206e3e5d8573659b2c99dbd9db3",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/transition_closure_upper_bound_s0_1200.pt",
+      "destination": "history/2026-10-26/eval/transition_closure_upper_bound_s0_1200.pt",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 691232,
+      "mtime_ns": 1791704686616083500,
+      "sha256": "ed5c410ede6a25b5e792e9d6ef82e9cf75460a4094e2b243aad741341ac503f6",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/transition_closure_upper_bound_s0_400.json",
+      "destination": "history/2026-10-26/eval/transition_closure_upper_bound_s0_400.json",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 1100,
+      "mtime_ns": 1791704509407589400,
+      "sha256": "d66168174f69d7bc2f5d902ad545d3441e8d0e771d1bf45dc310aa44a1ba39a7",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/transition_closure_upper_bound_s0_400.pt",
+      "destination": "history/2026-10-26/eval/transition_closure_upper_bound_s0_400.pt",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 688288,
+      "mtime_ns": 1791704509418665000,
+      "sha256": "70a1c22165956551597ab5f49fe93e1f0c22547f290825a9284dcf7066c54f02",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/variable_depth_seed1.pt",
+      "destination": "history/2026-10-26/eval/variable_depth_seed1.pt",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 463804,
+      "mtime_ns": 1791702188818745700,
+      "sha256": "831896471c8108fe52f19f0cb751d5f460fc22a4657bed992a22effe25e3afdf",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "eval/verified_replay_bootstrap_seed0.pt",
+      "destination": "history/2026-10-26/eval/verified_replay_bootstrap_seed0.pt",
+      "reason": "Unreferenced historical evaluation output",
+      "bytes": 465324,
+      "mtime_ns": 1791711106498008300,
+      "sha256": "04e3a74612cec0cfb78ec771e01f24ed1ecf9aaaeab050ce76ed8f496ff7b7e6",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "delivery/2026-10-26/brain3_failure_analysis_20261026.md",
+      "destination": "history/2026-10-26/delivery/2026-10-26/brain3_failure_analysis_20261026.md",
+      "reason": "Historical recovery material; preserve original receipts and package bytes",
+      "bytes": 6592,
+      "mtime_ns": 1792978852616177700,
+      "sha256": "b307fb8d7dc39f696689bd6afd449cbfd6027ce5dbdb35eb8a929c6e9a8a0fe5",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "delivery/2026-10-26/brain3_final_20261026_v2.tar.gz",
+      "destination": "history/2026-10-26/delivery/2026-10-26/brain3_final_20261026_v2.tar.gz",
+      "reason": "Historical recovery material; preserve original receipts and package bytes",
+      "bytes": 22854957237,
+      "mtime_ns": 1792982197393641900,
+      "verification": "same_volume_rename_size_and_mtime",
+      "historical_sha256": "1d75896ff604d2ee02165235b6f6158dd54bb1788ec16bc0f222f5d99470efee",
+      "historical_sha256_rehashed": false
+    },
+    {
+      "source": "delivery/2026-10-26/brain3_final_eval_20261026.json",
+      "destination": "history/2026-10-26/delivery/2026-10-26/brain3_final_eval_20261026.json",
+      "reason": "Historical recovery material; preserve original receipts and package bytes",
+      "bytes": 59450,
+      "mtime_ns": 1792967191457000400,
+      "sha256": "d11bc4f589d3f4f0dad85fece2c212982c5939ede4f1a91c94a27d7d2108d68f",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "delivery/2026-10-26/brain3_forensics_budget_20261026.json",
+      "destination": "history/2026-10-26/delivery/2026-10-26/brain3_forensics_budget_20261026.json",
+      "reason": "Historical recovery material; preserve original receipts and package bytes",
+      "bytes": 4515,
+      "mtime_ns": 1792978839376800800,
+      "sha256": "46da56127b4cb9bc5d3b3af7fb41766e9f10b80ba0a46cee53aa634cd6d6613b",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "delivery/2026-10-26/brain3_latest_failure_review.md",
+      "destination": "history/2026-10-26/delivery/2026-10-26/brain3_latest_failure_review.md",
+      "reason": "Historical recovery material; preserve original receipts and package bytes",
+      "bytes": 18912,
+      "mtime_ns": 1792976892790974100,
+      "sha256": "03a4ce2b764ce8419f82d08b3cfbc9a2406cf7e06854c1bdd1e905fb8a3fa80a",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "delivery/2026-10-26/brain3_review_brief.md",
+      "destination": "history/2026-10-26/delivery/2026-10-26/brain3_review_brief.md",
+      "reason": "Historical recovery material; preserve original receipts and package bytes",
+      "bytes": 21498,
+      "mtime_ns": 1792977068301053900,
+      "sha256": "781a41db5dafc9e97bd19c441037031d86d313d241f154de2c1582b9e915fe3b",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "delivery/2026-10-26/brain3_source_tree_d6f62d8.tar.gz",
+      "destination": "history/2026-10-26/delivery/2026-10-26/brain3_source_tree_d6f62d8.tar.gz",
+      "reason": "Historical recovery material; preserve original receipts and package bytes",
+      "bytes": 2098770,
+      "mtime_ns": 1792981349359295900,
+      "sha256": "d279e7e6410cc69d34231d40e0a443597a939a5ddca369446222d85ea78e32aa",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "delivery/2026-10-26/README.md",
+      "destination": "history/2026-10-26/delivery/2026-10-26/README.md",
+      "reason": "Historical recovery material; preserve original receipts and package bytes",
+      "bytes": 2109,
+      "mtime_ns": 1792983034396637400,
+      "sha256": "be1ed6826df302f67cfe9b45e5739784b1e94b1362790df6400c6afba2293fd4",
+      "verification": "sha256_of_original_bytes_after_archival_notice",
+      "notice_prefix_bytes": 356
+    },
+    {
+      "source": "tools/failure_forensics.py",
+      "destination": "history/2026-10-26/retired_source/tools/failure_forensics.py.txt",
+      "reason": "Unreferenced diagnostic bound to an expired cloud machine",
+      "bytes": 6203,
+      "sha256": "bf51734bf414b9c5a142ea8f024592000508a6424bba0dd5851a8b8c7c0f21c3",
+      "verification": "sha256_after_move"
+    },
+    {
+      "source": "history/2026-10-26/legacy_corpus_out/tokens/bpe32k.json",
+      "destination": "eval/chinese_clean/block_tokenizer.json",
+      "reason": "Restore the frozen evaluation tokenizer to its active evaluation assets; original frozen bytes preserved",
+      "bytes": 2624212,
+      "sha256": "22707eecb39977d117452ab20710fe6d17cb4c2fdf13066d4b69f569ef25ee6c",
+      "verification": "sha256_after_move"
+    }
+  ],
+  "preserved_assets": [
+    {
+      "path": "checkpoints/brain3.pt",
+      "bytes": 18344063827,
+      "mtime_ns": 1792997537361987000
+    },
+    {
+      "path": "tools/tokenizer_128k.json",
+      "bytes": 10180175,
+      "mtime_ns": 1792996561820009900
+    },
+    {
+      "path": "data/unified/train_with_cot.jsonl",
+      "bytes": 98837514,
+      "mtime_ns": 1792997166646842100
+    },
+    {
+      "path": "data/unified/complete_span_train.jsonl",
+      "bytes": 19283094,
+      "mtime_ns": 1792997444961619800
+    },
+    {
+      "path": "corpus_batches/foundation_fourdomain_clean_20261019/train_blocks.npy",
+      "bytes": 20237713536,
+      "mtime_ns": 1792997354739945600
+    },
+    {
+      "path": "eval/entity_holdout.json",
+      "bytes": 22136,
+      "mtime_ns": 1792997691109580300
+    },
+    {
+      "path": "eval/entity_holdout.manifest.json",
+      "bytes": 1432,
+      "mtime_ns": 1793006035967007100
+    }
+  ],
+  "large_assets_rehashed": false,
+  "training_started": false,
+  "completed_at": "2026-10-26T18:30:50.377981+08:00",
+  "removed_empty_directories": [
+    "贝叶斯大脑/experiments/pretraining",
+    "贝叶斯大脑/experiments",
+    "贝叶斯大脑",
+    "cloud_mirror/checkpoints",
+    "cloud_mirror",
+    "experiments/analysis"
+  ],
+  "preserved_assets_verified": true,
+  "validation": {
+    "moved_small_file_hashes": "verified",
+    "delivery_inventory": "8 files; lengths and modification times preserved; large tar not rehashed",
+    "frozen_chinese_eval": "32 blocks and both tokenizer identities verified without checkpoint load or inference",
+    "python_compile": "8 tokenizer/path callers compiled with python -B",
+    "git_diff_check": "pending_after_final_edits",
+    "training_started": false,
+    "gpu_probe_run": false,
+    "full_suite_run": false
+  }
+}

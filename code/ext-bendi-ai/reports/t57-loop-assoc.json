@@ -1,0 +1,68 @@
+{
+  "rows": [
+    {
+      "id": "gap-metrics",
+      "pass": true,
+      "verdict": "VERIFIED",
+      "rounds": 1,
+      "hint_used": 1,
+      "persisted": [
+        31
+      ],
+      "msg": ""
+    },
+    {
+      "id": "gap-kvstore",
+      "pass": true,
+      "verdict": "VERIFIED",
+      "rounds": 1,
+      "hint_used": 1,
+      "persisted": [
+        32
+      ],
+      "msg": ""
+    },
+    {
+      "id": "gap-pager",
+      "pass": false,
+      "verdict": "UNRESOLVED",
+      "rounds": 3,
+      "hint_used": 3,
+      "persisted": [],
+      "msg": "NameError: name '__NOT_CODE__' is not defined"
+    },
+    {
+      "id": "gap-duration",
+      "pass": false,
+      "verdict": "UNRESOLVED",
+      "rounds": 3,
+      "hint_used": 3,
+      "persisted": [],
+      "msg": "NameError: name '__NOT_CODE__' is not defined"
+    },
+    {
+      "id": "gap-sign",
+      "pass": true,
+      "verdict": "VERIFIED",
+      "rounds": 2,
+      "hint_used": 2,
+      "persisted": [
+        33
+      ],
+      "msg": ""
+    },
+    {
+      "id": "gap-retry-policy",
+      "pass": false,
+      "verdict": "UNRESOLVED",
+      "rounds": 3,
+      "hint_used": 3,
+      "persisted": [],
+      "msg": "NameError: name '__NOT_CODE__' is not defined"
+    }
+  ],
+  "pass_rate": 0.5,
+  "gate": "D3§14 A/B associate=on：3/6 同名单；触发统计=0/6（精确召回全覆盖，降级路径未上场）→ 处置：代码保留、默认保持关闭",
+  "verdict": "GATE-PASS",
+  "ab_note": "此轮比较近乎空比：on 臂从未触发扩散（replay 验证 0/6 firing）。结论仅为“默认关闭下无回归”，不是“扩散有效”。扩散有效性待词法够不着的真实任务出现，自带 [associated] 标记可审计。\""
+}

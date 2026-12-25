@@ -1,0 +1,131 @@
+{
+  "observed_at": "2026-11-07T17:47:56.224575+08:00",
+  "status": "second_window_training",
+  "baseline_commit": "b1290ae",
+  "batch_id": "presence-c1-batch-002",
+  "first_window": {
+    "run_id": "presence-c1-002",
+    "completed": 256,
+    "correct": 231,
+    "score_sum": 206,
+    "input_correct": 109,
+    "input_count": 129,
+    "empty_correct": 122,
+    "empty_count": 127,
+    "consecutive_correct_at_end": 146,
+    "spent": "830936649/1310720",
+    "spent_decimal": 633.9543525695801,
+    "original_result_digest": "bf82026346afedc3048508973884eecc3a2c5452dfa5250fdb1deb54ca7da8a1"
+  },
+  "boundary": {
+    "state_digest": "915ca0ed8306cc017a129a03b5142174a912508cc5b8c5bc34410d31b4502094",
+    "meta": {
+      "chain_digest": "e1fea73ada1e7f78296fc97a0066ea4e35c33a483316a08a50cafb3823d94450",
+      "commit_id": 14846,
+      "payload_bytes": 11475587,
+      "payload_sha256": "4dc6a089248449b08d9374ccd700c33940e34372a7d148420fdef9daba18d6ac",
+      "schema": 2,
+      "step": 15650,
+      "snapshot_commit_id": 14834,
+      "state_sha256": "915ca0ed8306cc017a129a03b5142174a912508cc5b8c5bc34410d31b4502094"
+    },
+    "step": 5744,
+    "nodes": 16,
+    "rewrite_count": 30,
+    "search_cursor": 1023,
+    "remaining_budget": "12339753609/1310720",
+    "trial_feedbacks": 2,
+    "trial_expected_feedbacks": 4,
+    "trial_start_step": 5742,
+    "rewrite_due": {
+      "evaluation_id": "evaluation.presence.presence-c1-002.C1.255",
+      "goal_digest": "9c81b2422fd6d0cde2fa1f2b44fda790b6bce59af2d3d734e866ec23f9dadfec",
+      "resource_limit": "1853417911/1310720",
+      "trial_feedbacks": 4
+    }
+  },
+  "root_cause": "Active live trial retained rewrite_due; the first window completed normally but the next window start guard rejected it. Native authorize_future already archives the old due state and preserves growth_trial.",
+  "fix": "Allow rewrite_due at a new presence window when growth_trial is active; pending decisions, contracts and strict CANDIDATE_PENDING remain rejected.",
+  "acceptance": {
+    "command": "python -X utf8 -m pytest tests/test_teaching.py -q -k 'handoff_continues_active_growth_trial or rejects_pending_runtime_work_before_sidecar'",
+    "passed": 4,
+    "deselected": 96,
+    "seconds": 3.48,
+    "exit_code": 0
+  },
+  "source_manifest": [
+    {
+      "path": "mind_seed/__init__.py",
+      "sha256": "ee8286d24817ecb5874a8bd410a57df6fff91e98e9bb309f4653f7fe6bbe6a8b"
+    },
+    {
+      "path": "mind_seed/checkpoint.py",
+      "sha256": "ac238098eb49a24ecc6c88ef5dfe1f98e9825519ef00998996d36103a2eda6c9"
+    },
+    {
+      "path": "mind_seed/cli.py",
+      "sha256": "96baf3e70b7f8f6cf7b3ea8b8e2a93b12d1336c96915189d973c6af56d5e1912"
+    },
+    {
+      "path": "mind_seed/core.py",
+      "sha256": "e9571e996ebd9f2393804858f09eb91068849233792639a8a89b0e3ccc32e628"
+    },
+    {
+      "path": "mind_seed/experience.py",
+      "sha256": "b7dcadf8596e30c4ea32437195aaa27e02abd2090454d749609e95106fa4ce39"
+    },
+    {
+      "path": "mind_seed/future.py",
+      "sha256": "e357b5e2d731a572aabe1cc6b74524a6fb7e98fe48fc7a28c60cc27b9b3c1a83"
+    },
+    {
+      "path": "mind_seed/gate.py",
+      "sha256": "2ab7efbce7b5016a84dd5f7a48b303af994281e50f0f3bcb032123462fad2e4e"
+    },
+    {
+      "path": "mind_seed/machine.py",
+      "sha256": "0ba8b223d2b570eeb4c67a1c04f7162e0bc3e8b1470129d1c200048cc2ea02ff"
+    },
+    {
+      "path": "mind_seed/organ.py",
+      "sha256": "f6a160a610bfbb9e162ececa5c58a176d7d4e14dd53c5153c9d3d2c7faa23d0d"
+    },
+    {
+      "path": "mind_seed/runtime.py",
+      "sha256": "a6dd5edf560a4aba1fecf26981a66f16f8b8c2d4705e93485816f14530b6db16"
+    },
+    {
+      "path": "mind_seed/schema.py",
+      "sha256": "49de15cff0dbd01d812a4c8c6b3d07a0dbf3f602c2716a1df9a841743ed9c5c2"
+    },
+    {
+      "path": "scripts/teach.py",
+      "sha256": "c06686b5b5474900194170a4f6a20fce71d5b5a3f691ef3d16fda98b3265a524"
+    }
+  ],
+  "source_digest": "a1a04be320c1f56c8a3da69cf9ec6605a87ee21bbb51f620068e6c7d4699ab80",
+  "preserved_files": {
+    "work\\presence_learning\\presence-c1-batch-002\\request.json": "8d7eb30d9c7ccdb4ecee21db3708e09006ec6d18a8dc59a8a141a637c973887f",
+    "work\\presence_learning\\presence-c1-batch-002\\failure.json": "0363498bb018669548dad597bac298b215ca9aac5073941ede703bc50f5c3f37",
+    "work\\presence_learning\\presence-c1-batch-002\\resume_attempts\\7e482db259b3437baa70bd5d80228094\\failure.json": "c546216931e8902748c22127984e3cbe644e561c7911e4254ef69ce232fc6b26"
+  },
+  "resume": {
+    "observed_at": "2026-11-07T17:50:39.517059+08:00",
+    "pid": 69464,
+    "launch": {
+      "pid": 69464,
+      "started_at": "2026-11-07T17:47:58.2411242+08:00",
+      "stdout": "D:\\幻梦\\work\\presence_learning\\presence-c1-batch-002\\resume_20261107T174757.stdout.txt",
+      "stderr": "D:\\幻梦\\work\\presence_learning\\presence-c1-batch-002\\resume_20261107T174757.stderr.txt",
+      "runner": "D:/幻梦/work/presence_learning/presence-c1-batch-002/resume_training.py"
+    },
+    "status": "running",
+    "settled": 1,
+    "correct": 1,
+    "run_id": "presence-c1-003",
+    "contract_digest": null,
+    "batch_settled": 257,
+    "batch_correct": 232
+  },
+  "first_window_result_unchanged": true
+}

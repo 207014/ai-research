@@ -1,0 +1,8 @@
+{
+  "date": "2026-10-04_teacher03",
+  "task": "dtparse（spec 完备硬题）→ FAILED r4（hints=4，全记忆）→ teach 自动开火",
+  "lesson_id": 1012,
+  "review": "人工逐条对照闸：诊断（未定义 parse_time）与 evidence 一致；处方（astimezone＋去微秒＋拒绝表）与闸一致；可抄写（def 行＋astimezone 行）。三项全过，记候选好课。",
+  "status": "不断言有效——有效性只由未来翻转证明（adopted>0），不由人工阅读证明。verdict 保持，[unverified] 标自动处理诚实。",
+  "side_observation": "模型在全记忆下输出 canonical/_norm 而不写 parse_time——疑似记忆污染（canonical 战争的沉淀太多，检索淹没题面）。待查：若复现，检索多样性/题面锚定需加强。时间窗机制本轮已进重试 prompt（单测覆盖，生产效应未单独测量，如实注记）。"
+}

@@ -1,0 +1,50 @@
+warning: in the working copy of 'D:\NexModels\research\mimo-v2.6\tools\mimo_device_local_cross_dispatch_sync_probe.py', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'C:\AI\mimo.py', LF will be replaced by CRLF the next time Git touches it
+diff --git "a/D:\\NexModels\\research\\mimo-v2.6\\tools\\mimo_device_local_cross_dispatch_sync_probe.py" "b/C:\\AI\\mimo.py"
+index 265ed4d..b4c4623 100644
+--- "a/D:\\NexModels\\research\\mimo-v2.6\\tools\\mimo_device_local_cross_dispatch_sync_probe.py"
++++ "b/C:\\AI\\mimo.py"
+@@ -991,6 +991,7 @@ def run_one(
+     resident_final_artifact: Path | None = None,
+     continuous_layer1: bool = False,
+     attention_tail_layers: tuple[int, ...] = (),
++    full_layer: int | None = None,
+     full_moe_representative: bool = False,
+     full_moe_input: Path | None = None,
+     payload_manifest: dict[str, Any],
+@@ -1018,6 +1019,17 @@ def run_one(
+         raise ValueError("attention tails require semantic_layer1 and resident_top8")
+     if attention_tail_layers and continuous_layer1:
+         raise ValueError("attention tails are bounded T=1 and cannot use continuous_layer1")
++    if full_layer is not None:
++        full_layer=int(full_layer)
++        if full_layer not in attention_tail_layers or full_layer != attention_tail_layers[-1]:
++            raise ValueError("full layer must be the final requested attention layer")
++        row=layer_table["layers"][full_layer]
++        if row["executor_variant"] != "swa_moe" or row["mlp"]["kind"] != "routed_moe":
++            raise ValueError("full layer requires a routed SWA layer")
++        if len(attention_tail_layers) != 1 or full_layer != 2:
++            raise ValueError("the bounded WIP accepts only Layer2 as full layer")
++        if not semantic_layer1 or not resident_top8 or continuous_layer1:
++            raise ValueError("full layer requires semantic Layer1 resident T=1")
+     if full_moe_representative and (not semantic_layer1 or not resident_top8 or continuous_layer1):
+         raise ValueError("representative full_moe requires semantic resident-top8 T=1")
+     if full_moe_representative and len(token_ids) != 1:
+@@ -1307,6 +1319,8 @@ def run_one(
+             str(files[f"{prefix}router_weight"]),
+             str(files[f"{prefix}router_correction"]),
+         ]
++    if full_layer is not None:
++        command += ["--layer-full", str(full_layer)]
+     # The manifest is a required, explicit source-of-truth marker for the
+     # canonical C++ coordinator.  Keep it after all legacy and optional ABI
+     # arguments so their positional indices remain frozen.
+@@ -1736,6 +1750,8 @@ def run_one(
+         "token_ids": token_ids,
+         "full_moe_representative": bool(full_moe_representative),
+         "full_moe_layer": active_layer if full_moe_representative else None,
++        "full_layer": full_layer,
++        "full_layer_gate": bool(full_layer is not None and process.returncode == 0 and values.get("resident_top8_final_device_local") == "1" and values.get("resident_top8_page_validation") == "0"),
+         "active_layer_config": {
+             "layer": active_layer,
+             "executor_variant": active_row["executor_variant"],

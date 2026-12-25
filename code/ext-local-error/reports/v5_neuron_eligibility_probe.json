@@ -1,0 +1,44 @@
+{
+  "schema": "v5-neuron-eligibility-probe/1",
+  "date": "2026-10-29",
+  "protocol": "docs/NEURON_ELIGIBILITY_VALIDATION_PROTOCOL.md",
+  "command": "python -X utf8 tools/v5_eligibility_probe.py",
+  "config": {
+    "input_dim": 8,
+    "output_dim": 4,
+    "context_dim": 2,
+    "n_cells": 8,
+    "n_cells_init": 8,
+    "state_dim": 2,
+    "recurrent_init": 0.0,
+    "lr_recurrent": 0.0,
+    "sparse_dim": 32,
+    "sparse_k": 8,
+    "sparse_lr": 0.1,
+    "sparse_wd": 0.01,
+    "eligibility_lambda": 0.9,
+    "seeds": [1, 2, 3]
+  },
+  "protocol_corrections_before_final_run": [
+    "each probe episode starts from an identical warmup snapshot (deepcopy)",
+    "warmup makes sparse_W nonzero so modulation m is not identically zero",
+    "no threshold change"
+  ],
+  "results": [
+    {"seed": 1, "D_on": 1.2604881476363516e-06, "D_off": 0.0,
+     "checks": {"on": true, "off": true, "ratio": true}, "all_pass": true},
+    {"seed": 2, "D_on": 8.002631375347846e-07, "D_off": 0.0,
+     "checks": {"on": false, "off": true, "ratio": true}, "all_pass": false},
+    {"seed": 3, "D_on": 1.0515079793549376e-06, "D_off": 0.0,
+     "checks": {"on": true, "off": true, "ratio": true}, "all_pass": true}
+  ],
+  "pass_count": 2,
+  "passed": false,
+  "interpretation": {
+    "causal_direction": "D_on > 0 on all 3 seeds; D_off = 0 on all 3 seeds",
+    "failure": "pre-registered absolute threshold D_on > 1e-6 missed on seed 2 by 2.0e-7",
+    "not_tuned": true,
+    "no_rerun": true
+  },
+  "decision": "freeze as partial evidence; do not tune lambda/lr/threshold; do not rerun the same probe"
+}

@@ -1,0 +1,12 @@
+{
+  "question": "Can two consecutive delta-rule updates be merged into one life GDN step?",
+  "trials": 200,
+  "increment_rank_min": 2,
+  "increment_rank_max": 2,
+  "increment_rank_two_fraction": 1.0,
+  "max_cosine_between_the_two_rank_one_terms": 0.052897632461505056,
+  "single_step_increment_rank": 1,
+  "interpretation": "A single life step adds at most a rank-one increment to the decayed state, while two consecutive source updates add a rank-two increment whose two terms are not parallel. No choice of (g,k,v,beta) in one step can reproduce it, so one life G block cannot realise two source GDN layers.",
+  "consequence": "Exact realisation of the source's 30 GDN layers needs 30 life G blocks; life's 5 G blocks cannot be made lossless by any weight assignment.",
+  "note": "Exact arithmetic on synthetic inputs, no model load. Structural argument, independent of tokens."
+}

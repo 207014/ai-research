@@ -1,0 +1,18 @@
+{
+  "task_id": "task-c51e049fe168",
+  "verdict": "VERIFIED",
+  "rounds": 2,
+  "hint_used": 2,
+  "evidence": "[verify=VERIFIED] VERIFIED: anchor rules correct\n",
+  "code": "from ref_canonical import canonical\nimport hashlib\n\nGENESIS_HASH = hashlib.sha256(b\"CNI-X:event-chain:genesis\").hexdigest()\n\ndef check_anchor(events, anchor_seq, anchor_hash):\n    if not events and anchor_seq == 0:\n        return \"OK\"\n    \n    if anchor_seq > len(events):\n        return \"CHAIN_CORRUPT\"\n    \n    if anchor_seq - 1 >= len(events):\n        return \"CHAIN_CORRUPT\"\n    \n    event = events[anchor_seq - 1]\n    if event['event_hash'] != anchor_hash:\n        return \"CHAIN_CORRUPT\"\n    \n    if anchor_seq == len(events):\n        return \"OK\"\n    else:\n        return \"REPLAY_SUFFIX\"",
+  "records": [
+    "e62a47b1a2b540aa8a9d37114de3d51e",
+    "57fd123a57d74093b276775a500801b6"
+  ],
+  "persisted": [
+    7
+  ],
+  "fell_back": false,
+  "schema_ids": [],
+  "trial_ids": []
+}

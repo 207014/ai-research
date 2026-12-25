@@ -1,0 +1,32 @@
+{
+ "gap-metrics": [
+  "report_signups internal_metrics_api",
+  "internal_metrics_api convention",
+  "internal_metrics_api pitfall"
+ ],
+ "gap-kvstore": [
+  "cache_profile API",
+  "key naming convention user:uid",
+  "TTL setting 3600 seconds"
+ ],
+ "gap-pager": [
+  "list_users_with_pagination_api",
+  "cursor_based_pagination_convention",
+  "pagination_cursor_limit_pitfall"
+ ],
+ "gap-duration": [
+  "parse_duration_api",
+  "duration_parsing_convention",
+  "invalid_duration_handling"
+ ],
+ "gap-sign": [
+  "\"generate api signature function with secret path and timestamp\"",
+  "\"api signing convention for request signature generation\"",
+  "\"how to create a request signature using secret path and timestamp\""
+ ],
+ "gap-retry-policy": [
+  "function_with_retry_api",
+  "site_retry_policy_convention",
+  "retry_wrapper_pitfall"
+ ]
+}

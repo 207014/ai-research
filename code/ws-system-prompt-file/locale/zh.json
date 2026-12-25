@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "系统提示词文件",
+    "description": "把 ~/.dsh/system-prompt.md 的内容作为必选系统提示词段注入；改文件即生效，无需重启或改代码。"
+  }
+}

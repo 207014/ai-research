@@ -1,0 +1,358 @@
+{
+  "version": 1,
+  "note": "T57 标准评测子集 v1（HumanEval 等效，12 题）。ref 经 harness-check 实跑全过。",
+  "tasks": [
+    {
+      "id": "py-quicksort",
+      "lang": "python",
+      "tags": [
+        "algo",
+        "sort"
+      ],
+      "prompt": "Write quicksort(arr): return a NEW sorted list ascending. Do not modify the input. Plain Python, no imports.",
+      "ref_lines": [
+        "def quicksort(arr):",
+        "    if len(arr) <= 1:",
+        "        return list(arr)",
+        "    pivot = arr[len(arr) // 2]",
+        "    left = [x for x in arr if x < pivot]",
+        "    mid = [x for x in arr if x == pivot]",
+        "    right = [x for x in arr if x > pivot]",
+        "    return quicksort(left) + mid + quicksort(right)"
+      ],
+      "test_lines": [
+        "assert quicksort([]) == []",
+        "assert quicksort([1]) == [1]",
+        "assert quicksort([3, 1, 2]) == [1, 2, 3]",
+        "assert quicksort([5, 5, 5, 1]) == [1, 5, 5, 5]",
+        "assert quicksort([2, -1, 0, -3, 2]) == [-3, -1, 0, 2, 2]",
+        "assert quicksort([5, 4, 3, 2, 1]) == [1, 2, 3, 4, 5]",
+        "_src = [3, 1, 2]; quicksort(_src); assert _src == [3, 1, 2]"
+      ]
+    },
+    {
+      "id": "py-binary-search",
+      "lang": "python",
+      "tags": [
+        "algo",
+        "search"
+      ],
+      "prompt": "Write binary_search(arr, x): arr sorted ascending. Return index of x, or -1 if absent.",
+      "ref_lines": [
+        "def binary_search(arr, x):",
+        "    lo, hi = 0, len(arr) - 1",
+        "    while lo <= hi:",
+        "        mid = (lo + hi) // 2",
+        "        if arr[mid] == x:",
+        "            return mid",
+        "        elif arr[mid] < x:",
+        "            lo = mid + 1",
+        "        else:",
+        "            hi = mid - 1",
+        "    return -1"
+      ],
+      "test_lines": [
+        "assert binary_search([1, 2, 3, 4, 5], 3) == 2",
+        "assert binary_search([], 5) == -1",
+        "assert binary_search([1], 1) == 0",
+        "assert binary_search([1, 2, 2, 2, 3], 2) in (1, 2, 3)",
+        "assert binary_search([1, 3, 5], 4) == -1",
+        "assert binary_search([1, 3, 5], 0) == -1",
+        "assert binary_search([1, 3, 5], 6) == -1"
+      ]
+    },
+    {
+      "id": "py-lru-cache",
+      "lang": "python",
+      "tags": [
+        "ds",
+        "cache"
+      ],
+      "prompt": "Write class LRUCache(capacity) with get(key)->value or -1, put(key,value) evicting least-recently-used over capacity. get and put refresh recency.",
+      "ref_lines": [
+        "class LRUCache:",
+        "    def __init__(self, capacity):",
+        "        self.capacity = capacity",
+        "        self.data = {}",
+        "        self.order = []",
+        "    def _touch(self, key):",
+        "        if key in self.order:",
+        "            self.order.remove(key)",
+        "        self.order.append(key)",
+        "    def get(self, key):",
+        "        if key not in self.data:",
+        "            return -1",
+        "        self._touch(key)",
+        "        return self.data[key]",
+        "    def put(self, key, value):",
+        "        if self.capacity <= 0:",
+        "            return",
+        "        if key in self.data:",
+        "            self.data[key] = value",
+        "            self._touch(key)",
+        "            return",
+        "        if len(self.data) >= self.capacity:",
+        "            self.data.pop(self.order.pop(0))",
+        "        self.data[key] = value",
+        "        self.order.append(key)"
+      ],
+      "test_lines": [
+        "c = LRUCache(2); c.put(1, 1); c.put(2, 2); assert c.get(1) == 1",
+        "c.put(3, 3); assert c.get(2) == -1; assert c.get(3) == 3; assert c.get(1) == 1",
+        "c.put(1, 10); assert c.get(1) == 10",
+        "c1 = LRUCache(1); c1.put(1, 1); c1.put(2, 2); assert c1.get(1) == -1; assert c1.get(2) == 2",
+        "assert LRUCache(2).get(99) == -1"
+      ]
+    },
+    {
+      "id": "py-csv-topn",
+      "lang": "python",
+      "tags": [
+        "data",
+        "parse"
+      ],
+      "prompt": "Write csv_topn(text, n=10): lines are name,value with integer value. Return top n names by value desc (ties: name asc). Skip blank and malformed lines.",
+      "ref_lines": [
+        "def csv_topn(text, n=10):",
+        "    rows = []",
+        "    for line in (text or '').splitlines():",
+        "        line = line.strip()",
+        "        if not line:",
+        "            continue",
+        "        parts = line.split(',')",
+        "        if len(parts) != 2:",
+        "            continue",
+        "        try:",
+        "            value = int(parts[1].strip())",
+        "        except ValueError:",
+        "            continue",
+        "        rows.append((parts[0].strip(), value))",
+        "    rows.sort(key=lambda r: (-r[1], r[0]))",
+        "    return [r[0] for r in rows[:n]]"
+      ],
+      "test_lines": [
+        "assert csv_topn('a,3\\nb,1\\nc,2\\n', 2) == ['a', 'c']",
+        "assert csv_topn('b,1\\na,1\\n', 2) == ['a', 'b']",
+        "assert csv_topn('\\nbadline\\nx,NaN\\ny,5\\n', 5) == ['y']",
+        "assert csv_topn('a,1\\nb,2\\n', 99) == ['b', 'a']",
+        "assert csv_topn('a,-2\\nb,-5\\n', 2) == ['a', 'b']",
+        "assert len(csv_topn('\\n'.join('k%d,%d' % (i, i) for i in range(12)))) == 10"
+      ]
+    },
+    {
+      "id": "py-retry",
+      "lang": "python",
+      "tags": [
+        "control",
+        "hof"
+      ],
+      "prompt": "Write retry(fn, times, exceptions=(Exception,)): call no-arg fn; retry listed exceptions up to times total attempts; return on success; re-raise last after exhausting; unlisted propagate immediately.",
+      "ref_lines": [
+        "def retry(fn, times, exceptions=(Exception,)):",
+        "    last = None",
+        "    for _ in range(max(int(times), 1)):",
+        "        try:",
+        "            return fn()",
+        "        except exceptions as e:",
+        "            last = e",
+        "    raise last"
+      ],
+      "test_lines": [
+        "_n = [0]",
+        "def _ok():\n    _n[0] += 1\n    return 'done'",
+        "assert retry(_ok, 3) == 'done' and _n[0] == 1",
+        "_n[0] = 0",
+        "def _flaky():\n    _n[0] += 1\n    if _n[0] < 3:\n        raise ValueError('x')\n    return 'late'",
+        "assert retry(_flaky, 3) == 'late' and _n[0] == 3",
+        "def _always():\n    raise RuntimeError('no')",
+        "try:\n    retry(_always, 2)\n    raise AssertionError('should raise')\nexcept RuntimeError:\n    pass",
+        "def _wrong():\n    raise KeyboardInterrupt()",
+        "try:\n    retry(_wrong, 5, exceptions=(ValueError,))\n    raise AssertionError('should propagate')\nexcept KeyboardInterrupt:\n    pass"
+      ]
+    },
+    {
+      "id": "py-deep-merge",
+      "lang": "python",
+      "tags": [
+        "ds",
+        "dict"
+      ],
+      "prompt": "Write deep_merge(a, b): recursively merge dicts, b wins; nested dicts merge, all else replaced by b. Never mutate inputs.",
+      "ref_lines": [
+        "def _clone(x):",
+        "    if isinstance(x, dict):",
+        "        return {k: _clone(v) for k, v in x.items()}",
+        "    if isinstance(x, list):",
+        "        return [_clone(v) for v in x]",
+        "    return x",
+        "def deep_merge(a, b):",
+        "    if isinstance(a, dict) and isinstance(b, dict):",
+        "        out = {k: _clone(v) for k, v in a.items()}",
+        "        for k, v in b.items():",
+        "            out[k] = deep_merge(out[k], _clone(v)) if k in out else _clone(v)",
+        "        return out",
+        "    return _clone(b)"
+      ],
+      "test_lines": [
+        "assert deep_merge({'a': 1}, {'b': 2}) == {'a': 1, 'b': 2}",
+        "assert deep_merge({'a': 1}, {'a': 2}) == {'a': 2}",
+        "assert deep_merge({'x': {'a': 1, 'b': 2}}, {'x': {'b': 9}}) == {'x': {'a': 1, 'b': 9}}",
+        "assert deep_merge({'x': [1, 2]}, {'x': [3]}) == {'x': [3]}",
+        "_a = {'x': {'v': [1]}}; _b = {'x': {'w': 2}}; _r = deep_merge(_a, _b); _r['x']['v'].append(9); assert _a == {'x': {'v': [1]}} and _b == {'x': {'w': 2}}"
+      ]
+    },
+    {
+      "id": "py-sliding-max",
+      "lang": "python",
+      "tags": [
+        "algo",
+        "window"
+      ],
+      "prompt": "Write sliding_max(nums, k): max of each contiguous window of size k. Return [] when k<1 or k>len(nums).",
+      "ref_lines": [
+        "def sliding_max(nums, k):",
+        "    if not nums or k < 1 or k > len(nums):",
+        "        return []",
+        "    return [max(nums[i:i + k]) for i in range(len(nums) - k + 1)]"
+      ],
+      "test_lines": [
+        "assert sliding_max([1, 3, -1, -3, 5, 3, 6, 7], 3) == [3, 3, 5, 5, 6, 7]",
+        "assert sliding_max([4, 2], 1) == [4, 2]",
+        "assert sliding_max([4, 2], 2) == [4]",
+        "assert sliding_max([1], 2) == []",
+        "assert sliding_max([], 1) == []"
+      ]
+    },
+    {
+      "id": "py-flatten",
+      "lang": "python",
+      "tags": [
+        "ds",
+        "recurse"
+      ],
+      "prompt": "Write flatten(nested): recursively flatten nested lists only; non-list atoms (strings, None, numbers) kept as-is in order.",
+      "ref_lines": [
+        "def flatten(nested):",
+        "    out = []",
+        "    def walk(x):",
+        "        if isinstance(x, list):",
+        "            for v in x:",
+        "                walk(v)",
+        "        else:",
+        "            out.append(x)",
+        "    walk(nested)",
+        "    return out"
+      ],
+      "test_lines": [
+        "assert flatten([1, [2, [3, []]], 4]) == [1, 2, 3, 4]",
+        "assert flatten([]) == []",
+        "assert flatten(['ab', ['c'], None]) == ['ab', 'c', None]",
+        "assert flatten(5) == [5]"
+      ]
+    },
+    {
+      "id": "ts-debounce",
+      "lang": "typescript",
+      "tags": [
+        "control",
+        "timing"
+      ],
+      "prompt": "Write debounce(fn, ms): return a function postponing fn until ms passed since last call; forward latest args.",
+      "ref_lines": [
+        "function debounce(fn, ms) {",
+        "  let t = null;",
+        "  return function (...args) {",
+        "    if (t !== null) clearTimeout(t);",
+        "    t = setTimeout(() => { t = null; fn(...args); }, ms);",
+        "  };",
+        "}"
+      ],
+      "test_lines": [
+        "let calls = [];",
+        "const d = debounce((x) => calls.push(x), 10);",
+        "d(1); d(2); d(3);",
+        "await new Promise((r) => setTimeout(r, 80));",
+        "if (calls.length !== 1 || calls[0] !== 3) throw new Error('once-latest ' + JSON.stringify(calls));",
+        "calls = []; d(7);",
+        "await new Promise((r) => setTimeout(r, 80));",
+        "if (calls.length !== 1 || calls[0] !== 7) throw new Error('second ' + JSON.stringify(calls));"
+      ]
+    },
+    {
+      "id": "ts-deep-clone",
+      "lang": "typescript",
+      "tags": [
+        "ds",
+        "copy"
+      ],
+      "prompt": "Write deepClone(obj): deep copy of JSON-safe values (objects, arrays, primitives).",
+      "ref_lines": [
+        "function deepClone(obj) {",
+        "  if (obj === null || typeof obj !== 'object') return obj;",
+        "  if (Array.isArray(obj)) return obj.map(deepClone);",
+        "  const out = {};",
+        "  for (const k of Object.keys(obj)) out[k] = deepClone(obj[k]);",
+        "  return out;",
+        "}"
+      ],
+      "test_lines": [
+        "const o = {a: 1, b: {c: [1, 2]}, d: null};",
+        "const c = deepClone(o);",
+        "if (JSON.stringify(c) !== JSON.stringify(o)) throw new Error('equal');",
+        "c.b.c.push(9); c.a = 99;",
+        "if (o.a !== 1 || o.b.c.length !== 2) throw new Error('decoupled');",
+        "if (deepClone(5) !== 5 || deepClone('s') !== 's') throw new Error('prim');"
+      ]
+    },
+    {
+      "id": "ts-throttle",
+      "lang": "typescript",
+      "tags": [
+        "control",
+        "timing"
+      ],
+      "prompt": "Write throttle(fn, ms): leading-edge; first call runs immediately, calls within ms ignored, next call after window runs immediately.",
+      "ref_lines": [
+        "function throttle(fn, ms) {",
+        "  let last = 0;",
+        "  return function (...args) {",
+        "    const now = Date.now();",
+        "    if (now - last >= ms) { last = now; fn(...args); }",
+        "  };",
+        "}"
+      ],
+      "test_lines": [
+        "let calls = [];",
+        "const t = throttle((x) => calls.push(x), 30);",
+        "t(1); t(2); t(3);",
+        "if (calls.length !== 1 || calls[0] !== 1) throw new Error('leading ' + JSON.stringify(calls));",
+        "await new Promise((r) => setTimeout(r, 80));",
+        "t(4);",
+        "if (calls.length !== 2 || calls[1] !== 4) throw new Error('window ' + JSON.stringify(calls));"
+      ]
+    },
+    {
+      "id": "ts-chunk",
+      "lang": "typescript",
+      "tags": [
+        "ds",
+        "array"
+      ],
+      "prompt": "Write chunk(arr, size): split into subarrays of length size (last shorter). size>=1. Empty arr gives [].",
+      "ref_lines": [
+        "function chunk(arr, size) {",
+        "  if (!Array.isArray(arr) || arr.length === 0) return [];",
+        "  const out = [];",
+        "  for (let i = 0; i < arr.length; i += size) out.push(arr.slice(i, i + size));",
+        "  return out;",
+        "}"
+      ],
+      "test_lines": [
+        "if (JSON.stringify(chunk([1, 2, 3, 4, 5], 2)) !== '[[1,2],[3,4],[5]]') throw new Error('basic');",
+        "if (JSON.stringify(chunk([1, 2], 9)) !== '[[1,2]]') throw new Error('big');",
+        "if (JSON.stringify(chunk([1, 2], 1)) !== '[[1],[2]]') throw new Error('one');",
+        "if (JSON.stringify(chunk([], 3)) !== '[]') throw new Error('empty');"
+      ]
+    }
+  ]
+}

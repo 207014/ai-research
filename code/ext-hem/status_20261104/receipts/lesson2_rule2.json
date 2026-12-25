@@ -1,0 +1,28 @@
+{
+ "protocol": "CNO-L2-RULE2",
+ "version": 1,
+ "rule": {
+  "eta": 0.5,
+  "alpha": 0.25,
+  "lambda": 1.0416666666666666e-05,
+  "schedule": "s_t=eta*t^-alpha, leak lambda"
+ },
+ "theory": {
+  "delay_pred": 156,
+  "snr_pred": 4.0,
+  "noise_sd_pred": 0.5
+ },
+ "measured": {
+  "with_trace_final": 0.5977042562453259,
+  "no_trace_final": 0.5974575375166363,
+  "delay_after_4000": null,
+  "max_noise_weight": 5.064472252649678
+ },
+ "checks": {
+  "R1_delay_le_400": false,
+  "R2_loss_hits_floor": false,
+  "R4_noise_weight_le_1": false,
+  "R5_no_trace_stays_at_window": false
+ },
+ "status": "FAIL"
+}

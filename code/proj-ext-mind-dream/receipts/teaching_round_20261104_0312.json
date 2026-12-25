@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "date": "2026-11-04",
+  "branch": "main",
+  "head_before_commit": "47c616bd734abd18d5c7b119c8b73db6383b49d0",
+  "scope": "128-lesson ABCD diagnostic round after the 20,000-unit grant; observe C/D learning, second rewrite, budget and state growth",
+  "source_sha256": {
+    "mind_seed/runtime.py": "11e4f2555c8711735290694c08c8a296be0eb25e584d495b2f931bd3a0530a3d",
+    "mind_seed/checkpoint.py": "e8ef3d67e1453c137489248cffdac7f65861e904bdd0a205d11a6357e5d7e0ed",
+    "mind_seed/future.py": "6d9b2bae296d93d05a5b887f091186c84e00b98e08ef1bfc83e8f355c756c31b",
+    "scripts/teach.py": "781e651628e286093efd8cdd30ba101782b79e0668fdcdac5f9bce6c9c08304b"
+  },
+  "actual_subject": {
+    "reinitialized": false,
+    "before_step": 4373,
+    "after_step": 4501,
+    "before_sequence": 10790,
+    "after_sequence": 11623,
+    "checkpoint": "work/character_subject/checkpoint_000000011617.json",
+    "checkpoint_sha256": "a52955ac135cd2961cd351671fe7078e648fa439423118830015e115d94a8f14",
+    "training_log": "work/character_subject/training.jsonl",
+    "training_log_sha256": "ea7f1113dbb7114dab52ce37f0eea95dcd6006f35996bf9fa877298c2d956cf7",
+    "nodes": 16,
+    "edges": 32,
+    "rewrite_count": 1,
+    "search_cursor": 732,
+    "exploration": 0.0,
+    "remaining_budget": "22573295561/1310720",
+    "remaining_budget_decimal": "17222.05777053833",
+    "pending_effect": null,
+    "halted": null
+  },
+  "round": {
+    "lessons": 128,
+    "stage": "ABCD",
+    "exact": 64,
+    "exact_rate": 0.5,
+    "mean_bits": 7.3828125,
+    "absent": 0,
+    "by_input": {
+      "A": {"count": 32, "exact": 32, "outputs": {"A": 32}},
+      "B": {"count": 32, "exact": 32, "outputs": {"B": 32}},
+      "C": {"count": 32, "exact": 0, "outputs": {"B": 32}},
+      "D": {"count": 32, "exact": 0, "outputs": {"@": 18, "B": 8, "A": 5, "R": 1}}
+    },
+    "budget_used": 16553.6,
+    "search_cost_per_lesson": 129.325,
+    "second_rewrite": false,
+    "artifacts_count": 0
+  },
+  "state": {
+    "checkpoint_bytes": 5033586,
+    "core_bytes": 1821937,
+    "core_hot_events_bytes": 1054192,
+    "core_event_archive_bytes": 709886,
+    "records_bytes": 1707180,
+    "evaluations_bytes": 1482424,
+    "future_bytes": 16919,
+    "growth_per_lesson_bytes_this_round": 3109,
+    "note": "About 0.7 KB per lesson is the lifetime ledger; the rest is hot events, which will be packed at the 4096-event boundary. The old settle duplication no longer contributes."
+  },
+  "diagnosis": {
+    "result": "C is never emitted; D is never emitted. A/B stay exact, so the measured 50% is exactly the A/B half of the course.",
+    "cause": "The first accepted self-rewrite set exploration to 0. On the K=1 immediate course this was a strict improvement, but it removed the only channel that could try C/D. The Core never takes those actions, so it never receives a 1.0 evaluation for them and cannot learn them. The current course G gives no future value to exploration, so a proposed exploration>0 rewrite is not admissible.",
+    "classification": "behavioral local optimum, not state-capacity exhaustion and not a training-volume problem."
+  },
+  "boundaries": [
+    "A and B are exact; the 50% total is not partial learning of C/D.",
+    "C maps to B and D mostly maps to '@'; neither target symbol is emitted.",
+    "No second rewrite was accepted; rewrite_count remains 1.",
+    "Another identical ABCD round is expected to remain at 50% and should not be run without a task or authorization change.",
+    "The 512-row ABCD ready rule still needs about 384 more rows; at 129.3 units per lesson that is about 49.7k units, while 17.2k remains."
+  ],
+  "next_options": [
+    "Authorize a finite task where trying a new action has future value, such as the two-step information-value construction in SEED_CORE_SPEC.md section 15.7; exploration then becomes instrumentally valuable under the same L_rewrite > U_keep rule.",
+    "Or have the owner explicitly restore exploration as an intervention control, clearly labelled as external intervention rather than self-growth."
+  ]
+}

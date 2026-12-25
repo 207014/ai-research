@@ -1,0 +1,14 @@
+{
+  "date": "2026-10-04_morning3",
+  "question": "P1 骨架填空能不能翻 canonical",
+  "setup": "wrapper 写死（canonical 外包一层，sort_keys=True），只填 _norm；同一题同一闸；hints 全开",
+  "round1_harness": "模型听话只输出 _norm，闸要求命名空间有 canonical——harness 失配，非模型之过；指令补一句后重跑",
+  "result": {
+    "verdict": "FAILED",
+    "rounds": 4,
+    "structural_shape": "CORRECT（_norm 只拼对象＋外层 ooit 包裹全程未塌）",
+    "leaf": "datetime 时区用 replace 未用 astimezone，11:04+08:00 变 11:04Z 而非 03:04Z"
+  },
+  "judgment": "脚手架补上了规划缺口（结构 4 轮不塌），叶子细节（时区换算一行知识）仍掉。用户否决继续加轮→按\"结构能搭、叶子会掉\"归档，不再烧轮数。教训射程最终注记：单行√／局部√／骨架√（脚手架给）／叶子×／全局结构×。",
+  "user_decision": "不再打 tz 教训轮，canonical 归档为天花板，只重测"
+}

@@ -1,0 +1,19 @@
+{
+  "task_id": "task-a58750688bf6",
+  "verdict": "VERIFIED",
+  "rounds": 1,
+  "hint_used": 1,
+  "evidence": "[verify=VERIFIED] VERIFIED: lease sequence correct\n",
+  "code": "def run_leases(stored, active, ops):\n    \"\"\"\n    Processes a list of lease operations and returns a list of booleans\n    indicating whether each operation was accepted or rejected.\n\n    Args:\n        stored (int): The current stored epoch.\n        active (str or None): The current active instance ID.\n        ops (list of tuples): List of (instance_id, epoch) pairs to process.\n\n    Returns:\n        list of bool: One per op, True if accepted, False if rejected.\n\n    Raises:\n        ValueError: If stored is not an int, or any epoch in ops is not an int.\n    \"\"\"\n    # Validate stored is an int (not a bool)\n    if not isinstance(stored, int) or isinstance(stored, bool):\n        raise ValueError(\"stored must be an integer (not a boolean)\")\n\n    # Process each operation\n    results = []\n    for instance_id, epoch in ops:\n        # Validate epoch is an int (not a bool)\n        if not isinstance(epoch, int) or isinstance(epoch, bool):\n            raise ValueError(\"epoch must be an integer (not a boolean)\")\n\n        # Accept or reject based on rules\n        if epoch > stored:\n            # Newer lease: accept and update stored and active\n            stored = epoch\n            active = instance_id\n            results.append(True)\n        elif epoch == stored:\n            # Equal epoch: accept only if instance matches active\n            if instance_id == active:\n                results.append(True)\n            else:\n                results.append(False)\n        else:\n            # Older lease: reject\n            results.append(False)\n\n    return results",
+  "records": [
+    "02c585958903444caf778200cd553d45"
+  ],
+  "persisted": [
+    20
+  ],
+  "fell_back": false,
+  "schema_ids": [
+    1
+  ],
+  "trial_ids": []
+}

@@ -1,0 +1,64 @@
+{
+  "receipt": {
+    "kind": "receive_forget_rewrite_alignment",
+    "date": "2026-11-04",
+    "source_commit_before": "f069127",
+    "scope": "close three semantic gaps from the red-line review: honest receive accounting, unified forgetting accounting, honest learner-rewrite range",
+    "real_subject_untouched": true,
+    "real_subject_state": {"step": 4975, "sequence": 13256, "rewrite_count": 2},
+    "changes": {
+      "receive": {
+        "fields": ["received_symbols", "attempted_symbols", "learned_symbols", "deferred_symbols", "learn_status"],
+        "status_values": ["ACCEPTED", "PARTIAL_MEMORY_BUDGET_EXCEEDED"],
+        "deferred_meaning": "received but not incorporated into the experience model; bytes remain in the organ inbox and in the input.accepted event payload, so they are not lost, and no claim is made that they were processed"
+      },
+      "forgetting": {
+        "unified_paths": ["max_keys eviction", "program refresh pruning", "budget compaction"],
+        "accounting": "view weight falls by the forgotten share, freed mass returns to the explicit unknown hypothesis, submodel renormalized, forgetting counter incremented",
+        "separate_counter": "context_dropped for stream/buffer trims only",
+        "snapshot_fields": ["forgetting", "context_dropped"],
+        "direction": "conservative: compatible-history set only grows, confidence only falls",
+        "not_claimed": "exact Bayesian equivalence with the forgotten data is not proven"
+      },
+      "learner_rewrite": {
+        "rewriteable_now": ["max_views", "max_programs", "max_keys", "max_stream", "buffer_size", "refresh", "alpha", "epsilon", "max_order"],
+        "reachable_via": ["rewrite grammar family", "priority cycle"],
+        "still_fixed": ["prediction", "update", "program generation", "compaction algorithm bodies"],
+        "note": "algorithm-body rewriteability is listed as unfinished, not claimed"
+      },
+      "normalization_fallback": "a submodel whose hypotheses all lose mass falls back to the explicit unknown hypothesis instead of raising"
+    },
+    "impact_check": {
+      "method": "one targeted check after the batch, not a test-suite run",
+      "default_budget": {
+        "input_bytes": 4000,
+        "status": "ACCEPTED",
+        "learned": "4000/4000",
+        "model_bytes": 130964,
+        "budget_bytes": 131072,
+        "forgetting": 62900,
+        "context_dropped": 7456,
+        "accounting_violations": 0
+      },
+      "tiny_budget": {
+        "memory_capacity": 64,
+        "input_bytes": 3000,
+        "status": "PARTIAL_MEMORY_BUDGET_EXCEEDED",
+        "received_symbols": 3000,
+        "attempted_symbols": 1,
+        "learned_symbols": 0,
+        "deferred_symbols": 3000
+      },
+      "rewrite_smoke": {"alpha": 2.0, "epsilon": 0.05}
+    },
+    "observations": [
+      "4000 bytes of diverse prose already saturate the fixed quarter budget and trigger continuous eviction; the model stays valid and within bound but stops growing",
+      "attempted_symbols can be much smaller than received_symbols; both are reported so a caller never has to infer one from the other"
+    ],
+    "unfinished": [
+      "proof of consistency between forgetting and future certificates",
+      "rewriteable representation of the learner algorithm body",
+      "on-demand memory budget negotiation (still a fixed quarter)"
+    ]
+  }
+}

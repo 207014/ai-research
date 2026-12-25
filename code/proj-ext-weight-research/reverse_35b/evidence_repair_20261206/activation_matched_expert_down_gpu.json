@@ -1,0 +1,9 @@
+{
+  "device": "privateuseone:0",
+  "layer": 39,
+  "n_samples": 8,
+  "n_experts": 0,
+  "activation_matched_down_heldout_cos_mean": null,
+  "activation_matched_down_heldout_cos_min": null,
+  "note": "cos~1=激活匹配写律动态编译down成立(proven GDN法扩展专家);低=样本少或swiglu->down非纯线性"
+}

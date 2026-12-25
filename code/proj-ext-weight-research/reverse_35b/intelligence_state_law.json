@@ -1,0 +1,33 @@
+{
+ "domain": "国家首都",
+ "experience": [
+  [
+   "中国",
+   "北京"
+  ],
+  [
+   "法国",
+   "巴黎"
+  ]
+ ],
+ "held": [
+  [
+   "俄罗斯",
+   "莫斯科"
+  ]
+ ],
+ "design": "答案只在S；wo恒等；q/k读前一拍、v读当前拍 ⇒ 写读错开，空状态必须答不出",
+ "empty_state_target_cos": 0.0,
+ "experienced_target_cos": 0.834990382194519,
+ "same_input_diff_state_cos": 0.0,
+ "empty_out_norm": 0.0,
+ "exp_out_norm": 3.9999725818634033,
+ "alt_experience_old_target_cos": 0.17248380184173584,
+ "alt_experience_new_target_cos": 0.7830522060394287,
+ "held_target_cos": 0.4328460991382599,
+ "held_control_cos": {
+  "鱼": -0.02732841670513153,
+  "植物": -0.05446411669254303,
+  "斑马": -0.17429429292678833
+ }
+}

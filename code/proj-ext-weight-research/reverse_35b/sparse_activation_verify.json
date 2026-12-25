@@ -1,0 +1,516 @@
+{
+ "scope": "56号 权重稀疏化（内生激活稀疏正路A，负责人纠正后=剪≈0通道进权重）验收",
+ "route": "weight-pruning (manifest over int8 mmap), 前向公式不变矩阵变窄, 无运行时掩码",
+ "ref_35b_top1": 0.5039,
+ "baseline_floor": 0.496,
+ "engine": "resident OpenCL",
+ "sparsity_measurement": {
+  "A_per_token": {
+   "h_total": 644521984,
+   "h_zero": 3,
+   "h_zero_frac": 0.0,
+   "quantiles_abs_h": {
+    "0.1": 0.006080447553868159,
+    "0.25": 0.021108768189686197,
+    "0.5": 0.06424825374507827,
+    "0.75": 0.16134803173807805,
+    "0.9": 0.34116069021387974,
+    "0.95": 0.5218303049661848,
+    "0.99": 1.2712999996620629
+   },
+   "frac_below_eps": {
+    "1e-05": 0.000408,
+    "3e-05": 0.00109,
+    "0.0001": 0.003184,
+    "0.0003": 0.008341,
+    "0.001": 0.023264,
+    "0.003": 0.05713,
+    "0.01": 0.145556,
+    "0.03": 0.315894,
+    "0.1": 0.621349
+   }
+  },
+  "B_per_channel": {
+   "channel_max_quantiles": {
+    "0.1": 0.12518037855625153,
+    "0.25": 0.23203257471323013,
+    "0.5": 0.435896560549736,
+    "0.75": 0.9072008281946182,
+    "0.9": 1.9997869968414315,
+    "0.95": 3.0823389530181915,
+    "0.99": 6.302297887802125
+   },
+   "ch_min_obs": 16,
+   "budget": 0.001,
+   "prune_curve_routed": [
+    {
+     "eps": 1e-05,
+     "channels_pruned": 0,
+     "frac_pruned": 0.0,
+     "drop_rel_bound": 0.0
+    },
+    {
+     "eps": 3e-05,
+     "channels_pruned": 0,
+     "frac_pruned": 0.0,
+     "drop_rel_bound": 0.0
+    },
+    {
+     "eps": 0.0001,
+     "channels_pruned": 0,
+     "frac_pruned": 0.0,
+     "drop_rel_bound": 0.0
+    },
+    {
+     "eps": 0.0003,
+     "channels_pruned": 0,
+     "frac_pruned": 0.0,
+     "drop_rel_bound": 0.0
+    },
+    {
+     "eps": 0.001,
+     "channels_pruned": 0,
+     "frac_pruned": 0.0,
+     "drop_rel_bound": 0.0
+    },
+    {
+     "eps": 0.003,
+     "channels_pruned": 0,
+     "frac_pruned": 0.0,
+     "drop_rel_bound": 0.0
+    },
+    {
+     "eps": 0.01,
+     "channels_pruned": 2,
+     "frac_pruned": 0.0,
+     "drop_rel_bound": 1e-08
+    },
+    {
+     "eps": 0.03,
+     "channels_pruned": 731,
+     "frac_pruned": 0.000139,
+     "drop_rel_bound": 1.563e-05
+    },
+    {
+     "eps": 0.1,
+     "channels_pruned": 81763,
+     "frac_pruned": 0.015595,
+     "drop_rel_bound": 0.00720678
+    }
+   ],
+   "prune_curve_shared": [
+    {
+     "eps": 1e-05,
+     "channels_pruned": 0,
+     "frac_pruned": 0.0,
+     "drop_rel_bound": 0.0
+    },
+    {
+     "eps": 3e-05,
+     "channels_pruned": 0,
+     "frac_pruned": 0.0,
+     "drop_rel_bound": 0.0
+    },
+    {
+     "eps": 0.0001,
+     "channels_pruned": 0,
+     "frac_pruned": 0.0,
+     "drop_rel_bound": 0.0
+    },
+    {
+     "eps": 0.0003,
+     "channels_pruned": 0,
+     "frac_pruned": 0.0,
+     "drop_rel_bound": 0.0
+    },
+    {
+     "eps": 0.001,
+     "channels_pruned": 0,
+     "frac_pruned": 0.0,
+     "drop_rel_bound": 0.0
+    },
+    {
+     "eps": 0.003,
+     "channels_pruned": 0,
+     "frac_pruned": 0.0,
+     "drop_rel_bound": 0.0
+    },
+    {
+     "eps": 0.01,
+     "channels_pruned": 0,
+     "frac_pruned": 0.0,
+     "drop_rel_bound": 0.0
+    },
+    {
+     "eps": 0.03,
+     "channels_pruned": 0,
+     "frac_pruned": 0.0,
+     "drop_rel_bound": 0.0
+    },
+    {
+     "eps": 0.1,
+     "channels_pruned": 255,
+     "frac_pruned": 0.012451,
+     "drop_rel_bound": 0.00193854
+    }
+   ],
+   "eps_routed": 0.03,
+   "eps_shared": 0.03,
+   "channels_prunable_total": 731,
+   "frac_prunable_total": 0.000139,
+   "shared_prunable_total": 0
+  },
+  "always_on": {
+   "0.01": {
+    "always_on_frac": 0.036565,
+    "never_frac": 1e-06
+   },
+   "0.03": {
+    "always_on_frac": 0.007002,
+    "never_frac": 0.000194
+   },
+   "0.1": {
+    "always_on_frac": 0.001303,
+    "never_frac": 0.021739
+   }
+  },
+  "source": "D:/研究/tmp/sparse56_work/sparsity_measure.json + channel_always_on.json"
+ },
+ "selftest": {
+  "variable_width_rel_vs_numpy": 3.8936753674344326e-07,
+  "full_width_rel_vs_dense": 3.964396810829385e-08,
+  "full_width_gate_up_bitwise": true,
+  "pass": true
+ },
+ "elapsed_s": 2.1,
+ "private_gib": [
+  0.812,
+  0.176
+ ],
+ "pruned_top1": {
+  "top1": 0.4994,
+  "n": 903,
+  "per": [
+   {
+    "id": "heldout_dialogue_0",
+    "top1": 0.3529
+   },
+   {
+    "id": "heldout_dialogue_1",
+    "top1": 0.5294
+   },
+   {
+    "id": "heldout_knowledge_0",
+    "top1": 0.6483
+   },
+   {
+    "id": "heldout_knowledge_1",
+    "top1": 0.7377
+   },
+   {
+    "id": "heldout_reasoning_0",
+    "top1": 0.6562
+   },
+   {
+    "id": "heldout_reasoning_1",
+    "top1": 0.7059
+   },
+   {
+    "id": "heldout_code_0",
+    "top1": 0.4333
+   },
+   {
+    "id": "heldout_instruction_0",
+    "top1": 0.2672
+   },
+   {
+    "id": "heldout_continuation_0",
+    "top1": 0.2815
+   },
+   {
+    "id": "heldout_continuation_1",
+    "top1": 0.4414
+   }
+  ],
+  "pass_floor": true
+ },
+ "dense_top1_rerun": {
+  "top1": 0.4961,
+  "n": 903
+ },
+ "parity_vs_dense": {
+  "logits_rel_max": 0.26249971985816956,
+  "logits_rel_per_text": [
+   0.26249972,
+   0.21612293,
+   0.03226212,
+   0.0460709,
+   0.02903553,
+   0.03948545,
+   0.0279803,
+   0.06387324,
+   0.10339446,
+   0.08896966
+  ],
+  "argmax_agree": 0.957284
+ },
+ "dense_step_ms": {
+  "mean": 78.33,
+  "median": 77.28
+ },
+ "generation_dense_mislabeled_prev": [
+  {
+   "id": "heldout_dialogue_0",
+   "prefix": "用户：我家猫最近不爱吃饭。\n助手：先看看有没有换粮或者环境变化，猫对气味很敏感。\n用户：那要不要马上送医院？",
+   "continuation": "\n助手：如果精神差、持续不吃饭超过一天，或者伴随呕吐、腹泻、流口水，就尽快"
+  },
+  {
+   "id": "heldout_dialogue_1",
+   "prefix": "ing.\n助手：注意 though 的咬舌音，cold 和 hiking 之间可以稍作停顿。\n用户：能再慢速示范一遍吗？",
+   "continuation": "\n助手：Though the weather was cold, we went hiking. 注意 though 的咬舌音，cold "
+  },
+  {
+   "id": "heldout_knowledge_0",
+   "prefix": "或间接的影响程度。商品价格的波动主要是受市场供应和需求等基本因素的影响,即任何减少供应或增加消费的经济因素,将\n请回答：",
+   "continuation": "\n1、基本因素分析法偏重什么分析？\n2、基本因素分析法较注重中长线分析,较"
+  },
+  {
+   "id": "heldout_knowledge_1",
+   "prefix": "子帮他清洗棺木。原壤噔噔地敲击着棺木道：“我很久未唱歌抒怀了。”唱道：“斑白的狸猫之首，牵着你柔软的手。”孔子\n请回答：",
+   "continuation": "\n（1）原壤是哪个时期哪国人？\n春秋时期鲁国人。\n（2）孔子对他的态度"
+  },
+  {
+   "id": "heldout_reasoning_0",
+   "prefix": "一个水池单开进水管四小时注满，单开出水管六小时放完，两管同开几小时注满？请分步推理。",
+   "continuation": "\n\n设水池总容量为1。进水效率为1/4（每小时注入水池容量的1/4），出水"
+  }
+ ],
+ "dense_step_ms_prev_mislabeled": {
+  "mean": 110.87,
+  "median": 109.01
+ },
+ "pruned_step_ms_fresh": {
+  "mean": 92.57,
+  "median": 81.37
+ },
+ "generation_pruned": [
+  {
+   "id": "heldout_dialogue_0",
+   "prefix": "用户：我家猫最近不爱吃饭。\n助手：先看看有没有换粮或者环境变化，猫对气味很敏感。\n用户：那要不要马上送医院？",
+   "continuation": "\n助手：如果精神差、持续不吃饭超过一天，或者伴随呕吐、腹泻、流口水，就尽快"
+  },
+  {
+   "id": "heldout_dialogue_1",
+   "prefix": "ing.\n助手：注意 though 的咬舌音，cold 和 hiking 之间可以稍作停顿。\n用户：能再慢速示范一遍吗？",
+   "continuation": "\n助手：Though the weather was cold, we went hiking. 注意连读：went hiking 可以读作"
+  },
+  {
+   "id": "heldout_knowledge_0",
+   "prefix": "或间接的影响程度。商品价格的波动主要是受市场供应和需求等基本因素的影响,即任何减少供应或增加消费的经济因素,将\n请回答：",
+   "continuation": "\n1、基本因素分析法偏重什么分析？\n2、基本因素分析法较注重中长线分析,较"
+  },
+  {
+   "id": "heldout_knowledge_1",
+   "prefix": "子帮他清洗棺木。原壤噔噔地敲击着棺木道：“我很久未唱歌抒怀了。”唱道：“斑白的狸猫之首，牵着你柔软的手。”孔子\n请回答：",
+   "continuation": "\n（1）原壤是哪个时期哪国人？\n春秋时期鲁国人。\n（2）孔子对他的态度"
+  },
+  {
+   "id": "heldout_reasoning_0",
+   "prefix": "一个水池单开进水管四小时注满，单开出水管六小时放完，两管同开几小时注满？请分步推理。",
+   "continuation": "\n\n设水池总容量为1。进水效率为1/4（每小时注入水池容量的四分之一），出水效率为"
+  }
+ ],
+ "pruned_step_ms_postgen": {
+  "mean": 146.11,
+  "median": 147.33
+ },
+ "pruned_step_ms_fastpath_fresh": {
+  "mean": 79.9,
+  "median": 73.42
+ },
+ "pruned_step_ms_fastpath_postgen": {
+  "mean": 112.12,
+  "median": 104.96
+ },
+ "dense_step_ms_postgen": {
+  "mean": 104.29,
+  "median": 106.03
+ },
+ "parity_diagnosis": {
+  "per_layer_moe_out_rel": [
+   0.0004193576460238546,
+   0.00020966284500900656,
+   0.0001522419333923608,
+   0.00023993480135686696,
+   0.0003547410015016794,
+   0.00016128610877785832,
+   0.0002513673680368811,
+   0.00023902440443634987,
+   0.00020578913972713053,
+   0.0001661689457250759,
+   0.0002631317765917629,
+   5.305186641635373e-05,
+   0.00010784238838823512,
+   0.00019307908951304853,
+   0.00015061120211612433,
+   0.0001683331502135843,
+   0.00021748502331320196,
+   0.00020425711409188807,
+   0.00016754957323428243,
+   0.000238627108046785,
+   0.00023989536566659808,
+   0.00022059159527998418,
+   0.00011809657735284418,
+   0.00018531936802901328,
+   0.00018683333473745733,
+   0.00021189388644415885,
+   0.0001849853142630309,
+   0.0002199351292802021,
+   0.00022652816551271826,
+   0.00021718554489780217,
+   0.00017145657329820096,
+   0.00019088256522081792,
+   0.00023732944100629538,
+   0.0003536066797096282,
+   0.0002380350633757189,
+   0.07772723585367203,
+   0.03800657391548157,
+   0.026894284412264824,
+   0.01790459454059601,
+   0.011586220934987068
+  ],
+  "per_layer_route_set_diff_tokens": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0
+  ],
+  "interpretation": "L0-L34 rel~2e-4=剪枝贡献(上界1.56e-5全局,L0局部~1.3e-3)经残差流传播;L35 1token路由集合翻转⇒离散跳变7.8e-2⇒末层logits rel 0.26/argmax分歧4.3%。数学上剪枝≈无损,但40层递归+离散路由放大;行为级top1/生成不变。",
+  "source": "D:/研究/tmp/sparse56_work/diag_layer_parity.json (held0前16token逐层moe_out对拍)"
+ },
+ "router_tail_measurement": {
+  "drop_tail1": {
+   "mass_mean": 0.086603,
+   "mass_median": 0.087681,
+   "mass_p90": 0.103232,
+   "frac_tokens_mass_lt_0.01": 0.0,
+   "frac_tokens_mass_lt_0.05": 0.010575
+  },
+  "drop_tail2": {
+   "mass_mean": 0.177833,
+   "mass_median": 0.180332,
+   "mass_p90": 0.210123,
+   "frac_tokens_mass_lt_0.01": 0.0,
+   "frac_tokens_mass_lt_0.05": 0.000143
+  },
+  "drop_tail3": {
+   "mass_mean": 0.274996,
+   "mass_median": 0.279316,
+   "mass_p90": 0.321593,
+   "frac_tokens_mass_lt_0.01": 0.0,
+   "frac_tokens_mass_lt_0.05": 5e-05
+  },
+  "drop_tail4": {
+   "mass_mean": 0.379938,
+   "mass_median": 0.386591,
+   "mass_p90": 0.438764,
+   "frac_tokens_mass_lt_0.01": 0.0,
+   "frac_tokens_mass_lt_0.05": 0.0
+  }
+ },
+ "speed_conclusion": {
+  "pruned_fresh_ms": 79.9,
+  "dense_fresh_ms": 78.33,
+  "pruned_postgen_ms": 112.12,
+  "dense_postgen_ms": 104.29,
+  "note": "快路径内核+全宽整行上传后,pruned比dense慢1.6ms(2%,fresh)/7.8ms(7.5%,postgen)。剪0.014%通道的MAC节省(0.004%step)被widths上传/silu分支/多arg固定开销淹没。权重稀疏化在此稀疏度下不省算力。分支版更慢(92.6/146.1)已留档。",
+  "mac_account": {
+   "routed_share_of_step": 0.3068,
+   "pruned_frac": 0.000139,
+   "theoretical_step_mac_save": 4.26e-05
+  }
+ },
+ "regression": {
+  "suite": "D:/研究/life/tests",
+  "passed": 149,
+  "deselected": 3,
+  "new_tests": "test_sparse56.py 6项(全保留逐位/剪枝逐位/前向数学/LRU/变宽内核/全宽逐位)"
+ },
+ "capability_verdict": {
+  "top1_pruned": 0.4994,
+  "top1_dense_rerun": 0.4961,
+  "floor": 0.496,
+  "top1_pass": true,
+  "generation_fluent": true,
+  "bitwise_lossless_claim": false,
+  "note": "行为级能力不变过(top1≥地板+生成通顺);逐位无损不成立(logits rel max 0.26,4.3%argmax分歧)",
+  "feedback_three_arm_criterion_met": false,
+  "feedback_pruning_neutral": true
+ },
+ "feedback_three_arm": {
+  "recipe": "int8 CPU + 末4层 fp32 delta 可写 + 快照回滚（verify_extra配方）；DML全量fp32反传VRAM OOM（50号已记）",
+  "lr": 0.001,
+  "steps": 3,
+  "dense": {
+   "我去商店": {
+    "bad": 183.6454,
+    "good": 31607930434.0,
+    "none": 1376538.0488
+   }
+  },
+  "pruned": {
+   "我去商店": {
+    "bad": 182.6797,
+    "good": 31221727185.0,
+    "none": 1300420.7617
+   },
+   "天冷了": {
+    "bad": 28462.1115,
+    "good": 67.3811,
+    "none": 3678697.002
+   }
+  },
+  "criterion": "bad>1 ∧ good不升(≤~1) ∧ none<1.2",
+  "criterion_met": false,
+  "verdict": "编译身体反馈三臂判据未达成：三臂说法概率全坍缩（含无关后果none），是末4层delta优化不稳定（lr1e-3/3e-4均过冲），与后果语义无关、与剪枝无关。50号D13早记'反馈闭环在编译身体上未验通'，本轮证实。属已知缺口2。",
+  "pruning_neutrality": "pruned与dense逐臂一致（我去商店 bad182.68vs183.65/good3.12e10vs3.16e10/none1.30e6vs1.38e6，差<1%）⇒ 剪枝不额外破坏反馈通路（能力不变反馈侧成立）。",
+  "s2_reference": "54号块1 s2身体 life.perceive+sleep 40轮三臂已过（反馈机制本身有效）；编译35B需life完整循环复验（缺口2）",
+  "source": "D:/研究/tmp/sparse56_work/feedback_pruned_only.log + feedback.log"
+ }
+}

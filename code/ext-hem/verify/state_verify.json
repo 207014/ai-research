@@ -1,0 +1,2250 @@
+{
+ "runs_checked": 102,
+ "runs_with_issues": 0,
+ "issues": [],
+ "payload_determinism_violations": [],
+ "payload_points_compared": 12,
+ "gen_minus_eseq": {
+  "b0b/seed0/baseline": [
+   1
+  ],
+  "b0b/seed0/kill_01_r01": [
+   0,
+   1
+  ],
+  "b0b/seed0/kill_01_r02": [
+   0,
+   1
+  ],
+  "b0b/seed0/kill_01_r03": [
+   0,
+   1
+  ],
+  "b0b/seed0/kill_01_r04": [
+   0,
+   1
+  ],
+  "b0b/seed0/kill_02_r01": [
+   0,
+   1
+  ],
+  "b0b/seed0/kill_02_r02": [
+   0,
+   1
+  ],
+  "b0b/seed0/kill_02_r03": [
+   0,
+   1
+  ],
+  "b0b/seed0/kill_02_r04": [
+   0,
+   1
+  ],
+  "b0b/seed0/kill_05_r01": [
+   0,
+   1
+  ],
+  "b0b/seed0/kill_05_r02": [
+   0,
+   1
+  ],
+  "b0b/seed0/kill_05_r03": [
+   0,
+   1
+  ],
+  "b0b/seed0/kill_05_r04": [
+   0,
+   1
+  ],
+  "b0b/seed0/kill_11_r01": [
+   0,
+   1
+  ],
+  "b0b/seed0/kill_11_r02": [
+   0,
+   1
+  ],
+  "b0b/seed0/kill_11_r03": [
+   0,
+   1
+  ],
+  "b0b/seed0/kill_11_r04": [
+   0,
+   1
+  ],
+  "b0b/seed0/kill_17_r01": [
+   0,
+   1
+  ],
+  "b0b/seed0/kill_17_r02": [
+   0,
+   1
+  ],
+  "b0b/seed0/kill_17_r03": [
+   0,
+   1
+  ],
+  "b0b/seed0/kill_17_r04": [
+   0,
+   1
+  ],
+  "b0b/seed0/kill_29_r01": [
+   0,
+   1
+  ],
+  "b0b/seed0/kill_29_r02": [
+   0,
+   1
+  ],
+  "b0b/seed0/kill_29_r03": [
+   0,
+   1
+  ],
+  "b0b/seed0/kill_29_r04": [
+   0,
+   1
+  ],
+  "b0b/seed1/baseline": [
+   1
+  ],
+  "b0b/seed1/kill_01_r01": [
+   0,
+   1
+  ],
+  "b0b/seed1/kill_01_r02": [
+   0,
+   1
+  ],
+  "b0b/seed1/kill_01_r03": [
+   0,
+   1
+  ],
+  "b0b/seed1/kill_01_r04": [
+   0,
+   1
+  ],
+  "b0b/seed1/kill_02_r01": [
+   0,
+   1
+  ],
+  "b0b/seed1/kill_02_r02": [
+   0,
+   1
+  ],
+  "b0b/seed1/kill_02_r03": [
+   0,
+   1
+  ],
+  "b0b/seed1/kill_02_r04": [
+   0,
+   1
+  ],
+  "b0b/seed1/kill_05_r01": [
+   0,
+   1
+  ],
+  "b0b/seed1/kill_05_r02": [
+   0,
+   1
+  ],
+  "b0b/seed1/kill_05_r03": [
+   0,
+   1
+  ],
+  "b0b/seed1/kill_05_r04": [
+   0,
+   1
+  ],
+  "b0b/seed1/kill_11_r01": [
+   0,
+   1
+  ],
+  "b0b/seed1/kill_11_r02": [
+   0,
+   1
+  ],
+  "b0b/seed1/kill_11_r03": [
+   0,
+   1
+  ],
+  "b0b/seed1/kill_11_r04": [
+   0,
+   1
+  ],
+  "b0b/seed1/kill_17_r01": [
+   0,
+   1
+  ],
+  "b0b/seed1/kill_17_r02": [
+   0,
+   1
+  ],
+  "b0b/seed1/kill_17_r03": [
+   0,
+   1
+  ],
+  "b0b/seed1/kill_17_r04": [
+   0,
+   1
+  ],
+  "b0b/seed1/kill_29_r01": [
+   0,
+   1
+  ],
+  "b0b/seed1/kill_29_r02": [
+   0,
+   1
+  ],
+  "b0b/seed1/kill_29_r03": [
+   0,
+   1
+  ],
+  "b0b/seed1/kill_29_r04": [
+   0,
+   1
+  ],
+  "b0b/seed2/baseline": [
+   1
+  ],
+  "b0b/seed2/kill_01_r01": [
+   0,
+   1
+  ],
+  "b0b/seed2/kill_01_r02": [
+   0,
+   1
+  ],
+  "b0b/seed2/kill_01_r03": [
+   0,
+   1
+  ],
+  "b0b/seed2/kill_01_r04": [
+   0,
+   1
+  ],
+  "b0b/seed2/kill_02_r01": [
+   0,
+   1
+  ],
+  "b0b/seed2/kill_02_r02": [
+   0,
+   1
+  ],
+  "b0b/seed2/kill_02_r03": [
+   0,
+   1
+  ],
+  "b0b/seed2/kill_02_r04": [
+   0,
+   1
+  ],
+  "b0b/seed2/kill_05_r01": [
+   0,
+   1
+  ],
+  "b0b/seed2/kill_05_r02": [
+   0,
+   1
+  ],
+  "b0b/seed2/kill_05_r03": [
+   0,
+   1
+  ],
+  "b0b/seed2/kill_05_r04": [
+   0,
+   1
+  ],
+  "b0b/seed2/kill_11_r01": [
+   0,
+   1
+  ],
+  "b0b/seed2/kill_11_r02": [
+   0,
+   1
+  ],
+  "b0b/seed2/kill_11_r03": [
+   0,
+   1
+  ],
+  "b0b/seed2/kill_11_r04": [
+   0,
+   1
+  ],
+  "b0b/seed2/kill_17_r01": [
+   0,
+   1
+  ],
+  "b0b/seed2/kill_17_r02": [
+   0,
+   1
+  ],
+  "b0b/seed2/kill_17_r03": [
+   0,
+   1
+  ],
+  "b0b/seed2/kill_17_r04": [
+   0,
+   1
+  ],
+  "b0b/seed2/kill_29_r01": [
+   0,
+   1
+  ],
+  "b0b/seed2/kill_29_r02": [
+   0,
+   1
+  ],
+  "b0b/seed2/kill_29_r03": [
+   0,
+   1
+  ],
+  "b0b/seed2/kill_29_r04": [
+   0,
+   1
+  ],
+  "b0d/seed0/baseline": [
+   1
+  ],
+  "b0d/seed0/delete_all": [
+   1
+  ],
+  "b0d/seed0/delete_meta": [
+   1
+  ],
+  "b0d/seed0/delete_payload": [
+   1
+  ],
+  "b0d/seed0/event_seq": [
+   1
+  ],
+  "b0d/seed0/identity": [
+   1
+  ],
+  "b0d/seed0/meta_hash": [
+   1
+  ],
+  "b0d/seed0/payload": [
+   1
+  ],
+  "b0d/seed0/truncate": [
+   1
+  ],
+  "b0d/seed1/baseline": [
+   1
+  ],
+  "b0d/seed1/delete_all": [
+   1
+  ],
+  "b0d/seed1/delete_meta": [
+   1
+  ],
+  "b0d/seed1/delete_payload": [
+   1
+  ],
+  "b0d/seed1/event_seq": [
+   1
+  ],
+  "b0d/seed1/identity": [
+   1
+  ],
+  "b0d/seed1/meta_hash": [
+   1
+  ],
+  "b0d/seed1/payload": [
+   1
+  ],
+  "b0d/seed1/truncate": [
+   1
+  ],
+  "b0d/seed2/baseline": [
+   1
+  ],
+  "b0d/seed2/delete_all": [
+   1
+  ],
+  "b0d/seed2/delete_meta": [
+   1
+  ],
+  "b0d/seed2/delete_payload": [
+   1
+  ],
+  "b0d/seed2/event_seq": [
+   1
+  ],
+  "b0d/seed2/identity": [
+   1
+  ],
+  "b0d/seed2/meta_hash": [
+   1
+  ],
+  "b0d/seed2/payload": [
+   1
+  ],
+  "b0d/seed2/truncate": [
+   1
+  ]
+ },
+ "restart_arithmetic": {
+  "b0b/seed0/kill_01_r01": {
+   "restored_event_seq": 0,
+   "replay_events": 1,
+   "first_commit_after": 2,
+   "recommit_replay_expected": 1,
+   "skip_replay_expected": 2,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed0/kill_01_r02": {
+   "restored_event_seq": 0,
+   "replay_events": 1,
+   "first_commit_after": 2,
+   "recommit_replay_expected": 1,
+   "skip_replay_expected": 2,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed0/kill_01_r03": {
+   "restored_event_seq": 0,
+   "replay_events": 1,
+   "first_commit_after": 2,
+   "recommit_replay_expected": 1,
+   "skip_replay_expected": 2,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed0/kill_01_r04": {
+   "restored_event_seq": 0,
+   "replay_events": 1,
+   "first_commit_after": 2,
+   "recommit_replay_expected": 1,
+   "skip_replay_expected": 2,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed0/kill_02_r01": {
+   "restored_event_seq": 1,
+   "replay_events": 1,
+   "first_commit_after": 3,
+   "recommit_replay_expected": 2,
+   "skip_replay_expected": 3,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed0/kill_02_r02": {
+   "restored_event_seq": 1,
+   "replay_events": 1,
+   "first_commit_after": 3,
+   "recommit_replay_expected": 2,
+   "skip_replay_expected": 3,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed0/kill_02_r03": {
+   "restored_event_seq": 1,
+   "replay_events": 1,
+   "first_commit_after": 3,
+   "recommit_replay_expected": 2,
+   "skip_replay_expected": 3,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed0/kill_02_r04": {
+   "restored_event_seq": 1,
+   "replay_events": 1,
+   "first_commit_after": 3,
+   "recommit_replay_expected": 2,
+   "skip_replay_expected": 3,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed0/kill_05_r01": {
+   "restored_event_seq": 4,
+   "replay_events": 1,
+   "first_commit_after": 6,
+   "recommit_replay_expected": 5,
+   "skip_replay_expected": 6,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed0/kill_05_r02": {
+   "restored_event_seq": 4,
+   "replay_events": 1,
+   "first_commit_after": 6,
+   "recommit_replay_expected": 5,
+   "skip_replay_expected": 6,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed0/kill_05_r03": {
+   "restored_event_seq": 4,
+   "replay_events": 1,
+   "first_commit_after": 6,
+   "recommit_replay_expected": 5,
+   "skip_replay_expected": 6,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed0/kill_05_r04": {
+   "restored_event_seq": 4,
+   "replay_events": 1,
+   "first_commit_after": 6,
+   "recommit_replay_expected": 5,
+   "skip_replay_expected": 6,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed0/kill_11_r01": {
+   "restored_event_seq": 10,
+   "replay_events": 1,
+   "first_commit_after": 12,
+   "recommit_replay_expected": 11,
+   "skip_replay_expected": 12,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed0/kill_11_r02": {
+   "restored_event_seq": 10,
+   "replay_events": 1,
+   "first_commit_after": 12,
+   "recommit_replay_expected": 11,
+   "skip_replay_expected": 12,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed0/kill_11_r03": {
+   "restored_event_seq": 10,
+   "replay_events": 1,
+   "first_commit_after": 12,
+   "recommit_replay_expected": 11,
+   "skip_replay_expected": 12,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed0/kill_11_r04": {
+   "restored_event_seq": 10,
+   "replay_events": 1,
+   "first_commit_after": 12,
+   "recommit_replay_expected": 11,
+   "skip_replay_expected": 12,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed0/kill_17_r01": {
+   "restored_event_seq": 16,
+   "replay_events": 1,
+   "first_commit_after": 18,
+   "recommit_replay_expected": 17,
+   "skip_replay_expected": 18,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed0/kill_17_r02": {
+   "restored_event_seq": 16,
+   "replay_events": 1,
+   "first_commit_after": 18,
+   "recommit_replay_expected": 17,
+   "skip_replay_expected": 18,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed0/kill_17_r03": {
+   "restored_event_seq": 16,
+   "replay_events": 1,
+   "first_commit_after": 18,
+   "recommit_replay_expected": 17,
+   "skip_replay_expected": 18,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed0/kill_17_r04": {
+   "restored_event_seq": 16,
+   "replay_events": 1,
+   "first_commit_after": 18,
+   "recommit_replay_expected": 17,
+   "skip_replay_expected": 18,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed0/kill_29_r01": {
+   "restored_event_seq": 28,
+   "replay_events": 1,
+   "first_commit_after": 30,
+   "recommit_replay_expected": 29,
+   "skip_replay_expected": 30,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed0/kill_29_r02": {
+   "restored_event_seq": 28,
+   "replay_events": 1,
+   "first_commit_after": 30,
+   "recommit_replay_expected": 29,
+   "skip_replay_expected": 30,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed0/kill_29_r03": {
+   "restored_event_seq": 28,
+   "replay_events": 1,
+   "first_commit_after": 30,
+   "recommit_replay_expected": 29,
+   "skip_replay_expected": 30,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed0/kill_29_r04": {
+   "restored_event_seq": 28,
+   "replay_events": 1,
+   "first_commit_after": 30,
+   "recommit_replay_expected": 29,
+   "skip_replay_expected": 30,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed1/kill_01_r01": {
+   "restored_event_seq": 0,
+   "replay_events": 1,
+   "first_commit_after": 2,
+   "recommit_replay_expected": 1,
+   "skip_replay_expected": 2,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed1/kill_01_r02": {
+   "restored_event_seq": 0,
+   "replay_events": 1,
+   "first_commit_after": 2,
+   "recommit_replay_expected": 1,
+   "skip_replay_expected": 2,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed1/kill_01_r03": {
+   "restored_event_seq": 0,
+   "replay_events": 1,
+   "first_commit_after": 2,
+   "recommit_replay_expected": 1,
+   "skip_replay_expected": 2,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed1/kill_01_r04": {
+   "restored_event_seq": 0,
+   "replay_events": 1,
+   "first_commit_after": 2,
+   "recommit_replay_expected": 1,
+   "skip_replay_expected": 2,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed1/kill_02_r01": {
+   "restored_event_seq": 1,
+   "replay_events": 1,
+   "first_commit_after": 3,
+   "recommit_replay_expected": 2,
+   "skip_replay_expected": 3,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed1/kill_02_r02": {
+   "restored_event_seq": 1,
+   "replay_events": 1,
+   "first_commit_after": 3,
+   "recommit_replay_expected": 2,
+   "skip_replay_expected": 3,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed1/kill_02_r03": {
+   "restored_event_seq": 1,
+   "replay_events": 1,
+   "first_commit_after": 3,
+   "recommit_replay_expected": 2,
+   "skip_replay_expected": 3,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed1/kill_02_r04": {
+   "restored_event_seq": 1,
+   "replay_events": 1,
+   "first_commit_after": 3,
+   "recommit_replay_expected": 2,
+   "skip_replay_expected": 3,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed1/kill_05_r01": {
+   "restored_event_seq": 4,
+   "replay_events": 1,
+   "first_commit_after": 6,
+   "recommit_replay_expected": 5,
+   "skip_replay_expected": 6,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed1/kill_05_r02": {
+   "restored_event_seq": 4,
+   "replay_events": 1,
+   "first_commit_after": 6,
+   "recommit_replay_expected": 5,
+   "skip_replay_expected": 6,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed1/kill_05_r03": {
+   "restored_event_seq": 4,
+   "replay_events": 1,
+   "first_commit_after": 6,
+   "recommit_replay_expected": 5,
+   "skip_replay_expected": 6,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed1/kill_05_r04": {
+   "restored_event_seq": 4,
+   "replay_events": 1,
+   "first_commit_after": 6,
+   "recommit_replay_expected": 5,
+   "skip_replay_expected": 6,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed1/kill_11_r01": {
+   "restored_event_seq": 10,
+   "replay_events": 1,
+   "first_commit_after": 12,
+   "recommit_replay_expected": 11,
+   "skip_replay_expected": 12,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed1/kill_11_r02": {
+   "restored_event_seq": 10,
+   "replay_events": 1,
+   "first_commit_after": 12,
+   "recommit_replay_expected": 11,
+   "skip_replay_expected": 12,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed1/kill_11_r03": {
+   "restored_event_seq": 10,
+   "replay_events": 1,
+   "first_commit_after": 12,
+   "recommit_replay_expected": 11,
+   "skip_replay_expected": 12,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed1/kill_11_r04": {
+   "restored_event_seq": 10,
+   "replay_events": 1,
+   "first_commit_after": 12,
+   "recommit_replay_expected": 11,
+   "skip_replay_expected": 12,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed1/kill_17_r01": {
+   "restored_event_seq": 16,
+   "replay_events": 1,
+   "first_commit_after": 18,
+   "recommit_replay_expected": 17,
+   "skip_replay_expected": 18,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed1/kill_17_r02": {
+   "restored_event_seq": 16,
+   "replay_events": 1,
+   "first_commit_after": 18,
+   "recommit_replay_expected": 17,
+   "skip_replay_expected": 18,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed1/kill_17_r03": {
+   "restored_event_seq": 16,
+   "replay_events": 1,
+   "first_commit_after": 18,
+   "recommit_replay_expected": 17,
+   "skip_replay_expected": 18,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed1/kill_17_r04": {
+   "restored_event_seq": 16,
+   "replay_events": 1,
+   "first_commit_after": 18,
+   "recommit_replay_expected": 17,
+   "skip_replay_expected": 18,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed1/kill_29_r01": {
+   "restored_event_seq": 28,
+   "replay_events": 1,
+   "first_commit_after": 30,
+   "recommit_replay_expected": 29,
+   "skip_replay_expected": 30,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed1/kill_29_r02": {
+   "restored_event_seq": 28,
+   "replay_events": 1,
+   "first_commit_after": 30,
+   "recommit_replay_expected": 29,
+   "skip_replay_expected": 30,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed1/kill_29_r03": {
+   "restored_event_seq": 28,
+   "replay_events": 1,
+   "first_commit_after": 30,
+   "recommit_replay_expected": 29,
+   "skip_replay_expected": 30,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed1/kill_29_r04": {
+   "restored_event_seq": 28,
+   "replay_events": 1,
+   "first_commit_after": 30,
+   "recommit_replay_expected": 29,
+   "skip_replay_expected": 30,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed2/kill_01_r01": {
+   "restored_event_seq": 0,
+   "replay_events": 1,
+   "first_commit_after": 2,
+   "recommit_replay_expected": 1,
+   "skip_replay_expected": 2,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed2/kill_01_r02": {
+   "restored_event_seq": 0,
+   "replay_events": 1,
+   "first_commit_after": 2,
+   "recommit_replay_expected": 1,
+   "skip_replay_expected": 2,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed2/kill_01_r03": {
+   "restored_event_seq": 0,
+   "replay_events": 1,
+   "first_commit_after": 2,
+   "recommit_replay_expected": 1,
+   "skip_replay_expected": 2,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed2/kill_01_r04": {
+   "restored_event_seq": 0,
+   "replay_events": 1,
+   "first_commit_after": 2,
+   "recommit_replay_expected": 1,
+   "skip_replay_expected": 2,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed2/kill_02_r01": {
+   "restored_event_seq": 1,
+   "replay_events": 1,
+   "first_commit_after": 3,
+   "recommit_replay_expected": 2,
+   "skip_replay_expected": 3,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed2/kill_02_r02": {
+   "restored_event_seq": 1,
+   "replay_events": 1,
+   "first_commit_after": 3,
+   "recommit_replay_expected": 2,
+   "skip_replay_expected": 3,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed2/kill_02_r03": {
+   "restored_event_seq": 1,
+   "replay_events": 1,
+   "first_commit_after": 3,
+   "recommit_replay_expected": 2,
+   "skip_replay_expected": 3,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed2/kill_02_r04": {
+   "restored_event_seq": 1,
+   "replay_events": 1,
+   "first_commit_after": 3,
+   "recommit_replay_expected": 2,
+   "skip_replay_expected": 3,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed2/kill_05_r01": {
+   "restored_event_seq": 4,
+   "replay_events": 1,
+   "first_commit_after": 6,
+   "recommit_replay_expected": 5,
+   "skip_replay_expected": 6,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed2/kill_05_r02": {
+   "restored_event_seq": 4,
+   "replay_events": 1,
+   "first_commit_after": 6,
+   "recommit_replay_expected": 5,
+   "skip_replay_expected": 6,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed2/kill_05_r03": {
+   "restored_event_seq": 4,
+   "replay_events": 1,
+   "first_commit_after": 6,
+   "recommit_replay_expected": 5,
+   "skip_replay_expected": 6,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed2/kill_05_r04": {
+   "restored_event_seq": 4,
+   "replay_events": 1,
+   "first_commit_after": 6,
+   "recommit_replay_expected": 5,
+   "skip_replay_expected": 6,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed2/kill_11_r01": {
+   "restored_event_seq": 10,
+   "replay_events": 1,
+   "first_commit_after": 12,
+   "recommit_replay_expected": 11,
+   "skip_replay_expected": 12,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed2/kill_11_r02": {
+   "restored_event_seq": 10,
+   "replay_events": 1,
+   "first_commit_after": 12,
+   "recommit_replay_expected": 11,
+   "skip_replay_expected": 12,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed2/kill_11_r03": {
+   "restored_event_seq": 10,
+   "replay_events": 1,
+   "first_commit_after": 12,
+   "recommit_replay_expected": 11,
+   "skip_replay_expected": 12,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed2/kill_11_r04": {
+   "restored_event_seq": 10,
+   "replay_events": 1,
+   "first_commit_after": 12,
+   "recommit_replay_expected": 11,
+   "skip_replay_expected": 12,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed2/kill_17_r01": {
+   "restored_event_seq": 16,
+   "replay_events": 1,
+   "first_commit_after": 18,
+   "recommit_replay_expected": 17,
+   "skip_replay_expected": 18,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed2/kill_17_r02": {
+   "restored_event_seq": 16,
+   "replay_events": 1,
+   "first_commit_after": 18,
+   "recommit_replay_expected": 17,
+   "skip_replay_expected": 18,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed2/kill_17_r03": {
+   "restored_event_seq": 16,
+   "replay_events": 1,
+   "first_commit_after": 18,
+   "recommit_replay_expected": 17,
+   "skip_replay_expected": 18,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed2/kill_17_r04": {
+   "restored_event_seq": 16,
+   "replay_events": 1,
+   "first_commit_after": 18,
+   "recommit_replay_expected": 17,
+   "skip_replay_expected": 18,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed2/kill_29_r01": {
+   "restored_event_seq": 28,
+   "replay_events": 1,
+   "first_commit_after": 30,
+   "recommit_replay_expected": 29,
+   "skip_replay_expected": 30,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed2/kill_29_r02": {
+   "restored_event_seq": 28,
+   "replay_events": 1,
+   "first_commit_after": 30,
+   "recommit_replay_expected": 29,
+   "skip_replay_expected": 30,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed2/kill_29_r03": {
+   "restored_event_seq": 28,
+   "replay_events": 1,
+   "first_commit_after": 30,
+   "recommit_replay_expected": 29,
+   "skip_replay_expected": 30,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0b/seed2/kill_29_r04": {
+   "restored_event_seq": 28,
+   "replay_events": 1,
+   "first_commit_after": 30,
+   "recommit_replay_expected": 29,
+   "skip_replay_expected": 30,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0d/seed0/delete_meta": {
+   "restored_event_seq": 11,
+   "replay_events": 1,
+   "first_commit_after": 13,
+   "recommit_replay_expected": 12,
+   "skip_replay_expected": 13,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0d/seed0/delete_payload": {
+   "restored_event_seq": 11,
+   "replay_events": 1,
+   "first_commit_after": 13,
+   "recommit_replay_expected": 12,
+   "skip_replay_expected": 13,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0d/seed0/event_seq": {
+   "restored_event_seq": 11,
+   "replay_events": 1,
+   "first_commit_after": 13,
+   "recommit_replay_expected": 12,
+   "skip_replay_expected": 13,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0d/seed0/identity": {
+   "restored_event_seq": 11,
+   "replay_events": 1,
+   "first_commit_after": 13,
+   "recommit_replay_expected": 12,
+   "skip_replay_expected": 13,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0d/seed0/meta_hash": {
+   "restored_event_seq": 11,
+   "replay_events": 1,
+   "first_commit_after": 13,
+   "recommit_replay_expected": 12,
+   "skip_replay_expected": 13,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0d/seed0/payload": {
+   "restored_event_seq": 11,
+   "replay_events": 1,
+   "first_commit_after": 13,
+   "recommit_replay_expected": 12,
+   "skip_replay_expected": 13,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0d/seed0/truncate": {
+   "restored_event_seq": 11,
+   "replay_events": 1,
+   "first_commit_after": 13,
+   "recommit_replay_expected": 12,
+   "skip_replay_expected": 13,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0d/seed1/delete_meta": {
+   "restored_event_seq": 11,
+   "replay_events": 1,
+   "first_commit_after": 13,
+   "recommit_replay_expected": 12,
+   "skip_replay_expected": 13,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0d/seed1/delete_payload": {
+   "restored_event_seq": 11,
+   "replay_events": 1,
+   "first_commit_after": 13,
+   "recommit_replay_expected": 12,
+   "skip_replay_expected": 13,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0d/seed1/event_seq": {
+   "restored_event_seq": 11,
+   "replay_events": 1,
+   "first_commit_after": 13,
+   "recommit_replay_expected": 12,
+   "skip_replay_expected": 13,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0d/seed1/identity": {
+   "restored_event_seq": 11,
+   "replay_events": 1,
+   "first_commit_after": 13,
+   "recommit_replay_expected": 12,
+   "skip_replay_expected": 13,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0d/seed1/meta_hash": {
+   "restored_event_seq": 11,
+   "replay_events": 1,
+   "first_commit_after": 13,
+   "recommit_replay_expected": 12,
+   "skip_replay_expected": 13,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0d/seed1/payload": {
+   "restored_event_seq": 11,
+   "replay_events": 1,
+   "first_commit_after": 13,
+   "recommit_replay_expected": 12,
+   "skip_replay_expected": 13,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0d/seed1/truncate": {
+   "restored_event_seq": 11,
+   "replay_events": 1,
+   "first_commit_after": 13,
+   "recommit_replay_expected": 12,
+   "skip_replay_expected": 13,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0d/seed2/delete_meta": {
+   "restored_event_seq": 11,
+   "replay_events": 1,
+   "first_commit_after": 13,
+   "recommit_replay_expected": 12,
+   "skip_replay_expected": 13,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0d/seed2/delete_payload": {
+   "restored_event_seq": 11,
+   "replay_events": 1,
+   "first_commit_after": 13,
+   "recommit_replay_expected": 12,
+   "skip_replay_expected": 13,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0d/seed2/event_seq": {
+   "restored_event_seq": 11,
+   "replay_events": 1,
+   "first_commit_after": 13,
+   "recommit_replay_expected": 12,
+   "skip_replay_expected": 13,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0d/seed2/identity": {
+   "restored_event_seq": 11,
+   "replay_events": 1,
+   "first_commit_after": 13,
+   "recommit_replay_expected": 12,
+   "skip_replay_expected": 13,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0d/seed2/meta_hash": {
+   "restored_event_seq": 11,
+   "replay_events": 1,
+   "first_commit_after": 13,
+   "recommit_replay_expected": 12,
+   "skip_replay_expected": 13,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0d/seed2/payload": {
+   "restored_event_seq": 11,
+   "replay_events": 1,
+   "first_commit_after": 13,
+   "recommit_replay_expected": 12,
+   "skip_replay_expected": 13,
+   "matches_recommit": false,
+   "matches_skip": true
+  },
+  "b0d/seed2/truncate": {
+   "restored_event_seq": 11,
+   "replay_events": 1,
+   "first_commit_after": 13,
+   "recommit_replay_expected": 12,
+   "skip_replay_expected": 13,
+   "matches_recommit": false,
+   "matches_skip": true
+  }
+ },
+ "chain_links": {
+  "b0b/seed0/baseline": [
+   2,
+   1
+  ],
+  "b0b/seed0/kill_01_r01": [
+   2,
+   1
+  ],
+  "b0b/seed0/kill_01_r02": [
+   2,
+   1
+  ],
+  "b0b/seed0/kill_01_r03": [
+   2,
+   1
+  ],
+  "b0b/seed0/kill_01_r04": [
+   2,
+   1
+  ],
+  "b0b/seed0/kill_02_r01": [
+   2,
+   1
+  ],
+  "b0b/seed0/kill_02_r02": [
+   2,
+   1
+  ],
+  "b0b/seed0/kill_02_r03": [
+   2,
+   1
+  ],
+  "b0b/seed0/kill_02_r04": [
+   2,
+   1
+  ],
+  "b0b/seed0/kill_05_r01": [
+   2,
+   1
+  ],
+  "b0b/seed0/kill_05_r02": [
+   2,
+   1
+  ],
+  "b0b/seed0/kill_05_r03": [
+   2,
+   1
+  ],
+  "b0b/seed0/kill_05_r04": [
+   2,
+   1
+  ],
+  "b0b/seed0/kill_11_r01": [
+   2,
+   1
+  ],
+  "b0b/seed0/kill_11_r02": [
+   2,
+   1
+  ],
+  "b0b/seed0/kill_11_r03": [
+   2,
+   1
+  ],
+  "b0b/seed0/kill_11_r04": [
+   2,
+   1
+  ],
+  "b0b/seed0/kill_17_r01": [
+   2,
+   1
+  ],
+  "b0b/seed0/kill_17_r02": [
+   2,
+   1
+  ],
+  "b0b/seed0/kill_17_r03": [
+   2,
+   1
+  ],
+  "b0b/seed0/kill_17_r04": [
+   2,
+   1
+  ],
+  "b0b/seed0/kill_29_r01": [
+   1,
+   2
+  ],
+  "b0b/seed0/kill_29_r02": [
+   1,
+   2
+  ],
+  "b0b/seed0/kill_29_r03": [
+   1,
+   2
+  ],
+  "b0b/seed0/kill_29_r04": [
+   1,
+   2
+  ],
+  "b0b/seed1/baseline": [
+   2,
+   1
+  ],
+  "b0b/seed1/kill_01_r01": [
+   2,
+   1
+  ],
+  "b0b/seed1/kill_01_r02": [
+   2,
+   1
+  ],
+  "b0b/seed1/kill_01_r03": [
+   2,
+   1
+  ],
+  "b0b/seed1/kill_01_r04": [
+   2,
+   1
+  ],
+  "b0b/seed1/kill_02_r01": [
+   2,
+   1
+  ],
+  "b0b/seed1/kill_02_r02": [
+   2,
+   1
+  ],
+  "b0b/seed1/kill_02_r03": [
+   2,
+   1
+  ],
+  "b0b/seed1/kill_02_r04": [
+   2,
+   1
+  ],
+  "b0b/seed1/kill_05_r01": [
+   2,
+   1
+  ],
+  "b0b/seed1/kill_05_r02": [
+   2,
+   1
+  ],
+  "b0b/seed1/kill_05_r03": [
+   2,
+   1
+  ],
+  "b0b/seed1/kill_05_r04": [
+   2,
+   1
+  ],
+  "b0b/seed1/kill_11_r01": [
+   2,
+   1
+  ],
+  "b0b/seed1/kill_11_r02": [
+   2,
+   1
+  ],
+  "b0b/seed1/kill_11_r03": [
+   2,
+   1
+  ],
+  "b0b/seed1/kill_11_r04": [
+   2,
+   1
+  ],
+  "b0b/seed1/kill_17_r01": [
+   2,
+   1
+  ],
+  "b0b/seed1/kill_17_r02": [
+   2,
+   1
+  ],
+  "b0b/seed1/kill_17_r03": [
+   2,
+   1
+  ],
+  "b0b/seed1/kill_17_r04": [
+   2,
+   1
+  ],
+  "b0b/seed1/kill_29_r01": [
+   1,
+   2
+  ],
+  "b0b/seed1/kill_29_r02": [
+   1,
+   2
+  ],
+  "b0b/seed1/kill_29_r03": [
+   1,
+   2
+  ],
+  "b0b/seed1/kill_29_r04": [
+   1,
+   2
+  ],
+  "b0b/seed2/baseline": [
+   2,
+   1
+  ],
+  "b0b/seed2/kill_01_r01": [
+   2,
+   1
+  ],
+  "b0b/seed2/kill_01_r02": [
+   2,
+   1
+  ],
+  "b0b/seed2/kill_01_r03": [
+   2,
+   1
+  ],
+  "b0b/seed2/kill_01_r04": [
+   2,
+   1
+  ],
+  "b0b/seed2/kill_02_r01": [
+   2,
+   1
+  ],
+  "b0b/seed2/kill_02_r02": [
+   2,
+   1
+  ],
+  "b0b/seed2/kill_02_r03": [
+   2,
+   1
+  ],
+  "b0b/seed2/kill_02_r04": [
+   2,
+   1
+  ],
+  "b0b/seed2/kill_05_r01": [
+   2,
+   1
+  ],
+  "b0b/seed2/kill_05_r02": [
+   2,
+   1
+  ],
+  "b0b/seed2/kill_05_r03": [
+   2,
+   1
+  ],
+  "b0b/seed2/kill_05_r04": [
+   2,
+   1
+  ],
+  "b0b/seed2/kill_11_r01": [
+   2,
+   1
+  ],
+  "b0b/seed2/kill_11_r02": [
+   2,
+   1
+  ],
+  "b0b/seed2/kill_11_r03": [
+   2,
+   1
+  ],
+  "b0b/seed2/kill_11_r04": [
+   2,
+   1
+  ],
+  "b0b/seed2/kill_17_r01": [
+   2,
+   1
+  ],
+  "b0b/seed2/kill_17_r02": [
+   2,
+   1
+  ],
+  "b0b/seed2/kill_17_r03": [
+   2,
+   1
+  ],
+  "b0b/seed2/kill_17_r04": [
+   2,
+   1
+  ],
+  "b0b/seed2/kill_29_r01": [
+   1,
+   2
+  ],
+  "b0b/seed2/kill_29_r02": [
+   1,
+   2
+  ],
+  "b0b/seed2/kill_29_r03": [
+   1,
+   2
+  ],
+  "b0b/seed2/kill_29_r04": [
+   1,
+   2
+  ],
+  "b0d/seed0/baseline": [
+   2,
+   1
+  ],
+  "b0d/seed0/delete_all": [
+   0,
+   0
+  ],
+  "b0d/seed0/delete_meta": [
+   2,
+   1
+  ],
+  "b0d/seed0/delete_payload": [
+   2,
+   1
+  ],
+  "b0d/seed0/event_seq": [
+   2,
+   1
+  ],
+  "b0d/seed0/identity": [
+   2,
+   1
+  ],
+  "b0d/seed0/meta_hash": [
+   2,
+   1
+  ],
+  "b0d/seed0/payload": [
+   2,
+   1
+  ],
+  "b0d/seed0/truncate": [
+   2,
+   1
+  ],
+  "b0d/seed1/baseline": [
+   2,
+   1
+  ],
+  "b0d/seed1/delete_all": [
+   0,
+   0
+  ],
+  "b0d/seed1/delete_meta": [
+   2,
+   1
+  ],
+  "b0d/seed1/delete_payload": [
+   2,
+   1
+  ],
+  "b0d/seed1/event_seq": [
+   2,
+   1
+  ],
+  "b0d/seed1/identity": [
+   2,
+   1
+  ],
+  "b0d/seed1/meta_hash": [
+   2,
+   1
+  ],
+  "b0d/seed1/payload": [
+   2,
+   1
+  ],
+  "b0d/seed1/truncate": [
+   2,
+   1
+  ],
+  "b0d/seed2/baseline": [
+   2,
+   1
+  ],
+  "b0d/seed2/delete_all": [
+   0,
+   0
+  ],
+  "b0d/seed2/delete_meta": [
+   2,
+   1
+  ],
+  "b0d/seed2/delete_payload": [
+   2,
+   1
+  ],
+  "b0d/seed2/event_seq": [
+   2,
+   1
+  ],
+  "b0d/seed2/identity": [
+   2,
+   1
+  ],
+  "b0d/seed2/meta_hash": [
+   2,
+   1
+  ],
+  "b0d/seed2/payload": [
+   2,
+   1
+  ],
+  "b0d/seed2/truncate": [
+   2,
+   1
+  ]
+ },
+ "event_counts": {
+  "b0b/seed0/baseline": {
+   "events": 34,
+   "starts": 1,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed0/kill_01_r01": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed0/kill_01_r02": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed0/kill_01_r03": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed0/kill_01_r04": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed0/kill_02_r01": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed0/kill_02_r02": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed0/kill_02_r03": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed0/kill_02_r04": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed0/kill_05_r01": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed0/kill_05_r02": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed0/kill_05_r03": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed0/kill_05_r04": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed0/kill_11_r01": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed0/kill_11_r02": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed0/kill_11_r03": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed0/kill_11_r04": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed0/kill_17_r01": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed0/kill_17_r02": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed0/kill_17_r03": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed0/kill_17_r04": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed0/kill_29_r01": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed0/kill_29_r02": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed0/kill_29_r03": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed0/kill_29_r04": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed1/baseline": {
+   "events": 34,
+   "starts": 1,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed1/kill_01_r01": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed1/kill_01_r02": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed1/kill_01_r03": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed1/kill_01_r04": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed1/kill_02_r01": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed1/kill_02_r02": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed1/kill_02_r03": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed1/kill_02_r04": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed1/kill_05_r01": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed1/kill_05_r02": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed1/kill_05_r03": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed1/kill_05_r04": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed1/kill_11_r01": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed1/kill_11_r02": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed1/kill_11_r03": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed1/kill_11_r04": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed1/kill_17_r01": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed1/kill_17_r02": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed1/kill_17_r03": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed1/kill_17_r04": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed1/kill_29_r01": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed1/kill_29_r02": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed1/kill_29_r03": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed1/kill_29_r04": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed2/baseline": {
+   "events": 34,
+   "starts": 1,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed2/kill_01_r01": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed2/kill_01_r02": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed2/kill_01_r03": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed2/kill_01_r04": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed2/kill_02_r01": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed2/kill_02_r02": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed2/kill_02_r03": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed2/kill_02_r04": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed2/kill_05_r01": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed2/kill_05_r02": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed2/kill_05_r03": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed2/kill_05_r04": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed2/kill_11_r01": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed2/kill_11_r02": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed2/kill_11_r03": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed2/kill_11_r04": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed2/kill_17_r01": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed2/kill_17_r02": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed2/kill_17_r03": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed2/kill_17_r04": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed2/kill_29_r01": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed2/kill_29_r02": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed2/kill_29_r03": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0b/seed2/kill_29_r04": {
+   "events": 36,
+   "starts": 2,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0d/seed0/baseline": {
+   "events": 34,
+   "starts": 1,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0d/seed0/delete_all": {
+   "events": 19,
+   "starts": 2,
+   "stops": 1,
+   "errors": 1
+  },
+  "b0d/seed0/delete_meta": {
+   "events": 40,
+   "starts": 2,
+   "stops": 2,
+   "errors": 0
+  },
+  "b0d/seed0/delete_payload": {
+   "events": 40,
+   "starts": 2,
+   "stops": 2,
+   "errors": 0
+  },
+  "b0d/seed0/event_seq": {
+   "events": 40,
+   "starts": 2,
+   "stops": 2,
+   "errors": 0
+  },
+  "b0d/seed0/identity": {
+   "events": 40,
+   "starts": 2,
+   "stops": 2,
+   "errors": 0
+  },
+  "b0d/seed0/meta_hash": {
+   "events": 40,
+   "starts": 2,
+   "stops": 2,
+   "errors": 0
+  },
+  "b0d/seed0/payload": {
+   "events": 40,
+   "starts": 2,
+   "stops": 2,
+   "errors": 0
+  },
+  "b0d/seed0/truncate": {
+   "events": 40,
+   "starts": 2,
+   "stops": 2,
+   "errors": 0
+  },
+  "b0d/seed1/baseline": {
+   "events": 34,
+   "starts": 1,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0d/seed1/delete_all": {
+   "events": 19,
+   "starts": 2,
+   "stops": 1,
+   "errors": 1
+  },
+  "b0d/seed1/delete_meta": {
+   "events": 40,
+   "starts": 2,
+   "stops": 2,
+   "errors": 0
+  },
+  "b0d/seed1/delete_payload": {
+   "events": 40,
+   "starts": 2,
+   "stops": 2,
+   "errors": 0
+  },
+  "b0d/seed1/event_seq": {
+   "events": 40,
+   "starts": 2,
+   "stops": 2,
+   "errors": 0
+  },
+  "b0d/seed1/identity": {
+   "events": 40,
+   "starts": 2,
+   "stops": 2,
+   "errors": 0
+  },
+  "b0d/seed1/meta_hash": {
+   "events": 40,
+   "starts": 2,
+   "stops": 2,
+   "errors": 0
+  },
+  "b0d/seed1/payload": {
+   "events": 40,
+   "starts": 2,
+   "stops": 2,
+   "errors": 0
+  },
+  "b0d/seed1/truncate": {
+   "events": 40,
+   "starts": 2,
+   "stops": 2,
+   "errors": 0
+  },
+  "b0d/seed2/baseline": {
+   "events": 34,
+   "starts": 1,
+   "stops": 1,
+   "errors": 0
+  },
+  "b0d/seed2/delete_all": {
+   "events": 19,
+   "starts": 2,
+   "stops": 1,
+   "errors": 1
+  },
+  "b0d/seed2/delete_meta": {
+   "events": 40,
+   "starts": 2,
+   "stops": 2,
+   "errors": 0
+  },
+  "b0d/seed2/delete_payload": {
+   "events": 40,
+   "starts": 2,
+   "stops": 2,
+   "errors": 0
+  },
+  "b0d/seed2/event_seq": {
+   "events": 40,
+   "starts": 2,
+   "stops": 2,
+   "errors": 0
+  },
+  "b0d/seed2/identity": {
+   "events": 40,
+   "starts": 2,
+   "stops": 2,
+   "errors": 0
+  },
+  "b0d/seed2/meta_hash": {
+   "events": 40,
+   "starts": 2,
+   "stops": 2,
+   "errors": 0
+  },
+  "b0d/seed2/payload": {
+   "events": 40,
+   "starts": 2,
+   "stops": 2,
+   "errors": 0
+  },
+  "b0d/seed2/truncate": {
+   "events": 40,
+   "starts": 2,
+   "stops": 2,
+   "errors": 0
+  }
+ }
+}

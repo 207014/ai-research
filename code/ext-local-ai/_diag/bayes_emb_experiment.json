@@ -1,0 +1,26 @@
+{
+  "train_n": 12,
+  "holdout_n": 30,
+  "mul_symbol": "*",
+  "random_baseline_pct": 20.0,
+  "results": {
+    "hand": {
+      "name": "手工坐标[1,a,b]（他们的做法）",
+      "dim": 3,
+      "exact_match_pct": 63.33333333333333,
+      "mae": 2.2745377311344326
+    },
+    "pos": {
+      "name": "阳性对照[1,a,b,a*b]",
+      "dim": 4,
+      "exact_match_pct": 63.33333333333333,
+      "mae": 2.3015371508209213
+    },
+    "emb": {
+      "name": "797M 隐藏嵌入",
+      "dim": 1920,
+      "exact_match_pct": 30.0,
+      "mae": 2.8200624747710643
+    }
+  }
+}

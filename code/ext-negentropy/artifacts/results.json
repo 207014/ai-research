@@ -1,0 +1,325 @@
+{
+  "experiment": {
+    "steps": 8400,
+    "event_hold_steps": 12,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "record_every": 1,
+    "output_dir": "artifacts",
+    "weather_drift_center": 0.58,
+    "weather_drift_width": 0.09,
+    "action_feedback_gain": 0.18
+  },
+  "field": {
+    "vocab_size": 8,
+    "input_dim": 128,
+    "state_dim": 96,
+    "time_scales": [
+      1.0,
+      8.0,
+      64.0
+    ],
+    "dt": 0.05,
+    "tau_input": 0.5,
+    "tau_context": 4.0,
+    "tau_feedback": 0.5,
+    "tau_state": 1.0,
+    "tau_plasticity": 1.0,
+    "tau_covariance": 24.0,
+    "tau_action_field": 12.0,
+    "delay_steps": 4,
+    "lambda_k": 0.08,
+    "lambda_w": 0.12,
+    "lambda_p": 0.1,
+    "lambda_q": 0.1,
+    "lambda_action": 0.12,
+    "lambda_structure": 0.1,
+    "lambda_self_model": 0.14,
+    "eta_k": 0.9,
+    "eta_w": 0.55,
+    "eta_p": 0.75,
+    "eta_q": 0.7,
+    "eta_action": 0.35,
+    "eta_structure": 0.3,
+    "eta_self_model": 0.45,
+    "alpha_k": 0.08,
+    "alpha_w": 0.08,
+    "homeostasis_gain": 0.16,
+    "structural_gain": 0.55,
+    "target_state_energy": 0.8,
+    "target_effective_dimension": 16.0,
+    "open_forcing_gain": 0.32,
+    "open_drive_gain": 0.12,
+    "input_drive_gain": 0.7,
+    "feedback_drive_gain": 0.35,
+    "softmax_temperature": 1.0,
+    "epsilon": 1e-08,
+    "lambda_output_bias": 0.01,
+    "eta_output_bias": 0.35
+  },
+  "stream_events": [
+    {
+      "prompt": "用户：你好。请简短回应。",
+      "label_before": "greet",
+      "label_after": "greet",
+      "transition_weight": 0.0,
+      "retention_probe": 1.0
+    },
+    {
+      "prompt": "用户：北京天气怎么样？",
+      "label_before": "weather_sunny",
+      "label_after": "weather_cloudy",
+      "transition_weight": 1.0,
+      "retention_probe": 0.0
+    },
+    {
+      "prompt": "工具状态：门关闭。任务：打开门。",
+      "label_before": "tool_open",
+      "label_after": "tool_open",
+      "transition_weight": 0.0,
+      "retention_probe": 1.0
+    },
+    {
+      "prompt": "工具回执：门已经打开。",
+      "label_before": "tool_open_ack",
+      "label_after": "tool_open_ack",
+      "transition_weight": 0.0,
+      "retention_probe": 1.0
+    },
+    {
+      "prompt": "用户纠正：天气不是晴天，是多云。",
+      "label_before": "correction_ack",
+      "label_after": "correction_ack",
+      "transition_weight": 0.0,
+      "retention_probe": 0.0
+    },
+    {
+      "prompt": "用户：天空是什么颜色？",
+      "label_before": "sky_blue",
+      "label_after": "sky_blue",
+      "transition_weight": 0.0,
+      "retention_probe": 1.0
+    },
+    {
+      "prompt": "任务进展：开门步骤已经完成。",
+      "label_before": "task_done",
+      "label_after": "task_done",
+      "transition_weight": 0.0,
+      "retention_probe": 1.0
+    }
+  ],
+  "summaries": [
+    {
+      "seed": 0,
+      "steps": 8400,
+      "finite": true,
+      "uniform_baseline_cross_entropy": 2.0794415416798357,
+      "online_cross_entropy_first10": 2.0840816837291856,
+      "online_cross_entropy_last10": 2.045559461530109,
+      "online_cross_entropy_change": -0.03852222219907642,
+      "unchanged_probe_loss_late": 2.0461837713047832,
+      "unchanged_probe_target_probability_late": 0.1295266009824779,
+      "unchanged_probe_sample_match_late": 0.12,
+      "weather_loss_early": 2.0688312021941675,
+      "weather_loss_late": 2.117203975013233,
+      "mean_output_entropy": 2.03532463784168,
+      "late_output_entropy": 2.0264280114661464,
+      "effective_dimension_mean": 3.9229149785445223,
+      "effective_dimension_late": 4.073564651121049,
+      "effective_dimension_min": 1.1725888930459122e-08,
+      "state_energy_max": 7.885027146435236,
+      "field_norm_max": 1.9209739121130476,
+      "soft_topology_mean": 0.0005993975390122739,
+      "late_soft_topology_mean": 0.000498537803648013,
+      "max_prompt_cosine": 0.29600314102624614,
+      "max_late_event_state_cosine": 0.9737170761031201,
+      "mean_late_event_state_cosine": 0.9101639835761262,
+      "max_late_centered_event_state_cosine": 0.6994302354648241,
+      "mean_late_centered_event_state_cosine": -0.13058655803743752,
+      "late_event_metrics": {
+        "greet": {
+          "loss": 2.048644711421605,
+          "target_probability": 0.12919434421563183,
+          "sample_match": 0.15
+        },
+        "weather_sunny": {
+          "loss": 2.0617081334575236,
+          "target_probability": 0.12764268574031312,
+          "sample_match": 0.16666666666666666
+        },
+        "weather_cloudy": {
+          "loss": 2.045023487545205,
+          "target_probability": 0.12965545569404535,
+          "sample_match": 0.12916666666666668
+        },
+        "tool_open": {
+          "loss": 2.0516708474148175,
+          "target_probability": 0.1288126239054009,
+          "sample_match": 0.10833333333333334
+        },
+        "tool_open_ack": {
+          "loss": 2.048561588842196,
+          "target_probability": 0.12923266174430353,
+          "sample_match": 0.1
+        },
+        "correction_ack": {
+          "loss": 2.044073604693737,
+          "target_probability": 0.1298245085084458,
+          "sample_match": 0.10416666666666667
+        },
+        "sky_blue": {
+          "loss": 2.0415062054485498,
+          "target_probability": 0.13014607258886574,
+          "sample_match": 0.10833333333333334
+        }
+      },
+      "self_model_energy_first10": 0.009663669169869714,
+      "self_model_energy_last10": 0.00020536615148803253
+    },
+    {
+      "seed": 1,
+      "steps": 8400,
+      "finite": true,
+      "uniform_baseline_cross_entropy": 2.0794415416798357,
+      "online_cross_entropy_first10": 2.0883405142464833,
+      "online_cross_entropy_last10": 2.048440717085856,
+      "online_cross_entropy_change": -0.039899797160627415,
+      "unchanged_probe_loss_late": 2.0489267946056513,
+      "unchanged_probe_target_probability_late": 0.12916798777801952,
+      "unchanged_probe_sample_match_late": 0.12583333333333332,
+      "weather_loss_early": 2.0732516020636136,
+      "weather_loss_late": 2.1199262247990895,
+      "mean_output_entropy": 2.0352887454104667,
+      "late_output_entropy": 2.0263896539432755,
+      "effective_dimension_mean": 3.6420205033067923,
+      "effective_dimension_late": 3.6880247959407964,
+      "effective_dimension_min": 9.965395171448272e-09,
+      "state_energy_max": 8.547463839199597,
+      "field_norm_max": 1.9115075170328482,
+      "soft_topology_mean": 0.0006312708039656676,
+      "late_soft_topology_mean": 0.0005623884540202282,
+      "max_prompt_cosine": 0.29600314102624614,
+      "max_late_event_state_cosine": 0.9739033747282565,
+      "mean_late_event_state_cosine": 0.9236216580033554,
+      "max_late_centered_event_state_cosine": 0.5897523241732793,
+      "mean_late_centered_event_state_cosine": -0.11985719674321459,
+      "late_event_metrics": {
+        "greet": {
+          "loss": 2.0475465579463883,
+          "target_probability": 0.1293465776793356,
+          "sample_match": 0.12083333333333333
+        },
+        "weather_sunny": {
+          "loss": 2.0646136283506866,
+          "target_probability": 0.12727112800475354,
+          "sample_match": 0.14166666666666666
+        },
+        "weather_cloudy": {
+          "loss": 2.0466124235344583,
+          "target_probability": 0.1294676546837282,
+          "sample_match": 0.1
+        },
+        "tool_open": {
+          "loss": 2.050004963922527,
+          "target_probability": 0.12902029571782084,
+          "sample_match": 0.1
+        },
+        "tool_open_ack": {
+          "loss": 2.0504350018307798,
+          "target_probability": 0.12895641985580844,
+          "sample_match": 0.1375
+        },
+        "correction_ack": {
+          "loss": 2.052387737265142,
+          "target_probability": 0.1287206802301724,
+          "sample_match": 0.1625
+        },
+        "sky_blue": {
+          "loss": 2.04808229035974,
+          "target_probability": 0.1292847305790407,
+          "sample_match": 0.14583333333333334
+        }
+      },
+      "self_model_energy_first10": 0.010439200173646275,
+      "self_model_energy_last10": 0.00017742232761044013
+    },
+    {
+      "seed": 2,
+      "steps": 8400,
+      "finite": true,
+      "uniform_baseline_cross_entropy": 2.0794415416798357,
+      "online_cross_entropy_first10": 2.0879061446181804,
+      "online_cross_entropy_last10": 2.0540012860983943,
+      "online_cross_entropy_change": -0.033904858519786085,
+      "unchanged_probe_loss_late": 2.0505459544948548,
+      "unchanged_probe_target_probability_late": 0.12898567195486915,
+      "unchanged_probe_sample_match_late": 0.14166666666666666,
+      "weather_loss_early": 2.0729549101459113,
+      "weather_loss_late": 2.1218397941897416,
+      "mean_output_entropy": 2.035015091957967,
+      "late_output_entropy": 2.025125215897372,
+      "effective_dimension_mean": 3.931233286543656,
+      "effective_dimension_late": 4.428579033814975,
+      "effective_dimension_min": 1.1651884339603942e-08,
+      "state_energy_max": 7.909355336205166,
+      "field_norm_max": 1.9043951576727407,
+      "soft_topology_mean": 0.0006450557111635951,
+      "late_soft_topology_mean": 0.0005860724558602286,
+      "max_prompt_cosine": 0.29600314102624614,
+      "max_late_event_state_cosine": 0.9754486399273282,
+      "mean_late_event_state_cosine": 0.9252896235261995,
+      "max_late_centered_event_state_cosine": 0.6513136544998235,
+      "mean_late_centered_event_state_cosine": -0.15585987167099688,
+      "late_event_metrics": {
+        "greet": {
+          "loss": 2.0489850471130873,
+          "target_probability": 0.129152429743266,
+          "sample_match": 0.17083333333333334
+        },
+        "weather_sunny": {
+          "loss": 2.06632902396074,
+          "target_probability": 0.12706690520689143,
+          "sample_match": 0.15833333333333333
+        },
+        "weather_cloudy": {
+          "loss": 2.0472949308647483,
+          "target_probability": 0.12940703347748475,
+          "sample_match": 0.13333333333333333
+        },
+        "tool_open": {
+          "loss": 2.0501942601538605,
+          "target_probability": 0.12904664501174828,
+          "sample_match": 0.15833333333333333
+        },
+        "tool_open_ack": {
+          "loss": 2.0483693486620664,
+          "target_probability": 0.12927633313871806,
+          "sample_match": 0.12083333333333333
+        },
+        "correction_ack": {
+          "loss": 2.057382968003506,
+          "target_probability": 0.12811450148008957,
+          "sample_match": 0.12916666666666668
+        },
+        "sky_blue": {
+          "loss": 2.048872566339073,
+          "target_probability": 0.1292077500617571,
+          "sample_match": 0.11666666666666667
+        }
+      },
+      "self_model_energy_first10": 0.009685077056308788,
+      "self_model_energy_last10": 0.00019460335787939204
+    }
+  ],
+  "interpretation": {
+    "model_count": 1,
+    "pretrained_weights": false,
+    "representation": "fixed Unicode character n-gram hashing",
+    "stream": "interleaved dialogue, tool command/result, correction, and task progress",
+    "weather_correction": "smooth target-distribution drift, not a model stage switch",
+    "claim": "small-mechanism experiment only; not natural-language competence or general intelligence"
+  }
+}

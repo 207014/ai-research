@@ -1,0 +1,91 @@
+{
+  "directory": "C:\\权重研究\\reverse_35b\\activations",
+  "manifest_sha256": "5cbf8de22694716772fe22dae5240afe78d478623f03f0296343f9499719a58a",
+  "records": 1982,
+  "unique_binary_files": 1982,
+  "counter_resets": 0,
+  "size_mismatches": 0,
+  "status": "structurally_valid",
+  "errors": [],
+  "note": "Structural validation does not establish model capability or prompt provenance.",
+  "router_check": {
+    "device": "privateuseone:0",
+    "comparison": "source FFN pre-router HC-mixed inputs vs captured source router outputs",
+    "status": "fail",
+    "life_transfer_proven": false,
+    "layers": [
+      {
+        "layer": 0,
+        "diagnostics": {
+          "captured_weight_sum_min": 0.9999998807907104,
+          "captured_weight_sum_max": 1.0,
+          "captured_weights_first_token": [
+            0.21960954368114471,
+            0.13995128870010376,
+            0.12135135382413864,
+            0.11489320546388626,
+            0.11472032219171524,
+            0.09855769574642181,
+            0.09548068791627884,
+            0.09543593227863312
+          ],
+          "predicted_weights_first_token": [
+            0.22682850062847137,
+            0.1580137461423874,
+            0.016024170443415642,
+            0.20460261404514313,
+            0.13816474378108978,
+            0.07447057962417603,
+            0.028106044977903366,
+            0.15378957986831665
+          ],
+          "logits_max_abs_error": 0.0006160736083984375,
+          "logged_logit_softmax_weight_max_error": 0.21553750336170197
+        },
+        "input_file": "00027_hc_mixed_0.f32",
+        "input_sha256": "6d65cf70b37d0c2340cee227cee33ff65ae118d874bc09a65376d02d09e35060",
+        "router_sha256": "19384105c7fba903afeacd65fb23fc4ee9cfcb0854e0c57f474edf1da3b24b96",
+        "tokens": 9,
+        "topk_exact_sets": 9,
+        "normalized_weight_max_abs_error": 0.21550168097019196,
+        "status": "fail"
+      },
+      {
+        "layer": 39,
+        "diagnostics": {
+          "captured_weight_sum_min": 1.0,
+          "captured_weight_sum_max": 1.0,
+          "captured_weights_first_token": [
+            0.1675364226102829,
+            0.1357700228691101,
+            0.12584960460662842,
+            0.12558601796627045,
+            0.11520673334598541,
+            0.11272449791431427,
+            0.11153358221054077,
+            0.10579311102628708
+          ],
+          "predicted_weights_first_token": [
+            0.19359327852725983,
+            0.0554371103644371,
+            0.05063869431614876,
+            0.0016895667649805546,
+            0.26162299513816833,
+            0.03366280719637871,
+            0.11519719660282135,
+            0.2881583869457245
+          ],
+          "logits_max_abs_error": 9.5367431640625e-07,
+          "logged_logit_softmax_weight_max_error": 0.18236523866653442
+        },
+        "input_file": "01957_hc_mixed_39.f32",
+        "input_sha256": "d65d290e2fb5791935a36f9b06c5accbd7e6503674306c31189b015d0b9cf2d7",
+        "router_sha256": "4f63e6ea2cd8638721afafc487757f183200847ed64e1844138da460d8624c8d",
+        "tokens": 1,
+        "topk_exact_sets": 1,
+        "normalized_weight_max_abs_error": 0.1823652684688568,
+        "status": "fail"
+      }
+    ]
+  }
+}

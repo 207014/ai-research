@@ -1,0 +1,1 @@
+﻿{"schema":"v5-readout-credit/1","status":"failed_loo_z","train_steps":4000,"loo_z":0.3933333333333333,"threshold":0.8,"slow_dims":5,"A_norm":0.0963970422744751,"no_tuning":True,"structure_frozen":["w_syn","E_syn","W_c","R"],"note":"readout-only G/A training did not make z linearly decodable"}

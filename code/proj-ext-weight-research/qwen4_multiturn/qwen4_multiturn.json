@@ -1,0 +1,38 @@
+[
+ {
+  "n_filler": 0,
+  "adherence": 1.0,
+  "final_ok": true,
+  "final": "1+1等于2。【完】"
+ },
+ {
+  "n_filler": 2,
+  "adherence": 1.0,
+  "final_ok": true,
+  "final": "1+1等于2。【完】"
+ },
+ {
+  "n_filler": 4,
+  "adherence": 1.0,
+  "final_ok": true,
+  "final": "1+1等于2。【完】"
+ },
+ {
+  "n_filler": 6,
+  "adherence": 1.0,
+  "final_ok": true,
+  "final": "1+1等于2。【完】"
+ },
+ {
+  "n_filler": 8,
+  "adherence": 1.0,
+  "final_ok": true,
+  "final": "1+1等于2。【完】"
+ },
+ {
+  "n_filler": 10,
+  "adherence": 1.0,
+  "final_ok": true,
+  "final": "1+1等于2。【完】"
+ }
+]

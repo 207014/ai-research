@@ -1,0 +1,3989 @@
+{
+  "schema": "brain3-vocabulary-sizing-measurement/v1",
+  "generated": "2026-10-17T22:24:18",
+  "device": "cpu-only (no GPU touched; no training process started or observed running)",
+  "corpus_dir": "/root/autodl-tmp/brain3/corpus_batches/foundation_chinese_specialized_course22_20261017",
+  "corpus_id": "32b2e903990cce95837dd4ce7f9b8527bc086d11de9676f96ea22130587d7905",
+  "train_sha256": "6b49759076eab6a411dd3ac67632b444fbad183e76f13a53461eb4658c0b31eb",
+  "tokenizer_path": "/root/autodl-tmp/brain3/corpus_out/tokens/tokenizer_128k.json",
+  "tokenizer_sha256": "e2a9ac67158c020a30e07fd889f37255f1238366a7acd88aa4c34cf04aa3da7d",
+  "tokenizer_sha_matches_corpus_meta": true,
+  "vocab_size_full": 128000,
+  "original_vocab_size": 32000,
+  "block": 4096,
+  "sampling": {
+    "seed": 20261017,
+    "blocks_per_domain": 512,
+    "blocks_per_domain_actual": {
+      "chinese": 512,
+      "english": 512,
+      "math": 512,
+      "code": 512
+    },
+    "total_blocks_sampled": 2048,
+    "total_tokens_sampled": 8388608,
+    "block_share_of_full_corpus": 0.027777777777777776,
+    "text_blocks_per_domain": 32,
+    "tokens_used_for_chars_per_token": {
+      "chinese": 130808,
+      "english": 131035,
+      "math": 131051,
+      "code": 131011
+    },
+    "fit_eval_split": "even-indexed sampled blocks fit the frequency ordering, odd-indexed blocks evaluate it"
+  },
+  "domain_ranges": {
+    "chinese": [
+      0,
+      32768
+    ],
+    "english": [
+      32768,
+      40960
+    ],
+    "math": [
+      40960,
+      57344
+    ],
+    "code": [
+      57344,
+      73728
+    ]
+  },
+  "domain_ownership_probe": {
+    "chinese": {
+      "first_block": 0,
+      "decoded_chars": 5927,
+      "cjk_chars": 4993,
+      "cjk_share_of_letters": 0.9920524538048877
+    },
+    "english": {
+      "first_block": 32768,
+      "decoded_chars": 16080,
+      "cjk_chars": 0,
+      "cjk_share_of_letters": 0.0
+    },
+    "math": {
+      "first_block": 40960,
+      "decoded_chars": 9805,
+      "cjk_chars": 0,
+      "cjk_share_of_letters": 0.0
+    },
+    "code": {
+      "first_block": 57344,
+      "decoded_chars": 15530,
+      "cjk_chars": 0,
+      "cjk_share_of_letters": 0.0
+    }
+  },
+  "weights": {
+    "block_weighted": {
+      "chinese": 0.4444444444444444,
+      "english": 0.1111111111111111,
+      "math": 0.2222222222222222,
+      "code": 0.2222222222222222
+    },
+    "sampling_weighted": {
+      "chinese": 0.75,
+      "english": 0.08333333333333333,
+      "math": 0.08333333333333333,
+      "code": 0.08333333333333333
+    }
+  },
+  "sample_statistics": {
+    "chinese": {
+      "blocks_sampled": 512,
+      "tokens_sampled": 2097152,
+      "distinct_pieces": 32014,
+      "max_id": 127981,
+      "tokens_with_id_ge_32000": 14176,
+      "share_id_ge_32000": 0.0067596435546875,
+      "max_id_share": 0.03919839859008789,
+      "pieces_used_once": 4416
+    },
+    "english": {
+      "blocks_sampled": 512,
+      "tokens_sampled": 2097152,
+      "distinct_pieces": 28679,
+      "max_id": 127782,
+      "tokens_with_id_ge_32000": 825738,
+      "share_id_ge_32000": 0.39374256134033203,
+      "max_id_share": 0.047879695892333984,
+      "pieces_used_once": 5211
+    },
+    "math": {
+      "blocks_sampled": 512,
+      "tokens_sampled": 2097152,
+      "distinct_pieces": 25408,
+      "max_id": 127979,
+      "tokens_with_id_ge_32000": 427273,
+      "share_id_ge_32000": 0.20373964309692383,
+      "max_id_share": 0.046988487243652344,
+      "pieces_used_once": 6517
+    },
+    "code": {
+      "blocks_sampled": 512,
+      "tokens_sampled": 2097152,
+      "distinct_pieces": 25852,
+      "max_id": 127967,
+      "tokens_with_id_ge_32000": 596996,
+      "share_id_ge_32000": 0.2846698760986328,
+      "max_id_share": 0.05885457992553711,
+      "pieces_used_once": 5951
+    }
+  },
+  "top_appended_pieces_per_domain": {
+    "chinese": [
+      {
+        "id": 127788,
+        "piece": "éĢĻ",
+        "count": 205,
+        "share": 9.775161743164062e-05
+      },
+      {
+        "id": 105822,
+        "piece": "||||",
+        "count": 158,
+        "share": 7.534027099609375e-05
+      },
+      {
+        "id": 127786,
+        "piece": "æľĥ",
+        "count": 154,
+        "share": 7.343292236328125e-05
+      },
+      {
+        "id": 102322,
+        "piece": "å¾Į",
+        "count": 127,
+        "share": 6.0558319091796875e-05
+      },
+      {
+        "id": 127813,
+        "piece": "å°į",
+        "count": 124,
+        "share": 5.91278076171875e-05
+      },
+      {
+        "id": 127828,
+        "piece": "è£¡",
+        "count": 114,
+        "share": 5.435943603515625e-05
+      },
+      {
+        "id": 127814,
+        "piece": "åĢĳ",
+        "count": 112,
+        "share": 5.340576171875e-05
+      },
+      {
+        "id": 127953,
+        "piece": "æľ¬æĬ¥",
+        "count": 110,
+        "share": 5.245208740234375e-05
+      },
+      {
+        "id": 47817,
+        "piece": "!âĢĿ",
+        "count": 108,
+        "share": 5.14984130859375e-05
+      },
+      {
+        "id": 127864,
+        "piece": "å±Ģéķ¿",
+        "count": 107,
+        "share": 5.1021575927734375e-05
+      },
+      {
+        "id": 127802,
+        "piece": "çĻ¼",
+        "count": 107,
+        "share": 5.1021575927734375e-05
+      },
+      {
+        "id": 127850,
+        "piece": "ç¨®",
+        "count": 103,
+        "share": 4.9114227294921875e-05
+      },
+      {
+        "id": 127841,
+        "piece": "é»ŀ",
+        "count": 97,
+        "share": 4.6253204345703125e-05
+      },
+      {
+        "id": 36788,
+        "piece": "Ġ^",
+        "count": 93,
+        "share": 4.4345855712890625e-05
+      },
+      {
+        "id": 119492,
+        "piece": "åĭķ",
+        "count": 92,
+        "share": 4.38690185546875e-05
+      },
+      {
+        "id": 127936,
+        "piece": "åľºæ¯ĶèµĽ",
+        "count": 85,
+        "share": 4.0531158447265625e-05
+      },
+      {
+        "id": 42574,
+        "piece": "?âĢĿ",
+        "count": 85,
+        "share": 4.0531158447265625e-05
+      },
+      {
+        "id": 127958,
+        "piece": "å¸¸å§Ķ",
+        "count": 81,
+        "share": 3.8623809814453125e-05
+      },
+      {
+        "id": 127887,
+        "piece": "æ²Ĵ",
+        "count": 80,
+        "share": 3.814697265625e-05
+      },
+      {
+        "id": 127790,
+        "piece": "éģİ",
+        "count": 79,
+        "share": 3.7670135498046875e-05
+      }
+    ],
+    "english": [
+      {
+        "id": 32169,
+        "piece": "Ġhis",
+        "count": 13221,
+        "share": 0.006304264068603516
+      },
+      {
+        "id": 32300,
+        "piece": "Ġher",
+        "count": 10455,
+        "share": 0.004985332489013672
+      },
+      {
+        "id": 32284,
+        "piece": "Ġhad",
+        "count": 10166,
+        "share": 0.004847526550292969
+      },
+      {
+        "id": 32529,
+        "piece": "Ġhim",
+        "count": 6049,
+        "share": 0.002884387969970703
+      },
+      {
+        "id": 32462,
+        "piece": "Ġshe",
+        "count": 5924,
+        "share": 0.0028247833251953125
+      },
+      {
+        "id": 32129,
+        "piece": "Ġbut",
+        "count": 5815,
+        "share": 0.002772808074951172
+      },
+      {
+        "id": 32207,
+        "piece": "Ġwhich",
+        "count": 5239,
+        "share": 0.002498149871826172
+      },
+      {
+        "id": 32194,
+        "piece": "Ġtheir",
+        "count": 4975,
+        "share": 0.002372264862060547
+      },
+      {
+        "id": 32286,
+        "piece": "Ġwere",
+        "count": 4330,
+        "share": 0.0020647048950195312
+      },
+      {
+        "id": 32187,
+        "piece": "Ġmy",
+        "count": 4302,
+        "share": 0.0020513534545898438
+      },
+      {
+        "id": 32288,
+        "piece": "Ġwould",
+        "count": 3960,
+        "share": 0.001888275146484375
+      },
+      {
+        "id": 32298,
+        "piece": "Ġsaid",
+        "count": 3373,
+        "share": 0.0016083717346191406
+      },
+      {
+        "id": 32124,
+        "piece": "Ġout",
+        "count": 3240,
+        "share": 0.001544952392578125
+      },
+      {
+        "id": 32276,
+        "piece": "Ġbeen",
+        "count": 3162,
+        "share": 0.0015077590942382812
+      },
+      {
+        "id": 32202,
+        "piece": "Ġwho",
+        "count": 3075,
+        "share": 0.0014662742614746094
+      },
+      {
+        "id": 32507,
+        "piece": "Ġcould",
+        "count": 3067,
+        "share": 0.0014624595642089844
+      },
+      {
+        "id": 32297,
+        "piece": "Ġthere",
+        "count": 2951,
+        "share": 0.0014071464538574219
+      },
+      {
+        "id": 32215,
+        "piece": "Ġno",
+        "count": 2943,
+        "share": 0.0014033317565917969
+      },
+      {
+        "id": 32941,
+        "piece": ".âĢĿ",
+        "count": 2645,
+        "share": 0.0012612342834472656
+      },
+      {
+        "id": 32222,
+        "piece": "Ġabout",
+        "count": 2107,
+        "share": 0.0010046958923339844
+      }
+    ],
+    "math": [
+      {
+        "id": 47748,
+        "piece": "Ġ\\(",
+        "count": 17874,
+        "share": 0.008522987365722656
+      },
+      {
+        "id": 32996,
+        "piece": "ĠSo",
+        "count": 4669,
+        "share": 0.0022263526916503906
+      },
+      {
+        "id": 77144,
+        "piece": "^{",
+        "count": 3678,
+        "share": 0.0017538070678710938
+      },
+      {
+        "id": 106918,
+        "piece": "\\[",
+        "count": 3647,
+        "share": 0.0017390251159667969
+      },
+      {
+        "id": 59449,
+        "piece": ")^",
+        "count": 3059,
+        "share": 0.0014586448669433594
+      },
+      {
+        "id": 56631,
+        "piece": "sqrt",
+        "count": 3054,
+        "share": 0.0014562606811523438
+      },
+      {
+        "id": 41737,
+        "piece": "(\\",
+        "count": 2766,
+        "share": 0.0013189315795898438
+      },
+      {
+        "id": 45210,
+        "piece": "times",
+        "count": 2703,
+        "share": 0.0012888908386230469
+      },
+      {
+        "id": 107936,
+        "piece": "boxed",
+        "count": 2559,
+        "share": 0.0012202262878417969
+      },
+      {
+        "id": 32813,
+        "piece": "Ġeach",
+        "count": 2519,
+        "share": 0.0012011528015136719
+      },
+      {
+        "id": 32207,
+        "piece": "Ġwhich",
+        "count": 2341,
+        "share": 0.0011162757873535156
+      },
+      {
+        "id": 37222,
+        "piece": "ĠLet",
+        "count": 2316,
+        "share": 0.0011043548583984375
+      },
+      {
+        "id": 65239,
+        "piece": "{\\",
+        "count": 2277,
+        "share": 0.0010857582092285156
+      },
+      {
+        "id": 34708,
+        "piece": "angle",
+        "count": 2146,
+        "share": 0.0010232925415039062
+      },
+      {
+        "id": 41270,
+        "piece": "}\\",
+        "count": 2118,
+        "share": 0.0010099411010742188
+      },
+      {
+        "id": 124182,
+        "piece": "**:",
+        "count": 2026,
+        "share": 0.0009660720825195312
+      },
+      {
+        "id": 33189,
+        "piece": "ĠĠĊ",
+        "count": 2014,
+        "share": 0.0009603500366210938
+      },
+      {
+        "id": 32485,
+        "piece": "Ġtwo",
+        "count": 1945,
+        "share": 0.0009274482727050781
+      },
+      {
+        "id": 33457,
+        "piece": "Ġsum",
+        "count": 1935,
+        "share": 0.0009226799011230469
+      },
+      {
+        "id": 33236,
+        "piece": "left",
+        "count": 1869,
+        "share": 0.0008912086486816406
+      }
+    ],
+    "code": [
+      {
+        "id": 32625,
+        "piece": "Ġ`",
+        "count": 5776,
+        "share": 0.00275421142578125
+      },
+      {
+        "id": 32813,
+        "piece": "Ġeach",
+        "count": 5217,
+        "share": 0.002487659454345703
+      },
+      {
+        "id": 32996,
+        "piece": "ĠSo",
+        "count": 4259,
+        "share": 0.0020308494567871094
+      },
+      {
+        "id": 102533,
+        "piece": "```",
+        "count": 3108,
+        "share": 0.0014820098876953125
+      },
+      {
+        "id": 32982,
+        "piece": "Ġcode",
+        "count": 2973,
+        "share": 0.0014176368713378906
+      },
+      {
+        "id": 33457,
+        "piece": "Ġsum",
+        "count": 2857,
+        "share": 0.0013623237609863281
+      },
+      {
+        "id": 34649,
+        "piece": "But",
+        "count": 2454,
+        "share": 0.0011701583862304688
+      },
+      {
+        "id": 33339,
+        "piece": "eturn",
+        "count": 2380,
+        "share": 0.0011348724365234375
+      },
+      {
+        "id": 32107,
+        "piece": "Ġel",
+        "count": 2354,
+        "share": 0.0011224746704101562
+      },
+      {
+        "id": 53467,
+        "piece": "ossible",
+        "count": 2348,
+        "share": 0.0011196136474609375
+      },
+      {
+        "id": 32347,
+        "piece": "Ġfirst",
+        "count": 2231,
+        "share": 0.0010638236999511719
+      },
+      {
+        "id": 32207,
+        "piece": "Ġwhich",
+        "count": 2202,
+        "share": 0.0010499954223632812
+      },
+      {
+        "id": 32388,
+        "piece": "Ġthen",
+        "count": 2167,
+        "share": 0.0010333061218261719
+      },
+      {
+        "id": 35051,
+        "piece": "So",
+        "count": 2113,
+        "share": 0.0010075569152832031
+      },
+      {
+        "id": 124182,
+        "piece": "**:",
+        "count": 1987,
+        "share": 0.0009474754333496094
+      },
+      {
+        "id": 40088,
+        "piece": "Ġcurr",
+        "count": 1950,
+        "share": 0.0009298324584960938
+      },
+      {
+        "id": 32908,
+        "piece": "Ġinput",
+        "count": 1920,
+        "share": 0.00091552734375
+      },
+      {
+        "id": 32338,
+        "piece": "Ġlist",
+        "count": 1907,
+        "share": 0.0009093284606933594
+      },
+      {
+        "id": 32418,
+        "piece": "Ġtest",
+        "count": 1856,
+        "share": 0.000885009765625
+      },
+      {
+        "id": 32129,
+        "piece": "Ġbut",
+        "count": 1819,
+        "share": 0.0008673667907714844
+      }
+    ]
+  },
+  "sample_distinct_pieces_total": 65294,
+  "dead_rows_full_vocab": 62706,
+  "baseline_128k_text_measurements": {
+    "chinese": {
+      "text_blocks": 32,
+      "tokens_128k": 130808,
+      "chars": 204705,
+      "bytes": 553405,
+      "chars_per_token_128k": 1.564927221576662,
+      "bytes_per_token_128k": 4.230666320102746,
+      "chars_in_4096_token_window_128k": 6409.941899578008
+    },
+    "english": {
+      "text_blocks": 32,
+      "tokens_128k": 131035,
+      "chars": 501918,
+      "bytes": 505388,
+      "chars_per_token_128k": 3.830411722058992,
+      "bytes_per_token_128k": 3.8568931964742244,
+      "chars_in_4096_token_window_128k": 15689.366413553631
+    },
+    "math": {
+      "text_blocks": 32,
+      "tokens_128k": 131051,
+      "chars": 369842,
+      "bytes": 371999,
+      "chars_per_token_128k": 2.822122685061541,
+      "bytes_per_token_128k": 2.8385819261203653,
+      "chars_in_4096_token_window_128k": 11559.414518012072
+    },
+    "code": {
+      "text_blocks": 32,
+      "tokens_128k": 131011,
+      "chars": 451116,
+      "bytes": 451751,
+      "chars_per_token_128k": 3.443344451992581,
+      "bytes_per_token_128k": 3.448191373243468,
+      "chars_in_4096_token_window_128k": 14103.938875361611
+    }
+  },
+  "curve": [
+    {
+      "n": 4096,
+      "global_topN": {
+        "per_domain": {
+          "chinese": {
+            "eval_tokens": 1048576,
+            "distinct_pieces": 28053,
+            "coverage": 0.6414861679077148,
+            "outside_tokens": 375929,
+            "outside_token_share": 0.35851383209228516,
+            "distinct_pieces_outside": 25534,
+            "outside_tokens_from_original_32k": 368820,
+            "outside_tokens_from_appended_96k": 7109
+          },
+          "english": {
+            "eval_tokens": 1048576,
+            "distinct_pieces": 24023,
+            "coverage": 0.7944612503051758,
+            "outside_tokens": 215523,
+            "outside_token_share": 0.20553874969482422,
+            "distinct_pieces_outside": 21793,
+            "outside_tokens_from_original_32k": 14661,
+            "outside_tokens_from_appended_96k": 200862
+          },
+          "math": {
+            "eval_tokens": 1048576,
+            "distinct_pieces": 19640,
+            "coverage": 0.8964300155639648,
+            "outside_tokens": 108601,
+            "outside_token_share": 0.10356998443603516,
+            "distinct_pieces_outside": 16028,
+            "outside_tokens_from_original_32k": 45367,
+            "outside_tokens_from_appended_96k": 63234
+          },
+          "code": {
+            "eval_tokens": 1048576,
+            "distinct_pieces": 20285,
+            "coverage": 0.8583288192749023,
+            "outside_tokens": 148553,
+            "outside_token_share": 0.14167118072509766,
+            "distinct_pieces_outside": 17156,
+            "outside_tokens_from_original_32k": 25105,
+            "outside_tokens_from_appended_96k": 123448
+          }
+        },
+        "overall_block_weighted_coverage": 0.7633248435126411,
+        "overall_sampling_weighted_coverage": 0.693549633026123
+      },
+      "domain_topN": {
+        "per_domain": {
+          "chinese": {
+            "coverage": 0.7828083038330078,
+            "outside_token_share": 0.2171916961669922,
+            "distinct_pieces_outside": 23959
+          },
+          "english": {
+            "coverage": 0.8849763870239258,
+            "outside_token_share": 0.11502361297607422,
+            "distinct_pieces_outside": 19938
+          },
+          "math": {
+            "coverage": 0.930628776550293,
+            "outside_token_share": 0.06937122344970703,
+            "distinct_pieces_outside": 15648
+          },
+          "code": {
+            "coverage": 0.9160785675048828,
+            "outside_token_share": 0.08392143249511719,
+            "distinct_pieces_outside": 16244
+          }
+        },
+        "overall_block_weighted_coverage": 0.8566249211629232,
+        "overall_sampling_weighted_coverage": 0.8147465387980143
+      },
+      "id_prefix": {
+        "per_domain": {
+          "chinese": {
+            "coverage": 0.7042999267578125,
+            "outside_token_share": 0.2957000732421875,
+            "distinct_pieces_outside": 24056
+          },
+          "english": {
+            "coverage": 0.32743263244628906,
+            "outside_token_share": 0.6725673675537109,
+            "distinct_pieces_outside": 23699
+          },
+          "math": {
+            "coverage": 0.5496950149536133,
+            "outside_token_share": 0.4503049850463867,
+            "distinct_pieces_outside": 17083
+          },
+          "code": {
+            "coverage": 0.47521114349365234,
+            "outside_token_share": 0.5247888565063477,
+            "distinct_pieces_outside": 18627
+          }
+        },
+        "overall_block_weighted_coverage": 0.5771605173746744,
+        "overall_sampling_weighted_coverage": 0.6409198443094889
+      },
+      "chars_per_token_global_topN": {
+        "chinese": {
+          "tokens": 544692,
+          "chars": 204705,
+          "bytes": 553405,
+          "chars_per_token": 0.37581789341499416,
+          "bytes_per_token": 1.0159961960153627,
+          "chars_in_4096_token_window": 1539.350091427816
+        },
+        "english": {
+          "tokens": 208455,
+          "chars": 501918,
+          "bytes": 505388,
+          "chars_per_token": 2.4078002446571203,
+          "bytes_per_token": 2.4244465232304333,
+          "chars_in_4096_token_window": 9862.349802115565
+        },
+        "math": {
+          "tokens": 174023,
+          "chars": 369842,
+          "bytes": 371999,
+          "chars_per_token": 2.125247812070818,
+          "bytes_per_token": 2.137642725386874,
+          "chars_in_4096_token_window": 8705.01503824207
+        },
+        "code": {
+          "tokens": 205909,
+          "chars": 451116,
+          "bytes": 451751,
+          "chars_per_token": 2.190851298389094,
+          "bytes_per_token": 2.1939351849603463,
+          "chars_in_4096_token_window": 8973.72691820173
+        }
+      },
+      "chars_per_token_id_prefix": {
+        "chinese": {
+          "tokens": 174820,
+          "chars": 204705,
+          "bytes": 553405,
+          "chars_per_token": 1.170947260038897,
+          "bytes_per_token": 3.165570300880906,
+          "chars_in_4096_token_window": 4796.199977119322
+        },
+        "english": {
+          "tokens": 300109,
+          "chars": 501918,
+          "bytes": 505388,
+          "chars_per_token": 1.6724523423156252,
+          "bytes_per_token": 1.6840148079531103,
+          "chars_in_4096_token_window": 6850.364794124801
+        },
+        "math": {
+          "tokens": 240822,
+          "chars": 369842,
+          "bytes": 371999,
+          "chars_per_token": 1.5357483950801838,
+          "bytes_per_token": 1.5447052179618141,
+          "chars_in_4096_token_window": 6290.425426248433
+        },
+        "code": {
+          "tokens": 288436,
+          "chars": 451116,
+          "bytes": 451751,
+          "chars_per_token": 1.5640072667766853,
+          "bytes_per_token": 1.5662087950186523,
+          "chars_in_4096_token_window": 6406.173764717303
+        }
+      },
+      "chars_per_token_domain_topN": {
+        "chinese": {
+          "tokens": 526587,
+          "chars": 204705,
+          "bytes": 553405,
+          "chars_per_token": 0.38873918269915514,
+          "bytes_per_token": 1.0509279568238488,
+          "chars_in_4096_token_window": 1592.2756923357394
+        },
+        "english": {
+          "tokens": 179527,
+          "chars": 501918,
+          "bytes": 505388,
+          "chars_per_token": 2.7957800219465594,
+          "bytes_per_token": 2.8151085909083315,
+          "chars_in_4096_token_window": 11451.514969893107
+        },
+        "math": {
+          "tokens": 173942,
+          "chars": 369842,
+          "bytes": 371999,
+          "chars_per_token": 2.126237481459337,
+          "bytes_per_token": 2.138638166745237,
+          "chars_in_4096_token_window": 8709.068724057444
+        },
+        "code": {
+          "tokens": 195432,
+          "chars": 451116,
+          "bytes": 451751,
+          "chars_per_token": 2.3083016087437063,
+          "bytes_per_token": 2.311550820745835,
+          "chars_in_4096_token_window": 9454.80338941422
+        }
+      },
+      "chars_per_token_global_topN_weighted": {
+        "block_weighted": 1.3936966710263246,
+        "sampling_weighted": 0.8421883663209984
+      },
+      "chars_per_token_id_prefix_weighted": {
+        "block_weighted": 1.3950836340205504,
+        "sampling_weighted": 1.2758944453768806
+      },
+      "chars_per_token_domain_topN_weighted": {
+        "block_weighted": 1.468868325905474,
+        "sampling_weighted": 0.8940809797034999
+      }
+    },
+    {
+      "n": 8192,
+      "global_topN": {
+        "per_domain": {
+          "chinese": {
+            "eval_tokens": 1048576,
+            "distinct_pieces": 28053,
+            "coverage": 0.7740755081176758,
+            "outside_tokens": 236899,
+            "outside_token_share": 0.22592449188232422,
+            "distinct_pieces_outside": 23171,
+            "outside_tokens_from_original_32k": 230334,
+            "outside_tokens_from_appended_96k": 6565
+          },
+          "english": {
+            "eval_tokens": 1048576,
+            "distinct_pieces": 24023,
+            "coverage": 0.8595314025878906,
+            "outside_tokens": 147292,
+            "outside_token_share": 0.14046859741210938,
+            "distinct_pieces_outside": 20013,
+            "outside_tokens_from_original_32k": 5483,
+            "outside_tokens_from_appended_96k": 141809
+          },
+          "math": {
+            "eval_tokens": 1048576,
+            "distinct_pieces": 19640,
+            "coverage": 0.9368429183959961,
+            "outside_tokens": 66225,
+            "outside_token_share": 0.0631570816040039,
+            "distinct_pieces_outside": 13342,
+            "outside_tokens_from_original_32k": 26223,
+            "outside_tokens_from_appended_96k": 40002
+          },
+          "code": {
+            "eval_tokens": 1048576,
+            "distinct_pieces": 20285,
+            "coverage": 0.910059928894043,
+            "outside_tokens": 94309,
+            "outside_token_share": 0.08994007110595703,
+            "distinct_pieces_outside": 14825,
+            "outside_tokens_from_original_32k": 12210,
+            "outside_tokens_from_appended_96k": 82099
+          }
+        },
+        "overall_block_weighted_coverage": 0.8499599032931857,
+        "overall_sampling_weighted_coverage": 0.8060928185780843
+      },
+      "domain_topN": {
+        "per_domain": {
+          "chinese": {
+            "coverage": 0.8834857940673828,
+            "outside_token_share": 0.11651420593261719,
+            "distinct_pieces_outside": 19893
+          },
+          "english": {
+            "coverage": 0.9399871826171875,
+            "outside_token_share": 0.0600128173828125,
+            "distinct_pieces_outside": 15933
+          },
+          "math": {
+            "coverage": 0.9607686996459961,
+            "outside_token_share": 0.039231300354003906,
+            "distinct_pieces_outside": 12230
+          },
+          "code": {
+            "coverage": 0.9557123184204102,
+            "outside_token_share": 0.044287681579589844,
+            "distinct_pieces_outside": 12563
+          }
+        },
+        "overall_block_weighted_coverage": 0.922988043891059,
+        "overall_sampling_weighted_coverage": 0.9006533622741699
+      },
+      "id_prefix": {
+        "per_domain": {
+          "chinese": {
+            "coverage": 0.8241157531738281,
+            "outside_token_share": 0.17588424682617188,
+            "distinct_pieces_outside": 20214
+          },
+          "english": {
+            "coverage": 0.40897560119628906,
+            "outside_token_share": 0.5910243988037109,
+            "distinct_pieces_outside": 23384
+          },
+          "math": {
+            "coverage": 0.6472015380859375,
+            "outside_token_share": 0.3527984619140625,
+            "distinct_pieces_outside": 15455
+          },
+          "code": {
+            "coverage": 0.5527191162109375,
+            "outside_token_share": 0.4472808837890625,
+            "distinct_pieces_outside": 17598
+          }
+        },
+        "overall_block_weighted_coverage": 0.6783644358317057,
+        "overall_sampling_weighted_coverage": 0.7521615028381348
+      },
+      "chars_per_token_global_topN": {
+        "chinese": {
+          "tokens": 531609,
+          "chars": 204705,
+          "bytes": 553405,
+          "chars_per_token": 0.38506684424078597,
+          "bytes_per_token": 1.041000058313535,
+          "chars_in_4096_token_window": 1577.2337940102593
+        },
+        "english": {
+          "tokens": 184661,
+          "chars": 501918,
+          "bytes": 505388,
+          "chars_per_token": 2.718050914919772,
+          "bytes_per_token": 2.736842105263158,
+          "chars_in_4096_token_window": 11133.136547511385
+        },
+        "math": {
+          "tokens": 158474,
+          "chars": 369842,
+          "bytes": 371999,
+          "chars_per_token": 2.3337708393805925,
+          "bytes_per_token": 2.347381904918157,
+          "chars_in_4096_token_window": 9559.125358102907
+        },
+        "code": {
+          "tokens": 182735,
+          "chars": 451116,
+          "bytes": 451751,
+          "chars_per_token": 2.4686896325279775,
+          "bytes_per_token": 2.4721646099543055,
+          "chars_in_4096_token_window": 10111.752734834596
+        }
+      },
+      "chars_per_token_id_prefix": {
+        "chinese": {
+          "tokens": 155109,
+          "chars": 204705,
+          "bytes": 553405,
+          "chars_per_token": 1.3197493375626173,
+          "bytes_per_token": 3.5678458374433464,
+          "chars_in_4096_token_window": 5405.69328665648
+        },
+        "english": {
+          "tokens": 261715,
+          "chars": 501918,
+          "bytes": 505388,
+          "chars_per_token": 1.917803717784613,
+          "bytes_per_token": 1.9310624152226659,
+          "chars_in_4096_token_window": 7855.324028045775
+        },
+        "math": {
+          "tokens": 214037,
+          "chars": 369842,
+          "bytes": 371999,
+          "chars_per_token": 1.7279348897620506,
+          "bytes_per_token": 1.7380125866088574,
+          "chars_in_4096_token_window": 7077.621308465359
+        },
+        "code": {
+          "tokens": 251231,
+          "chars": 451116,
+          "bytes": 451751,
+          "chars_per_token": 1.7956223555214126,
+          "bytes_per_token": 1.7981499098439284,
+          "chars_in_4096_token_window": 7354.869168215706
+        }
+      },
+      "chars_per_token_domain_topN": {
+        "chinese": {
+          "tokens": 376830,
+          "chars": 204705,
+          "bytes": 553405,
+          "chars_per_token": 0.5432290422737043,
+          "bytes_per_token": 1.468579996284797,
+          "chars_in_4096_token_window": 2225.0661571530927
+        },
+        "english": {
+          "tokens": 160902,
+          "chars": 501918,
+          "bytes": 505388,
+          "chars_per_token": 3.1194018719468994,
+          "bytes_per_token": 3.1409677940609813,
+          "chars_in_4096_token_window": 12777.0700674945
+        },
+        "math": {
+          "tokens": 159804,
+          "chars": 369842,
+          "bytes": 371999,
+          "chars_per_token": 2.314347575780331,
+          "bytes_per_token": 2.327845360566694,
+          "chars_in_4096_token_window": 9479.567670396236
+        },
+        "code": {
+          "tokens": 169110,
+          "chars": 451116,
+          "bytes": 451751,
+          "chars_per_token": 2.667589143161256,
+          "bytes_per_token": 2.6713440955591037,
+          "chars_in_4096_token_window": 10926.445130388505
+        }
+      },
+      "chars_per_token_global_topN_weighted": {
+        "block_weighted": 1.5403599150777838,
+        "sampling_weighted": 0.9155094154162846
+      },
+      "chars_per_token_id_prefix_weighted": {
+        "block_weighted": 1.582657284289112,
+        "sampling_weighted": 1.4432587500943026
+      },
+      "chars_per_token_domain_topN_weighted": {
+        "block_weighted": 1.69513238654721,
+        "sampling_weighted": 1.0825333309459855
+      }
+    },
+    {
+      "n": 12288,
+      "global_topN": {
+        "per_domain": {
+          "chinese": {
+            "eval_tokens": 1048576,
+            "distinct_pieces": 28053,
+            "coverage": 0.8401622772216797,
+            "outside_tokens": 167602,
+            "outside_token_share": 0.1598377227783203,
+            "distinct_pieces_outside": 20937,
+            "outside_tokens_from_original_32k": 162215,
+            "outside_tokens_from_appended_96k": 5387
+          },
+          "english": {
+            "eval_tokens": 1048576,
+            "distinct_pieces": 24023,
+            "coverage": 0.8972845077514648,
+            "outside_tokens": 107705,
+            "outside_token_share": 0.10271549224853516,
+            "distinct_pieces_outside": 18276,
+            "outside_tokens_from_original_32k": 2946,
+            "outside_tokens_from_appended_96k": 104759
+          },
+          "math": {
+            "eval_tokens": 1048576,
+            "distinct_pieces": 19640,
+            "coverage": 0.9561920166015625,
+            "outside_tokens": 45936,
+            "outside_token_share": 0.0438079833984375,
+            "distinct_pieces_outside": 11243,
+            "outside_tokens_from_original_32k": 17789,
+            "outside_tokens_from_appended_96k": 28147
+          },
+          "code": {
+            "eval_tokens": 1048576,
+            "distinct_pieces": 20285,
+            "coverage": 0.9352998733520508,
+            "outside_tokens": 67843,
+            "outside_token_share": 0.06470012664794922,
+            "distinct_pieces_outside": 12915,
+            "outside_tokens_from_original_32k": 7666,
+            "outside_tokens_from_appended_96k": 60177
+          }
+        },
+        "overall_block_weighted_coverage": 0.8934352662828233,
+        "overall_sampling_weighted_coverage": 0.8625197410583496
+      },
+      "domain_topN": {
+        "per_domain": {
+          "chinese": {
+            "coverage": 0.9318151473999023,
+            "outside_token_share": 0.06818485260009766,
+            "distinct_pieces_outside": 15873
+          },
+          "english": {
+            "coverage": 0.9646158218383789,
+            "outside_token_share": 0.035384178161621094,
+            "distinct_pieces_outside": 12153
+          },
+          "math": {
+            "coverage": 0.9731168746948242,
+            "outside_token_share": 0.02688312530517578,
+            "distinct_pieces_outside": 9543
+          },
+          "code": {
+            "coverage": 0.9720067977905273,
+            "outside_token_share": 0.027993202209472656,
+            "distinct_pieces_outside": 9503
+          }
+        },
+        "overall_block_weighted_coverage": 0.9535693062676324,
+        "overall_sampling_weighted_coverage": 0.9413396517435709
+      },
+      "id_prefix": {
+        "per_domain": {
+          "chinese": {
+            "coverage": 0.8818359375,
+            "outside_token_share": 0.1181640625,
+            "distinct_pieces_outside": 16620
+          },
+          "english": {
+            "coverage": 0.4702920913696289,
+            "outside_token_share": 0.5297079086303711,
+            "distinct_pieces_outside": 23149
+          },
+          "math": {
+            "coverage": 0.6903715133666992,
+            "outside_token_share": 0.3096284866333008,
+            "distinct_pieces_outside": 14340
+          },
+          "code": {
+            "coverage": 0.6051740646362305,
+            "outside_token_share": 0.39482593536376953,
+            "distinct_pieces_outside": 16913
+          }
+        },
+        "overall_block_weighted_coverage": 0.7320807774861654,
+        "overall_sampling_weighted_coverage": 0.8085300922393799
+      },
+      "chars_per_token_global_topN": {
+        "chinese": {
+          "tokens": 466463,
+          "chars": 204705,
+          "bytes": 553405,
+          "chars_per_token": 0.4388450959668827,
+          "bytes_per_token": 1.186385629728403,
+          "chars_in_4096_token_window": 1797.5095130803516
+        },
+        "english": {
+          "tokens": 172561,
+          "chars": 501918,
+          "bytes": 505388,
+          "chars_per_token": 2.9086410023122258,
+          "bytes_per_token": 2.9287498333922497,
+          "chars_in_4096_token_window": 11913.793545470877
+        },
+        "math": {
+          "tokens": 150523,
+          "chars": 369842,
+          "bytes": 371999,
+          "chars_per_token": 2.457046431442371,
+          "bytes_per_token": 2.471376467383722,
+          "chars_in_4096_token_window": 10064.06218318795
+        },
+        "code": {
+          "tokens": 169610,
+          "chars": 451116,
+          "bytes": 451751,
+          "chars_per_token": 2.6597252520488177,
+          "bytes_per_token": 2.6634691350745827,
+          "chars_in_4096_token_window": 10894.234632391957
+        }
+      },
+      "chars_per_token_id_prefix": {
+        "chinese": {
+          "tokens": 146637,
+          "chars": 204705,
+          "bytes": 553405,
+          "chars_per_token": 1.3959982814705703,
+          "bytes_per_token": 3.773979282172985,
+          "chars_in_4096_token_window": 5718.008960903456
+        },
+        "english": {
+          "tokens": 241146,
+          "chars": 501918,
+          "bytes": 505388,
+          "chars_per_token": 2.0813863800353314,
+          "bytes_per_token": 2.095776002919393,
+          "chars_in_4096_token_window": 8525.358612624717
+        },
+        "math": {
+          "tokens": 199184,
+          "chars": 369842,
+          "bytes": 371999,
+          "chars_per_token": 1.8567856855972367,
+          "bytes_per_token": 1.8676148686641498,
+          "chars_in_4096_token_window": 7605.394168206281
+        },
+        "code": {
+          "tokens": 231394,
+          "chars": 451116,
+          "bytes": 451751,
+          "chars_per_token": 1.9495578969204042,
+          "bytes_per_token": 1.9523021340224898,
+          "chars_in_4096_token_window": 7985.389145785975
+        }
+      },
+      "chars_per_token_domain_topN": {
+        "chinese": {
+          "tokens": 256173,
+          "chars": 204705,
+          "bytes": 553405,
+          "chars_per_token": 0.7990888969563538,
+          "bytes_per_token": 2.1602784056087097,
+          "chars_in_4096_token_window": 3273.068121933225
+        },
+        "english": {
+          "tokens": 149998,
+          "chars": 501918,
+          "bytes": 505388,
+          "chars_per_token": 3.346164615528207,
+          "bytes_per_token": 3.3692982573100974,
+          "chars_in_4096_token_window": 13705.890265203536
+        },
+        "math": {
+          "tokens": 151414,
+          "chars": 369842,
+          "bytes": 371999,
+          "chars_per_token": 2.442587871663122,
+          "bytes_per_token": 2.4568335820994096,
+          "chars_in_4096_token_window": 10004.839922332148
+        },
+        "code": {
+          "tokens": 159621,
+          "chars": 451116,
+          "bytes": 451751,
+          "chars_per_token": 2.826169488977014,
+          "bytes_per_token": 2.830147662275014,
+          "chars_in_4096_token_window": 11575.99022684985
+        }
+      },
+      "chars_per_token_global_topN_weighted": {
+        "block_weighted": 1.6552849725735703,
+        "sampling_weighted": 0.9979182124587799
+      },
+      "chars_per_token_id_prefix_weighted": {
+        "block_weighted": 1.6975629634392104,
+        "sampling_weighted": 1.5376428746490087
+      },
+      "chars_per_token_domain_topN_weighted": {
+        "block_weighted": 1.8977816582926552,
+        "sampling_weighted": 1.3172268373979605
+      }
+    },
+    {
+      "n": 16384,
+      "global_topN": {
+        "per_domain": {
+          "chinese": {
+            "eval_tokens": 1048576,
+            "distinct_pieces": 28053,
+            "coverage": 0.8821344375610352,
+            "outside_tokens": 123591,
+            "outside_token_share": 0.11786556243896484,
+            "distinct_pieces_outside": 18722,
+            "outside_tokens_from_original_32k": 118936,
+            "outside_tokens_from_appended_96k": 4655
+          },
+          "english": {
+            "eval_tokens": 1048576,
+            "distinct_pieces": 24023,
+            "coverage": 0.9217519760131836,
+            "outside_tokens": 82049,
+            "outside_token_share": 0.0782480239868164,
+            "distinct_pieces_outside": 16619,
+            "outside_tokens_from_original_32k": 1824,
+            "outside_tokens_from_appended_96k": 80225
+          },
+          "math": {
+            "eval_tokens": 1048576,
+            "distinct_pieces": 19640,
+            "coverage": 0.9674758911132812,
+            "outside_tokens": 34104,
+            "outside_token_share": 0.03252410888671875,
+            "distinct_pieces_outside": 9507,
+            "outside_tokens_from_original_32k": 12489,
+            "outside_tokens_from_appended_96k": 21615
+          },
+          "code": {
+            "eval_tokens": 1048576,
+            "distinct_pieces": 20285,
+            "coverage": 0.9500913619995117,
+            "outside_tokens": 52333,
+            "outside_token_share": 0.04990863800048828,
+            "distinct_pieces_outside": 11334,
+            "outside_tokens_from_original_32k": 5255,
+            "outside_tokens_from_appended_96k": 47078
+          }
+        },
+        "overall_block_weighted_coverage": 0.9206026924981011,
+        "overall_sampling_weighted_coverage": 0.8982107639312744
+      },
+      "domain_topN": {
+        "per_domain": {
+          "chinese": {
+            "coverage": 0.9597196578979492,
+            "outside_token_share": 0.04028034210205078,
+            "distinct_pieces_outside": 11990
+          },
+          "english": {
+            "coverage": 0.97821044921875,
+            "outside_token_share": 0.02178955078125,
+            "distinct_pieces_outside": 8788
+          },
+          "math": {
+            "coverage": 0.9796676635742188,
+            "outside_token_share": 0.02033233642578125,
+            "distinct_pieces_outside": 7545
+          },
+          "code": {
+            "coverage": 0.979252815246582,
+            "outside_token_share": 0.02074718475341797,
+            "distinct_pieces_outside": 7336
+          }
+        },
+        "overall_block_weighted_coverage": 0.9705477820502387,
+        "overall_sampling_weighted_coverage": 0.9645506540934244
+      },
+      "id_prefix": {
+        "per_domain": {
+          "chinese": {
+            "coverage": 0.9188957214355469,
+            "outside_token_share": 0.08110427856445312,
+            "distinct_pieces_outside": 13247
+          },
+          "english": {
+            "coverage": 0.506525993347168,
+            "outside_token_share": 0.49347400665283203,
+            "distinct_pieces_outside": 22933
+          },
+          "math": {
+            "coverage": 0.719639778137207,
+            "outside_token_share": 0.28036022186279297,
+            "distinct_pieces_outside": 13406
+          },
+          "code": {
+            "coverage": 0.6407756805419922,
+            "outside_token_share": 0.3592243194580078,
+            "distinct_pieces_outside": 16350
+          }
+        },
+        "overall_block_weighted_coverage": 0.7669933107164171,
+        "overall_sampling_weighted_coverage": 0.8447502454121908
+      },
+      "chars_per_token_global_topN": {
+        "chinese": {
+          "tokens": 405694,
+          "chars": 204705,
+          "bytes": 553405,
+          "chars_per_token": 0.5045798064551115,
+          "bytes_per_token": 1.3640946131813634,
+          "chars_in_4096_token_window": 2066.7588872401366
+        },
+        "english": {
+          "tokens": 165109,
+          "chars": 501918,
+          "bytes": 505388,
+          "chars_per_token": 3.039919083756791,
+          "bytes_per_token": 3.0609355032130288,
+          "chars_in_4096_token_window": 12451.508567067816
+        },
+        "math": {
+          "tokens": 147564,
+          "chars": 369842,
+          "bytes": 371999,
+          "chars_per_token": 2.506315903607926,
+          "bytes_per_token": 2.5209332899623216,
+          "chars_in_4096_token_window": 10265.869941178065
+        },
+        "code": {
+          "tokens": 163106,
+          "chars": 451116,
+          "bytes": 451751,
+          "chars_per_token": 2.7657842139467586,
+          "bytes_per_token": 2.769677387711059,
+          "chars_in_4096_token_window": 11328.652140325923
+        }
+      },
+      "chars_per_token_id_prefix": {
+        "chinese": {
+          "tokens": 141615,
+          "chars": 204705,
+          "bytes": 553405,
+          "chars_per_token": 1.4455036542739117,
+          "bytes_per_token": 3.9078134378420364,
+          "chars_in_4096_token_window": 5920.782967905942
+        },
+        "english": {
+          "tokens": 230229,
+          "chars": 501918,
+          "bytes": 505388,
+          "chars_per_token": 2.180081570957612,
+          "bytes_per_token": 2.195153521059467,
+          "chars_in_4096_token_window": 8929.614114642378
+        },
+        "math": {
+          "tokens": 192056,
+          "chars": 369842,
+          "bytes": 371999,
+          "chars_per_token": 1.9256987545299287,
+          "bytes_per_token": 1.9369298537926438,
+          "chars_in_4096_token_window": 7887.662098554588
+        },
+        "code": {
+          "tokens": 219605,
+          "chars": 451116,
+          "bytes": 451751,
+          "chars_per_token": 2.0542155233259716,
+          "bytes_per_token": 2.0571070786184285,
+          "chars_in_4096_token_window": 8414.06678354318
+        }
+      },
+      "chars_per_token_domain_topN": {
+        "chinese": {
+          "tokens": 200322,
+          "chars": 204705,
+          "bytes": 553405,
+          "chars_per_token": 1.021879773564561,
+          "bytes_per_token": 2.7625772506264914,
+          "chars_in_4096_token_window": 4185.619552520442
+        },
+        "english": {
+          "tokens": 143644,
+          "chars": 501918,
+          "bytes": 505388,
+          "chars_per_token": 3.494180056250174,
+          "bytes_per_token": 3.5183369998050735,
+          "chars_in_4096_token_window": 14312.161510400712
+        },
+        "math": {
+          "tokens": 146347,
+          "chars": 369842,
+          "bytes": 371999,
+          "chars_per_token": 2.5271580558535534,
+          "bytes_per_token": 2.5418969982302335,
+          "chars_in_4096_token_window": 10351.239396776155
+        },
+        "code": {
+          "tokens": 153904,
+          "chars": 451116,
+          "bytes": 451751,
+          "chars_per_token": 2.9311518868905293,
+          "bytes_per_token": 2.935277835533839,
+          "chars_in_4096_token_window": 12005.998128703608
+        }
+      },
+      "chars_per_token_global_topN_weighted": {
+        "block_weighted": 1.7336042827429563,
+        "sampling_weighted": 1.07110312161729
+      },
+      "chars_per_token_id_prefix_weighted": {
+        "block_weighted": 1.7691027493072289,
+        "sampling_weighted": 1.5974607281065598
+      },
+      "chars_per_token_domain_topN_weighted": {
+        "block_weighted": 2.055368781777398,
+        "sampling_weighted": 1.5124506634229422
+      }
+    },
+    {
+      "n": 24576,
+      "global_topN": {
+        "per_domain": {
+          "chinese": {
+            "eval_tokens": 1048576,
+            "distinct_pieces": 28053,
+            "coverage": 0.9325027465820312,
+            "outside_tokens": 70776,
+            "outside_token_share": 0.06749725341796875,
+            "distinct_pieces_outside": 14470,
+            "outside_tokens_from_original_32k": 67385,
+            "outside_tokens_from_appended_96k": 3391
+          },
+          "english": {
+            "eval_tokens": 1048576,
+            "distinct_pieces": 24023,
+            "coverage": 0.9514322280883789,
+            "outside_tokens": 50927,
+            "outside_token_share": 0.048567771911621094,
+            "distinct_pieces_outside": 13416,
+            "outside_tokens_from_original_32k": 838,
+            "outside_tokens_from_appended_96k": 50089
+          },
+          "math": {
+            "eval_tokens": 1048576,
+            "distinct_pieces": 19640,
+            "coverage": 0.9798660278320312,
+            "outside_tokens": 21112,
+            "outside_token_share": 0.02013397216796875,
+            "distinct_pieces_outside": 6881,
+            "outside_tokens_from_original_32k": 7279,
+            "outside_tokens_from_appended_96k": 13833
+          },
+          "code": {
+            "eval_tokens": 1048576,
+            "distinct_pieces": 20285,
+            "coverage": 0.9678592681884766,
+            "outside_tokens": 33702,
+            "outside_token_share": 0.03214073181152344,
+            "distinct_pieces_outside": 8683,
+            "outside_tokens_from_original_32k": 2815,
+            "outside_tokens_from_appended_96k": 30887
+          }
+        },
+        "overall_block_weighted_coverage": 0.9529882007175021,
+        "overall_sampling_weighted_coverage": 0.9409735202789307
+      },
+      "domain_topN": {
+        "per_domain": {
+          "chinese": {
+            "coverage": 0.9880142211914062,
+            "outside_token_share": 0.01198577880859375,
+            "distinct_pieces_outside": 5393
+          },
+          "english": {
+            "coverage": 0.9908275604248047,
+            "outside_token_share": 0.009172439575195312,
+            "distinct_pieces_outside": 4282
+          },
+          "math": {
+            "coverage": 0.9855518341064453,
+            "outside_token_share": 0.014448165893554688,
+            "distinct_pieces_outside": 5611
+          },
+          "code": {
+            "coverage": 0.9857730865478516,
+            "outside_token_share": 0.014226913452148438,
+            "distinct_pieces_outside": 5084
+          }
+        },
+        "overall_block_weighted_coverage": 0.9872815873887804,
+        "overall_sampling_weighted_coverage": 0.9878567059834797
+      },
+      "id_prefix": {
+        "per_domain": {
+          "chinese": {
+            "coverage": 0.9658498764038086,
+            "outside_token_share": 0.034150123596191406,
+            "distinct_pieces_outside": 7143
+          },
+          "english": {
+            "coverage": 0.5582361221313477,
+            "outside_token_share": 0.44176387786865234,
+            "distinct_pieces_outside": 22503
+          },
+          "math": {
+            "coverage": 0.7624740600585938,
+            "outside_token_share": 0.23752593994140625,
+            "distinct_pieces_outside": 11939
+          },
+          "code": {
+            "coverage": 0.6794967651367188,
+            "outside_token_share": 0.32050323486328125,
+            "distinct_pieces_outside": 15487
+          }
+        },
+        "overall_block_weighted_coverage": 0.8117308086819119,
+        "overall_sampling_weighted_coverage": 0.8910713195800781
+      },
+      "chars_per_token_global_topN": {
+        "chinese": {
+          "tokens": 267094,
+          "chars": 204705,
+          "bytes": 553405,
+          "chars_per_token": 0.7664155690505964,
+          "bytes_per_token": 2.071948452604701,
+          "chars_in_4096_token_window": 3139.2381708312428
+        },
+        "english": {
+          "tokens": 150048,
+          "chars": 501918,
+          "bytes": 505388,
+          "chars_per_token": 3.3450495841330774,
+          "bytes_per_token": 3.3681755171678396,
+          "chars_in_4096_token_window": 13701.323096609085
+        },
+        "math": {
+          "tokens": 141374,
+          "chars": 369842,
+          "bytes": 371999,
+          "chars_per_token": 2.616053871291751,
+          "bytes_per_token": 2.6313112736429614,
+          "chars_in_4096_token_window": 10715.356656811013
+        },
+        "code": {
+          "tokens": 153508,
+          "chars": 451116,
+          "bytes": 451751,
+          "chars_per_token": 2.9387132918154104,
+          "bytes_per_token": 2.942849884045131,
+          "chars_in_4096_token_window": 12036.969643275921
+        }
+      },
+      "chars_per_token_id_prefix": {
+        "chinese": {
+          "tokens": 134863,
+          "chars": 204705,
+          "bytes": 553405,
+          "chars_per_token": 1.517873694045068,
+          "bytes_per_token": 4.103460548853281,
+          "chars_in_4096_token_window": 6217.210650808598
+        },
+        "english": {
+          "tokens": 216353,
+          "chars": 501918,
+          "bytes": 505388,
+          "chars_per_token": 2.3199031212878953,
+          "bytes_per_token": 2.3359417248663066,
+          "chars_in_4096_token_window": 9502.32318479522
+        },
+        "math": {
+          "tokens": 183009,
+          "chars": 369842,
+          "bytes": 371999,
+          "chars_per_token": 2.020895147233196,
+          "bytes_per_token": 2.0326814528247246,
+          "chars_in_4096_token_window": 8277.586523067172
+        },
+        "code": {
+          "tokens": 205968,
+          "chars": 451116,
+          "bytes": 451751,
+          "chars_per_token": 2.1902237240736424,
+          "bytes_per_token": 2.1933067272586033,
+          "chars_in_4096_token_window": 8971.15637380564
+        }
+      },
+      "chars_per_token_domain_topN": {
+        "chinese": {
+          "tokens": 137604,
+          "chars": 204705,
+          "bytes": 553405,
+          "chars_per_token": 1.4876384407430017,
+          "bytes_per_token": 4.021721752274643,
+          "chars_in_4096_token_window": 6093.367053283335
+        },
+        "english": {
+          "tokens": 139834,
+          "chars": 501918,
+          "bytes": 505388,
+          "chars_per_token": 3.5893845559735116,
+          "bytes_per_token": 3.614199693922794,
+          "chars_in_4096_token_window": 14702.119141267503
+        },
+        "math": {
+          "tokens": 143692,
+          "chars": 369842,
+          "bytes": 371999,
+          "chars_per_token": 2.5738524065362025,
+          "bytes_per_token": 2.5888636806502796,
+          "chars_in_4096_token_window": 10542.499457172285
+        },
+        "code": {
+          "tokens": 149607,
+          "chars": 451116,
+          "bytes": 451751,
+          "chars_per_token": 3.0153401913012092,
+          "bytes_per_token": 3.0195846451035044,
+          "chars_in_4096_token_window": 12350.833423569753
+        }
+      },
+      "chars_per_token_global_topN_weighted": {
+        "block_weighted": 1.946694020727754,
+        "sampling_weighted": 1.3164630723913007
+      },
+      "chars_per_token_id_prefix_weighted": {
+        "block_weighted": 1.8681817377868717,
+        "sampling_weighted": 1.6826571032500286
+      },
+      "chars_per_token_domain_topN_weighted": {
+        "block_weighted": 2.302035946068927,
+        "sampling_weighted": 1.880610260041495
+      }
+    },
+    {
+      "n": 32000,
+      "global_topN": {
+        "per_domain": {
+          "chinese": {
+            "eval_tokens": 1048576,
+            "distinct_pieces": 28053,
+            "coverage": 0.9606857299804688,
+            "outside_tokens": 41224,
+            "outside_token_share": 0.03931427001953125,
+            "distinct_pieces_outside": 10679,
+            "outside_tokens_from_original_32k": 38499,
+            "outside_tokens_from_appended_96k": 2725
+          },
+          "english": {
+            "eval_tokens": 1048576,
+            "distinct_pieces": 24023,
+            "coverage": 0.9671716690063477,
+            "outside_tokens": 34423,
+            "outside_token_share": 0.032828330993652344,
+            "distinct_pieces_outside": 10764,
+            "outside_tokens_from_original_32k": 495,
+            "outside_tokens_from_appended_96k": 33928
+          },
+          "math": {
+            "eval_tokens": 1048576,
+            "distinct_pieces": 19640,
+            "coverage": 0.9867887496948242,
+            "outside_tokens": 13853,
+            "outside_token_share": 0.013211250305175781,
+            "distinct_pieces_outside": 4956,
+            "outside_tokens_from_original_32k": 4129,
+            "outside_tokens_from_appended_96k": 9724
+          },
+          "code": {
+            "eval_tokens": 1048576,
+            "distinct_pieces": 20285,
+            "coverage": 0.9771013259887695,
+            "outside_tokens": 24011,
+            "outside_token_share": 0.02289867401123047,
+            "distinct_pieces_outside": 6694,
+            "outside_tokens_from_original_32k": 1644,
+            "outside_tokens_from_appended_96k": 22367
+          }
+        },
+        "overall_block_weighted_coverage": 0.9708549711439345,
+        "overall_sampling_weighted_coverage": 0.9647694428761799
+      },
+      "domain_topN": {
+        "per_domain": {
+          "chinese": {
+            "coverage": 0.9959077835083008,
+            "outside_token_share": 0.004092216491699219,
+            "distinct_pieces_outside": 2336
+          },
+          "english": {
+            "coverage": 0.9910011291503906,
+            "outside_token_share": 0.008998870849609375,
+            "distinct_pieces_outside": 4256
+          },
+          "math": {
+            "coverage": 0.98748779296875,
+            "outside_token_share": 0.01251220703125,
+            "distinct_pieces_outside": 4887
+          },
+          "code": {
+            "coverage": 0.9866504669189453,
+            "outside_token_share": 0.013349533081054688,
+            "distinct_pieces_outside": 4560
+          }
+        },
+        "overall_block_weighted_coverage": 0.991434309217665,
+        "overall_sampling_weighted_coverage": 0.9940257867177328
+      },
+      "id_prefix": {
+        "per_domain": {
+          "chinese": {
+            "coverage": 0.9927663803100586,
+            "outside_token_share": 0.007233619689941406,
+            "distinct_pieces_outside": 2223
+          },
+          "english": {
+            "coverage": 0.605769157409668,
+            "outside_token_share": 0.39423084259033203,
+            "distinct_pieces_outside": 22135
+          },
+          "math": {
+            "coverage": 0.7933158874511719,
+            "outside_token_share": 0.20668411254882812,
+            "distinct_pieces_outside": 10914
+          },
+          "code": {
+            "coverage": 0.7150259017944336,
+            "outside_token_share": 0.2849740982055664,
+            "distinct_pieces_outside": 14810
+          }
+        },
+        "overall_block_weighted_coverage": 0.843724250793457,
+        "overall_sampling_weighted_coverage": 0.9207506974538168
+      },
+      "chars_per_token_global_topN": {
+        "chinese": {
+          "tokens": 209013,
+          "chars": 204705,
+          "bytes": 553405,
+          "chars_per_token": 0.9793888418423734,
+          "bytes_per_token": 2.6477061235425547,
+          "chars_in_4096_token_window": 4011.5766961863615
+        },
+        "english": {
+          "tokens": 144201,
+          "chars": 501918,
+          "bytes": 505388,
+          "chars_per_token": 3.4806832130151664,
+          "bytes_per_token": 3.5047468464157667,
+          "chars_in_4096_token_window": 14256.878440510121
+        },
+        "math": {
+          "tokens": 138725,
+          "chars": 369842,
+          "bytes": 371999,
+          "chars_per_token": 2.6660082897819426,
+          "bytes_per_token": 2.6815570373040187,
+          "chars_in_4096_token_window": 10919.969954946837
+        },
+        "code": {
+          "tokens": 147720,
+          "chars": 451116,
+          "bytes": 451751,
+          "chars_per_token": 3.053858651502843,
+          "bytes_per_token": 3.0581573246682914,
+          "chars_in_4096_token_window": 12508.605036555646
+        }
+      },
+      "chars_per_token_id_prefix": {
+        "chinese": {
+          "tokens": 131281,
+          "chars": 204705,
+          "bytes": 553405,
+          "chars_per_token": 1.5592888536802736,
+          "bytes_per_token": 4.2154234047577335,
+          "chars_in_4096_token_window": 6386.847144674401
+        },
+        "english": {
+          "tokens": 206216,
+          "chars": 501918,
+          "bytes": 505388,
+          "chars_per_token": 2.4339430500058192,
+          "bytes_per_token": 2.4507700663382086,
+          "chars_in_4096_token_window": 9969.430732823836
+        },
+        "math": {
+          "tokens": 176988,
+          "chars": 369842,
+          "bytes": 371999,
+          "chars_per_token": 2.089644495672023,
+          "bytes_per_token": 2.101831762605374,
+          "chars_in_4096_token_window": 8559.183854272605
+        },
+        "code": {
+          "tokens": 197713,
+          "chars": 451116,
+          "bytes": 451751,
+          "chars_per_token": 2.281670906819481,
+          "bytes_per_token": 2.284882632907295,
+          "chars_in_4096_token_window": 9345.724034332594
+        }
+      },
+      "chars_per_token_domain_topN": {
+        "chinese": {
+          "tokens": 131195,
+          "chars": 204705,
+          "bytes": 553405,
+          "chars_per_token": 1.5603109874614125,
+          "bytes_per_token": 4.218186668699264,
+          "chars_in_4096_token_window": 6391.033804641946
+        },
+        "english": {
+          "tokens": 135494,
+          "chars": 501918,
+          "bytes": 505388,
+          "chars_per_token": 3.704355912438927,
+          "bytes_per_token": 3.7299659025491905,
+          "chars_in_4096_token_window": 15173.041817349846
+        },
+        "math": {
+          "tokens": 141680,
+          "chars": 369842,
+          "bytes": 371999,
+          "chars_per_token": 2.6104037267080744,
+          "bytes_per_token": 2.6256281761716544,
+          "chars_in_4096_token_window": 10692.213664596273
+        },
+        "code": {
+          "tokens": 148010,
+          "chars": 451116,
+          "bytes": 451751,
+          "chars_per_token": 3.0478751435713805,
+          "bytes_per_token": 3.0521653942301197,
+          "chars_in_4096_token_window": 12484.096588068374
+        }
+      },
+      "chars_per_token_global_topN_weighted": {
+        "block_weighted": 2.093108051439359,
+        "sampling_weighted": 1.5012541442401095
+      },
+      "chars_per_token_id_prefix_weighted": {
+        "block_weighted": 1.9348588077455469,
+        "sampling_weighted": 1.7365715113016487
+      },
+      "chars_per_token_domain_topN_weighted": {
+        "block_weighted": 2.3624619558714985,
+        "sampling_weighted": 1.9504528058225912
+      }
+    },
+    {
+      "n": 32768,
+      "global_topN": {
+        "per_domain": {
+          "chinese": {
+            "eval_tokens": 1048576,
+            "distinct_pieces": 28053,
+            "coverage": 0.9645547866821289,
+            "outside_tokens": 37167,
+            "outside_token_share": 0.035445213317871094,
+            "distinct_pieces_outside": 9960,
+            "outside_tokens_from_original_32k": 34442,
+            "outside_tokens_from_appended_96k": 2725
+          },
+          "english": {
+            "eval_tokens": 1048576,
+            "distinct_pieces": 24023,
+            "coverage": 0.967254638671875,
+            "outside_tokens": 34336,
+            "outside_token_share": 0.032745361328125,
+            "distinct_pieces_outside": 10745,
+            "outside_tokens_from_original_32k": 408,
+            "outside_tokens_from_appended_96k": 33928
+          },
+          "math": {
+            "eval_tokens": 1048576,
+            "distinct_pieces": 19640,
+            "coverage": 0.9871654510498047,
+            "outside_tokens": 13458,
+            "outside_token_share": 0.012834548950195312,
+            "distinct_pieces_outside": 4823,
+            "outside_tokens_from_original_32k": 3734,
+            "outside_tokens_from_appended_96k": 9724
+          },
+          "code": {
+            "eval_tokens": 1048576,
+            "distinct_pieces": 20285,
+            "coverage": 0.9772329330444336,
+            "outside_tokens": 23873,
+            "outside_token_share": 0.022767066955566406,
+            "distinct_pieces_outside": 6636,
+            "outside_tokens_from_original_32k": 1506,
+            "outside_tokens_from_appended_96k": 22367
+          }
+        },
+        "overall_block_weighted_coverage": 0.9726967281765408,
+        "overall_sampling_weighted_coverage": 0.9677205085754395
+      },
+      "domain_topN": {
+        "per_domain": {
+          "chinese": {
+            "coverage": 0.9964437484741211,
+            "outside_token_share": 0.0035562515258789062,
+            "distinct_pieces_outside": 2067
+          },
+          "english": {
+            "coverage": 0.9910030364990234,
+            "outside_token_share": 0.008996963500976562,
+            "distinct_pieces_outside": 4254
+          },
+          "math": {
+            "coverage": 0.9876251220703125,
+            "outside_token_share": 0.0123748779296875,
+            "distinct_pieces_outside": 4819
+          },
+          "code": {
+            "coverage": 0.9867238998413086,
+            "outside_token_share": 0.013276100158691406,
+            "distinct_pieces_outside": 4523
+          }
+        },
+        "overall_block_weighted_coverage": 0.9917195638020834,
+        "overall_sampling_weighted_coverage": 0.9944454828898112
+      },
+      "id_prefix": {
+        "per_domain": {
+          "chinese": {
+            "coverage": 0.9929513931274414,
+            "outside_token_share": 0.007048606872558594,
+            "distinct_pieces_outside": 2144
+          },
+          "english": {
+            "coverage": 0.6924257278442383,
+            "outside_token_share": 0.3075742721557617,
+            "distinct_pieces_outside": 21794
+          },
+          "math": {
+            "coverage": 0.8219404220581055,
+            "outside_token_share": 0.17805957794189453,
+            "distinct_pieces_outside": 10615
+          },
+          "code": {
+            "coverage": 0.7735738754272461,
+            "outside_token_share": 0.2264261245727539,
+            "distinct_pieces_outside": 14427
+          }
+        },
+        "overall_block_weighted_coverage": 0.8728066550360786,
+        "overall_sampling_weighted_coverage": 0.9353752136230469
+      },
+      "chars_per_token_global_topN": {
+        "chinese": {
+          "tokens": 208619,
+          "chars": 204705,
+          "bytes": 553405,
+          "chars_per_token": 0.9812385257335142,
+          "bytes_per_token": 2.652706608698153,
+          "chars_in_4096_token_window": 4019.1530014044743
+        },
+        "english": {
+          "tokens": 144072,
+          "chars": 501918,
+          "bytes": 505388,
+          "chars_per_token": 3.483799766783275,
+          "bytes_per_token": 3.507884946415681,
+          "chars_in_4096_token_window": 14269.643844744294
+        },
+        "math": {
+          "tokens": 138721,
+          "chars": 369842,
+          "bytes": 371999,
+          "chars_per_token": 2.666085163745936,
+          "bytes_per_token": 2.681634359613901,
+          "chars_in_4096_token_window": 10920.284830703355
+        },
+        "code": {
+          "tokens": 147580,
+          "chars": 451116,
+          "bytes": 451751,
+          "chars_per_token": 3.0567556579482313,
+          "bytes_per_token": 3.0610584089985093,
+          "chars_in_4096_token_window": 12520.471174955956
+        }
+      },
+      "chars_per_token_id_prefix": {
+        "chinese": {
+          "tokens": 131259,
+          "chars": 204705,
+          "bytes": 553405,
+          "chars_per_token": 1.5595502022718442,
+          "bytes_per_token": 4.216129941565912,
+          "chars_in_4096_token_window": 6387.917628505474
+        },
+        "english": {
+          "tokens": 188628,
+          "chars": 501918,
+          "bytes": 505388,
+          "chars_per_token": 2.6608880972072013,
+          "bytes_per_token": 2.679284093559811,
+          "chars_in_4096_token_window": 10898.997646160697
+        },
+        "math": {
+          "tokens": 167961,
+          "chars": 369842,
+          "bytes": 371999,
+          "chars_per_token": 2.201951643536297,
+          "bytes_per_token": 2.214793910491126,
+          "chars_in_4096_token_window": 9019.193931924672
+        },
+        "code": {
+          "tokens": 182190,
+          "chars": 451116,
+          "bytes": 451751,
+          "chars_per_token": 2.476074427795159,
+          "bytes_per_token": 2.4795598002085733,
+          "chars_in_4096_token_window": 10142.000856248971
+        }
+      },
+      "chars_per_token_domain_topN": {
+        "chinese": {
+          "tokens": 131098,
+          "chars": 204705,
+          "bytes": 553405,
+          "chars_per_token": 1.5614654685807563,
+          "bytes_per_token": 4.221307723992738,
+          "chars_in_4096_token_window": 6395.762559306778
+        },
+        "english": {
+          "tokens": 135494,
+          "chars": 501918,
+          "bytes": 505388,
+          "chars_per_token": 3.704355912438927,
+          "bytes_per_token": 3.7299659025491905,
+          "chars_in_4096_token_window": 15173.041817349846
+        },
+        "math": {
+          "tokens": 141030,
+          "chars": 369842,
+          "bytes": 371999,
+          "chars_per_token": 2.6224349429199463,
+          "bytes_per_token": 2.6377295610862936,
+          "chars_in_4096_token_window": 10741.4935262001
+        },
+        "code": {
+          "tokens": 147827,
+          "chars": 451116,
+          "bytes": 451751,
+          "chars_per_token": 3.0516482104081124,
+          "bytes_per_token": 3.0559437721119957,
+          "chars_in_4096_token_window": 12499.551069831628
+        }
+      },
+      "chars_per_token_global_topN_weighted": {
+        "block_weighted": 2.094937279233963,
+        "sampling_weighted": 1.5031489433399225
+      },
+      "chars_per_token_id_prefix_weighted": {
+        "block_weighted": 2.028349005439721,
+        "sampling_weighted": 1.7812388324154378
+      },
+      "chars_per_token_domain_topN_weighted": {
+        "block_weighted": 2.3664871214908967,
+        "sampling_weighted": 1.9526356902494826
+      }
+    },
+    {
+      "n": 49152,
+      "global_topN": {
+        "per_domain": {
+          "chinese": {
+            "eval_tokens": 1048576,
+            "distinct_pieces": 28053,
+            "coverage": 0.9906787872314453,
+            "outside_tokens": 9774,
+            "outside_token_share": 0.009321212768554688,
+            "distinct_pieces_outside": 3710,
+            "outside_tokens_from_original_32k": 8293,
+            "outside_tokens_from_appended_96k": 1481
+          },
+          "english": {
+            "eval_tokens": 1048576,
+            "distinct_pieces": 24023,
+            "coverage": 0.9878225326538086,
+            "outside_tokens": 12769,
+            "outside_token_share": 0.012177467346191406,
+            "distinct_pieces_outside": 5292,
+            "outside_tokens_from_original_32k": 100,
+            "outside_tokens_from_appended_96k": 12669
+          },
+          "math": {
+            "eval_tokens": 1048576,
+            "distinct_pieces": 19640,
+            "coverage": 0.9947910308837891,
+            "outside_tokens": 5462,
+            "outside_token_share": 0.0052089691162109375,
+            "distinct_pieces_outside": 2034,
+            "outside_tokens_from_original_32k": 1069,
+            "outside_tokens_from_appended_96k": 4393
+          },
+          "code": {
+            "eval_tokens": 1048576,
+            "distinct_pieces": 20285,
+            "coverage": 0.9905738830566406,
+            "outside_tokens": 9884,
+            "outside_token_share": 0.009426116943359375,
+            "distinct_pieces_outside": 3194,
+            "outside_tokens_from_original_32k": 453,
+            "outside_tokens_from_appended_96k": 9431
+          }
+        },
+        "overall_block_weighted_coverage": 0.9912519454956055,
+        "overall_sampling_weighted_coverage": 0.9907747109731038
+      },
+      "domain_topN": {
+        "per_domain": {
+          "chinese": {
+            "coverage": 0.9985027313232422,
+            "outside_token_share": 0.0014972686767578125,
+            "distinct_pieces_outside": 945
+          },
+          "english": {
+            "coverage": 0.9913434982299805,
+            "outside_token_share": 0.008656501770019531,
+            "distinct_pieces_outside": 4156
+          },
+          "math": {
+            "coverage": 0.9913530349731445,
+            "outside_token_share": 0.008646965026855469,
+            "distinct_pieces_outside": 3448
+          },
+          "code": {
+            "coverage": 0.988433837890625,
+            "outside_token_share": 0.011566162109375,
+            "distinct_pieces_outside": 3791
+          }
+        },
+        "overall_block_weighted_coverage": 0.9938809076944987,
+        "overall_sampling_weighted_coverage": 0.9964712460835774
+      },
+      "id_prefix": {
+        "per_domain": {
+          "chinese": {
+            "coverage": 0.9947357177734375,
+            "outside_token_share": 0.0052642822265625,
+            "distinct_pieces_outside": 1259
+          },
+          "english": {
+            "coverage": 0.8958644866943359,
+            "outside_token_share": 0.10413551330566406,
+            "distinct_pieces_outside": 15075
+          },
+          "math": {
+            "coverage": 0.9431896209716797,
+            "outside_token_share": 0.05681037902832031,
+            "distinct_pieces_outside": 5825
+          },
+          "code": {
+            "coverage": 0.9384660720825195,
+            "outside_token_share": 0.06153392791748047,
+            "distinct_pieces_outside": 8171
+          }
+        },
+        "overall_block_weighted_coverage": 0.9597909715440538,
+        "overall_sampling_weighted_coverage": 0.9775118033091227
+      },
+      "chars_per_token_global_topN": {
+        "chinese": {
+          "tokens": 159470,
+          "chars": 204705,
+          "bytes": 553405,
+          "chars_per_token": 1.2836583683451432,
+          "bytes_per_token": 3.4702765410422023,
+          "chars_in_4096_token_window": 5257.864676741707
+        },
+        "english": {
+          "tokens": 136225,
+          "chars": 501918,
+          "bytes": 505388,
+          "chars_per_token": 3.684477885850615,
+          "bytes_per_token": 3.709950449623784,
+          "chars_in_4096_token_window": 15091.621420444118
+        },
+        "math": {
+          "tokens": 134756,
+          "chars": 369842,
+          "bytes": 371999,
+          "chars_per_token": 2.744530855768945,
+          "bytes_per_token": 2.7605375641900918,
+          "chars_in_4096_token_window": 11241.5983852296
+        },
+        "code": {
+          "tokens": 139381,
+          "chars": 451116,
+          "bytes": 451751,
+          "chars_per_token": 3.2365673944081332,
+          "bytes_per_token": 3.2411232520931836,
+          "chars_in_4096_token_window": 13256.980047495714
+        }
+      },
+      "chars_per_token_id_prefix": {
+        "chinese": {
+          "tokens": 131077,
+          "chars": 204705,
+          "bytes": 553405,
+          "chars_per_token": 1.5617156327959902,
+          "bytes_per_token": 4.221984024657263,
+          "chars_in_4096_token_window": 6396.787231932376
+        },
+        "english": {
+          "tokens": 146258,
+          "chars": 501918,
+          "bytes": 505388,
+          "chars_per_token": 3.431730230141257,
+          "bytes_per_token": 3.455455428079148,
+          "chars_in_4096_token_window": 14056.36702265859
+        },
+        "math": {
+          "tokens": 138295,
+          "chars": 369842,
+          "bytes": 371999,
+          "chars_per_token": 2.6742976969521677,
+          "bytes_per_token": 2.689894790122564,
+          "chars_in_4096_token_window": 10953.923366716079
+        },
+        "code": {
+          "tokens": 142323,
+          "chars": 451116,
+          "bytes": 451751,
+          "chars_per_token": 3.1696633713454605,
+          "bytes_per_token": 3.174125053575318,
+          "chars_in_4096_token_window": 12982.941169031006
+        }
+      },
+      "chars_per_token_domain_topN": {
+        "chinese": {
+          "tokens": 130871,
+          "chars": 204705,
+          "bytes": 553405,
+          "chars_per_token": 1.5641738811501402,
+          "bytes_per_token": 4.2286297193419475,
+          "chars_in_4096_token_window": 6406.856217190974
+        },
+        "english": {
+          "tokens": 135254,
+          "chars": 501918,
+          "bytes": 505388,
+          "chars_per_token": 3.710929066792849,
+          "bytes_per_token": 3.7365845002735596,
+          "chars_in_4096_token_window": 15199.96545758351
+        },
+        "math": {
+          "tokens": 132127,
+          "chars": 369842,
+          "bytes": 371999,
+          "chars_per_token": 2.7991402211508625,
+          "bytes_per_token": 2.815465423418378,
+          "chars_in_4096_token_window": 11465.278345833933
+        },
+        "code": {
+          "tokens": 136167,
+          "chars": 451116,
+          "bytes": 451751,
+          "chars_per_token": 3.31296129018044,
+          "bytes_per_token": 3.3176246814573283,
+          "chars_in_4096_token_window": 13569.889444579083
+        }
+      },
+      "chars_per_token_global_topN_weighted": {
+        "block_weighted": 2.3090342066205936,
+        "sampling_weighted": 1.7682084542611651
+      },
+      "chars_per_token_id_prefix_weighted": {
+        "block_weighted": 2.3740572108800526,
+        "sampling_weighted": 1.9442609994668998
+      },
+      "chars_per_token_domain_topN_weighted": {
+        "block_weighted": 2.465758623784002,
+        "sampling_weighted": 1.9917162923729512
+      }
+    },
+    {
+      "n": 65536,
+      "global_topN": {
+        "per_domain": {
+          "chinese": {
+            "eval_tokens": 1048576,
+            "distinct_pieces": 28053,
+            "coverage": 0.9992561340332031,
+            "outside_tokens": 780,
+            "outside_token_share": 0.000743865966796875,
+            "distinct_pieces_outside": 427,
+            "outside_tokens_from_original_32k": 0,
+            "outside_tokens_from_appended_96k": 780
+          },
+          "english": {
+            "eval_tokens": 1048576,
+            "distinct_pieces": 24023,
+            "coverage": 0.9945516586303711,
+            "outside_tokens": 5713,
+            "outside_token_share": 0.005448341369628906,
+            "distinct_pieces_outside": 2618,
+            "outside_tokens_from_original_32k": 0,
+            "outside_tokens_from_appended_96k": 5713
+          },
+          "math": {
+            "eval_tokens": 1048576,
+            "distinct_pieces": 19640,
+            "coverage": 0.9979019165039062,
+            "outside_tokens": 2200,
+            "outside_token_share": 0.00209808349609375,
+            "distinct_pieces_outside": 827,
+            "outside_tokens_from_original_32k": 0,
+            "outside_tokens_from_appended_96k": 2200
+          },
+          "code": {
+            "eval_tokens": 1048576,
+            "distinct_pieces": 20285,
+            "coverage": 0.9948482513427734,
+            "outside_tokens": 5402,
+            "outside_token_share": 0.0051517486572265625,
+            "distinct_pieces_outside": 1732,
+            "outside_tokens_from_original_32k": 0,
+            "outside_tokens_from_appended_96k": 5402
+          }
+        },
+        "overall_block_weighted_coverage": 0.9974529478285048,
+        "overall_sampling_weighted_coverage": 0.9983839193979899
+      },
+      "domain_topN": {
+        "per_domain": {
+          "chinese": {
+            "coverage": 0.9990262985229492,
+            "outside_token_share": 0.0009737014770507812,
+            "distinct_pieces_outside": 573
+          },
+          "english": {
+            "coverage": 0.9931020736694336,
+            "outside_token_share": 0.006897926330566406,
+            "distinct_pieces_outside": 3382
+          },
+          "math": {
+            "coverage": 0.9949569702148438,
+            "outside_token_share": 0.00504302978515625,
+            "distinct_pieces_outside": 2127
+          },
+          "code": {
+            "coverage": 0.9934701919555664,
+            "outside_token_share": 0.006529808044433594,
+            "distinct_pieces_outside": 2346
+          }
+        },
+        "overall_block_weighted_coverage": 0.9962290657891167,
+        "overall_sampling_weighted_coverage": 0.9977304935455322
+      },
+      "id_prefix": {
+        "per_domain": {
+          "chinese": {
+            "coverage": 0.9954042434692383,
+            "outside_token_share": 0.004595756530761719,
+            "distinct_pieces_outside": 837
+          },
+          "english": {
+            "coverage": 0.941197395324707,
+            "outside_token_share": 0.05880260467529297,
+            "distinct_pieces_outside": 10392
+          },
+          "math": {
+            "coverage": 0.9687833786010742,
+            "outside_token_share": 0.03121662139892578,
+            "distinct_pieces_outside": 3489
+          },
+          "code": {
+            "coverage": 0.9654989242553711,
+            "outside_token_share": 0.034501075744628906,
+            "distinct_pieces_outside": 4947
+          }
+        },
+        "overall_block_weighted_coverage": 0.9768198861016167,
+        "overall_sampling_weighted_coverage": 0.9861764907836914
+      },
+      "chars_per_token_global_topN": {
+        "chinese": {
+          "tokens": 130844,
+          "chars": 204705,
+          "bytes": 553405,
+          "chars_per_token": 1.5644966525022164,
+          "bytes_per_token": 4.229502308092079,
+          "chars_in_4096_token_window": 6408.178288649078
+        },
+        "english": {
+          "tokens": 132706,
+          "chars": 501918,
+          "bytes": 505388,
+          "chars_per_token": 3.782180157641704,
+          "bytes_per_token": 3.80832818410622,
+          "chars_in_4096_token_window": 15491.80992570042
+        },
+        "math": {
+          "tokens": 131839,
+          "chars": 369842,
+          "bytes": 371999,
+          "chars_per_token": 2.80525489422705,
+          "bytes_per_token": 2.821615758614674,
+          "chars_in_4096_token_window": 11490.324046753996
+        },
+        "code": {
+          "tokens": 132727,
+          "chars": 451116,
+          "bytes": 451751,
+          "chars_per_token": 3.3988261619715656,
+          "bytes_per_token": 3.403610418377572,
+          "chars_in_4096_token_window": 13921.591959435533
+        }
+      },
+      "chars_per_token_id_prefix": {
+        "chinese": {
+          "tokens": 131020,
+          "chars": 204705,
+          "bytes": 553405,
+          "chars_per_token": 1.5623950541901999,
+          "bytes_per_token": 4.223820790718974,
+          "chars_in_4096_token_window": 6399.570141963059
+        },
+        "english": {
+          "tokens": 139043,
+          "chars": 501918,
+          "bytes": 505388,
+          "chars_per_token": 3.609804161302619,
+          "bytes_per_token": 3.634760469782729,
+          "chars_in_4096_token_window": 14785.757844695527
+        },
+        "math": {
+          "tokens": 134827,
+          "chars": 369842,
+          "bytes": 371999,
+          "chars_per_token": 2.7430855837480626,
+          "bytes_per_token": 2.7590838630244683,
+          "chars_in_4096_token_window": 11235.678551032064
+        },
+        "code": {
+          "tokens": 136964,
+          "chars": 451116,
+          "bytes": 451751,
+          "chars_per_token": 3.2936830115942874,
+          "bytes_per_token": 3.298319266376566,
+          "chars_in_4096_token_window": 13490.925615490201
+        }
+      },
+      "chars_per_token_domain_topN": {
+        "chinese": {
+          "tokens": 130848,
+          "chars": 204705,
+          "bytes": 553405,
+          "chars_per_token": 1.5644488261188554,
+          "bytes_per_token": 4.229373012961604,
+          "chars_in_4096_token_window": 6407.982391782832
+        },
+        "english": {
+          "tokens": 132324,
+          "chars": 501918,
+          "bytes": 505388,
+          "chars_per_token": 3.793098757594994,
+          "bytes_per_token": 3.8193222695807263,
+          "chars_in_4096_token_window": 15536.532511109095
+        },
+        "math": {
+          "tokens": 131556,
+          "chars": 369842,
+          "bytes": 371999,
+          "chars_per_token": 2.811289488886862,
+          "bytes_per_token": 2.827685548359634,
+          "chars_in_4096_token_window": 11515.041746480587
+        },
+        "code": {
+          "tokens": 132017,
+          "chars": 451116,
+          "bytes": 451751,
+          "chars_per_token": 3.4171053727928977,
+          "bytes_per_token": 3.4219153593855336,
+          "chars_in_4096_token_window": 13996.463606959709
+        }
+      },
+      "chars_per_token_global_topN_weighted": {
+        "block_weighted": 2.4942587644497554,
+        "sampling_weighted": 2.0055609238633556
+      },
+      "chars_per_token_id_prefix_weighted": {
+        "block_weighted": 2.4369912854164575,
+        "sampling_weighted": 1.9756773536963974
+      },
+      "chars_per_token_domain_topN_weighted": {
+        "block_weighted": 2.5008537539366595,
+        "sampling_weighted": 2.0084610878620377
+      }
+    },
+    {
+      "n": 98304,
+      "global_topN": {
+        "per_domain": {
+          "chinese": {
+            "eval_tokens": 1048576,
+            "distinct_pieces": 28053,
+            "coverage": 0.9996376037597656,
+            "outside_tokens": 380,
+            "outside_token_share": 0.000362396240234375,
+            "distinct_pieces_outside": 161,
+            "outside_tokens_from_original_32k": 0,
+            "outside_tokens_from_appended_96k": 380
+          },
+          "english": {
+            "eval_tokens": 1048576,
+            "distinct_pieces": 24023,
+            "coverage": 0.9975900650024414,
+            "outside_tokens": 2527,
+            "outside_token_share": 0.0024099349975585938,
+            "distinct_pieces_outside": 1220,
+            "outside_tokens_from_original_32k": 0,
+            "outside_tokens_from_appended_96k": 2527
+          },
+          "math": {
+            "eval_tokens": 1048576,
+            "distinct_pieces": 19640,
+            "coverage": 0.9992742538452148,
+            "outside_tokens": 761,
+            "outside_token_share": 0.0007257461547851562,
+            "distinct_pieces_outside": 315,
+            "outside_tokens_from_original_32k": 0,
+            "outside_tokens_from_appended_96k": 761
+          },
+          "code": {
+            "eval_tokens": 1048576,
+            "distinct_pieces": 20285,
+            "coverage": 0.9984989166259766,
+            "outside_tokens": 1574,
+            "outside_token_share": 0.0015010833740234375,
+            "distinct_pieces_outside": 571,
+            "outside_tokens_from_original_32k": 0,
+            "outside_tokens_from_appended_96k": 1574
+          }
+        },
+        "overall_block_weighted_coverage": 0.9990763134426541,
+        "overall_sampling_weighted_coverage": 0.9993418057759602
+      },
+      "domain_topN": {
+        "per_domain": {
+          "chinese": {
+            "coverage": 0.9995546340942383,
+            "outside_token_share": 0.00044536590576171875,
+            "distinct_pieces_outside": 221
+          },
+          "english": {
+            "coverage": 0.997279167175293,
+            "outside_token_share": 0.0027208328247070312,
+            "distinct_pieces_outside": 1409
+          },
+          "math": {
+            "coverage": 0.9983549118041992,
+            "outside_token_share": 0.0016450881958007812,
+            "distinct_pieces_outside": 731
+          },
+          "code": {
+            "coverage": 0.9978742599487305,
+            "outside_token_share": 0.0021257400512695312,
+            "distinct_pieces_outside": 830
+          }
+        },
+        "overall_block_weighted_coverage": 0.9986617830064561,
+        "overall_sampling_weighted_coverage": 0.9991250038146973
+      },
+      "id_prefix": {
+        "per_domain": {
+          "chinese": {
+            "coverage": 0.9962091445922852,
+            "outside_token_share": 0.0037908554077148438,
+            "distinct_pieces_outside": 406
+          },
+          "english": {
+            "coverage": 0.9817657470703125,
+            "outside_token_share": 0.0182342529296875,
+            "distinct_pieces_outside": 4026
+          },
+          "math": {
+            "coverage": 0.9884738922119141,
+            "outside_token_share": 0.011526107788085938,
+            "distinct_pieces_outside": 1176
+          },
+          "code": {
+            "coverage": 0.9872589111328125,
+            "outside_token_share": 0.0127410888671875,
+            "distinct_pieces_outside": 1669
+          }
+        },
+        "overall_block_weighted_coverage": 0.9908964369032118,
+        "overall_sampling_weighted_coverage": 0.9936150709788004
+      },
+      "chars_per_token_global_topN": {
+        "chinese": {
+          "tokens": 130823,
+          "chars": 204705,
+          "bytes": 553405,
+          "chars_per_token": 1.5647477889973476,
+          "bytes_per_token": 4.230181237244215,
+          "chars_in_4096_token_window": 6409.206943733136
+        },
+        "english": {
+          "tokens": 131245,
+          "chars": 501918,
+          "bytes": 505388,
+          "chars_per_token": 3.8242828298220886,
+          "bytes_per_token": 3.8507219322640864,
+          "chars_in_4096_token_window": 15664.262470951275
+        },
+        "math": {
+          "tokens": 131082,
+          "chars": 369842,
+          "bytes": 371999,
+          "chars_per_token": 2.8214552722723183,
+          "bytes_per_token": 2.837910620832761,
+          "chars_in_4096_token_window": 11556.680795227416
+        },
+        "code": {
+          "tokens": 131180,
+          "chars": 451116,
+          "bytes": 451751,
+          "chars_per_token": 3.438908370178381,
+          "bytes_per_token": 3.44374904711084,
+          "chars_in_4096_token_window": 14085.768684250648
+        }
+      },
+      "chars_per_token_id_prefix": {
+        "chinese": {
+          "tokens": 130919,
+          "chars": 204705,
+          "bytes": 553405,
+          "chars_per_token": 1.5636003941368326,
+          "bytes_per_token": 4.227079339133358,
+          "chars_in_4096_token_window": 6404.507214384466
+        },
+        "english": {
+          "tokens": 133392,
+          "chars": 501918,
+          "bytes": 505388,
+          "chars_per_token": 3.7627293990644115,
+          "bytes_per_token": 3.788742953100636,
+          "chars_in_4096_token_window": 15412.13961856783
+        },
+        "math": {
+          "tokens": 132244,
+          "chars": 369842,
+          "bytes": 371999,
+          "chars_per_token": 2.7966637427785,
+          "bytes_per_token": 2.812974501678715,
+          "chars_in_4096_token_window": 11455.134690420737
+        },
+        "code": {
+          "tokens": 132935,
+          "chars": 451116,
+          "bytes": 451751,
+          "chars_per_token": 3.393508105465077,
+          "bytes_per_token": 3.398284876067251,
+          "chars_in_4096_token_window": 13899.809199984955
+        }
+      },
+      "chars_per_token_domain_topN": {
+        "chinese": {
+          "tokens": 130825,
+          "chars": 204705,
+          "bytes": 553405,
+          "chars_per_token": 1.564723867762278,
+          "bytes_per_token": 4.230116567934263,
+          "chars_in_4096_token_window": 6409.10896235429
+        },
+        "english": {
+          "tokens": 131249,
+          "chars": 501918,
+          "bytes": 505388,
+          "chars_per_token": 3.8241662793621285,
+          "bytes_per_token": 3.850604576034865,
+          "chars_in_4096_token_window": 15663.785080267278
+        },
+        "math": {
+          "tokens": 131081,
+          "chars": 369842,
+          "bytes": 371999,
+          "chars_per_token": 2.821476796789771,
+          "bytes_per_token": 2.8379322708859407,
+          "chars_in_4096_token_window": 11556.768959650903
+        },
+        "code": {
+          "tokens": 131254,
+          "chars": 451116,
+          "bytes": 451751,
+          "chars_per_token": 3.4369695399759244,
+          "bytes_per_token": 3.4418074877718015,
+          "chars_in_4096_token_window": 14077.827235741386
+        }
+      },
+      "chars_per_token_global_topN_weighted": {
+        "block_weighted": 2.511555696745875,
+        "sampling_weighted": 2.013948047770743
+      },
+      "chars_per_token_id_prefix_weighted": {
+        "block_weighted": 2.4886082968998773,
+        "sampling_weighted": 2.0021087328782903
+      },
+      "chars_per_token_domain_topN_weighted": {
+        "block_weighted": 2.511106047104737,
+        "sampling_weighted": 2.0137606188323605
+      }
+    },
+    {
+      "n": 128000,
+      "global_topN": {
+        "per_domain": {
+          "chinese": {
+            "eval_tokens": 1048576,
+            "distinct_pieces": 28053,
+            "coverage": 1.0,
+            "outside_tokens": 0,
+            "outside_token_share": 0.0,
+            "distinct_pieces_outside": 0,
+            "outside_tokens_from_original_32k": 0,
+            "outside_tokens_from_appended_96k": 0
+          },
+          "english": {
+            "eval_tokens": 1048576,
+            "distinct_pieces": 24023,
+            "coverage": 1.0,
+            "outside_tokens": 0,
+            "outside_token_share": 0.0,
+            "distinct_pieces_outside": 0,
+            "outside_tokens_from_original_32k": 0,
+            "outside_tokens_from_appended_96k": 0
+          },
+          "math": {
+            "eval_tokens": 1048576,
+            "distinct_pieces": 19640,
+            "coverage": 1.0,
+            "outside_tokens": 0,
+            "outside_token_share": 0.0,
+            "distinct_pieces_outside": 0,
+            "outside_tokens_from_original_32k": 0,
+            "outside_tokens_from_appended_96k": 0
+          },
+          "code": {
+            "eval_tokens": 1048576,
+            "distinct_pieces": 20285,
+            "coverage": 1.0,
+            "outside_tokens": 0,
+            "outside_token_share": 0.0,
+            "distinct_pieces_outside": 0,
+            "outside_tokens_from_original_32k": 0,
+            "outside_tokens_from_appended_96k": 0
+          }
+        },
+        "overall_block_weighted_coverage": 1.0,
+        "overall_sampling_weighted_coverage": 1.0
+      },
+      "domain_topN": {
+        "per_domain": {
+          "chinese": {
+            "coverage": 1.0,
+            "outside_token_share": 0.0,
+            "distinct_pieces_outside": 0
+          },
+          "english": {
+            "coverage": 1.0,
+            "outside_token_share": 0.0,
+            "distinct_pieces_outside": 0
+          },
+          "math": {
+            "coverage": 1.0,
+            "outside_token_share": 0.0,
+            "distinct_pieces_outside": 0
+          },
+          "code": {
+            "coverage": 1.0,
+            "outside_token_share": 0.0,
+            "distinct_pieces_outside": 0
+          }
+        },
+        "overall_block_weighted_coverage": 1.0,
+        "overall_sampling_weighted_coverage": 1.0
+      },
+      "id_prefix": {
+        "per_domain": {
+          "chinese": {
+            "coverage": 1.0,
+            "outside_token_share": 0.0,
+            "distinct_pieces_outside": 0
+          },
+          "english": {
+            "coverage": 1.0,
+            "outside_token_share": 0.0,
+            "distinct_pieces_outside": 0
+          },
+          "math": {
+            "coverage": 1.0,
+            "outside_token_share": 0.0,
+            "distinct_pieces_outside": 0
+          },
+          "code": {
+            "coverage": 1.0,
+            "outside_token_share": 0.0,
+            "distinct_pieces_outside": 0
+          }
+        },
+        "overall_block_weighted_coverage": 1.0,
+        "overall_sampling_weighted_coverage": 1.0
+      },
+      "chars_per_token_global_topN": {
+        "chinese": {
+          "tokens": 130808,
+          "chars": 204705,
+          "bytes": 553405,
+          "chars_per_token": 1.564927221576662,
+          "bytes_per_token": 4.230666320102746,
+          "chars_in_4096_token_window": 6409.941899578008
+        },
+        "english": {
+          "tokens": 131035,
+          "chars": 501918,
+          "bytes": 505388,
+          "chars_per_token": 3.830411722058992,
+          "bytes_per_token": 3.8568931964742244,
+          "chars_in_4096_token_window": 15689.366413553631
+        },
+        "math": {
+          "tokens": 131051,
+          "chars": 369842,
+          "bytes": 371999,
+          "chars_per_token": 2.822122685061541,
+          "bytes_per_token": 2.8385819261203653,
+          "chars_in_4096_token_window": 11559.414518012072
+        },
+        "code": {
+          "tokens": 131011,
+          "chars": 451116,
+          "bytes": 451751,
+          "chars_per_token": 3.443344451992581,
+          "bytes_per_token": 3.448191373243468,
+          "chars_in_4096_token_window": 14103.938875361611
+        }
+      },
+      "chars_per_token_id_prefix": {
+        "chinese": {
+          "tokens": 130808,
+          "chars": 204705,
+          "bytes": 553405,
+          "chars_per_token": 1.564927221576662,
+          "bytes_per_token": 4.230666320102746,
+          "chars_in_4096_token_window": 6409.941899578008
+        },
+        "english": {
+          "tokens": 131035,
+          "chars": 501918,
+          "bytes": 505388,
+          "chars_per_token": 3.830411722058992,
+          "bytes_per_token": 3.8568931964742244,
+          "chars_in_4096_token_window": 15689.366413553631
+        },
+        "math": {
+          "tokens": 131051,
+          "chars": 369842,
+          "bytes": 371999,
+          "chars_per_token": 2.822122685061541,
+          "bytes_per_token": 2.8385819261203653,
+          "chars_in_4096_token_window": 11559.414518012072
+        },
+        "code": {
+          "tokens": 131011,
+          "chars": 451116,
+          "bytes": 451751,
+          "chars_per_token": 3.443344451992581,
+          "bytes_per_token": 3.448191373243468,
+          "chars_in_4096_token_window": 14103.938875361611
+        }
+      },
+      "chars_per_token_domain_topN": {
+        "chinese": {
+          "tokens": 130808,
+          "chars": 204705,
+          "bytes": 553405,
+          "chars_per_token": 1.564927221576662,
+          "bytes_per_token": 4.230666320102746,
+          "chars_in_4096_token_window": 6409.941899578008
+        },
+        "english": {
+          "tokens": 131035,
+          "chars": 501918,
+          "bytes": 505388,
+          "chars_per_token": 3.830411722058992,
+          "bytes_per_token": 3.8568931964742244,
+          "chars_in_4096_token_window": 15689.366413553631
+        },
+        "math": {
+          "tokens": 131051,
+          "chars": 369842,
+          "bytes": 371999,
+          "chars_per_token": 2.822122685061541,
+          "bytes_per_token": 2.8385819261203653,
+          "chars_in_4096_token_window": 11559.414518012072
+        },
+        "code": {
+          "tokens": 131011,
+          "chars": 451116,
+          "bytes": 451751,
+          "chars_per_token": 3.443344451992581,
+          "bytes_per_token": 3.448191373243468,
+          "chars_in_4096_token_window": 14103.938875361611
+        }
+      },
+      "chars_per_token_global_topN_weighted": {
+        "block_weighted": 2.5134505424970985,
+        "sampling_weighted": 2.015018654441923
+      },
+      "chars_per_token_id_prefix_weighted": {
+        "block_weighted": 2.5134505424970985,
+        "sampling_weighted": 2.015018654441923
+      },
+      "chars_per_token_domain_topN_weighted": {
+        "block_weighted": 2.5134505424970985,
+        "sampling_weighted": 2.015018654441923
+      }
+    }
+  ],
+  "notes": [
+    "Coverage is the share of sampled tokens whose piece id is inside the kept set.",
+    "global_topN keeps one shared vocabulary (realistic for a single-vocabulary model); domain_topN gives each domain its own ordering (what that domain alone needs); id_prefix keeps ids < N, which is what a truncation migration actually does.",
+    "Characters per token come from re-encoding decoded block text with a BPE model whose vocabulary is the kept pieces plus all 256 byte tokens, so out-of-set pieces fall back to bytes instead of being dropped.",
+    "Frequencies are estimated from the fit half; coverage is reported on the held-out half, so the kept sets are not scored on their own counts."
+  ],
+  "cross_check_original_32k_tokenizer": {
+    "why": "Independent validation of the restricted-tokenizer method. The real bpe32k.json was loaded and used to encode decoded Course22 blocks, and compared with the 128k tokenizer on the same text.",
+    "method": "32 blocks per domain, seed 20261017, drawn from the same domain ranges",
+    "blocks_per_domain": 32,
+    "per_domain": {
+      "chinese": {
+        "chars": 198157,
+        "tokens_32k": 130921,
+        "tokens_128k": 130589,
+        "token_ratio_32k_over_128k": 1.003,
+        "chars_per_token_32k": 1.514,
+        "chars_per_token_128k": 1.517
+      },
+      "english": {
+        "chars": 511774,
+        "tokens_32k": 208678,
+        "tokens_128k": 131012,
+        "token_ratio_32k_over_128k": 1.593,
+        "chars_per_token_32k": 2.452,
+        "chars_per_token_128k": 3.906
+      },
+      "math": {
+        "chars": 339981,
+        "tokens_32k": 168709,
+        "tokens_128k": 130902,
+        "token_ratio_32k_over_128k": 1.289,
+        "chars_per_token_32k": 2.015,
+        "chars_per_token_128k": 2.597
+      },
+      "code": {
+        "chars": 424495,
+        "tokens_32k": 186824,
+        "tokens_128k": 130970,
+        "token_ratio_32k_over_128k": 1.426,
+        "chars_per_token_32k": 2.272,
+        "chars_per_token_128k": 3.241
+      }
+    },
+    "pieces_the_original_32k_never_learned_that_the_corpus_uses": {
+      "note": "checked directly against bpe32k vocab; False means only the donor range has it",
+      "the": true,
+      "and": true,
+      "of": true,
+      " his": false,
+      " her": false,
+      " had": false,
+      " him": false,
+      " she": false,
+      " but": false,
+      " which": false,
+      "sqrt": false,
+      " backtick": false,
+      "eturn": false
+    },
+    "agreement_with_measured_id_prefix_32000": "measured id_prefix 32000 chars/token: english 2.434 vs 3.830 baseline = 1.57x more tokens; direct bpe32k: 2.452 vs 3.906 = 1.59x. The two agree."
+  },
+  "derived_cost_projection": {
+    "kind": "arithmetic, not measurement",
+    "source": "live checkpoint /root/autodl-tmp/brain3/checkpoints/brain3.pt config and parameter counts",
+    "vocab_size_now": 128000,
+    "dim": 4096,
+    "total_params_now": 1501239809,
+    "lm_head_params_now": 524416000,
+    "embedding_params_now": 524288000,
+    "lm_head_share_of_model_now": 0.3493219383446286,
+    "both_vocab_matrices_share_now": 0.6985586138290315,
+    "non_vocab_params": 452535809,
+    "note": "the lm_head readout and its backward pass scale linearly with vocab size",
+    "by_vocab_size": {
+      "32000": {
+        "lm_head_params": 131104000,
+        "embedding_params": 131072000,
+        "vocab_matrices_params": 262176000,
+        "total_params": 714711809,
+        "total_params_vs_128k": 0.4760810396282264,
+        "saved_params": 786528000,
+        "vocab_share_of_model_at_this_size": 0.3668275753926993
+      },
+      "49152": {
+        "lm_head_params": 201375744,
+        "embedding_params": 201326592,
+        "vocab_matrices_params": 402702336,
+        "total_params": 855238145,
+        "total_params_vs_128k": 0.5696878938813166,
+        "saved_params": 646001664,
+        "vocab_share_of_model_at_this_size": 0.47086573295909295
+      },
+      "65536": {
+        "lm_head_params": 268500992,
+        "embedding_params": 268435456,
+        "vocab_matrices_params": 536936448,
+        "total_params": 989472257,
+        "total_params_vs_128k": 0.6591033964514327,
+        "saved_params": 511767552,
+        "vocab_share_of_model_at_this_size": 0.5426493205862567
+      },
+      "98304": {
+        "lm_head_params": 402751488,
+        "embedding_params": 402653184,
+        "vocab_matrices_params": 805404672,
+        "total_params": 1257940481,
+        "total_params_vs_128k": 0.8379344015916647,
+        "saved_params": 243299328,
+        "vocab_share_of_model_at_this_size": 0.6402565814240618
+      },
+      "128000": {
+        "lm_head_params": 524416000,
+        "embedding_params": 524288000,
+        "vocab_matrices_params": 1048704000,
+        "total_params": 1501239809,
+        "total_params_vs_128k": 1.0,
+        "saved_params": 0,
+        "vocab_share_of_model_at_this_size": 0.6985586138290315
+      }
+    }
+  },
+  "summary_table": [
+    {
+      "n": 4096,
+      "coverage_global_topN": {
+        "chinese": 0.6414861679077148,
+        "english": 0.7944612503051758,
+        "math": 0.8964300155639648,
+        "code": 0.8583288192749023,
+        "overall_block_weighted": 0.7633248435126411,
+        "overall_sampling_weighted": 0.693549633026123
+      },
+      "coverage_domain_topN": {
+        "chinese": 0.7828083038330078,
+        "english": 0.8849763870239258,
+        "math": 0.930628776550293,
+        "code": 0.9160785675048828
+      },
+      "coverage_id_prefix": {
+        "chinese": 0.7042999267578125,
+        "english": 0.32743263244628906,
+        "math": 0.5496950149536133,
+        "code": 0.47521114349365234
+      },
+      "outside_token_share_global_topN": {
+        "chinese": 0.35851383209228516,
+        "english": 0.20553874969482422,
+        "math": 0.10356998443603516,
+        "code": 0.14167118072509766
+      },
+      "outside_distinct_pieces_global_topN": {
+        "chinese": 25534,
+        "english": 21793,
+        "math": 16028,
+        "code": 17156
+      },
+      "outside_distinct_pieces_id_prefix": {
+        "chinese": 24056,
+        "english": 23699,
+        "math": 17083,
+        "code": 18627
+      },
+      "chars_per_token_global_topN": {
+        "chinese": 0.37581789341499416,
+        "english": 2.4078002446571203,
+        "math": 2.125247812070818,
+        "code": 2.190851298389094
+      },
+      "chars_per_token_id_prefix": {
+        "chinese": 1.170947260038897,
+        "english": 1.6724523423156252,
+        "math": 1.5357483950801838,
+        "code": 1.5640072667766853
+      },
+      "chars_per_token_domain_topN": {
+        "chinese": 0.38873918269915514,
+        "english": 2.7957800219465594,
+        "math": 2.126237481459337,
+        "code": 2.3083016087437063
+      },
+      "chars_in_4096_window_global_topN": {
+        "chinese": 1539.350091427816,
+        "english": 9862.349802115565,
+        "math": 8705.01503824207,
+        "code": 8973.72691820173
+      },
+      "chars_in_4096_window_id_prefix": {
+        "chinese": 4796.199977119322,
+        "english": 6850.364794124801,
+        "math": 6290.425426248433,
+        "code": 6406.173764717303
+      }
+    },
+    {
+      "n": 8192,
+      "coverage_global_topN": {
+        "chinese": 0.7740755081176758,
+        "english": 0.8595314025878906,
+        "math": 0.9368429183959961,
+        "code": 0.910059928894043,
+        "overall_block_weighted": 0.8499599032931857,
+        "overall_sampling_weighted": 0.8060928185780843
+      },
+      "coverage_domain_topN": {
+        "chinese": 0.8834857940673828,
+        "english": 0.9399871826171875,
+        "math": 0.9607686996459961,
+        "code": 0.9557123184204102
+      },
+      "coverage_id_prefix": {
+        "chinese": 0.8241157531738281,
+        "english": 0.40897560119628906,
+        "math": 0.6472015380859375,
+        "code": 0.5527191162109375
+      },
+      "outside_token_share_global_topN": {
+        "chinese": 0.22592449188232422,
+        "english": 0.14046859741210938,
+        "math": 0.0631570816040039,
+        "code": 0.08994007110595703
+      },
+      "outside_distinct_pieces_global_topN": {
+        "chinese": 23171,
+        "english": 20013,
+        "math": 13342,
+        "code": 14825
+      },
+      "outside_distinct_pieces_id_prefix": {
+        "chinese": 20214,
+        "english": 23384,
+        "math": 15455,
+        "code": 17598
+      },
+      "chars_per_token_global_topN": {
+        "chinese": 0.38506684424078597,
+        "english": 2.718050914919772,
+        "math": 2.3337708393805925,
+        "code": 2.4686896325279775
+      },
+      "chars_per_token_id_prefix": {
+        "chinese": 1.3197493375626173,
+        "english": 1.917803717784613,
+        "math": 1.7279348897620506,
+        "code": 1.7956223555214126
+      },
+      "chars_per_token_domain_topN": {
+        "chinese": 0.5432290422737043,
+        "english": 3.1194018719468994,
+        "math": 2.314347575780331,
+        "code": 2.667589143161256
+      },
+      "chars_in_4096_window_global_topN": {
+        "chinese": 1577.2337940102593,
+        "english": 11133.136547511385,
+        "math": 9559.125358102907,
+        "code": 10111.752734834596
+      },
+      "chars_in_4096_window_id_prefix": {
+        "chinese": 5405.69328665648,
+        "english": 7855.324028045775,
+        "math": 7077.621308465359,
+        "code": 7354.869168215706
+      }
+    },
+    {
+      "n": 12288,
+      "coverage_global_topN": {
+        "chinese": 0.8401622772216797,
+        "english": 0.8972845077514648,
+        "math": 0.9561920166015625,
+        "code": 0.9352998733520508,
+        "overall_block_weighted": 0.8934352662828233,
+        "overall_sampling_weighted": 0.8625197410583496
+      },
+      "coverage_domain_topN": {
+        "chinese": 0.9318151473999023,
+        "english": 0.9646158218383789,
+        "math": 0.9731168746948242,
+        "code": 0.9720067977905273
+      },
+      "coverage_id_prefix": {
+        "chinese": 0.8818359375,
+        "english": 0.4702920913696289,
+        "math": 0.6903715133666992,
+        "code": 0.6051740646362305
+      },
+      "outside_token_share_global_topN": {
+        "chinese": 0.1598377227783203,
+        "english": 0.10271549224853516,
+        "math": 0.0438079833984375,
+        "code": 0.06470012664794922
+      },
+      "outside_distinct_pieces_global_topN": {
+        "chinese": 20937,
+        "english": 18276,
+        "math": 11243,
+        "code": 12915
+      },
+      "outside_distinct_pieces_id_prefix": {
+        "chinese": 16620,
+        "english": 23149,
+        "math": 14340,
+        "code": 16913
+      },
+      "chars_per_token_global_topN": {
+        "chinese": 0.4388450959668827,
+        "english": 2.9086410023122258,
+        "math": 2.457046431442371,
+        "code": 2.6597252520488177
+      },
+      "chars_per_token_id_prefix": {
+        "chinese": 1.3959982814705703,
+        "english": 2.0813863800353314,
+        "math": 1.8567856855972367,
+        "code": 1.9495578969204042
+      },
+      "chars_per_token_domain_topN": {
+        "chinese": 0.7990888969563538,
+        "english": 3.346164615528207,
+        "math": 2.442587871663122,
+        "code": 2.826169488977014
+      },
+      "chars_in_4096_window_global_topN": {
+        "chinese": 1797.5095130803516,
+        "english": 11913.793545470877,
+        "math": 10064.06218318795,
+        "code": 10894.234632391957
+      },
+      "chars_in_4096_window_id_prefix": {
+        "chinese": 5718.008960903456,
+        "english": 8525.358612624717,
+        "math": 7605.394168206281,
+        "code": 7985.389145785975
+      }
+    },
+    {
+      "n": 16384,
+      "coverage_global_topN": {
+        "chinese": 0.8821344375610352,
+        "english": 0.9217519760131836,
+        "math": 0.9674758911132812,
+        "code": 0.9500913619995117,
+        "overall_block_weighted": 0.9206026924981011,
+        "overall_sampling_weighted": 0.8982107639312744
+      },
+      "coverage_domain_topN": {
+        "chinese": 0.9597196578979492,
+        "english": 0.97821044921875,
+        "math": 0.9796676635742188,
+        "code": 0.979252815246582
+      },
+      "coverage_id_prefix": {
+        "chinese": 0.9188957214355469,
+        "english": 0.506525993347168,
+        "math": 0.719639778137207,
+        "code": 0.6407756805419922
+      },
+      "outside_token_share_global_topN": {
+        "chinese": 0.11786556243896484,
+        "english": 0.0782480239868164,
+        "math": 0.03252410888671875,
+        "code": 0.04990863800048828
+      },
+      "outside_distinct_pieces_global_topN": {
+        "chinese": 18722,
+        "english": 16619,
+        "math": 9507,
+        "code": 11334
+      },
+      "outside_distinct_pieces_id_prefix": {
+        "chinese": 13247,
+        "english": 22933,
+        "math": 13406,
+        "code": 16350
+      },
+      "chars_per_token_global_topN": {
+        "chinese": 0.5045798064551115,
+        "english": 3.039919083756791,
+        "math": 2.506315903607926,
+        "code": 2.7657842139467586
+      },
+      "chars_per_token_id_prefix": {
+        "chinese": 1.4455036542739117,
+        "english": 2.180081570957612,
+        "math": 1.9256987545299287,
+        "code": 2.0542155233259716
+      },
+      "chars_per_token_domain_topN": {
+        "chinese": 1.021879773564561,
+        "english": 3.494180056250174,
+        "math": 2.5271580558535534,
+        "code": 2.9311518868905293
+      },
+      "chars_in_4096_window_global_topN": {
+        "chinese": 2066.7588872401366,
+        "english": 12451.508567067816,
+        "math": 10265.869941178065,
+        "code": 11328.652140325923
+      },
+      "chars_in_4096_window_id_prefix": {
+        "chinese": 5920.782967905942,
+        "english": 8929.614114642378,
+        "math": 7887.662098554588,
+        "code": 8414.06678354318
+      }
+    },
+    {
+      "n": 24576,
+      "coverage_global_topN": {
+        "chinese": 0.9325027465820312,
+        "english": 0.9514322280883789,
+        "math": 0.9798660278320312,
+        "code": 0.9678592681884766,
+        "overall_block_weighted": 0.9529882007175021,
+        "overall_sampling_weighted": 0.9409735202789307
+      },
+      "coverage_domain_topN": {
+        "chinese": 0.9880142211914062,
+        "english": 0.9908275604248047,
+        "math": 0.9855518341064453,
+        "code": 0.9857730865478516
+      },
+      "coverage_id_prefix": {
+        "chinese": 0.9658498764038086,
+        "english": 0.5582361221313477,
+        "math": 0.7624740600585938,
+        "code": 0.6794967651367188
+      },
+      "outside_token_share_global_topN": {
+        "chinese": 0.06749725341796875,
+        "english": 0.048567771911621094,
+        "math": 0.02013397216796875,
+        "code": 0.03214073181152344
+      },
+      "outside_distinct_pieces_global_topN": {
+        "chinese": 14470,
+        "english": 13416,
+        "math": 6881,
+        "code": 8683
+      },
+      "outside_distinct_pieces_id_prefix": {
+        "chinese": 7143,
+        "english": 22503,
+        "math": 11939,
+        "code": 15487
+      },
+      "chars_per_token_global_topN": {
+        "chinese": 0.7664155690505964,
+        "english": 3.3450495841330774,
+        "math": 2.616053871291751,
+        "code": 2.9387132918154104
+      },
+      "chars_per_token_id_prefix": {
+        "chinese": 1.517873694045068,
+        "english": 2.3199031212878953,
+        "math": 2.020895147233196,
+        "code": 2.1902237240736424
+      },
+      "chars_per_token_domain_topN": {
+        "chinese": 1.4876384407430017,
+        "english": 3.5893845559735116,
+        "math": 2.5738524065362025,
+        "code": 3.0153401913012092
+      },
+      "chars_in_4096_window_global_topN": {
+        "chinese": 3139.2381708312428,
+        "english": 13701.323096609085,
+        "math": 10715.356656811013,
+        "code": 12036.969643275921
+      },
+      "chars_in_4096_window_id_prefix": {
+        "chinese": 6217.210650808598,
+        "english": 9502.32318479522,
+        "math": 8277.586523067172,
+        "code": 8971.15637380564
+      }
+    },
+    {
+      "n": 32000,
+      "coverage_global_topN": {
+        "chinese": 0.9606857299804688,
+        "english": 0.9671716690063477,
+        "math": 0.9867887496948242,
+        "code": 0.9771013259887695,
+        "overall_block_weighted": 0.9708549711439345,
+        "overall_sampling_weighted": 0.9647694428761799
+      },
+      "coverage_domain_topN": {
+        "chinese": 0.9959077835083008,
+        "english": 0.9910011291503906,
+        "math": 0.98748779296875,
+        "code": 0.9866504669189453
+      },
+      "coverage_id_prefix": {
+        "chinese": 0.9927663803100586,
+        "english": 0.605769157409668,
+        "math": 0.7933158874511719,
+        "code": 0.7150259017944336
+      },
+      "outside_token_share_global_topN": {
+        "chinese": 0.03931427001953125,
+        "english": 0.032828330993652344,
+        "math": 0.013211250305175781,
+        "code": 0.02289867401123047
+      },
+      "outside_distinct_pieces_global_topN": {
+        "chinese": 10679,
+        "english": 10764,
+        "math": 4956,
+        "code": 6694
+      },
+      "outside_distinct_pieces_id_prefix": {
+        "chinese": 2223,
+        "english": 22135,
+        "math": 10914,
+        "code": 14810
+      },
+      "chars_per_token_global_topN": {
+        "chinese": 0.9793888418423734,
+        "english": 3.4806832130151664,
+        "math": 2.6660082897819426,
+        "code": 3.053858651502843
+      },
+      "chars_per_token_id_prefix": {
+        "chinese": 1.5592888536802736,
+        "english": 2.4339430500058192,
+        "math": 2.089644495672023,
+        "code": 2.281670906819481
+      },
+      "chars_per_token_domain_topN": {
+        "chinese": 1.5603109874614125,
+        "english": 3.704355912438927,
+        "math": 2.6104037267080744,
+        "code": 3.0478751435713805
+      },
+      "chars_in_4096_window_global_topN": {
+        "chinese": 4011.5766961863615,
+        "english": 14256.878440510121,
+        "math": 10919.969954946837,
+        "code": 12508.605036555646
+      },
+      "chars_in_4096_window_id_prefix": {
+        "chinese": 6386.847144674401,
+        "english": 9969.430732823836,
+        "math": 8559.183854272605,
+        "code": 9345.724034332594
+      }
+    },
+    {
+      "n": 32768,
+      "coverage_global_topN": {
+        "chinese": 0.9645547866821289,
+        "english": 0.967254638671875,
+        "math": 0.9871654510498047,
+        "code": 0.9772329330444336,
+        "overall_block_weighted": 0.9726967281765408,
+        "overall_sampling_weighted": 0.9677205085754395
+      },
+      "coverage_domain_topN": {
+        "chinese": 0.9964437484741211,
+        "english": 0.9910030364990234,
+        "math": 0.9876251220703125,
+        "code": 0.9867238998413086
+      },
+      "coverage_id_prefix": {
+        "chinese": 0.9929513931274414,
+        "english": 0.6924257278442383,
+        "math": 0.8219404220581055,
+        "code": 0.7735738754272461
+      },
+      "outside_token_share_global_topN": {
+        "chinese": 0.035445213317871094,
+        "english": 0.032745361328125,
+        "math": 0.012834548950195312,
+        "code": 0.022767066955566406
+      },
+      "outside_distinct_pieces_global_topN": {
+        "chinese": 9960,
+        "english": 10745,
+        "math": 4823,
+        "code": 6636
+      },
+      "outside_distinct_pieces_id_prefix": {
+        "chinese": 2144,
+        "english": 21794,
+        "math": 10615,
+        "code": 14427
+      },
+      "chars_per_token_global_topN": {
+        "chinese": 0.9812385257335142,
+        "english": 3.483799766783275,
+        "math": 2.666085163745936,
+        "code": 3.0567556579482313
+      },
+      "chars_per_token_id_prefix": {
+        "chinese": 1.5595502022718442,
+        "english": 2.6608880972072013,
+        "math": 2.201951643536297,
+        "code": 2.476074427795159
+      },
+      "chars_per_token_domain_topN": {
+        "chinese": 1.5614654685807563,
+        "english": 3.704355912438927,
+        "math": 2.6224349429199463,
+        "code": 3.0516482104081124
+      },
+      "chars_in_4096_window_global_topN": {
+        "chinese": 4019.1530014044743,
+        "english": 14269.643844744294,
+        "math": 10920.284830703355,
+        "code": 12520.471174955956
+      },
+      "chars_in_4096_window_id_prefix": {
+        "chinese": 6387.917628505474,
+        "english": 10898.997646160697,
+        "math": 9019.193931924672,
+        "code": 10142.000856248971
+      }
+    },
+    {
+      "n": 49152,
+      "coverage_global_topN": {
+        "chinese": 0.9906787872314453,
+        "english": 0.9878225326538086,
+        "math": 0.9947910308837891,
+        "code": 0.9905738830566406,
+        "overall_block_weighted": 0.9912519454956055,
+        "overall_sampling_weighted": 0.9907747109731038
+      },
+      "coverage_domain_topN": {
+        "chinese": 0.9985027313232422,
+        "english": 0.9913434982299805,
+        "math": 0.9913530349731445,
+        "code": 0.988433837890625
+      },
+      "coverage_id_prefix": {
+        "chinese": 0.9947357177734375,
+        "english": 0.8958644866943359,
+        "math": 0.9431896209716797,
+        "code": 0.9384660720825195
+      },
+      "outside_token_share_global_topN": {
+        "chinese": 0.009321212768554688,
+        "english": 0.012177467346191406,
+        "math": 0.0052089691162109375,
+        "code": 0.009426116943359375
+      },
+      "outside_distinct_pieces_global_topN": {
+        "chinese": 3710,
+        "english": 5292,
+        "math": 2034,
+        "code": 3194
+      },
+      "outside_distinct_pieces_id_prefix": {
+        "chinese": 1259,
+        "english": 15075,
+        "math": 5825,
+        "code": 8171
+      },
+      "chars_per_token_global_topN": {
+        "chinese": 1.2836583683451432,
+        "english": 3.684477885850615,
+        "math": 2.744530855768945,
+        "code": 3.2365673944081332
+      },
+      "chars_per_token_id_prefix": {
+        "chinese": 1.5617156327959902,
+        "english": 3.431730230141257,
+        "math": 2.6742976969521677,
+        "code": 3.1696633713454605
+      },
+      "chars_per_token_domain_topN": {
+        "chinese": 1.5641738811501402,
+        "english": 3.710929066792849,
+        "math": 2.7991402211508625,
+        "code": 3.31296129018044
+      },
+      "chars_in_4096_window_global_topN": {
+        "chinese": 5257.864676741707,
+        "english": 15091.621420444118,
+        "math": 11241.5983852296,
+        "code": 13256.980047495714
+      },
+      "chars_in_4096_window_id_prefix": {
+        "chinese": 6396.787231932376,
+        "english": 14056.36702265859,
+        "math": 10953.923366716079,
+        "code": 12982.941169031006
+      }
+    },
+    {
+      "n": 65536,
+      "coverage_global_topN": {
+        "chinese": 0.9992561340332031,
+        "english": 0.9945516586303711,
+        "math": 0.9979019165039062,
+        "code": 0.9948482513427734,
+        "overall_block_weighted": 0.9974529478285048,
+        "overall_sampling_weighted": 0.9983839193979899
+      },
+      "coverage_domain_topN": {
+        "chinese": 0.9990262985229492,
+        "english": 0.9931020736694336,
+        "math": 0.9949569702148438,
+        "code": 0.9934701919555664
+      },
+      "coverage_id_prefix": {
+        "chinese": 0.9954042434692383,
+        "english": 0.941197395324707,
+        "math": 0.9687833786010742,
+        "code": 0.9654989242553711
+      },
+      "outside_token_share_global_topN": {
+        "chinese": 0.000743865966796875,
+        "english": 0.005448341369628906,
+        "math": 0.00209808349609375,
+        "code": 0.0051517486572265625
+      },
+      "outside_distinct_pieces_global_topN": {
+        "chinese": 427,
+        "english": 2618,
+        "math": 827,
+        "code": 1732
+      },
+      "outside_distinct_pieces_id_prefix": {
+        "chinese": 837,
+        "english": 10392,
+        "math": 3489,
+        "code": 4947
+      },
+      "chars_per_token_global_topN": {
+        "chinese": 1.5644966525022164,
+        "english": 3.782180157641704,
+        "math": 2.80525489422705,
+        "code": 3.3988261619715656
+      },
+      "chars_per_token_id_prefix": {
+        "chinese": 1.5623950541901999,
+        "english": 3.609804161302619,
+        "math": 2.7430855837480626,
+        "code": 3.2936830115942874
+      },
+      "chars_per_token_domain_topN": {
+        "chinese": 1.5644488261188554,
+        "english": 3.793098757594994,
+        "math": 2.811289488886862,
+        "code": 3.4171053727928977
+      },
+      "chars_in_4096_window_global_topN": {
+        "chinese": 6408.178288649078,
+        "english": 15491.80992570042,
+        "math": 11490.324046753996,
+        "code": 13921.591959435533
+      },
+      "chars_in_4096_window_id_prefix": {
+        "chinese": 6399.570141963059,
+        "english": 14785.757844695527,
+        "math": 11235.678551032064,
+        "code": 13490.925615490201
+      }
+    },
+    {
+      "n": 98304,
+      "coverage_global_topN": {
+        "chinese": 0.9996376037597656,
+        "english": 0.9975900650024414,
+        "math": 0.9992742538452148,
+        "code": 0.9984989166259766,
+        "overall_block_weighted": 0.9990763134426541,
+        "overall_sampling_weighted": 0.9993418057759602
+      },
+      "coverage_domain_topN": {
+        "chinese": 0.9995546340942383,
+        "english": 0.997279167175293,
+        "math": 0.9983549118041992,
+        "code": 0.9978742599487305
+      },
+      "coverage_id_prefix": {
+        "chinese": 0.9962091445922852,
+        "english": 0.9817657470703125,
+        "math": 0.9884738922119141,
+        "code": 0.9872589111328125
+      },
+      "outside_token_share_global_topN": {
+        "chinese": 0.000362396240234375,
+        "english": 0.0024099349975585938,
+        "math": 0.0007257461547851562,
+        "code": 0.0015010833740234375
+      },
+      "outside_distinct_pieces_global_topN": {
+        "chinese": 161,
+        "english": 1220,
+        "math": 315,
+        "code": 571
+      },
+      "outside_distinct_pieces_id_prefix": {
+        "chinese": 406,
+        "english": 4026,
+        "math": 1176,
+        "code": 1669
+      },
+      "chars_per_token_global_topN": {
+        "chinese": 1.5647477889973476,
+        "english": 3.8242828298220886,
+        "math": 2.8214552722723183,
+        "code": 3.438908370178381
+      },
+      "chars_per_token_id_prefix": {
+        "chinese": 1.5636003941368326,
+        "english": 3.7627293990644115,
+        "math": 2.7966637427785,
+        "code": 3.393508105465077
+      },
+      "chars_per_token_domain_topN": {
+        "chinese": 1.564723867762278,
+        "english": 3.8241662793621285,
+        "math": 2.821476796789771,
+        "code": 3.4369695399759244
+      },
+      "chars_in_4096_window_global_topN": {
+        "chinese": 6409.206943733136,
+        "english": 15664.262470951275,
+        "math": 11556.680795227416,
+        "code": 14085.768684250648
+      },
+      "chars_in_4096_window_id_prefix": {
+        "chinese": 6404.507214384466,
+        "english": 15412.13961856783,
+        "math": 11455.134690420737,
+        "code": 13899.809199984955
+      }
+    },
+    {
+      "n": 128000,
+      "coverage_global_topN": {
+        "chinese": 1.0,
+        "english": 1.0,
+        "math": 1.0,
+        "code": 1.0,
+        "overall_block_weighted": 1.0,
+        "overall_sampling_weighted": 1.0
+      },
+      "coverage_domain_topN": {
+        "chinese": 1.0,
+        "english": 1.0,
+        "math": 1.0,
+        "code": 1.0
+      },
+      "coverage_id_prefix": {
+        "chinese": 1.0,
+        "english": 1.0,
+        "math": 1.0,
+        "code": 1.0
+      },
+      "outside_token_share_global_topN": {
+        "chinese": 0.0,
+        "english": 0.0,
+        "math": 0.0,
+        "code": 0.0
+      },
+      "outside_distinct_pieces_global_topN": {
+        "chinese": 0,
+        "english": 0,
+        "math": 0,
+        "code": 0
+      },
+      "outside_distinct_pieces_id_prefix": {
+        "chinese": 0,
+        "english": 0,
+        "math": 0,
+        "code": 0
+      },
+      "chars_per_token_global_topN": {
+        "chinese": 1.564927221576662,
+        "english": 3.830411722058992,
+        "math": 2.822122685061541,
+        "code": 3.443344451992581
+      },
+      "chars_per_token_id_prefix": {
+        "chinese": 1.564927221576662,
+        "english": 3.830411722058992,
+        "math": 2.822122685061541,
+        "code": 3.443344451992581
+      },
+      "chars_per_token_domain_topN": {
+        "chinese": 1.564927221576662,
+        "english": 3.830411722058992,
+        "math": 2.822122685061541,
+        "code": 3.443344451992581
+      },
+      "chars_in_4096_window_global_topN": {
+        "chinese": 6409.941899578008,
+        "english": 15689.366413553631,
+        "math": 11559.414518012072,
+        "code": 14103.938875361611
+      },
+      "chars_in_4096_window_id_prefix": {
+        "chinese": 6409.941899578008,
+        "english": 15689.366413553631,
+        "math": 11559.414518012072,
+        "code": 14103.938875361611
+      }
+    }
+  ],
+  "headline_findings": {
+    "appended_96k_rows_are_not_only_other_languages": {
+      "share_of_domain_tokens_with_id_ge_32000": {
+        "chinese": 0.0067596435546875,
+        "english": 0.39374256134033203,
+        "math": 0.20373964309692383,
+        "code": 0.2846698760986328
+      },
+      "example_appended_pieces_the_corpus_actually_spends_tokens_on": {
+        "english": [
+          "Ġhis",
+          "Ġher",
+          "Ġhad",
+          "Ġhim",
+          "Ġshe",
+          "Ġbut",
+          "Ġwhich"
+        ],
+        "math": [
+          "Ġ\\(",
+          "^{",
+          "\\[",
+          ")^",
+          "sqrt",
+          "boxed",
+          "Ġtimes"
+        ],
+        "code": [
+          "Ġ`",
+          "```",
+          "Ġcode",
+          "eturn",
+          "Ġeach"
+        ],
+        "chinese": [
+          "這",
+          "會",
+          "後",
+          "對",
+          "裡",
+          "們",
+          "||||"
+        ]
+      }
+    },
+    "chinese_is_the_longest_tail_domain": "Under a single shared frequency-ordered vocabulary, chinese has the lowest coverage at every N: 96.07% at 32k while english 96.72%, math 98.68%, code 97.71%.",
+    "truncating_to_the_first_32k_ids_hurts_the_non_chinese_domains": "Keeping ids < 32000 covers 99.28% of chinese tokens but only 60.58% of english, 71.50% of code and 79.33% of math tokens.",
+    "selecting_the_top_32k_by_frequency_hurts_chinese": "Global top-32k drops chinese from 1.565 to 0.979 chars/token, i.e. a 4096-token window would cover 4012 chinese characters instead of 6410.",
+    "two_truncation_routes_fail_on_different_domains": "id-prefix 32000 breaks english/math/code; frequency top-32000 starves chinese. Neither is a free 52% parameter saving.",
+    "dead_rows": "The 2048-block sample (8388608 tokens, 2.78% of the corpus) touches 65294 of the 128000 pieces; 62706 rows never appear.",
+    "chinese_alone_does_not_need_more_than_32k": "Chinese's own top-32k covers 99.59% of its held-out tokens and restores 1.560 of 1.565 chars/token; chinese's own top-24576 already restores 1.488. Chinese is not the reason to keep 128k. The constraint is the other three domains."
+  }
+}

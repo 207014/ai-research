@@ -1,0 +1,500 @@
+[
+  {
+    "path": "code/proj-ext-research/docs/00-总索引-现行唯一入口-v0.1.md",
+    "source_path": "D:/研究/00-总索引-现行唯一入口-v0.1.md",
+    "source_sha256": "0eaaecdaa4e2d9258cc362749447b2ca50f91175df8df84983fb3b333b975708",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/04-固定核心与记忆区-设计-v0.7.md",
+    "source_path": "D:/研究/04-固定核心与记忆区-设计-v0.7.md",
+    "source_sha256": "b3e53e4a5bb147c472af92565e7192e9253d9a2f32a5af15e712ca7ea7a53b68",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/04-固定核心与记忆区-设计-v0.8.md",
+    "source_path": "D:/研究/04-固定核心与记忆区-设计-v0.8.md",
+    "source_sha256": "f31d19ddafac760d874b3d56b8d182f2851c01f83c6747b04fe05e9246511da6",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/05-实现原则与最小骨架-v0.1.md",
+    "source_path": "D:/研究/05-实现原则与最小骨架-v0.1.md",
+    "source_sha256": "57761f0a6f4c93d58066cfa2e9bb753cfb62fb1ad4bb8a42eeb2143186ba93db",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/06-一个模型-代码级设计-v0.1.md",
+    "source_path": "D:/研究/06-一个模型-代码级设计-v0.1.md",
+    "source_sha256": "0c3d3f586d96c028ec50b6229ffaab2d275ee56146a631f380d1b63d9bcf7d0e",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/08-代码级设计-统一注意力替换LibCross.md",
+    "source_path": "D:/研究/08-代码级设计-统一注意力替换LibCross.md",
+    "source_sha256": "b41f07c01a2c6baf99f1e563f2e69ee30c3fccf42f17b6ff8cc7060918c54dac",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/09-代码级设计-快慢两种学习与睡眠巩固-v0.1.md",
+    "source_path": "D:/研究/09-代码级设计-快慢两种学习与睡眠巩固-v0.1.md",
+    "source_sha256": "2fccdf0f03a203603cce1ade89508819c094ee79aa9b3b9871226dc77a8d51c4",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/10-代码级设计-稀疏记忆与逆熵门-v0.1.md",
+    "source_path": "D:/研究/10-代码级设计-稀疏记忆与逆熵门-v0.1.md",
+    "source_sha256": "51731c20064b6ff844a0648bf080cb66274b44501be4e27887e3dfd1d4609fcf",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/11-接口约定-草稿纸（思维链）-v0.1.md",
+    "source_path": "D:/研究/11-接口约定-草稿纸（思维链）-v0.1.md",
+    "source_sha256": "9b33219a31514dd09374109119e3ef7bbaa814651805d484985f2e8b8752e563",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/12-代码级设计-上层终身学习与核心生长-v0.1.md",
+    "source_path": "D:/研究/12-代码级设计-上层终身学习与核心生长-v0.1.md",
+    "source_sha256": "e2eaa7d4ce51d6f93fd5b4daad438888e13f6c092defeab3fdbd82bbc266def4",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/13-代码级设计-训练系统（数据+课程+GPU）-v0.1.md",
+    "source_path": "D:/研究/13-代码级设计-训练系统（数据+课程+GPU）-v0.1.md",
+    "source_sha256": "00c9d116d3108957cfe2b03dd23e25bde4e60d284238fa9f40181a44e2d7769c",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/14-交接文档-20261201.md",
+    "source_path": "D:/研究/14-交接文档-20261201.md",
+    "source_sha256": "a62271fce226e576e17360826a165ff7cb0b8cfc3bdb43f5b3781728d2ef5837",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/15-研究报告-六问证据与方案-20261201.md",
+    "source_path": "D:/研究/15-研究报告-六问证据与方案-20261201.md",
+    "source_sha256": "7118617a8160773f1d37578262b3c353ebb8e1cd3645df01b900393b04d7dc96",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/16-代码级设计-睡眠统一规则与做梦-v0.1.md",
+    "source_path": "D:/研究/16-代码级设计-睡眠统一规则与做梦-v0.1.md",
+    "source_sha256": "b9046242e121831d0a729dd8059e58880940f8dfae4680795fb3e48cdad9f2b2",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/17-代码级设计-事件式临时记忆-v0.1.md",
+    "source_path": "D:/研究/17-代码级设计-事件式临时记忆-v0.1.md",
+    "source_sha256": "7e62383f1a3ad4992718f5dbad7f6c73e84250dfa4ec3c3d424724acd15728f2",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/18-代码级设计-体格定案-v0.1.md",
+    "source_path": "D:/研究/18-代码级设计-体格定案-v0.1.md",
+    "source_sha256": "a7d6967d2316bdee62a351573e70f796553095f3f1f61663813d70bb80834739",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/19-代码级设计-后台异步检索-草案-v0.1.md",
+    "source_path": "D:/研究/19-代码级设计-后台异步检索-草案-v0.1.md",
+    "source_sha256": "997bd98bb964948f7017d827487245a634e0a05e42333d985f29a9075a89e023",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/21-代码级设计-成长曲线实验-v0.1.md",
+    "source_path": "D:/研究/21-代码级设计-成长曲线实验-v0.1.md",
+    "source_sha256": "2497c220f4425b0e4152eb004f06f561387ab680da47931fd62549c9a1ae7e73",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/22-代码级设计-经历教会数学-v0.1.md",
+    "source_path": "D:/研究/22-代码级设计-经历教会数学-v0.1.md",
+    "source_sha256": "9ec772aefe9ad0910d62bf6ca0e58b3c023171de3d5dbce30411fe5d45cb95b0",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/23-想法备忘-三路稀疏梯度-v0.1.md",
+    "source_path": "D:/研究/23-想法备忘-三路稀疏梯度-v0.1.md",
+    "source_sha256": "9019b8e60bcba414b368a9b321477d12f0df882032358e93799c31f52b97e87f",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/24-一体成型施工图-流式稀疏学习-v0.1.md",
+    "source_path": "D:/研究/24-一体成型施工图-流式稀疏学习-v0.1.md",
+    "source_sha256": "6e3eaa3fc42a5935b47ccc200c9cdfcfe671b051d4cd2338189ef94bf54a3b4b",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/25-研究报告-学习效率与少样本规则归纳-20261202.md",
+    "source_path": "D:/研究/25-研究报告-学习效率与少样本规则归纳-20261202.md",
+    "source_sha256": "3e191865eddef3cd579def05be574768ba558dca7ef1bf32bce2e29111470de8",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/26-代码级设计-元学习组合泛化-v0.1.md",
+    "source_path": "D:/研究/26-代码级设计-元学习组合泛化-v0.1.md",
+    "source_sha256": "d9eee4c485885914473be5cb4cdbc0b66a5e40464169677df559ac1cd371547f",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/27-代码级设计-结构对齐检索-v0.1.md",
+    "source_path": "D:/研究/27-代码级设计-结构对齐检索-v0.1.md",
+    "source_sha256": "13f52c7c992c280c87ec3d017777b54d6ffbce25a4242d562d3724bb4631fcd6",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/28-学习本质整体分析-20261203.md",
+    "source_path": "D:/研究/28-学习本质整体分析-20261203.md",
+    "source_sha256": "756b3098abd6b502e07ff80980c0c598c30e7f1c34b3fa9be926633cbdd70487",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/29-研究报告-架构浓缩与学习路线-20261203.md",
+    "source_path": "D:/研究/29-研究报告-架构浓缩与学习路线-20261203.md",
+    "source_sha256": "b5957699c2c8844869ad036df1bf7bdd2ae403802bcbc5d2bffd0b442d63851a",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/30-研究报告-统一学习算法数学理论-20261203.md",
+    "source_path": "D:/研究/30-研究报告-统一学习算法数学理论-20261203.md",
+    "source_sha256": "ccfa635df58f622457cb0c50a73755ab00207a1b7a7d5779feb3edc79a0af8ad",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/31-整体重构蓝图-我们的算法×简架构-20261203.md",
+    "source_path": "D:/研究/31-整体重构蓝图-我们的算法×简架构-20261203.md",
+    "source_sha256": "488088ff1e8feae8ccebca5d2c0b0815998af3b6fb1afa1e32a1adda1417f18a",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/32-研究报告-成熟大模型组合机制与融合-20261203.md",
+    "source_path": "D:/研究/32-研究报告-成熟大模型组合机制与融合-20261203.md",
+    "source_sha256": "16621271f21ba94768b2e31b3949d282313983fbba56d9f3dbae5cb94496fd6c",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/33-研究报告-对比实验前沿与差距定位-20261203.md",
+    "source_path": "D:/研究/33-研究报告-对比实验前沿与差距定位-20261203.md",
+    "source_sha256": "179eb961eeaf7914afed20e52d30b55f6bfa23f8786beb818d6e1371aae4bcf9",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/34-P1预注册判据-20261203.md",
+    "source_path": "D:/研究/34-P1预注册判据-20261203.md",
+    "source_sha256": "cfc27a453c393cf4af795b9e96f568631576ef0fe1af74f5f6b4876d8947a964",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/35-研究报告-组合如何从数据涌现-20261203.md",
+    "source_path": "D:/研究/35-研究报告-组合如何从数据涌现-20261203.md",
+    "source_sha256": "75e4a1364eafdc267e8d09046ecf7d486faf03d5732bf927ed6e5ab5cb5897fe",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/36-研究报告-模型手术与能力结构移植-20261203.md",
+    "source_path": "D:/研究/36-研究报告-模型手术与能力结构移植-20261203.md",
+    "source_sha256": "e6b708992f580010356320ae44611b2727b688acb7c59bf2846ff6627943ef2e",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/37-算法优化发现与统一律v2-20261203.md",
+    "source_path": "D:/研究/37-算法优化发现与统一律v2-20261203.md",
+    "source_sha256": "b522f19f2fc4beae746d27252c64a610f61825cdf08e6849480a7eb1498759b9",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/38-研究报告-前沿数据效率基准-20261203.md",
+    "source_path": "D:/研究/38-研究报告-前沿数据效率基准-20261203.md",
+    "source_sha256": "87894e96a4a4092dd1b292c250ae06cc2cbf58f8619eaa4808bd75d1a829ddec",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/39-设计-先验积木仓库与质检门-v0.1.md",
+    "source_path": "D:/研究/39-设计-先验积木仓库与质检门-v0.1.md",
+    "source_sha256": "99a7999fbe4116db91e8c9e77a5d61e8a67f8f14fdf08d679e478faf5ce7b6df",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/40-推理审查-单种子结论可靠性与冻结必要性-20261204.md",
+    "source_path": "D:/研究/40-推理审查-单种子结论可靠性与冻结必要性-20261204.md",
+    "source_sha256": "6393e06931550ff71b82c850ac8d5a15b5bb4de595816c6eaf7409d4c4951cbe",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/41-连续思维持续学习的模型该是什么样-推理-v0.1.md",
+    "source_path": "D:/研究/41-连续思维持续学习的模型该是什么样-推理-v0.1.md",
+    "source_sha256": "2501abb1a109cd70950ed372be0808809f9853682cbf316c23fc9e9f7cf08a5f",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/42-经历改变后果的完整理论-推理-v0.1.md",
+    "source_path": "D:/研究/42-经历改变后果的完整理论-推理-v0.1.md",
+    "source_sha256": "8a41c453d8a801d4c7db8c117d2956c1ad321fdf00b61ae3f9d0d0b89047b510",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/43-必须同时成立的全部条件-完整理清-v0.1.md",
+    "source_path": "D:/研究/43-必须同时成立的全部条件-完整理清-v0.1.md",
+    "source_sha256": "48f967281ea700e02a295cc19898de1243640512a5bbb1541545913004868227",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/44-学会且不忘首次通过-完整实验记录-v0.1.md",
+    "source_path": "D:/研究/44-学会且不忘首次通过-完整实验记录-v0.1.md",
+    "source_sha256": "7c8c99a05f2684ccb46639de927159f53727e38651c6d3eecad730b74004132a",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/45-三层接通的全部关联与条件-完整清单-v0.1.md",
+    "source_path": "D:/研究/45-三层接通的全部关联与条件-完整清单-v0.1.md",
+    "source_sha256": "0acf9ca005610dd955d8af4a7cf1d70780edbfa9bdbdece9e1fa5440f6713620",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/46-历史错误checklist与本轮条件映射-v0.1.md",
+    "source_path": "D:/研究/46-历史错误checklist与本轮条件映射-v0.1.md",
+    "source_sha256": "f5f77fc0c8a6feb618d59dd166c253ddd95cff176d255ac22454964568db871b",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/47-完整推理-原生编译到最终结果-v0.1.md",
+    "source_path": "D:/研究/47-完整推理-原生编译到最终结果-v0.1.md",
+    "source_sha256": "8d354f6790250b1441fd5db2e1dabc88e2420a6f475093e506d4874bb70116ae",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/48-编译身体经历改变后果-全局关联与条件-v0.1.md",
+    "source_path": "D:/研究/48-编译身体经历改变后果-全局关联与条件-v0.1.md",
+    "source_sha256": "7b44aef8e09bb4c283a4de63543c763a8f1effc8f089130e4caaa196b3f6828e",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/49-项目整理-否定链与现行结论-v0.1.md",
+    "source_path": "D:/研究/49-项目整理-否定链与现行结论-v0.1.md",
+    "source_sha256": "b59ea1c193b9d89801979af3901099c01a8927cf193c68ca0292df29335f252c",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/50-自研模型缺点修复与编写-v0.1.md",
+    "source_path": "D:/研究/50-自研模型缺点修复与编写-v0.1.md",
+    "source_sha256": "3ee95932774ec1d51a1114874d286eb09076e391aec29eeed09ce3a89dbb072d",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/51-学会且不忘完整推理-全部条件与实现路径-v0.1.md",
+    "source_path": "D:/研究/51-学会且不忘完整推理-全部条件与实现路径-v0.1.md",
+    "source_sha256": "df0c96d91b1d256fddf150b3ab54d0a3b033be8d7833b80d226c4c26460fe613",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/52-保旧内生于架构-完整理论-v0.1.md",
+    "source_path": "D:/研究/52-保旧内生于架构-完整理论-v0.1.md",
+    "source_sha256": "734f6d32ae80c9ffd23b2aace23248b21d6c74e0d387d19c2cf11f555ede7c01",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/53-目的导向整理-手段账与缺口-v0.1.md",
+    "source_path": "D:/研究/53-目的导向整理-手段账与缺口-v0.1.md",
+    "source_sha256": "9e016e2942777642f6a0e0538803ac9237e17f12065f1ade7639a6f2a89d06bb",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/54-施工52与PKM化-验收-v0.1.md",
+    "source_path": "D:/研究/54-施工52与PKM化-验收-v0.1.md",
+    "source_sha256": "b712245de8c052fb02b3278b0e97145f88d5b8c8db1efcfd8b9b32dea7c09a69",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/55-模型不是软件-统一原则与省算力正路-v0.1.md",
+    "source_path": "D:/研究/55-模型不是软件-统一原则与省算力正路-v0.1.md",
+    "source_sha256": "cd025fe8929ddaf0485fe30cb30faba4edb282b366dd5466a1f286b041d0f37b",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/56-内生激活稀疏省算力-验收-v0.1.md",
+    "source_path": "D:/研究/56-内生激活稀疏省算力-验收-v0.1.md",
+    "source_sha256": "eeeb19558cb84eeb11bacb256f80b404c1ff0d4ab69b244c7a1d3685f221ad16",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/57-全网同类研究整合-取长补短-v0.1.md",
+    "source_path": "D:/研究/57-全网同类研究整合-取长补短-v0.1.md",
+    "source_sha256": "5e66b9a412e2431e6d7bb27b68e86044cfcaebc80c3ccbb6a829abe942ffe5e6",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/58-RASP权重级省算力-验收-v0.1.md",
+    "source_path": "D:/研究/58-RASP权重级省算力-验收-v0.1.md",
+    "source_sha256": "1935c80d666454c78b8c7316178bb1108d9faca4a829fe2570b7b8403d2a8fca",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/59-专家编译入稀疏结构-验收-v0.1.md",
+    "source_path": "D:/研究/59-专家编译入稀疏结构-验收-v0.1.md",
+    "source_sha256": "e9e25b1a6eeedcc3d0cd59c6ac91a271c648264a6703bcc22d1a0a8d6c55874d",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/60-活着验收-反馈与持续变强-v0.1.md",
+    "source_path": "D:/研究/60-活着验收-反馈与持续变强-v0.1.md",
+    "source_sha256": "606789c97e3cd93cc0521f8015841560ba686cf43deac993e90834d565c037ce",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/61-小梦SFT语料处理-v0.1.md",
+    "source_path": "D:/研究/61-小梦SFT语料处理-v0.1.md",
+    "source_sha256": "de699dd9eaf9f925cef5b42660919803af742027a1812f2985ff5716d8d357de",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/62-清理记录-v0.1.md",
+    "source_path": "D:/研究/62-清理记录-v0.1.md",
+    "source_sha256": "576a4fc17e06f2279b5e54287db3c22261777f54ff51a3671e9231340d852947",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/63-持续变强理论-生物CLS与完整解法-v0.1.md",
+    "source_path": "D:/研究/63-持续变强理论-生物CLS与完整解法-v0.1.md",
+    "source_sha256": "b214aa75d7918774338e0ba28c53c3141ad925d21e441442c9e4918716664588",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/64-高维联想核-验证-v0.1.md",
+    "source_path": "D:/研究/64-高维联想核-验证-v0.1.md",
+    "source_sha256": "309b343e47753d404725ae4362c61f1aa8729724a518394b56eaa5d84ed4b3b4",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/65-写律从零训练小身体-v0.1.md",
+    "source_path": "D:/研究/65-写律从零训练小身体-v0.1.md",
+    "source_sha256": "5b452586a634866dd274429e2b7c9c373c4b7046924ed1d030323910a5c249ff",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/66-全部研究的分类筛选与组合-v0.1.md",
+    "source_path": "D:/研究/66-全部研究的分类筛选与组合-v0.1.md",
+    "source_sha256": "e9cc8dd556016904c6edcc03a4d170692e8341488ae0ae98735cce30d1528ff0",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/67-统一连续算法纯推导-v0.1.md",
+    "source_path": "D:/研究/67-统一连续算法纯推导-v0.1.md",
+    "source_sha256": "b81d8da79d9fcdef05a654fbe9b649c04ceffd045e6518018653d4200e4d2fc8",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/INDEX-连续生命-20261203.md",
+    "source_path": "D:/研究/INDEX-连续生命-20261203.md",
+    "source_sha256": "3946c9bf99c311630d9bb72776b72342f4001d5a490fb125c3d96e8a69bd1802",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/docs/README.md",
+    "source_path": "D:/研究/README.md",
+    "source_sha256": "b7bb8d7ef4bfea320d5011c8080e420d360a067a27a2d03fa23684f5175227ed",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/life/README.md",
+    "source_path": "D:/研究/life/README.md",
+    "source_sha256": "8aa008a250c87f84eb531ded45df96b3d7f8d7c37a6e8f12cc2540c5dbb1e18b",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/life/checkpoints/README.md",
+    "source_path": "D:/研究/life/checkpoints/README.md",
+    "source_sha256": "1fb0d5c1d542db219271b0dae348499775e84cc5fb11f49ce0756d4c9698aa14",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/handoff/README.md",
+    "source_path": "D:/研究/handoff/README.md",
+    "source_sha256": "c60f49f59c777a6172189dec03a9e8837692339403670b65e57af322f3dc0038",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/tmp/README.md",
+    "source_path": "D:/研究/tmp/README.md",
+    "source_sha256": "e40d409886297ab48ac731062fcaf7f4bad28d709194fa34501b98b71428d45b",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/life/life/model/config.py",
+    "source_path": "D:/研究/life/life/model/config.py",
+    "source_sha256": "8e5469854a8ec702e6a16ccd795ed86f4750f10d846242b2e463b333379c6fc1",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/life/life/model/model.py",
+    "source_path": "D:/研究/life/life/model/model.py",
+    "source_sha256": "7269e8a05d18b6c093ed503e251ab2b4befaf29d9112701233bf2b20c64363c3",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/life/life/model/memory.py",
+    "source_path": "D:/研究/life/life/model/memory.py",
+    "source_sha256": "0844cee677c607812fc11b8664d594d06bf5514e2d4c8e8a71c31f28c3b7e6aa",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/life/life/model/gdn.py",
+    "source_path": "D:/研究/life/life/model/gdn.py",
+    "source_sha256": "00a85a143d0a8b7e94f962eb5240f2b1064c3c8ec30cd0c24c07e27bfbf73ad2",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/life/life/run/life.py",
+    "source_path": "D:/研究/life/life/run/life.py",
+    "source_sha256": "dc366a42370a9f1c478d3a017345bcd6131e278c27dd4696b0e842d41560a7b5",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/life/life/run/sleep.py",
+    "source_path": "D:/研究/life/life/run/sleep.py",
+    "source_sha256": "0c278c352fd035ffe8376dfd16434950ef46be085e69b9eadaa101cbdb45c27c",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/life/life/train/train.py",
+    "source_path": "D:/研究/life/life/train/train.py",
+    "source_sha256": "4c7cd567cbde022a2a8f9f112a1c5df7c93b2807efdef1b9ac7945fdb33d74ab",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/life/life/train/writelaw/solvers.py",
+    "source_path": "D:/研究/life/life/train/writelaw/solvers.py",
+    "source_sha256": "432142ff52f34cb030878f74eb0e4a105011c7c9f037f2f1be7c3448ceadd20c",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/life/life/train/writelaw/driver.py",
+    "source_path": "D:/研究/life/life/train/writelaw/driver.py",
+    "source_sha256": "247f147c864373d30baa0c3ac8bf611b86f3514f968d358ad01f57a4bbb74f95",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/life/life/core/model.py",
+    "source_path": "D:/研究/life/life/core/model.py",
+    "source_sha256": "448dee411ec6e6edfc576d5446043b50121b9cf178e46394316b36bbd8020ebb",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/life/life/core/life.py",
+    "source_path": "D:/研究/life/life/core/life.py",
+    "source_sha256": "f5dcb29512f966eb3c8dbe54b903325f07f71adf86bc53483c597339a9f04fbf",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/life/life/compile/compile_35b.py",
+    "source_path": "D:/研究/life/life/compile/compile_35b.py",
+    "source_sha256": "46b49ef3f5b406075c3d59537aa960d22faff7b8acd9200ba0b86d2dd6fadbd1",
+    "copied_at": "2026-12-18"
+  },
+  {
+    "path": "code/proj-ext-research/life/life/gpu/kernels_resident.cl",
+    "source_path": "D:/研究/life/life/gpu/kernels_resident.cl",
+    "source_sha256": "a25799404a8d299126299f4225411437708781806c3b69590fb0d4ba8da4f1bf",
+    "copied_at": "2026-12-18"
+  }
+]

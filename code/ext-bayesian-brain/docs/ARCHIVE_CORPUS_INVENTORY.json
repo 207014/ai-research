@@ -1,0 +1,421 @@
+{
+  "archive": "delivery\\2026-10-26\\brain3_final_20261026_v2.tar.gz",
+  "nested_member": "./corpus/brain3_training_corpus_20261026.tar.gz",
+  "checkpoint_written": false,
+  "old_code_written": false,
+  "elapsed_seconds": 160.2,
+  "extracted_bytes": 130702371,
+  "members": [
+    {
+      "path": ".",
+      "bytes": 0,
+      "regular_file": false
+    },
+    {
+      "path": "./data",
+      "bytes": 0,
+      "regular_file": false
+    },
+    {
+      "path": "./data/extra",
+      "bytes": 0,
+      "regular_file": false
+    },
+    {
+      "path": "./data/extra/teacher_correction_rows.jsonl",
+      "bytes": 978139,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/memory_recall_train.jsonl",
+      "bytes": 883333,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/memory_recall_test.jsonl",
+      "bytes": 28418,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/dpo_prompts_rows.jsonl",
+      "bytes": 509201,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/dpo_chosen.jsonl",
+      "bytes": 261532,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/recall_train.jsonl",
+      "bytes": 3917576,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/infinite_shape_train.jsonl",
+      "bytes": 30207593,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/infinite_mix_train.jsonl",
+      "bytes": 59530184,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/preference_pairs.jsonl",
+      "bytes": 822709,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/rejection_pool.jsonl",
+      "bytes": 383981,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/distance_shape_train.jsonl",
+      "bytes": 33268534,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/distance_mix_train.jsonl",
+      "bytes": 62591125,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/rebalanced_train.jsonl",
+      "bytes": 16867939,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/focus_train.jsonl",
+      "bytes": 12621930,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/entity_varied_train.jsonl",
+      "bytes": 7441468,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/focus_gentle_train.jsonl",
+      "bytes": 9667065,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/complete_train.jsonl",
+      "bytes": 18807312,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/complete_span_train.jsonl",
+      "bytes": 21684682,
+      "regular_file": true,
+      "extracted_to": "D:\\贝叶斯大脑\\observations\\unified_recovered_assets\\corpus\\data\\extra\\complete_span_train.jsonl",
+      "sha256": "5ae3a26bd17346336637db30dba2efe47fe5bc2c4fc69b0c0c78733950c8ff35"
+    },
+    {
+      "path": "./data/extra/distance_shape_span_train.jsonl",
+      "bytes": 38598841,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/memory_correction_train.jsonl",
+      "bytes": 10901425,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/memory_all_train.jsonl",
+      "bytes": 24103711,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/memory_format2.db",
+      "bytes": 11190272,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/memory_counterfactual_train.jsonl",
+      "bytes": 21071319,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/memory_counterfactual_span_train.jsonl",
+      "bytes": 21157096,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/memory_format3_train.jsonl",
+      "bytes": 13202286,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/memory_all_train_v3.jsonl",
+      "bytes": 24103711,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/memory_format3.db",
+      "bytes": 11210752,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/memory_value_train.jsonl",
+      "bytes": 12092950,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/memory_value_synthetic.jsonl",
+      "bytes": 5989751,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/memory_value_all_train.jsonl",
+      "bytes": 18082701,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/memory_clause_train.jsonl",
+      "bytes": 505797,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/memory_select_train.jsonl",
+      "bytes": 5412185,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/memory_select_all_train.jsonl",
+      "bytes": 24000683,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/memory_real_select_train.jsonl",
+      "bytes": 27487255,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/memory_select_all2_train.jsonl",
+      "bytes": 51487938,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/memory_clause_select_train.jsonl",
+      "bytes": 38694304,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/memory_clause_all_train.jsonl",
+      "bytes": 94893743,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/memory_bridge_train.jsonl",
+      "bytes": 3796067,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/memory_task_sft_train.jsonl",
+      "bytes": 162001,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/memory_working_train.jsonl",
+      "bytes": 7669190,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/memory_short_working_train.jsonl",
+      "bytes": 2714511,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/memory_loop_train.jsonl",
+      "bytes": 4394716,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/unified_stream_train.jsonl",
+      "bytes": 6109994,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/long_stream_train.jsonl",
+      "bytes": 4289850,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/probe_stream_train.jsonl",
+      "bytes": 11427782,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/natural_shape_train.jsonl",
+      "bytes": 21943061,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/hard_probe_train.jsonl",
+      "bytes": 15247083,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/entity_shape_train.jsonl",
+      "bytes": 7379530,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/mixed_shape_train.jsonl",
+      "bytes": 29322591,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/dialogue_memory.db",
+      "bytes": 2744320,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/memory_recall_train_aligned.jsonl",
+      "bytes": 274073,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/distilled_pool_v3.jsonl",
+      "bytes": 12873564,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/distilled_wave2_train.jsonl",
+      "bytes": 1388079,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/distilled_wave3_batch.jsonl",
+      "bytes": 3100133,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/distilled_pool_v4_batch.jsonl",
+      "bytes": 4170313,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/memory_format_train.jsonl",
+      "bytes": 3665673,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/memory_format.db",
+      "bytes": 1798144,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/memory_format_train2.jsonl",
+      "bytes": 13202286,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/distilled_wave5_batch.jsonl",
+      "bytes": 878486,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/wave5_sessions_train.jsonl",
+      "bytes": 725167,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/distilled_wave4_batch.jsonl",
+      "bytes": 6037942,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/probe_anti_flavor.jsonl",
+      "bytes": 7595,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/distilled_wave6_batch.jsonl",
+      "bytes": 2869915,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/teacher_demos_v2.jsonl",
+      "bytes": 491263,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/distilled_pool_v3_batch.jsonl",
+      "bytes": 12873564,
+      "regular_file": true
+    },
+    {
+      "path": "./data/extra/heldout_memory.db",
+      "bytes": 196608,
+      "regular_file": true
+    },
+    {
+      "path": "./reasoning_data",
+      "bytes": 0,
+      "regular_file": false
+    },
+    {
+      "path": "./reasoning_data/train_with_cot.jsonl",
+      "bytes": 98837514,
+      "regular_file": true,
+      "extracted_to": "D:\\贝叶斯大脑\\observations\\unified_recovered_assets\\corpus\\reasoning_data\\train_with_cot.jsonl",
+      "sha256": "fc39ff128e9e1ac1229e3c997d511fd695940b915973a91d2fd89ff736d8d155"
+    },
+    {
+      "path": "./replay",
+      "bytes": 0,
+      "regular_file": false
+    },
+    {
+      "path": "./replay/train_blocks.npy",
+      "bytes": 20237713536,
+      "regular_file": true
+    },
+    {
+      "path": "./tokenizer",
+      "bytes": 0,
+      "regular_file": false
+    },
+    {
+      "path": "./tokenizer/tokenizer_128k.json",
+      "bytes": 10180175,
+      "regular_file": true,
+      "extracted_to": "D:\\贝叶斯大脑\\observations\\unified_recovered_assets\\corpus\\tokenizer\\tokenizer_128k.json",
+      "sha256": "e2a9ac67158c020a30e07fd889f37255f1238366a7acd88aa4c34cf04aa3da7d"
+    },
+    {
+      "path": "./tools",
+      "bytes": 0,
+      "regular_file": false
+    },
+    {
+      "path": "./tools/build_credit_spans.py",
+      "bytes": 5435,
+      "regular_file": true
+    },
+    {
+      "path": "./UNIFIED_TRAINING_PLAN.md",
+      "bytes": 6205,
+      "regular_file": true
+    },
+    {
+      "path": "./README.md",
+      "bytes": 1069,
+      "regular_file": true
+    },
+    {
+      "path": "./MANIFEST.json",
+      "bytes": 11784,
+      "regular_file": true
+    },
+    {
+      "path": "./SHA256SUMS",
+      "bytes": 7572,
+      "regular_file": true
+    }
+  ]
+}

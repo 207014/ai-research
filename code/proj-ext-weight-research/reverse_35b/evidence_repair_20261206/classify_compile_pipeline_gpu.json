@@ -1,0 +1,26 @@
+{
+  "device": "privateuseone:0",
+  "layer": 39,
+  "hub_experts": [
+    7,
+    63,
+    49,
+    76,
+    222,
+    189,
+    168,
+    148,
+    8,
+    9,
+    10,
+    11,
+    3,
+    4,
+    2,
+    0
+  ],
+  "heldout_downstream_rel_l2_mean": 0.39075547456741333,
+  "heldout_downstream_rel_l2_max": 0.39075547456741333,
+  "n_eval": 1,
+  "interpretation": "枢纽专家life形状编译下游误差~1%=分类编译管线对得上软件;大=输入基投影损失(容量墙)"
+}

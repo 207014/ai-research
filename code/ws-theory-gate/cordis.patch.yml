@@ -1,0 +1,3 @@
+- insert:
+    - id: theory-gate-3
+      name: '@local/dsh-theory-gate-3'

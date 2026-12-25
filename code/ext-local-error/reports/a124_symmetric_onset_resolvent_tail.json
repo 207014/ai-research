@@ -1,0 +1,24 @@
+{
+  "gate": "A124_D4_symmetric_zero_state_affine_spatial_onset_resolvent_tail",
+  "scope": "strict g_C-g_R infinite-horizon contrast; no mixed response, morphology, division, training, or scan",
+  "checkpoint_step": 225,
+  "checkpoint_time_decimal": "2.25000000",
+  "identities": {
+    "rho_is_one": true,
+    "centre_output_is_material_resource_rate": true,
+    "arm_output_is_material_resource_rate": true,
+    "normalized_traces_equal_one": true
+  },
+  "finite_contrast_centre_decimal": "0.688734512903857346",
+  "finite_contrast_radius_decimal": "0.515018969214877750",
+  "finite_contrast_lower_decimal": "0.173715543688979595",
+  "future_state_centre_decimal": "-0.063383920093957433",
+  "future_state_radius_decimal": "0.135199998623647998",
+  "future_mechanical_bracket_bound_decimal": "0.056462299324589726",
+  "future_maintenance_bracket_bound_decimal": "0.148315388325599508",
+  "future_bracket_lower_decimal": "-0.403361606367794667",
+  "future_tail_lower_decimal": "-0.042514000529193517",
+  "full_infinite_contrast_lower_decimal": "0.131201543159786077",
+  "g_C_minus_g_R_strictly_positive_proved": true,
+  "status": "pass"
+}

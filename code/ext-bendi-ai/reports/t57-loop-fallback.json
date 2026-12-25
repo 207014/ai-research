@@ -1,0 +1,69 @@
+{
+  "rows": [
+    {
+      "id": "gap-metrics",
+      "pass": true,
+      "verdict": "VERIFIED",
+      "rounds": 2,
+      "hint_used": 2,
+      "persisted": [
+        31
+      ],
+      "msg": ""
+    },
+    {
+      "id": "gap-kvstore",
+      "pass": true,
+      "verdict": "VERIFIED",
+      "rounds": 1,
+      "hint_used": 1,
+      "persisted": [
+        32
+      ],
+      "msg": ""
+    },
+    {
+      "id": "gap-pager",
+      "pass": false,
+      "verdict": "FAILED",
+      "rounds": 4,
+      "hint_used": 4,
+      "persisted": [],
+      "msg": "AttributeError: '_DB' object has no attribute 'query'"
+    },
+    {
+      "id": "gap-duration",
+      "pass": false,
+      "verdict": "UNRESOLVED",
+      "rounds": 4,
+      "hint_used": 4,
+      "persisted": [],
+      "msg": "NameError: name '__NOT_CODE__' is not defined"
+    },
+    {
+      "id": "gap-sign",
+      "pass": true,
+      "verdict": "VERIFIED",
+      "rounds": 4,
+      "hint_used": 4,
+      "persisted": [
+        33
+      ],
+      "msg": ""
+    },
+    {
+      "id": "gap-retry-policy",
+      "pass": true,
+      "verdict": "VERIFIED",
+      "rounds": 1,
+      "hint_used": 1,
+      "persisted": [
+        34
+      ],
+      "msg": ""
+    }
+  ],
+  "pass_rate": 0.6666666666666666,
+  "gate": "思考回退gate：4/6 新高；sign 回退轮翻回（FAILED→VERIFIED）；pager沉默转有码错；duration回退仍沉默（思考救不了不收敛类）",
+  "verdict": "GATE-PASS"
+}

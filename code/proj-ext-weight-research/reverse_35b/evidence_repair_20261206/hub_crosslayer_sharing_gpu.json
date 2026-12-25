@@ -1,0 +1,42 @@
+{
+  "device": "privateuseone:0",
+  "interpretation": "跨层cos~1.0=权重真共享(枢纽可压缩,40层塌成少数);cos~0=各层独立权重,枢纽仅选择频率高非权重共享",
+  "records": [
+    {
+      "expert": 128,
+      "cross_layer_cos_mean": 0.0006226055306623762,
+      "cross_layer_cos_max": 0.008442623540759087,
+      "cross_layer_cos_min": -0.003318880684673786
+    },
+    {
+      "expert": 176,
+      "cross_layer_cos_mean": 0.0007349162236457629,
+      "cross_layer_cos_max": 0.0068825059570372105,
+      "cross_layer_cos_min": -0.002673104638233781
+    },
+    {
+      "expert": 235,
+      "cross_layer_cos_mean": 0.0006262257438239571,
+      "cross_layer_cos_max": 0.008310270495712757,
+      "cross_layer_cos_min": -0.003287035971879959
+    },
+    {
+      "expert": 222,
+      "cross_layer_cos_mean": 0.0008236275983676932,
+      "cross_layer_cos_max": 0.007906054146587849,
+      "cross_layer_cos_min": -0.0027059600688517094
+    },
+    {
+      "expert": 0,
+      "cross_layer_cos_mean": 0.0006274268396891668,
+      "cross_layer_cos_max": 0.00945797935128212,
+      "cross_layer_cos_min": -0.002972037997096777
+    },
+    {
+      "expert": 64,
+      "cross_layer_cos_mean": 0.000678878844799923,
+      "cross_layer_cos_max": 0.006347931921482086,
+      "cross_layer_cos_min": -0.003273091046139598
+    }
+  ]
+}

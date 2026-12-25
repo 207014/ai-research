@@ -1,0 +1,12 @@
+{
+  "life_s1_parameters": 170398444,
+  "life_s1_by_group": {
+    "blocks": 36180716,
+    "mem_values": 134217728
+  },
+  "life_s1_gdn_state_entries": 163840,
+  "source_moe_coefficients": 32212254720,
+  "source_gdn_state_entries": 15728640,
+  "ratio_source_moe_to_life_params": 189.04077973857554,
+  "note": "Parameter count only, no forward pass. life S1 is 8 blocks d512; the source has 40 layers with 256 routed experts each. The ratio is the size multiple a lossless life would need."
+}

@@ -1,0 +1,329 @@
+{
+  "device": "privateuseone:0",
+  "fire_channels_mean_median": 764.0,
+  "joint_input_rank99_mean_median": 1203.125,
+  "joint_input_rank99_max": 1887,
+  "budget_note": "life d512;FFN1536通道=24块64通道砖;PKM每token64砖。联合输入秩<=512则单输入函数life装得下",
+  "layers": [
+    {
+      "layer": 0,
+      "positions": 4,
+      "fire_channels_mean": 159.0,
+      "fire_channels_max": 325,
+      "joint_input_rank99_mean": 304.25,
+      "joint_input_rank99_max": 615
+    },
+    {
+      "layer": 1,
+      "positions": 4,
+      "fire_channels_mean": 749.75,
+      "fire_channels_max": 1889,
+      "joint_input_rank99_mean": 971.25,
+      "joint_input_rank99_max": 1831
+    },
+    {
+      "layer": 2,
+      "positions": 4,
+      "fire_channels_mean": 629.25,
+      "fire_channels_max": 1069,
+      "joint_input_rank99_mean": 1006.75,
+      "joint_input_rank99_max": 1560
+    },
+    {
+      "layer": 3,
+      "positions": 4,
+      "fire_channels_mean": 1052.0,
+      "fire_channels_max": 1222,
+      "joint_input_rank99_mean": 1546.5,
+      "joint_input_rank99_max": 1664
+    },
+    {
+      "layer": 4,
+      "positions": 4,
+      "fire_channels_mean": 149.25,
+      "fire_channels_max": 212,
+      "joint_input_rank99_mean": 288.75,
+      "joint_input_rank99_max": 409
+    },
+    {
+      "layer": 5,
+      "positions": 4,
+      "fire_channels_mean": 422.5,
+      "fire_channels_max": 988,
+      "joint_input_rank99_mean": 704.5,
+      "joint_input_rank99_max": 1512
+    },
+    {
+      "layer": 6,
+      "positions": 4,
+      "fire_channels_mean": 316.0,
+      "fire_channels_max": 647,
+      "joint_input_rank99_mean": 578.25,
+      "joint_input_rank99_max": 1139
+    },
+    {
+      "layer": 7,
+      "positions": 4,
+      "fire_channels_mean": 487.0,
+      "fire_channels_max": 939,
+      "joint_input_rank99_mean": 777.5,
+      "joint_input_rank99_max": 1480
+    },
+    {
+      "layer": 8,
+      "positions": 4,
+      "fire_channels_mean": 905.25,
+      "fire_channels_max": 1393,
+      "joint_input_rank99_mean": 1373.25,
+      "joint_input_rank99_max": 1745
+    },
+    {
+      "layer": 9,
+      "positions": 4,
+      "fire_channels_mean": 307.5,
+      "fire_channels_max": 521,
+      "joint_input_rank99_mean": 568.75,
+      "joint_input_rank99_max": 954
+    },
+    {
+      "layer": 10,
+      "positions": 4,
+      "fire_channels_mean": 864.25,
+      "fire_channels_max": 1143,
+      "joint_input_rank99_mean": 1309.25,
+      "joint_input_rank99_max": 1628
+    },
+    {
+      "layer": 11,
+      "positions": 4,
+      "fire_channels_mean": 717.25,
+      "fire_channels_max": 1278,
+      "joint_input_rank99_mean": 1097.0,
+      "joint_input_rank99_max": 1695
+    },
+    {
+      "layer": 12,
+      "positions": 4,
+      "fire_channels_mean": 876.5,
+      "fire_channels_max": 1458,
+      "joint_input_rank99_mean": 1199.25,
+      "joint_input_rank99_max": 1760
+    },
+    {
+      "layer": 13,
+      "positions": 4,
+      "fire_channels_mean": 929.25,
+      "fire_channels_max": 1451,
+      "joint_input_rank99_mean": 1285.75,
+      "joint_input_rank99_max": 1759
+    },
+    {
+      "layer": 14,
+      "positions": 4,
+      "fire_channels_mean": 145.25,
+      "fire_channels_max": 256,
+      "joint_input_rank99_mean": 279.5,
+      "joint_input_rank99_max": 491
+    },
+    {
+      "layer": 15,
+      "positions": 4,
+      "fire_channels_mean": 220.5,
+      "fire_channels_max": 490,
+      "joint_input_rank99_mean": 416.5,
+      "joint_input_rank99_max": 906
+    },
+    {
+      "layer": 16,
+      "positions": 4,
+      "fire_channels_mean": 1038.75,
+      "fire_channels_max": 1439,
+      "joint_input_rank99_mean": 1470.75,
+      "joint_input_rank99_max": 1764
+    },
+    {
+      "layer": 17,
+      "positions": 4,
+      "fire_channels_mean": 1107.5,
+      "fire_channels_max": 1577,
+      "joint_input_rank99_mean": 1522.75,
+      "joint_input_rank99_max": 1805
+    },
+    {
+      "layer": 18,
+      "positions": 4,
+      "fire_channels_mean": 1241.25,
+      "fire_channels_max": 1885,
+      "joint_input_rank99_mean": 1536.5,
+      "joint_input_rank99_max": 1858
+    },
+    {
+      "layer": 19,
+      "positions": 4,
+      "fire_channels_mean": 1092.0,
+      "fire_channels_max": 1824,
+      "joint_input_rank99_mean": 1299.5,
+      "joint_input_rank99_max": 1846
+    },
+    {
+      "layer": 20,
+      "positions": 4,
+      "fire_channels_mean": 873.75,
+      "fire_channels_max": 1570,
+      "joint_input_rank99_mean": 1282.25,
+      "joint_input_rank99_max": 1807
+    },
+    {
+      "layer": 21,
+      "positions": 4,
+      "fire_channels_mean": 758.75,
+      "fire_channels_max": 1123,
+      "joint_input_rank99_mean": 1226.75,
+      "joint_input_rank99_max": 1630
+    },
+    {
+      "layer": 22,
+      "positions": 4,
+      "fire_channels_mean": 575.5,
+      "fire_channels_max": 761,
+      "joint_input_rank99_mean": 996.0,
+      "joint_input_rank99_max": 1278
+    },
+    {
+      "layer": 23,
+      "positions": 4,
+      "fire_channels_mean": 589.25,
+      "fire_channels_max": 895,
+      "joint_input_rank99_mean": 1006.75,
+      "joint_input_rank99_max": 1443
+    },
+    {
+      "layer": 24,
+      "positions": 4,
+      "fire_channels_mean": 751.25,
+      "fire_channels_max": 1142,
+      "joint_input_rank99_mean": 1157.25,
+      "joint_input_rank99_max": 1632
+    },
+    {
+      "layer": 25,
+      "positions": 4,
+      "fire_channels_mean": 963.25,
+      "fire_channels_max": 1892,
+      "joint_input_rank99_mean": 1310.0,
+      "joint_input_rank99_max": 1869
+    },
+    {
+      "layer": 26,
+      "positions": 4,
+      "fire_channels_mean": 658.75,
+      "fire_channels_max": 817,
+      "joint_input_rank99_mean": 1143.25,
+      "joint_input_rank99_max": 1354
+    },
+    {
+      "layer": 27,
+      "positions": 4,
+      "fire_channels_mean": 877.0,
+      "fire_channels_max": 1616,
+      "joint_input_rank99_mean": 1286.0,
+      "joint_input_rank99_max": 1818
+    },
+    {
+      "layer": 28,
+      "positions": 4,
+      "fire_channels_mean": 631.75,
+      "fire_channels_max": 962,
+      "joint_input_rank99_mean": 1065.0,
+      "joint_input_rank99_max": 1518
+    },
+    {
+      "layer": 29,
+      "positions": 4,
+      "fire_channels_mean": 743.5,
+      "fire_channels_max": 1379,
+      "joint_input_rank99_mean": 1135.25,
+      "joint_input_rank99_max": 1744
+    },
+    {
+      "layer": 30,
+      "positions": 4,
+      "fire_channels_mean": 919.25,
+      "fire_channels_max": 1362,
+      "joint_input_rank99_mean": 1425.25,
+      "joint_input_rank99_max": 1755
+    },
+    {
+      "layer": 31,
+      "positions": 4,
+      "fire_channels_mean": 629.25,
+      "fire_channels_max": 834,
+      "joint_input_rank99_mean": 1087.25,
+      "joint_input_rank99_max": 1389
+    },
+    {
+      "layer": 32,
+      "positions": 4,
+      "fire_channels_mean": 876.25,
+      "fire_channels_max": 1400,
+      "joint_input_rank99_mean": 1264.5,
+      "joint_input_rank99_max": 1758
+    },
+    {
+      "layer": 33,
+      "positions": 4,
+      "fire_channels_mean": 990.75,
+      "fire_channels_max": 1680,
+      "joint_input_rank99_mean": 1414.5,
+      "joint_input_rank99_max": 1833
+    },
+    {
+      "layer": 34,
+      "positions": 4,
+      "fire_channels_mean": 769.25,
+      "fire_channels_max": 1337,
+      "joint_input_rank99_mean": 1207.0,
+      "joint_input_rank99_max": 1734
+    },
+    {
+      "layer": 35,
+      "positions": 4,
+      "fire_channels_mean": 458.25,
+      "fire_channels_max": 692,
+      "joint_input_rank99_mean": 825.25,
+      "joint_input_rank99_max": 1218
+    },
+    {
+      "layer": 36,
+      "positions": 4,
+      "fire_channels_mean": 1269.0,
+      "fire_channels_max": 2129,
+      "joint_input_rank99_mean": 1316.75,
+      "joint_input_rank99_max": 1887
+    },
+    {
+      "layer": 37,
+      "positions": 4,
+      "fire_channels_mean": 1316.0,
+      "fire_channels_max": 1586,
+      "joint_input_rank99_mean": 1686.0,
+      "joint_input_rank99_max": 1802
+    },
+    {
+      "layer": 38,
+      "positions": 4,
+      "fire_channels_mean": 1093.5,
+      "fire_channels_max": 1992,
+      "joint_input_rank99_mean": 1427.5,
+      "joint_input_rank99_max": 1854
+    },
+    {
+      "layer": 39,
+      "positions": 1,
+      "fire_channels_mean": 1463.0,
+      "fire_channels_max": 1463,
+      "joint_input_rank99_mean": 1746.0,
+      "joint_input_rank99_max": 1746
+    }
+  ]
+}

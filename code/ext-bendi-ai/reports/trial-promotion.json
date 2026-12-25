@@ -1,0 +1,67 @@
+{
+  "date": "2026-10-03",
+  "what": "试用→反馈→晋升完整闭环生产首转（死锁修复的验收）",
+  "schema": {
+    "id": 1,
+    "title": "避免类型检查陷阱与自引用结构错误",
+    "from": "生产归纳（4条lesson），此前状态candidate"
+  },
+  "mechanism": "试用位注入（[trial]前缀，独立配额）→ solve终局feedback（trials+1，outcome照实记）→ govern.promote达线自动晋升（conf≥0.7且success≥3）",
+  "rounds": [
+    {
+      "trial": 1,
+      "verdict": "VERIFIED",
+      "rounds": 1,
+      "trial_ids": [
+        1
+      ],
+      "hints": 1
+    },
+    {
+      "trial": 2,
+      "verdict": "VERIFIED",
+      "rounds": 1,
+      "trial_ids": [
+        1
+      ],
+      "hints": 1
+    },
+    {
+      "trial": 3,
+      "verdict": "VERIFIED",
+      "rounds": 1,
+      "trial_ids": [
+        1
+      ],
+      "hints": 1
+    }
+  ],
+  "l2_transitions": [
+    {
+      "after": "trial1",
+      "trials": 1,
+      "success": 1,
+      "fail": 0,
+      "confidence": 0.667,
+      "status": "candidate"
+    },
+    {
+      "after": "trial2",
+      "trials": 2,
+      "success": 2,
+      "fail": 0,
+      "confidence": 0.75,
+      "status": "candidate"
+    },
+    {
+      "after": "trial3",
+      "trials": 3,
+      "success": 3,
+      "fail": 0,
+      "confidence": 0.8,
+      "status": "active"
+    }
+  ],
+  "verdict": "死锁已解：candidate不靠人工，3次试用全胜自动晋升active；此后该图式走正常active注入通道。",
+  "honest_note": "三次试用全是同一题（fencing，库里有bool教训故首轮过）；试用位只证明了\"被注入＋被记账＋达线晋升\"，没证明\"试用内容 помогло\"——后者要A/B（trial on/off对照），属下一步。失败路径（fail记账、不晋升、trials耗尽停注）本次没走到，仍是单测覆盖。"
+}

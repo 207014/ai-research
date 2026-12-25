@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "recorded_at": "2026-11-08T05:17:21.991400+00:00",
+  "base_commit": "5b3b8119a8e8b49dded44765334e0603116f698f",
+  "purpose": "Keep teacher feedback learning active under partial learner programs while retaining explicit full replacement.",
+  "implementation": {
+    "default": "Compose the differentiable birth predictor update unless a completed learner emits learn.default <= 0.",
+    "override": "Explicit learner set.i outputs retain final ownership of their parameter writes.",
+    "rule_call_contract_version": 3,
+    "growth_admission_changed": false,
+    "state_schema_changed": false
+  },
+  "regressions": [
+    "A naturally generated partial learner, restored from its state, receives delayed feedback: delta=1, eta=.04, action=1, states=observations=0; evaluation bias and action effect both become .04.",
+    "An explicit learn.default=0 learner owns its set.i write while the birth action-effect gradient remains disabled."
+  ],
+  "verification": {
+    "command": [
+      "python",
+      "-X",
+      "utf8",
+      "-m",
+      "pytest",
+      "-q",
+      "tests/test_open_core.py",
+      "tests/test_core_learning_paths.py",
+      "tests/test_open_growth_runtime.py",
+      "tests/test_presence_closure.py::test_presence_probe_actual_endpoints_and_custom_scope",
+      "tests/test_organism.py::test_learning_algorithm_itself_can_be_replaced_and_certified",
+      "tests/test_future.py::test_rule_call_contract_fuel_change_invalidates_old_certificates"
+    ],
+    "exit_code": 0,
+    "passed": 69,
+    "seconds": 10.49,
+    "runs": 1,
+    "scope": "targeted; not the full project suite"
+  },
+  "batch004_diagnosis": {
+    "result": "work/presence_learning/presence-c1-batch-004/result.json",
+    "endpoint_sha256": "79e904f7b7654568d40e162d265192eb05aee59cba20bbf7467c1c099b684d8a",
+    "core_steps": [
+      6512,
+      6768
+    ],
+    "organ_correct": 225,
+    "full_score": 222,
+    "interactions": 256,
+    "last64": {
+      "correct": 50,
+      "candidate_wrong_baseline_correct": [
+        212,
+        213,
+        214,
+        223,
+        224,
+        225
+      ],
+      "birth_exploration_overrides_correct_base": [
+        247,
+        251,
+        255,
+        256
+      ],
+      "existing_input_to_empty_errors": [
+        196,
+        207,
+        221,
+        234
+      ]
+    },
+    "measured_feedbacks_without_structure_change": 199,
+    "measured_action_readout_delta_B_nonzero": 0,
+    "growth_attempts": 44,
+    "retained": 28,
+    "retained_neutral": 26,
+    "retained_prediction_loss_improvements_without_task_score_improvement": 2
+  },
+  "formal_subject": {
+    "path": "work/character_subject",
+    "step": 6768,
+    "edited": false,
+    "training_started": false,
+    "historical_receipts_edited": false,
+    "post_fix_ability_result": null
+  },
+  "files": [
+    {
+      "path": "mind_seed/core.py",
+      "sha256": "23e582082053e114e931911a42f86f75df2104d532e206867a986d86e1f6c019"
+    },
+    {
+      "path": "tests/test_core_learning_paths.py",
+      "sha256": "eb1d7d7eb3a3daefc6a991f01cfcddb799ca72c5ff23d3483af3cf7e15c90cd9"
+    },
+    {
+      "path": "docs/SEED_CORE_SPEC.md",
+      "sha256": "4392e8561ce403f64419e92a1a6120135b3a5bcccae727b4b2323786a3ecc921"
+    },
+    {
+      "path": "docs/LEARNING_CURRICULUM.md",
+      "sha256": "a17723210b68c151d9c9f1bdd55f7787f304ade558a3f687271e7061071d05b0"
+    },
+    {
+      "path": "docs/STATUS.md",
+      "sha256": "4ad2eae4f1953f35a379e2b17456b6ba5630bd16f5001306400b770bbfa60560"
+    }
+  ]
+}

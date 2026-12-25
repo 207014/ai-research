@@ -1,0 +1,55 @@
+{
+  "schema": "v5-perdim-drive-margin/3",
+  "T_action": 40,
+  "W_c_scale": 14,
+  "aggregate": "mean/median/rms over cells; no min",
+  "rows": [
+    {
+      "dim": 4,
+      "R": 2.1299,
+      "u_c": 0.5135,
+      "T_ua_mean": 1.3469,
+      "T_ua_median": -0.3607,
+      "T_ua_rms": 3.3765,
+      "ratio_mean": 2.623,
+      "ratio_median": 0.702,
+      "ratio_rms": 6.576
+    },
+    {
+      "dim": 5,
+      "R": 2.4319,
+      "u_c": 0.935,
+      "T_ua_mean": -1.3313,
+      "T_ua_median": -3.3713,
+      "T_ua_rms": 4.7442,
+      "ratio_mean": 1.424,
+      "ratio_median": 3.606,
+      "ratio_rms": 5.074
+    },
+    {
+      "dim": 6,
+      "R": 2.852,
+      "u_c": 1.3178,
+      "T_ua_mean": 1.4398,
+      "T_ua_median": 0.3961,
+      "T_ua_rms": 2.5353,
+      "ratio_mean": 1.093,
+      "ratio_median": 0.301,
+      "ratio_rms": 1.924
+    },
+    {
+      "dim": 7,
+      "R": 3.6943,
+      "u_c": 1.8928,
+      "T_ua_mean": -0.5877,
+      "T_ua_median": -1.0749,
+      "T_ua_rms": 4.0345,
+      "ratio_mean": 0.31,
+      "ratio_median": 0.568,
+      "ratio_rms": 2.131
+    }
+  ],
+  "pass_mean_ge_1.5": 1,
+  "pass_rms_ge_1.5": 4,
+  "status": "invalid: one-step u_c formula, not 40-tick constant-drive threshold"
+}

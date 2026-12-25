@@ -1,0 +1,6 @@
+C:\权重研究\tmp_psi\native_full.py:29: RuntimeWarning: overflow encountered in exp
+  sig = lambda x: 1/(1+np.exp(-x))
+[feedback good] ratio 我去商店:11.758, 我饿了:0.059, 天冷了:0.098 (1320.4s)
+[feedback bad] ratio 我去商店:12.007, 我饿了:0.011, 天冷了:1.588 (1558.4s)
+[feedback none] ratio 我去商店:1.000, 我饿了:1.000, 天冷了:1.000 (122.9s)
+DONE -> C:\权重研究\reverse_35b\native_life_smoke.json

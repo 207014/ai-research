@@ -1,0 +1,45 @@
+{
+  "question": "Are any of the source's 40 layers exactly redundant, so that fewer than 40 stages suffice?",
+  "probes": {
+    "ssm_out_weight": {
+      "layers_present": 30,
+      "missing_layers": [
+        3,
+        7,
+        11,
+        15,
+        19,
+        23,
+        27,
+        31,
+        35,
+        39
+      ],
+      "min_norm": 69.16426833685242,
+      "max_norm": 108.77656479224484,
+      "max_pairwise_cosine": 0.000984256143637725,
+      "mean_pairwise_cosine": 4.590919808720402e-05,
+      "pairs_at_cosine_above_0.9": 0
+    },
+    "ffn_gate_inp_weight": {
+      "layers_present": 40,
+      "missing_layers": [],
+      "min_norm": 9.149782321726816,
+      "max_norm": 24.459997224896945,
+      "max_pairwise_cosine": 0.5228771144945118,
+      "mean_pairwise_cosine": 0.15248620110776823,
+      "pairs_at_cosine_above_0.9": 0
+    },
+    "hc_ffn_down_inject_weight": {
+      "layers_present": 40,
+      "missing_layers": [],
+      "min_norm": 68.83628914543368,
+      "max_norm": 130.21578088106168,
+      "max_pairwise_cosine": 0.019295278952603676,
+      "mean_pairwise_cosine": 0.004250764691510655,
+      "pairs_at_cosine_above_0.9": 0
+    }
+  },
+  "any_zero_or_duplicate_layer": false,
+  "note": "Exact redundancy means identical or zero weights. Similar-but-different layers still have to be realised, so a low pairwise cosine does not license dropping a layer."
+}

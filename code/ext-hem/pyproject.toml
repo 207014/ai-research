@@ -1,0 +1,10 @@
+[project]
+name = "cno-runtime"
+version = "0.1.0"
+description = "Computer-native organism runtime: B0 self-maintenance and rollback proof"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

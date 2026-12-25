@@ -1,0 +1,64 @@
+{
+  "d": 512,
+  "h": 1536,
+  "baseline_linear_acc": "~0.0(growth_interference)",
+  "interpretation": "非线性特征生长>>0=非线性扩维分离相关语义(干涉墙可破);仍~0=须更深/更高维",
+  "records": [
+    {
+      "N": 256,
+      "nclus": 32,
+      "spread": 0.3,
+      "feat_scale": 1.0,
+      "nonlinear_acc": 0.0078125
+    },
+    {
+      "N": 256,
+      "nclus": 32,
+      "spread": 0.3,
+      "feat_scale": 3.0,
+      "nonlinear_acc": 0.0078125
+    },
+    {
+      "N": 256,
+      "nclus": 64,
+      "spread": 0.5,
+      "feat_scale": 1.0,
+      "nonlinear_acc": 0.0078125
+    },
+    {
+      "N": 256,
+      "nclus": 64,
+      "spread": 0.5,
+      "feat_scale": 3.0,
+      "nonlinear_acc": 0.00390625
+    },
+    {
+      "N": 512,
+      "nclus": 32,
+      "spread": 0.3,
+      "feat_scale": 1.0,
+      "nonlinear_acc": 0.0
+    },
+    {
+      "N": 512,
+      "nclus": 32,
+      "spread": 0.3,
+      "feat_scale": 3.0,
+      "nonlinear_acc": 0.005859375
+    },
+    {
+      "N": 512,
+      "nclus": 64,
+      "spread": 0.5,
+      "feat_scale": 1.0,
+      "nonlinear_acc": 0.00390625
+    },
+    {
+      "N": 512,
+      "nclus": 64,
+      "spread": 0.5,
+      "feat_scale": 3.0,
+      "nonlinear_acc": 0.001953125
+    }
+  ]
+}

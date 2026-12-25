@@ -1,0 +1,59 @@
+{
+  "gate": "A124_HEX7_no_pure_mechanical_buckling_on_finite_resource_D6_branch",
+  "scope": "static analytic bound on frozen-resource/frozen-structure position block only; no credit-feedback conclusion, morphology run, division, learning, training, or scan",
+  "resource_bound": {
+    "initial_available_exact": "21/2",
+    "structure_trace_cap_exact": "21/8",
+    "active_radial_cap_exact": "21/16"
+  },
+  "radius_and_support": {
+    "a_min_exact": "1017/1024",
+    "a_min_decimal": 0.9931640625,
+    "material_nonedge_min_squared": "3102867/1048576",
+    "env_nonedge_min_squared": "1820721/1048576",
+    "cutoff_squared": "25/16"
+  },
+  "kernel_bounds": {
+    "w_at_a_min_exact": "364950100321/2684354560000",
+    "w_at_a_min_decimal": 0.13595450681485236,
+    "abs_wprime_at_a_min_exact": "614380887/655360000",
+    "abs_wprime_at_a_min_decimal": 0.9374708358764648
+  },
+  "mechanical_bounds": {
+    "wheel_laplacian_eigenvalues": {
+      "7": 1,
+      "5": 1,
+      "4": 2,
+      "2": 2,
+      "0": 1
+    },
+    "compression_softening_per_edge_exact": "224/339",
+    "global_cohesive_shift_exact": "1568/339",
+    "active_local_coefficient_bound_exact": "12059/8475",
+    "global_active_shift_bound_exact": "590891/22600",
+    "total_shift_coarse_exact": "2089073/67800",
+    "total_shift_decimal": 30.812286135693217,
+    "passive_gap_lower_used": "81",
+    "uniform_contraction_lower_exact": "3402727/67800",
+    "uniform_contraction_lower_decimal": 50.18771386430679
+  },
+  "checks": {
+    "initial_available_resource_is_21_over_2": true,
+    "structure_trace_cap_is_21_over_8": true,
+    "active_radial_cap_is_21_over_16": true,
+    "radius_barrier_is_1017_over_1024": true,
+    "material_noncontacts_stay_outside_cutoff": true,
+    "environment_noncontacts_stay_outside_cutoff": true,
+    "environment_adjacent_contacts_stay_inside_cutoff": true,
+    "kernel_w_below_7_over_50": true,
+    "kernel_derivative_monotone_on_radius_interval": true,
+    "kernel_abs_derivative_below_1": true,
+    "wheel_graph_laplacian_max_eigenvalue_is_7": true,
+    "compression_transverse_softening_below_2_over_3": true,
+    "global_cohesive_shift_below_14_over_3": true,
+    "total_mechanical_jacobian_shift_below_31": true,
+    "hex7_passive_gap_gt_81_exact": true,
+    "uniform_nonrigid_contraction_margin_gt_50": true
+  },
+  "passed": true
+}

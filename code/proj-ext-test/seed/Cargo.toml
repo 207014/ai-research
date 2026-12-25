@@ -1,0 +1,43 @@
+[package]
+name = "lifelong-cell"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+default-run = "slc"
+autobins = false
+autotests = false
+
+[[bin]]
+name = "slc"
+path = "src/bin/slc.rs"
+
+[[bin]]
+name = "arithmetic_mlp"
+path = "src/bin/arithmetic_mlp.rs"
+required-features = ["experimental-arithmetic"]
+
+[[bin]]
+name = "fastmem"
+path = "src/bin/fastmem.rs"
+required-features = ["experimental-fastmem"]
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["float_roundtrip"] }
+sha2 = "0.10"
+rayon = "1"
+sysinfo = "0.33"
+wgpu = { version = "30.0.2", optional = true }
+pollster = { version = "1.0.3", optional = true }
+
+[features]
+default = []
+gpu = ["dep:wgpu", "dep:pollster"]
+experimental-arithmetic = []
+experimental-fastmem = []
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"

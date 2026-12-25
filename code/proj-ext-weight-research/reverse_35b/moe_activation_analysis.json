@@ -1,0 +1,518 @@
+{
+ "11": {
+  "experts": [
+   {
+    "expert": 125,
+    "weight": 0.215,
+    "n_firing": 309,
+    "top_neurons": [
+     210,
+     280,
+     220,
+     466,
+     386
+    ],
+    "writes": [
+     " intolerance",
+     " evenings",
+     "archives",
+     " percentile",
+     "[PAD248292]",
+     "浮现"
+    ]
+   },
+   {
+    "expert": 196,
+    "weight": 0.214,
+    "n_firing": 199,
+    "top_neurons": [
+     417,
+     382,
+     100,
+     455,
+     334
+    ],
+    "writes": [
+     "八月",
+     "在没有",
+     " hinder",
+     " SEN",
+     " tranqu",
+     " bubbles"
+    ]
+   },
+   {
+    "expert": 175,
+    "weight": 0.123,
+    "n_firing": 225,
+    "top_neurons": [
+     350,
+     171,
+     121,
+     460,
+     123
+    ],
+    "writes": [
+     " législation",
+     "(beta",
+     "实验室",
+     " salad",
+     "`).",
+     " setName"
+    ]
+   },
+   {
+    "expert": 47,
+    "weight": 0.105,
+    "n_firing": 223,
+    "top_neurons": [
+     403,
+     204,
+     441,
+     8,
+     2
+    ],
+    "writes": [
+     "units",
+     "((-",
+     "снабжение",
+     " scriv",
+     "psy",
+     "ногда"
+    ]
+   },
+   {
+    "expert": 217,
+    "weight": 0.103,
+    "n_firing": 129,
+    "top_neurons": [
+     323,
+     172,
+     226,
+     225,
+     26
+    ],
+    "writes": [
+     " wis",
+     "/prom",
+     "хов",
+     ".WebDriver",
+     "水墨",
+     "uploader"
+    ]
+   },
+   {
+    "expert": 177,
+    "weight": 0.082,
+    "n_firing": 165,
+    "top_neurons": [
+     238,
+     136,
+     284,
+     171,
+     153
+    ],
+    "writes": [
+     " transgender",
+     "\\ORM",
+     " травм",
+     "LEncoder",
+     "几经",
+     "wię"
+    ]
+   },
+   {
+    "expert": 49,
+    "weight": 0.08,
+    "n_firing": 236,
+    "top_neurons": [
+     380,
+     152,
+     47,
+     405,
+     182
+    ],
+    "writes": [
+     "立",
+     "立意",
+     "-export",
+     "甚至比",
+     " Adv",
+     " kot"
+    ]
+   },
+   {
+    "expert": 128,
+    "weight": 0.078,
+    "n_firing": 284,
+    "top_neurons": [
+     76,
+     67,
+     259,
+     492,
+     29
+    ],
+    "writes": [
+     " decreases",
+     "诞生了",
+     " соедини",
+     "穿了",
+     "Ừ",
+     "怪不得"
+    ]
+   }
+  ],
+  "moe_writes": [
+   " جول",
+   "archives",
+   " ears",
+   "校验",
+   " crossed",
+   ".dark"
+  ]
+ },
+ "22": {
+  "experts": [
+   {
+    "expert": 96,
+    "weight": 0.197,
+    "n_firing": 168,
+    "top_neurons": [
+     280,
+     111,
+     156,
+     123,
+     67
+    ],
+    "writes": [
+     "这次",
+     " активов",
+     " scale",
+     ".scale",
+     "的对象",
+     "________"
+    ]
+   },
+   {
+    "expert": 238,
+    "weight": 0.187,
+    "n_firing": 103,
+    "top_neurons": [
+     375,
+     112,
+     242,
+     96,
+     246
+    ],
+    "writes": [
+     "的不",
+     " ان",
+     " resistant",
+     "房",
+     " lockdown",
+     " Everyday"
+    ]
+   },
+   {
+    "expert": 225,
+    "weight": 0.126,
+    "n_firing": 248,
+    "top_neurons": [
+     190,
+     191,
+     139,
+     63,
+     456
+    ],
+    "writes": [
+     "watan",
+     "\tName",
+     "不在意",
+     " allowance",
+     "是哪个",
+     " HttpContext"
+    ]
+   },
+   {
+    "expert": 247,
+    "weight": 0.11,
+    "n_firing": 226,
+    "top_neurons": [
+     13,
+     103,
+     180,
+     131,
+     192
+    ],
+    "writes": [
+     "如果",
+     " tan",
+     "biz",
+     " drug",
+     " McA",
+     " segue"
+    ]
+   },
+   {
+    "expert": 217,
+    "weight": 0.102,
+    "n_firing": 211,
+    "top_neurons": [
+     180,
+     328,
+     497,
+     200,
+     177
+    ],
+    "writes": [
+     " google",
+     "谷歌",
+     " northwest",
+     " 구글",
+     " firefighters",
+     "_google"
+    ]
+   },
+   {
+    "expert": 95,
+    "weight": 0.101,
+    "n_firing": 166,
+    "top_neurons": [
+     0,
+     270,
+     16,
+     419,
+     64
+    ],
+    "writes": [
+     "_G",
+     "GPC",
+     "ได้ว่า",
+     "țial",
+     "的作文",
+     " INVEST"
+    ]
+   },
+   {
+    "expert": 76,
+    "weight": 0.089,
+    "n_firing": 214,
+    "top_neurons": [
+     310,
+     50,
+     135,
+     233,
+     361
+    ],
+    "writes": [
+     "�",
+     "肆",
+     "应该是",
+     " tries",
+     " should",
+     " Plato"
+    ]
+   },
+   {
+    "expert": 32,
+    "weight": 0.088,
+    "n_firing": 217,
+    "top_neurons": [
+     267,
+     477,
+     388,
+     262,
+     189
+    ],
+    "writes": [
+     "lait",
+     " 통한",
+     " ноя",
+     "悬赏",
+     "则由",
+     "让世界"
+    ]
+   }
+  ],
+  "moe_writes": [
+   " NORMAL",
+   ".normal",
+   " обычных",
+   "_NORMAL",
+   " normale",
+   " liebe"
+  ]
+ },
+ "39": {
+  "experts": [
+   {
+    "expert": 244,
+    "weight": 0.207,
+    "n_firing": 188,
+    "top_neurons": [
+     70,
+     238,
+     369,
+     510,
+     195
+    ],
+    "writes": [
+     "网络",
+     "漫漫",
+     " await",
+     "内容的",
+     " libr",
+     "要看"
+    ]
+   },
+   {
+    "expert": 235,
+    "weight": 0.193,
+    "n_firing": 250,
+    "top_neurons": [
+     446,
+     247,
+     43,
+     144,
+     90
+    ],
+    "writes": [
+     "我国",
+     "中国",
+     "我国的",
+     "中国古代",
+     "日本",
+     "中国共产党的"
+    ]
+   },
+   {
+    "expert": 148,
+    "weight": 0.11,
+    "n_firing": 177,
+    "top_neurons": [
+     377,
+     130,
+     85,
+     414,
+     344
+    ],
+    "writes": [
+     "___",
+     "________",
+     " ，",
+     "()",
+     " l",
+     "____________"
+    ]
+   },
+   {
+    "expert": 222,
+    "weight": 0.107,
+    "n_firing": 145,
+    "top_neurons": [
+     364,
+     414,
+     273,
+     223,
+     377
+    ],
+    "writes": [
+     "个",
+     "因为这个",
+     "什麼",
+     "因为这",
+     "因为你",
+     "因为这些"
+    ]
+   },
+   {
+    "expert": 141,
+    "weight": 0.104,
+    "n_firing": 306,
+    "top_neurons": [
+     37,
+     294,
+     83,
+     274,
+     309
+    ],
+    "writes": [
+     "指",
+     "指的",
+     "指的是",
+     "指着",
+     "就是指",
+     "指明"
+    ]
+   },
+   {
+    "expert": 17,
+    "weight": 0.096,
+    "n_firing": 194,
+    "top_neurons": [
+     166,
+     74,
+     127,
+     199,
+     216
+    ],
+    "writes": [
+     "广州市",
+     "=e",
+     "武汉市",
+     "最高的",
+     "郁",
+     "各具"
+    ]
+   },
+   {
+    "expert": 229,
+    "weight": 0.092,
+    "n_firing": 358,
+    "top_neurons": [
+     417,
+     47,
+     429,
+     472,
+     306
+    ],
+    "writes": [
+     "严格的",
+     "项目的",
+     "明确的",
+     "Abstract",
+     " Abstract",
+     "abstract"
+    ]
+   },
+   {
+    "expert": 98,
+    "weight": 0.09,
+    "n_firing": 176,
+    "top_neurons": [
+     272,
+     497,
+     460,
+     228,
+     291
+    ],
+    "writes": [
+     "是",
+     "は",
+     "은",
+     "是经过",
+     "是和",
+     "是使用"
+    ]
+   }
+  ],
+  "moe_writes": [
+   "()",
+   "我国",
+   "________",
+   "       ",
+   "able",
+   "指"
+  ]
+ }
+}

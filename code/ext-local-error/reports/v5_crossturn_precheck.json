@@ -1,0 +1,19 @@
+﻿{
+  "schema": "v5-crossturn-precheck/1",
+  "date": "2026-10-30",
+  "protocol": "docs/CANONICAL_CROSSTURN_PROTOCOL.md",
+  "theory": "docs/CANONICAL_CROSSTURN_THEORY.md",
+  "command": "python -X utf8 tools/v5_crossturn_precheck.py",
+  "status": "passed",
+  "checks": {
+    "h_min_pairwise": 0.1858436018228531,
+    "h_rank_aug": 12,
+    "reset_accuracy": 0.25,
+    "checkpoint_max_abs_diff": 0.0
+  },
+  "representation_pass": true,
+  "reset_pass": true,
+  "checkpoint_pass": true,
+  "passed": true,
+  "training_run": false
+}

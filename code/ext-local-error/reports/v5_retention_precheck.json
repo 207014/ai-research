@@ -1,0 +1,24 @@
+﻿{
+  "schema": "v5-retention-precheck/2",
+  "date": "2026-10-30",
+  "protocol": "docs/CANONICAL_DISJOINT_RETENTION_PROTOCOL.md",
+  "command": "python -X utf8 tools/v5_retention_precheck.py",
+  "status": "failed_representation",
+  "steps": 50000,
+  "a_only_train": 1.0,
+  "a_only_held": 1.0,
+  "b_only_train": 1.0,
+  "b_only_held": 0.0,
+  "h_min_pairwise": 0.1858436018228531,
+  "h_rank_aug": 12,
+  "checkpoint_pre_forward_max_abs_diff": 0.0,
+  "passed": false,
+  "diagnosis": {
+    "b_held_zero": "B-only 50000 steps still 0.0 on held-out pairs; not a training-budget issue",
+    "cause": "second-cue rule does not generalize from 4 B train pairs to B held-out pairs",
+    "a_rule": "first-cue rule generalizes 1.0",
+    "no_retention_run": true,
+    "no_positive_control_run": true
+  },
+  "next": "redesign B split with shared structure or drop B held-out; do not run retention"
+}

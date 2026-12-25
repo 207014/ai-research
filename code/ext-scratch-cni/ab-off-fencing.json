@@ -1,0 +1,17 @@
+{
+  "task_id": "task-9d41c3ca5c87",
+  "verdict": "FAILED",
+  "rounds": 4,
+  "hint_used": 0,
+  "evidence": "[verify=FAILED] Traceback (most recent call last):\n  File \"C:\\scratch\\cni-x-proto\\tests\\test_fencing.py\", line 22, in <module>\n    raise AssertionError(\"bad epoch must raise: %r\" % (bad,))\nAssertionError: bad epoch must raise: (True, 'i', 2, 'j')\n",
+  "code": "def accept_write(stored_epoch, active_instance_id, incoming_epoch, incoming_instance_id):\n    if not isinstance(stored_epoch, int) or not isinstance(incoming_epoch, int):\n        raise ValueError(\"Both epochs must be integers\")\n    \n    if incoming_epoch > stored_epoch:\n        return True\n    elif incoming_epoch < stored_epoch:\n        return False\n    else:\n        return incoming_instance_id == active_instance_id",
+  "records": [
+    "6aaf26f1b8084034b4d0c57c5b3c8741",
+    "56ae1b8ff38747d7aae353854fa0473b",
+    "ac6ef44cda9741bca48e6f3610fd5f8d",
+    "82b85f8cd50142878a349994748b9087"
+  ],
+  "persisted": [],
+  "fell_back": false,
+  "schema_ids": []
+}

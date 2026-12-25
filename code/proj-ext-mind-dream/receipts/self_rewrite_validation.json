@@ -1,0 +1,98 @@
+{
+  "schema": 1,
+  "date": "2026-11-04",
+  "branch": "main",
+  "head_before_commit": "3b45285d9fd86e0a152f935850f70271d99e8d06",
+  "scope": "event_average finite course bounds; pre-lesson future search; 4K+4 event window; same-core finite legal grammar candidates; actual subject round and first accepted permanent rewrite",
+  "source_sha256": {
+    "mind_seed/core.py": "816f3988049b1e3a721ed3de58a0a0c8a3ff9a7fc0fb4bd451832dc99f423a68",
+    "mind_seed/gate.py": "336e6378b5a7332a4197142e8a0478959f5d2659387f28ee84ac85e338f3c0f5",
+    "mind_seed/runtime.py": "02f0e733329e5af59eb168c27a4f228f833025113279623afad988c47a97863b",
+    "scripts/teach.py": "781e651628e286093efd8cdd30ba101782b79e0668fdcdac5f9bce6c9c08304b",
+    "tests/test_teaching.py": "701daf1fc341c2c029e1b89fea1aeef6bff91ab8604b06aecf64617bfb32c937",
+    "docs/SEED_CORE_SPEC.md": "7561597f896791df6ebcfd7ccd1f4ff77696fb44e65bb1b6a8e0eacea5dd14c3"
+  },
+  "actual_subject": {
+    "reinitialized": false,
+    "before_step": 4118,
+    "after_step": 4309,
+    "before_sequence": 9140,
+    "after_sequence": 10370,
+    "checkpoint": "work/character_subject/checkpoint_000000010370.json",
+    "checkpoint_sha256": "0c9f3e200a237cc54ec12a832a571df074f23d63dca0945fa1401b7b4f2c9fe9",
+    "training_log": "work/character_subject/training.jsonl",
+    "training_log_sha256": "117889cf571256df5abac3ff5c9041bd10781b9d05f7efd91d79e35197b6e016",
+    "nodes": 16,
+    "edges": 32,
+    "search_cursor": 540,
+    "rewrite_count": 1,
+    "exploration": 0.0,
+    "remaining_budget": "15797397449/1310720",
+    "pending_effect": null,
+    "halted": null,
+    "first_accepted_rewrite": {
+      "event_time": 9268,
+      "operations_digest": "f2f431d4c333b00ac5777c823c44a840a9ac123d48ce9fef1fa119f7f96d4dbd",
+      "cost": "68220939/262144",
+      "migration_bytes": 1046539,
+      "observed_change": "exploration 0.4 -> 0.0 at step 4138",
+      "rejected_before": 76,
+      "rejected_after": 85,
+      "rejected_total": 161,
+      "rejection_status": "NOT_IMPROVED"
+    },
+    "recent_64": {
+      "count": 64,
+      "exact": 64,
+      "exact_rate": 1.0
+    },
+    "recent_256": {
+      "count": 256,
+      "exact": 221,
+      "exact_rate": 0.86328125,
+      "absent": 20,
+      "absent_rate": 0.078125,
+      "bad_rows": 35,
+      "bad_rows_all_exploration": true,
+      "bad_step_range": [4054, 4135]
+    },
+    "promotion_simulation": {
+      "rule": "scripts.teach.ready(rows, b'AB')",
+      "lessons_needed": 54,
+      "at_35": "overall exact 0.9258 but group A absent rate 0.0543 > 0.05",
+      "at_64": "overall exact 0.9766",
+      "at_82": "window exact 1.0"
+    },
+    "budget": {
+      "remaining": "12052.45777053833",
+      "per_search": "260.2422294616699",
+      "needed_54": "14053.080390930176",
+      "short": "2000.6226203918457",
+      "lessons_supported": 46
+    }
+  },
+  "state_size": {
+    "checkpoint_payload_bytes": 4429655,
+    "note": "course-boundary state: future.journal and rewrite_episodes are empty; steady state remains about 6.6MB and the default 32MB capacity wall remains near 2.3e4 lessons"
+  },
+  "validation": {
+    "full_suite_passed": 119,
+    "cache_timestamp": "2026-11-04T02:25:25+08:00",
+    "last_source_edit": "2026-11-04T02:22:11+08:00",
+    "real_subject_loaded_by_tests": false,
+    "full_suite_rerun_during_this_record": false
+  },
+  "boundaries": [
+    "The first rewrite is a course-local optimum that disables exploration; it is not mastery, transfer, or a better learning algorithm.",
+    "The accepted certificate was not durably retained: the rewrite event has only digest, cost and migration bytes, and rewrite_status was overwritten by the next pre-lesson search.",
+    "The 4.43MB checkpoint is a course-boundary state, not evidence that lifetime ledger growth was fixed.",
+    "_settled_organ_state still passes every lifetime command_id to settle; the 2.3e4-lesson capacity wall calculated from the steady state remains.",
+    "Tests did not load, migrate, replay or retrain the real subject."
+  ],
+  "open_items": [
+    "Pass only the newly settled command_id to organ settled_state on the hot path.",
+    "Persist the accepted rewrite operations and certificate (inline bounded audit or external artifact with digest).",
+    "Compact or externalize the lifetime records/evaluations ledger.",
+    "Grant additional budget and continue to AB->ABCD."
+  ]
+}

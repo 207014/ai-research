@@ -1,0 +1,1612 @@
+[
+ {
+  "path": "code/proj-ext-mind-dream/AGENTS.md",
+  "sha256": "d3cebbf6cf1e31a44cbdbebb63c8cda612cee859140551c586199586141f1ee3",
+  "bytes": 477
+ },
+ {
+  "path": "code/proj-ext-mind-dream/docs/acceptance/2026-11-04-adaptive-learning-parameters.md",
+  "sha256": "fb546432dd51a2383d91de808fe9c4c1ed40136cded5273dc57eb2c866d10af3",
+  "bytes": 4536
+ },
+ {
+  "path": "code/proj-ext-mind-dream/docs/C17_MEMORY_ISOLATION.md",
+  "sha256": "0b7d6ea83fe0f54b9057bd9162e79daed2dfb7922807fd1421a8641e0e1ba9a4",
+  "bytes": 5417
+ },
+ {
+  "path": "code/proj-ext-mind-dream/docs/COMPLETE_MODEL_BLUEPRINT.md",
+  "sha256": "8f4bb326afad78b1d88330d7528cd58d63bd5fb44737f48b2ef4432d977c9daf",
+  "bytes": 43239
+ },
+ {
+  "path": "code/proj-ext-mind-dream/docs/FILE_INDEX.md",
+  "sha256": "684b96b51946180d69beedd9faace9c2d377935dd04bfaa52b904362b6c52b0a",
+  "bytes": 15346
+ },
+ {
+  "path": "code/proj-ext-mind-dream/docs/FIRST_PRINCIPLES.md",
+  "sha256": "fa5dcf8d29579cfd760fcae6cb031050f46eee4c2cb71f5a790dbd054d96338f",
+  "bytes": 11063
+ },
+ {
+  "path": "code/proj-ext-mind-dream/docs/FORGETTING_CONTRACT.md",
+  "sha256": "d302bd83b6bacf79e83e03e17eaf963e692e66b675f1c86b8114dd55ff4c29de",
+  "bytes": 8365
+ },
+ {
+  "path": "code/proj-ext-mind-dream/docs/INCIDENT_2026-11-15_SCAFFOLDING_CATHEDRAL.md",
+  "sha256": "2922ccb5d60b209836bfbd0c32d727f7b9b91b37e6b620664e4f7a231d5751cd",
+  "bytes": 7551
+ },
+ {
+  "path": "code/proj-ext-mind-dream/docs/INCIDENT_2026-11-16_SCAFFOLDING_CONSTITUTIVE.md",
+  "sha256": "2929f172449dc619c4d41b40d50283abd3164d82e3542bc908c39c944821c7e1",
+  "bytes": 4360
+ },
+ {
+  "path": "code/proj-ext-mind-dream/docs/INTEGRATION_MAP.md",
+  "sha256": "dba117e13a49d6cbc3c8e8635a912d33325a5ea3a40f47f4841dd893f0e36fe7",
+  "bytes": 7859
+ },
+ {
+  "path": "code/proj-ext-mind-dream/docs/LEARNING_CURRICULUM.md",
+  "sha256": "b4b61c7a2a72d7b22c2bf8dbe18c6bb92cbe0084b27f5db1a94741a04cc871b5",
+  "bytes": 51089
+ },
+ {
+  "path": "code/proj-ext-mind-dream/docs/LIFETIME_SOLUTION.md",
+  "sha256": "173c958f2bf01d550fb8df42fe8f806e152fb04b02d43c7eaeb9e6844abd1f5c",
+  "bytes": 10460
+ },
+ {
+  "path": "code/proj-ext-mind-dream/docs/LOCAL_SIGNAL_RESEARCH.md",
+  "sha256": "c923f6c1cfe36c967036b2275413d5591ca3e29ea5f84ea518f4fa1e18455a56",
+  "bytes": 5020
+ },
+ {
+  "path": "code/proj-ext-mind-dream/docs/PITFALLS_REGISTER.md",
+  "sha256": "88ee7547986f9335c311d68ac54d024954190009e669840cfb7e0cd2aedb187e",
+  "bytes": 12469
+ },
+ {
+  "path": "code/proj-ext-mind-dream/docs/PROJECT_CHARTER.md",
+  "sha256": "351052e7f333ce9ef34785de3f54e90cd2c0241b41f981cc17a27774dea13bdc",
+  "bytes": 15878
+ },
+ {
+  "path": "code/proj-ext-mind-dream/docs/REBUILD_MINIMAL_SEED_PLAN.md",
+  "sha256": "8d71755b4220bdaec51bafcbcf07b18d2909a4c1f2a75b9d8b427695b1c4600b",
+  "bytes": 10199
+ },
+ {
+  "path": "code/proj-ext-mind-dream/docs/RED_LINES_COMPLETE.md",
+  "sha256": "dd0b733d14fd2d70148928a804d8f6cf419e0adefc171842742e6843b464fad5",
+  "bytes": 13198
+ },
+ {
+  "path": "code/proj-ext-mind-dream/docs/RETROSPECTIVE.md",
+  "sha256": "947315193ff050d838cdebce01f462e0f06625111ffc5c3a3a0bf5a08784dbfc",
+  "bytes": 7382
+ },
+ {
+  "path": "code/proj-ext-mind-dream/docs/SEED_CORE_SPEC.md",
+  "sha256": "df3f4876f71a90839dbd0e6b1082b9fc480a0e7c04f6a9ad5f88ec5508dad2a2",
+  "bytes": 113581
+ },
+ {
+  "path": "code/proj-ext-mind-dream/docs/STATUS.md",
+  "sha256": "339ad5ad0b930d1e2c25de676789789a50056d90951c6efdfc68e99f906beefd",
+  "bytes": 71069
+ },
+ {
+  "path": "code/proj-ext-mind-dream/docs/STRIP_REVIEW_CRITERIA.md",
+  "sha256": "fa4e06a0bf92bb993cb997517ebb277184125ed9577eade4b8a45ada8d19bc3f",
+  "bytes": 5885
+ },
+ {
+  "path": "code/proj-ext-mind-dream/docs/STRIP_TO_SEED_ORGAN_PLAN.md",
+  "sha256": "c1743fc5791f0278c69517a6e68b0fcc30f0c5b3619dfc207de46e6e99627767",
+  "bytes": 8253
+ },
+ {
+  "path": "code/proj-ext-mind-dream/docs/superpowers/plans/2026-11-09-seed-growth-root-repair.md",
+  "sha256": "27b2b96a1f7f56d9e683f06f56c981f2fb47ae4cc5ce2278527e085054bbaf2e",
+  "bytes": 76731
+ },
+ {
+  "path": "code/proj-ext-mind-dream/docs/theory/幻.txt",
+  "sha256": "920d150b65139e366847bd241faf6aa15f43c68aa7bd5f181f3554ddf94ba077",
+  "bytes": 434261
+ },
+ {
+  "path": "code/proj-ext-mind-dream/docs/THEORY.md",
+  "sha256": "597f24accbde3cb11357061b16962d19e97a8153275b2fe0be423f60e975c630",
+  "bytes": 10289
+ },
+ {
+  "path": "code/proj-ext-mind-dream/docs/THEORY_ALIGNMENT_PLAN.md",
+  "sha256": "e02837c745438b4a0dc87ae407ba201c9ceb71f21e2d90b13521ce65953aef2e",
+  "bytes": 58868
+ },
+ {
+  "path": "code/proj-ext-mind-dream/evidence/audit_gap_9872_10639.json",
+  "sha256": "aef0ebdb20c4c0b7af57a515371a84a9df6063308fb0b3dc9681978bddbee3ae",
+  "bytes": 15217
+ },
+ {
+  "path": "code/proj-ext-mind-dream/evidence/c16/aborted_pilot.md",
+  "sha256": "e9535789577ec970f0249e625e5d02404ee8f70f9d15a26d58180afb52304013",
+  "bytes": 580
+ },
+ {
+  "path": "code/proj-ext-mind-dream/evidence/c16/C16-整链诊断.md",
+  "sha256": "443d26ed2898d3fb70ef1844d08f6f5bd7a3d40b419c4a0d4d681c9d2c6ced81",
+  "bytes": 8412
+ },
+ {
+  "path": "code/proj-ext-mind-dream/evidence/c16/c16_chain_audit.json",
+  "sha256": "2ab045805d06e1f5f5ee51d09639b6e918f2009de43e161f6c212f5472e5a542",
+  "bytes": 47536
+ },
+ {
+  "path": "code/proj-ext-mind-dream/evidence/c16/c16_chain_audit.py",
+  "sha256": "121246152b653a5198f5a6e8fba1c1c7751e59e4dd71c363a0cebe114b5095a5",
+  "bytes": 7615
+ },
+ {
+  "path": "code/proj-ext-mind-dream/evidence/c16/cue_trace.json",
+  "sha256": "c92a0de0add2f0942653718752bf389a9c6d0bdd9b7bf2357510fcc2617d56cf",
+  "bytes": 6247
+ },
+ {
+  "path": "code/proj-ext-mind-dream/evidence/c16/joint_pytest.txt",
+  "sha256": "9ff32b7d0ad78f7291e312dbf8830c9ba8fb6a13e449783b27f232f2db8b8260",
+  "bytes": 3268
+ },
+ {
+  "path": "code/proj-ext-mind-dream/evidence/c16/language_once.json",
+  "sha256": "8404c5495732b13ffd09c0a2ae5e01b35ea3bdcfa22377976cb8baf7054ce471",
+  "bytes": 95115
+ },
+ {
+  "path": "code/proj-ext-mind-dream/evidence/c16/lifetime_pilot.json",
+  "sha256": "0fa53e8e8ba05c14ad92b244223ec99d181aa192da99d6580df4c6c54cb5ef93",
+  "bytes": 72556
+ },
+ {
+  "path": "code/proj-ext-mind-dream/evidence/c16/matched_readout.json",
+  "sha256": "9dc536afcc102a92d7c029c2944f49d5a0abf780aa98a956da7909ae91bc286f",
+  "bytes": 1481
+ },
+ {
+  "path": "code/proj-ext-mind-dream/evidence/c16/novel_language.txt",
+  "sha256": "7b476de1b65796044bec587c97751e08ca85ef9cfb575f7ded100f14c3a8d6a5",
+  "bytes": 2334
+ },
+ {
+  "path": "code/proj-ext-mind-dream/evidence/c16/parity_retest.txt",
+  "sha256": "85c90c29aff53bd090e2c453ed1dc58c476e14803063014ce53739f7b97796cc",
+  "bytes": 100
+ },
+ {
+  "path": "code/proj-ext-mind-dream/evidence/c16/RESULTS.md",
+  "sha256": "3da149dfff1c64ee3fd23dc448d8265d65787df90b69070d2ef35c2f2a19d934",
+  "bytes": 6016
+ },
+ {
+  "path": "code/proj-ext-mind-dream/evidence/c16/used_language_papers/7b476de1b65796044bec587c97751e08ca85ef9cfb575f7ded100f14c3a8d6a5.json",
+  "sha256": "be9011f563d821c1b7b99602c9b71a3c271fe4dd7d26b5f8a1ec54d15dc6b191",
+  "bytes": 7442
+ },
+ {
+  "path": "code/proj-ext-mind-dream/evidence/c17/pilot.json",
+  "sha256": "1b0319356c5b0be87d13a7b4d30ba46bebc3ad83effa6aa3cb26ee054aa4a317",
+  "bytes": 40662
+ },
+ {
+  "path": "code/proj-ext-mind-dream/evidence/c17/RESULTS.md",
+  "sha256": "c6df459425ab58ade53d1763ffbeff7907d62baa48eabcb217dc1977cb3a54b1",
+  "bytes": 6497
+ },
+ {
+  "path": "code/proj-ext-mind-dream/evidence/formula_life_from_9680.json",
+  "sha256": "9778e1595926c5a3b22d6ddbbebb335f4b6dc5776a322419c8558bd8b7b02776",
+  "bytes": 24280
+ },
+ {
+  "path": "code/proj-ext-mind-dream/evidence/formula_life_from_9744.json",
+  "sha256": "697377fcfd4dbfa6ebc6c849282989dc17c01c33b23c31238c3462b824db6119",
+  "bytes": 23575
+ },
+ {
+  "path": "code/proj-ext-mind-dream/evidence/formula_life_from_9808.json",
+  "sha256": "372e42b1b2c89a1ca7c0277aa01a395ec9f78c83b8325026fc5808ae47342b1e",
+  "bytes": 78707
+ },
+ {
+  "path": "code/proj-ext-mind-dream/evidence/growth_gates/GATE_LOG.md",
+  "sha256": "335bdc876559904a342986fb4eda6ec99979d294b7061b141e69927c05771eec",
+  "bytes": 6962
+ },
+ {
+  "path": "code/proj-ext-mind-dream/evidence/growth_gates/v10_strict_value_1600x3.txt",
+  "sha256": "82da7c06497dd79e41a446710c01c6f75b157b3a0ed913b014fbc617dee01cd6",
+  "bytes": 7232
+ },
+ {
+  "path": "code/proj-ext-mind-dream/evidence/growth_gates/v3_curriculum_1600x3.txt",
+  "sha256": "f72ed8dc82cb9532b9aa84bc6e3bd0b977a486ae5091677f530873ca41950dc5",
+  "bytes": 7282
+ },
+ {
+  "path": "code/proj-ext-mind-dream/evidence/growth_gates/v4_reaping_1600x3.txt",
+  "sha256": "90772774c0248b015c6c0a6e34a21c0f6ccddead83025c71b9ccc42c6e413be7",
+  "bytes": 7275
+ },
+ {
+  "path": "code/proj-ext-mind-dream/evidence/growth_gates/v5_valueproposals_1600x3.txt",
+  "sha256": "8fa218e8f724c606d8cd1ca98d511739f0e370ab651549fa587540fe33e1da18",
+  "bytes": 7275
+ },
+ {
+  "path": "code/proj-ext-mind-dream/evidence/growth_gates/v6_local_async_1600x3.txt",
+  "sha256": "9afd57ac398ac17463f83c9a082f32db08a1f76973f169146c41cfa1c06be343",
+  "bytes": 7270
+ },
+ {
+  "path": "code/proj-ext-mind-dream/evidence/growth_gates/v7_c10_async_1600x3.txt",
+  "sha256": "bdbc5331de6cdad6deb1bde2dc4185432e8feed4165e7d66b602336ac34314de",
+  "bytes": 7232
+ },
+ {
+  "path": "code/proj-ext-mind-dream/evidence/growth_gates/v8_lifetime_signal_1600x3.txt",
+  "sha256": "5a0af0d76ad98239d24e15759c6ad9198c75dc556259bacf216e65eb9369512a",
+  "bytes": 7232
+ },
+ {
+  "path": "code/proj-ext-mind-dream/evidence/growth_gates/v9_floor_protected_1600x3.txt",
+  "sha256": "6184de67951ffc09e2df0b6f97d523aa1dda96596966eae1099e45e2f2a79c17",
+  "bytes": 7232
+ },
+ {
+  "path": "code/proj-ext-mind-dream/evidence/local_action_from_2368.json",
+  "sha256": "5a8a8307cef4daff66d32971117868aee3c7d1e6c23a693a311687fb2f1442ba",
+  "bytes": 374893
+ },
+ {
+  "path": "code/proj-ext-mind-dream/evidence/local_birth_640.json",
+  "sha256": "914ae9739065aafc6a71c7988f04bdf542d1ee376b3a7f8a160963e9ab1ea810",
+  "bytes": 1451
+ },
+ {
+  "path": "code/proj-ext-mind-dream/evidence/local_birth_resume64.json",
+  "sha256": "21af3696fbc80369fe904b51188e656f804b21ac15462101c1fcd0cb5b69466a",
+  "bytes": 1328
+ },
+ {
+  "path": "code/proj-ext-mind-dream/evidence/local_contact_640_1216.json",
+  "sha256": "0e809727b06de9353e6355f67fe7c57303a0a8425102db6b34bee57593687f3a",
+  "bytes": 3543
+ },
+ {
+  "path": "code/proj-ext-mind-dream/evidence/local_motor_from_1792.json",
+  "sha256": "c980d26bf7f45a55bbe04b9bd2c63dd50a9c264902836e83e588770b251bbdcd",
+  "bytes": 34352
+ },
+ {
+  "path": "code/proj-ext-mind-dream/evidence/local_outcomes_from_4672.json",
+  "sha256": "440afe33904bdb2f9e1da548df39534ec37f60c4327cd96265b912d52cfe09d3",
+  "bytes": 357186
+ },
+ {
+  "path": "code/proj-ext-mind-dream/evidence/local_practice_from_6976.json",
+  "sha256": "ff12824bdcd5943f58a4be842323916256b59d6ddf072edcf0340e8d187c2a06",
+  "bytes": 203723
+ },
+ {
+  "path": "code/proj-ext-mind-dream/evidence/local_pulse_from_9040.json",
+  "sha256": "24c5fe572f4e2dc1d45af0e0d93ab48844211021766e12e9aa87e667386da003",
+  "bytes": 159387
+ },
+ {
+  "path": "code/proj-ext-mind-dream/evidence/local_reaction_from_1216.json",
+  "sha256": "08d288549a42ae40815650c772b8d9c1527efa103e67c579b49933070614ce33",
+  "bytes": 5010
+ },
+ {
+  "path": "code/proj-ext-mind-dream/evidence/mixed_life_from_8400.json",
+  "sha256": "3b2ed5a483c22a2df56bad664564b92116bccaccf25f8387bfaf24c95b53f871",
+  "bytes": 118127
+ },
+ {
+  "path": "code/proj-ext-mind-dream/evidence/real_training/complete_c9_lean_2000.txt",
+  "sha256": "9b9a53f3bf74241acd3e6255686e0f62eb8fe5e82faf6f8c76308fba0bf36e61",
+  "bytes": 489
+ },
+ {
+  "path": "code/proj-ext-mind-dream/evidence/real_training/complete_model_500.txt",
+  "sha256": "ca9af99b2a7fd4e4c984ed7b726ef6150e251f4008da8661b54035d683bd8795",
+  "bytes": 138
+ },
+ {
+  "path": "code/proj-ext-mind-dream/evidence/real_training/curriculum_gen_8000.txt",
+  "sha256": "4d2105c476a0334eeb736844ac75affd7930b58d7a38edd12f32d1cf634dc040",
+  "bytes": 494
+ },
+ {
+  "path": "code/proj-ext-mind-dream/evidence/real_training/long_30000.txt",
+  "sha256": "6f7d7c65e5cab8d34ba422f213a029f8a1bd0b57cb988b9867f942b89435c2df",
+  "bytes": 3953
+ },
+ {
+  "path": "code/proj-ext-mind-dream/evidence/real_training/prefix_3000_oldlaw.txt",
+  "sha256": "49d14cd3dd08197b599afa57abad6f3d65e556ff81cc57ae9e5208e865d2b6a6",
+  "bytes": 671
+ },
+ {
+  "path": "code/proj-ext-mind-dream/evidence/repair_20261117/diagnose_bottleneck.json",
+  "sha256": "9f12803fd8b79f3e01fce7bdc06405d01dd2a860824093ee5f4c0919345405f1",
+  "bytes": 2829
+ },
+ {
+  "path": "code/proj-ext-mind-dream/evidence/repair_20261117/diagnose_readout.json",
+  "sha256": "7fb9a492b8f66e019f5e9daac4031ecb6801d6a0ee34ede8278ef95eb0777334",
+  "bytes": 455
+ },
+ {
+  "path": "code/proj-ext-mind-dream/evidence/repair_20261117/pytest.txt",
+  "sha256": "7d757c84cf38eecff2e8a7458e7b38dc4c8b02e3a5ce9ce0103e4e9c38f53583",
+  "bytes": 427
+ },
+ {
+  "path": "code/proj-ext-mind-dream/evidence/repair_20261117/research_isolated.json",
+  "sha256": "4581bdc2193b869d11eba180576b2bf2f8b810d7a7df1e1ac8ef666c4bf27a05",
+  "bytes": 1976
+ },
+ {
+  "path": "code/proj-ext-mind-dream/evidence/repair_20261117/smoke.txt",
+  "sha256": "5a0490c7e6b966403b4729b363ca1ae0c659654147929d097f9101d4b47e0566",
+  "bytes": 942
+ },
+ {
+  "path": "code/proj-ext-mind-dream/evidence/repair_20261117/speed_curve.txt",
+  "sha256": "da42288a762720f90120b6860cf8fd867e97150869ac1a4bcce36180ca26ebd8",
+  "bytes": 540
+ },
+ {
+  "path": "code/proj-ext-mind-dream/integrated_model.py",
+  "sha256": "32c71560ae721f76f6cebebc4ac98627debae2700b4320316ebab638aac19291",
+  "bytes": 11951
+ },
+ {
+  "path": "code/proj-ext-mind-dream/mind_seed/__init__.py",
+  "sha256": "ee8286d24817ecb5874a8bd410a57df6fff91e98e9bb309f4653f7fe6bbe6a8b",
+  "bytes": 1277
+ },
+ {
+  "path": "code/proj-ext-mind-dream/mind_seed/checkpoint.py",
+  "sha256": "08592916ba80c8cba2b51ef159846095a10bc9b363bc9d4b173682a051252c26",
+  "bytes": 28628
+ },
+ {
+  "path": "code/proj-ext-mind-dream/mind_seed/cli.py",
+  "sha256": "aeb4b095e6892bd6b17012dbffc7774d07b54b42880d2b7cd7384d1cac518604",
+  "bytes": 18549
+ },
+ {
+  "path": "code/proj-ext-mind-dream/mind_seed/core.py",
+  "sha256": "71d1e424117dcab9a67a25a4dc233f699397bf7cc6b76c84437245177dd873f7",
+  "bytes": 200650
+ },
+ {
+  "path": "code/proj-ext-mind-dream/mind_seed/cow.py",
+  "sha256": "60f7d212df12c4664a8524e282ab3a9e4c54b058ce9c76e7eb348b260efb176a",
+  "bytes": 12435
+ },
+ {
+  "path": "code/proj-ext-mind-dream/mind_seed/credit.py",
+  "sha256": "cab64805af48a4fc1b3e963c2838c7d324d596639df7fc8517c5546259f34f06",
+  "bytes": 42468
+ },
+ {
+  "path": "code/proj-ext-mind-dream/mind_seed/experience.py",
+  "sha256": "ab2c901a1c310325de11638e44c09dc688f6c27128c593a83e0fc90456d18ece",
+  "bytes": 86898
+ },
+ {
+  "path": "code/proj-ext-mind-dream/mind_seed/future.py",
+  "sha256": "cac8f1c48da429549c7b4b6350f1379984e4d4079a8db177ac6ec98a3a58cab5",
+  "bytes": 64426
+ },
+ {
+  "path": "code/proj-ext-mind-dream/mind_seed/gate.py",
+  "sha256": "3e99efcb6f6ee2226f8ccfe38b283d32e862df3968ac815b68ce7bac1e4b6c35",
+  "bytes": 53698
+ },
+ {
+  "path": "code/proj-ext-mind-dream/mind_seed/growth_policy.py",
+  "sha256": "424314a90cd6ef4431bd98ed4f7759f5b3544cf31b146f4f2cbc2aa780db69c1",
+  "bytes": 4820
+ },
+ {
+  "path": "code/proj-ext-mind-dream/mind_seed/history.py",
+  "sha256": "b61639a95e2e0090c2db543d4dfef9ee6acdc2a5b6b1897a192fcef6d12c3a07",
+  "bytes": 35673
+ },
+ {
+  "path": "code/proj-ext-mind-dream/mind_seed/kernel.py",
+  "sha256": "4f80275eea2332ffa7c9cd5d0a6292fe2d46fac089afadb0d06c4e1713538945",
+  "bytes": 3330
+ },
+ {
+  "path": "code/proj-ext-mind-dream/mind_seed/ledger.py",
+  "sha256": "13e6266fa441198e49438d7bb725c65a13c112e2bebf3b1ae49620ae59f845e6",
+  "bytes": 10873
+ },
+ {
+  "path": "code/proj-ext-mind-dream/mind_seed/machine.py",
+  "sha256": "d3fe5a8314196fef4042c38b877c62570572720b79cf930a619cc4c1f2ab77df",
+  "bytes": 35102
+ },
+ {
+  "path": "code/proj-ext-mind-dream/mind_seed/organ.py",
+  "sha256": "5e967463276b081baa779fc9e2c9274a920b03b22212d52734a692bc2bd38636",
+  "bytes": 20724
+ },
+ {
+  "path": "code/proj-ext-mind-dream/mind_seed/runtime.py",
+  "sha256": "d786d65af71e781638af9d91866840d545b8625dd9a62cf5e6906115639681da",
+  "bytes": 278312
+ },
+ {
+  "path": "code/proj-ext-mind-dream/mind_seed/schema.py",
+  "sha256": "2e4a16a46b8e0a2e84921a69c01e24f7896e69a61805ca606edda294db71b226",
+  "bytes": 8066
+ },
+ {
+  "path": "code/proj-ext-mind-dream/mind_seed/wide.py",
+  "sha256": "e2156b34d63b509dcc301c9f0d1c0fd0221aec66bb14a7415463178c3116cdd1",
+  "bytes": 6750
+ },
+ {
+  "path": "code/proj-ext-mind-dream/pyproject.toml",
+  "sha256": "2e52b57bdeb261aeecb9f3ebef6dc60954b1e41d9578ae34918242349fa724e7",
+  "bytes": 565
+ },
+ {
+  "path": "code/proj-ext-mind-dream/README.md",
+  "sha256": "859dbd2b939574786c39c2f70a4221abc6f1e4dc8b80cfd346d882e239b63218",
+  "bytes": 40422
+ },
+ {
+  "path": "code/proj-ext-mind-dream/receipts/abcd_ready_round_20261104.json",
+  "sha256": "b76f948d420e85f05d44b84ec8341d9a808e3daf49171382860e3effea860268",
+  "bytes": 2636
+ },
+ {
+  "path": "code/proj-ext-mind-dream/receipts/byte_pending_recovery_20261109.json",
+  "sha256": "220fd27dd477c4cdffe72080975e9323f40ce44d4ba29302fee7b3b715643beb",
+  "bytes": 1197
+ },
+ {
+  "path": "code/proj-ext-mind-dream/receipts/byte_teaching_comparison_20261108.json",
+  "sha256": "0fb18b09689a751c381140c38f9b3e69a04f4e2f3c5e73c5d8193aed48a7a99a",
+  "bytes": 3541
+ },
+ {
+  "path": "code/proj-ext-mind-dream/receipts/checkpoint_numeric_encoding_20261108.json",
+  "sha256": "d6ff90c1ce2595ee3560a962a125a57b4b9bbe6b6275a45086e57bd4dacd6f31",
+  "bytes": 6220
+ },
+ {
+  "path": "code/proj-ext-mind-dream/receipts/closed_design_r1_20261104.json",
+  "sha256": "5a30dbea7dfbee5bc7eb64c005fa22205edb6566f2e68651244febd43e3a1a15",
+  "bytes": 1645
+ },
+ {
+  "path": "code/proj-ext-mind-dream/receipts/closed_design_r2_20261104.json",
+  "sha256": "6660245de2fcdb3118ad82b1356bc7a2417a5d9dfdbc7da66c48f1b37e372ad5",
+  "bytes": 2329
+ },
+ {
+  "path": "code/proj-ext-mind-dream/receipts/closed_design_r3_20261104.json",
+  "sha256": "db3770c7441e0d9f64ab1313dd309fada2bd53067fb41210606c8b79ef516c06",
+  "bytes": 1385
+ },
+ {
+  "path": "code/proj-ext-mind-dream/receipts/closed_design_r4_20261104.json",
+  "sha256": "16deb4f36011c1849727548c0fb8974b2e2e8647a71d0ad75400bbd8b4459827",
+  "bytes": 1048
+ },
+ {
+  "path": "code/proj-ext-mind-dream/receipts/counterfactual_probe_20261104.json",
+  "sha256": "5898f0989e2d4076e1231f4edfab4058d0284455900f77beec8b03d3e6e92e52",
+  "bytes": 3489
+ },
+ {
+  "path": "code/proj-ext-mind-dream/receipts/exact_merge_measurement_20261104.json",
+  "sha256": "6be314550bf408a7facb944fba5a6976d7e49a4b611b441f8569b7358c0b79ce",
+  "bytes": 2006
+ },
+ {
+  "path": "code/proj-ext-mind-dream/receipts/execution_validation.json",
+  "sha256": "c59858b81fc4336aea1a2746086dbd99a5cf8265fb16c8ca358ffb2af213912e",
+  "bytes": 37348
+ },
+ {
+  "path": "code/proj-ext-mind-dream/receipts/experience_loop_20261104.json",
+  "sha256": "c31467f4f0b554d0029711ec95626eaf8796266e0ea4d116adebc82d5b969729",
+  "bytes": 24186
+ },
+ {
+  "path": "code/proj-ext-mind-dream/receipts/experience_memory_budget_20261104.json",
+  "sha256": "568018e36d7a64a1749c46ab7aec24dc44c161df4a91dd2fb0645f5fbe80b29f",
+  "bytes": 956
+ },
+ {
+  "path": "code/proj-ext-mind-dream/receipts/feedback_selector_limit.json",
+  "sha256": "a2bb18689a76736a05224b999c2159a814fd0643ca2f07a5d7809dfa988d1f2b",
+  "bytes": 1706
+ },
+ {
+  "path": "code/proj-ext-mind-dream/receipts/future_validation.json",
+  "sha256": "c28f08dd97d687f09a1efacd2cdbd4a5f34d8ded9c4ed77000f596189b308fc2",
+  "bytes": 8183
+ },
+ {
+  "path": "code/proj-ext-mind-dream/receipts/general_experience_20261104.json",
+  "sha256": "87a99d1224b5e9e1eb6993825d956c21b2198f12f12c74e7e4e37bf1fb1126a1",
+  "bytes": 4150
+ },
+ {
+  "path": "code/proj-ext-mind-dream/receipts/growth_resume_20261107.json",
+  "sha256": "e4cde2249a794e56042695b31d09a44a225fb7acfcd00bdffec3f70fbda23f61",
+  "bytes": 14433
+ },
+ {
+  "path": "code/proj-ext-mind-dream/receipts/growth_task_score_20261107.json",
+  "sha256": "a8c779e0082fa1b2e55ad5d62583948531b9986a598ee7f7b71d6ab7651989b3",
+  "bytes": 9676
+ },
+ {
+  "path": "code/proj-ext-mind-dream/receipts/information_value_study_20261104.json",
+  "sha256": "0e861db156e29f313d99020fedc6cff8cc582239514ad826b24776ed36dbb352",
+  "bytes": 67087
+ },
+ {
+  "path": "code/proj-ext-mind-dream/receipts/learning_composition_20261108.json",
+  "sha256": "38cb0f88eb959f33c63ab399086b7e37af6db8d9a4af56454012e1b5be7049b4",
+  "bytes": 3609
+ },
+ {
+  "path": "code/proj-ext-mind-dream/receipts/learning_growth_repair_20261109.json",
+  "sha256": "480b3fd10e8f08a1d22c9b3af1efa05faea0e012e1358bf0abc3670b33d78822",
+  "bytes": 6525
+ },
+ {
+  "path": "code/proj-ext-mind-dream/receipts/learning_saturation_20261109.json",
+  "sha256": "952238574304d21d4c20e5292d306213e3f358028b6e0250387cd74a2477c6a3",
+  "bytes": 4299
+ },
+ {
+  "path": "code/proj-ext-mind-dream/receipts/memory_budget_negotiation_20261104.json",
+  "sha256": "5c1c96b368f55115e2d5cae6439a5cd1f299f816b0d996aa078b6b7695a2b326",
+  "bytes": 2891
+ },
+ {
+  "path": "code/proj-ext-mind-dream/receipts/memory_formation_20261104.json",
+  "sha256": "bd190204c5d59680366e506ba88f114a447be5bc104280878005ad0285200b8e",
+  "bytes": 1804
+ },
+ {
+  "path": "code/proj-ext-mind-dream/receipts/memory_organization_20261104.json",
+  "sha256": "0f93be932395cab8afdd5eb1aaa7fe0e8593abda4198c257b27f29edcc3f9b7c",
+  "bytes": 2477
+ },
+ {
+  "path": "code/proj-ext-mind-dream/receipts/memory_pair_selection_20261104.json",
+  "sha256": "1a05706660a31fef15a1520f0e52d47c0a1957359da34d68955a1aa9d858b21e",
+  "bytes": 1730
+ },
+ {
+  "path": "code/proj-ext-mind-dream/receipts/memory_retrieval_20261104.json",
+  "sha256": "716b1892a825ac2d537ada81758da46d9c5678d0c90bb20c58e7d73df7b71d45",
+  "bytes": 1688
+ },
+ {
+  "path": "code/proj-ext-mind-dream/receipts/multi_step_validation.json",
+  "sha256": "0c890453a658bb0db0115d212501ab2bd27bf73be8021cdf48fa85860cb19bd6",
+  "bytes": 4158
+ },
+ {
+  "path": "code/proj-ext-mind-dream/receipts/open_growth_20261107.json",
+  "sha256": "d2fbf88801bd53f753e2e7b45b1ac48e0ed279f04f0651a8bb2f908efdc6ebd0",
+  "bytes": 11857
+ },
+ {
+  "path": "code/proj-ext-mind-dream/receipts/passive_chinese_20261104.json",
+  "sha256": "284f53de51ea7c7ac6f662d2ca1fed46a9b29568e9a9968c2b9c597a913e85cc",
+  "bytes": 1625
+ },
+ {
+  "path": "code/proj-ext-mind-dream/receipts/passive_fullchain_20261104.json",
+  "sha256": "bf2fbb5ecaffbbd4cc38c9819adf1ca3f2ed04161398eb32c6d1faf90616fdd2",
+  "bytes": 1344
+ },
+ {
+  "path": "code/proj-ext-mind-dream/receipts/passive_utf8_capacity_20261104.json",
+  "sha256": "8bd312fe2a8cfe06a6fd6ea48351b2d5c8aaf5656d18395deaef83b3c9d21d4c",
+  "bytes": 1911
+ },
+ {
+  "path": "code/proj-ext-mind-dream/receipts/persistence_capacity_validation_20261106.json",
+  "sha256": "7d90aad3d24cd76ec105f2c3d28403d2c28819a0a80834fb85d03843edcff6dd",
+  "bytes": 10278
+ },
+ {
+  "path": "code/proj-ext-mind-dream/receipts/policy_probe_20261104.json",
+  "sha256": "9b3adc2bb85ce8da579275660a9b316d5bb8dc8578d7038cc2235774401f467c",
+  "bytes": 3336
+ },
+ {
+  "path": "code/proj-ext-mind-dream/receipts/prediction_learning_chain_20261109.json",
+  "sha256": "547c3a00c0f378fa6bad5065b3c882523396bee30e83e8d8d200d14556c64ee4",
+  "bytes": 3795
+ },
+ {
+  "path": "code/proj-ext-mind-dream/receipts/presence_handoff_20261107.json",
+  "sha256": "30bde0535a72315e5571f06f52ed485594d8049a5ec288d4fa707bb5316331c6",
+  "bytes": 5183
+ },
+ {
+  "path": "code/proj-ext-mind-dream/receipts/presence_memory_resume_20261107.json",
+  "sha256": "ec7ccaea46f70c05228309299139c69708640954d1cf12d71fae383f9d701921",
+  "bytes": 4750
+ },
+ {
+  "path": "code/proj-ext-mind-dream/receipts/presence_order_transfer_20261108.json",
+  "sha256": "7f6b0f964898588c02990bf0f1f9899c647a0f49953e77db7f8bb6de08dd9e73",
+  "bytes": 4936
+ },
+ {
+  "path": "code/proj-ext-mind-dream/receipts/prior_members_root_cause_20261104.json",
+  "sha256": "43c3054491447d936c8288c4ae58e6e0628e8ba443a05b6e4d7058ff0a0e6f96",
+  "bytes": 1669
+ },
+ {
+  "path": "code/proj-ext-mind-dream/receipts/real_selection_round_20261104.json",
+  "sha256": "602bd71f752e007b716259c64363ddf4fbaab5f2727379a6537a774bd1535f00",
+  "bytes": 4024
+ },
+ {
+  "path": "code/proj-ext-mind-dream/receipts/receive_forget_rewrite_20261104.json",
+  "sha256": "0c3dd6931222531d410c8561d2b44ca4ef0b30985e1fbdfe6ae4c59a4b2756e0",
+  "bytes": 3368
+ },
+ {
+  "path": "code/proj-ext-mind-dream/receipts/representation_analysis_20261104.json",
+  "sha256": "2b22296c72bdbcd7899015da80128a193395570107ac982445d618022dd41b15",
+  "bytes": 3623
+ },
+ {
+  "path": "code/proj-ext-mind-dream/receipts/review_corrections_20261104.json",
+  "sha256": "366694608bb7d47629d959b988c6f4f196a10384fff802fa456173a41e6db320",
+  "bytes": 2141
+ },
+ {
+  "path": "code/proj-ext-mind-dream/receipts/runtime_audit_validation.json",
+  "sha256": "06e62d6f35dba4147a2b7f1d00d0920801146c68b01bb38d09e0f0f6e8daadac",
+  "bytes": 3220
+ },
+ {
+  "path": "code/proj-ext-mind-dream/receipts/score_correction_20261104.json",
+  "sha256": "6eb79a8a8ff7767e7ad16e21e92639c513c2b14eda81f236af0066f6d7845993",
+  "bytes": 1343
+ },
+ {
+  "path": "code/proj-ext-mind-dream/receipts/seed_rules_validation.json",
+  "sha256": "22899cd616d6ee26cc47262f47aa431342e1aeb1b75cebc6d221627ac0989355",
+  "bytes": 15299
+ },
+ {
+  "path": "code/proj-ext-mind-dream/receipts/seed_validation.json",
+  "sha256": "1b4944023358c6f9d04cb3594800baac1ea528f3971a79ab77d79fd1fbe9a7a4",
+  "bytes": 53789
+ },
+ {
+  "path": "code/proj-ext-mind-dream/receipts/selection_candidate_validation.json",
+  "sha256": "e8979addd042d059f82d542c29658602b08435f3d4078e11724bdab0f07c1d87",
+  "bytes": 3941
+ },
+ {
+  "path": "code/proj-ext-mind-dream/receipts/self_rewrite_validation.json",
+  "sha256": "86126dbb1b891e8e2fda2b0493258690ddbac6c4272e5bf12866486de39e311a",
+  "bytes": 4366
+ },
+ {
+  "path": "code/proj-ext-mind-dream/receipts/teaching_round_20261104_0305.json",
+  "sha256": "a096617f48e1e50c4fd567f905dfad8140002cf22131ec6fba90af3b03a6b5ae",
+  "bytes": 3220
+ },
+ {
+  "path": "code/proj-ext-mind-dream/receipts/teaching_round_20261104_0312.json",
+  "sha256": "21bfcef4dc68e32c04dd0b6408bc445bdc19b45cedb4a6fff33c3cf1685b865c",
+  "bytes": 4052
+ },
+ {
+  "path": "code/proj-ext-mind-dream/receipts/teaching_validation.json",
+  "sha256": "7af3bda6f80affb3cb99bacdc9f619a72cca3d024eab90ca5225905d497d35c6",
+  "bytes": 5870
+ },
+ {
+  "path": "code/proj-ext-mind-dream/receipts/theory_alignment_s1_s2_20261104.json",
+  "sha256": "0951fe9666888f4cafd9c3e9cab2606197abcb97e962e7b1b0e1342e668782b8",
+  "bytes": 1471
+ },
+ {
+  "path": "code/proj-ext-mind-dream/receipts/theory_alignment_s3a_20261104.json",
+  "sha256": "67a3e4a0ba33fe3b38317c585a8773afda6cdfde98a1bacfa23fd99c82a18cee",
+  "bytes": 1392
+ },
+ {
+  "path": "code/proj-ext-mind-dream/receipts/theory_alignment_s3b_20261104.json",
+  "sha256": "788d37ec30b712082624f394ce54b28df15ba54e0c34982664c3fbf5ed98c039",
+  "bytes": 1404
+ },
+ {
+  "path": "code/proj-ext-mind-dream/receipts/theory_alignment_s3c_20261104.json",
+  "sha256": "8adcb45aaaeebbf0248e543d70b676ad62e1f654fcad28ce02472d3e5fcfe947",
+  "bytes": 1799
+ },
+ {
+  "path": "code/proj-ext-mind-dream/receipts/theory_alignment_s4_20261104.json",
+  "sha256": "86a48c597e8d1428ac583162a1dd7de35379462b9c90d2ba2cd8f6bbed93f626",
+  "bytes": 1214
+ },
+ {
+  "path": "code/proj-ext-mind-dream/receipts/training_throughput_20261108.json",
+  "sha256": "fbadf756cd0e0e68a18b65d3ab0b0fa5d40315701b437d3efdb435b43f60ef80",
+  "bytes": 3874
+ },
+ {
+  "path": "code/proj-ext-mind-dream/receipts/transform_diagnostic_20261104.json",
+  "sha256": "e9efb08313629fc3f591a4c7e6b0c7a30c0231cee84b9933d518909b9e681b85",
+  "bytes": 3479
+ },
+ {
+  "path": "code/proj-ext-mind-dream/receipts/unification_u1_20261104.json",
+  "sha256": "2b6c5904256c6909af2858292b2e55a1949954660196cff70081ee3804f1a28d",
+  "bytes": 1577
+ },
+ {
+  "path": "code/proj-ext-mind-dream/receipts/widening_withdrawn_20261104.json",
+  "sha256": "86cd5652fce3191427ca65c197ebcf0ca5ecb7654b1fbd7efce6bb043e1fb0cf",
+  "bytes": 2081
+ },
+ {
+  "path": "code/proj-ext-mind-dream/scripts/ab_curriculum.py",
+  "sha256": "6469df9c4cbee606198ec5c1577ad57e9d5dd9a0d5ceb05b8f3529a2d15ddfe8",
+  "bytes": 6429
+ },
+ {
+  "path": "code/proj-ext-mind-dream/scripts/ablate_learning_program.py",
+  "sha256": "d4774939250ad8947c72a306f976e80e7babc820c56c00353b9853a26b6bfe60",
+  "bytes": 1846
+ },
+ {
+  "path": "code/proj-ext-mind-dream/scripts/analyze_representation.py",
+  "sha256": "5487b2226ebc44cae86cbd0660c419fb44979db1f658062b2ef155c1b26922ba",
+  "bytes": 3615
+ },
+ {
+  "path": "code/proj-ext-mind-dream/scripts/build_world.py",
+  "sha256": "3495451f433e2019438e2769c32b50b7d0c0f6f6b09c2fa523f3e4db9d7e5792",
+  "bytes": 10600
+ },
+ {
+  "path": "code/proj-ext-mind-dream/scripts/c17_life.py",
+  "sha256": "f47947f6c0fb9bf3c00b745c3dea28134c849307e7efd67bcbec74cce304193a",
+  "bytes": 19150
+ },
+ {
+  "path": "code/proj-ext-mind-dream/scripts/continuation_acceptance.py",
+  "sha256": "e6f9e72ff2156f2634be1cab99dd9046874025c74f5ce88a28f148b61039a5d8",
+  "bytes": 20804
+ },
+ {
+  "path": "code/proj-ext-mind-dream/scripts/curriculum_train.py",
+  "sha256": "144ffe201002e17d0e375bfc54b6c2a78cc585f08a3ed3589f7e03f6d2fc8f43",
+  "bytes": 11176
+ },
+ {
+  "path": "code/proj-ext-mind-dream/scripts/diagnose_bottleneck.py",
+  "sha256": "f0621f46ce257f28879faf96edd442c9cdb53e06936ec8a04ee7af8b1255e175",
+  "bytes": 9920
+ },
+ {
+  "path": "code/proj-ext-mind-dream/scripts/diagnose_readout.py",
+  "sha256": "417e8565bf41b7ef395952f42f5eb4879ef308a81e1b6c8ba18fb35bc36f0d8e",
+  "bytes": 3611
+ },
+ {
+  "path": "code/proj-ext-mind-dream/scripts/history_limits.py",
+  "sha256": "66ceb62bb7b58ba5410895efdf4b4021692e91fc24147d9ca79cc253af614962",
+  "bytes": 4433
+ },
+ {
+  "path": "code/proj-ext-mind-dream/scripts/lifetime_measures.py",
+  "sha256": "68d696d83bacf46b113f786f14e12390013a7919533f4389b0329a07ba59a26e",
+  "bytes": 8182
+ },
+ {
+  "path": "code/proj-ext-mind-dream/scripts/lifetime_pilot.py",
+  "sha256": "5408f8b0ac953e85aec28f3e82f1bd4d314400d5c1a212d02d75f0a33105236b",
+  "bytes": 9836
+ },
+ {
+  "path": "code/proj-ext-mind-dream/scripts/lifetime_selection.py",
+  "sha256": "2af8e4583570857c97f6d23f8323cf1c22a6e48a23846160853bb0a56825f291",
+  "bytes": 6236
+ },
+ {
+  "path": "code/proj-ext-mind-dream/scripts/long_train.py",
+  "sha256": "5c98aecbcd1522cdc5effd9a4515cf9efe55f4e9cb3878ac9fdb969100cfe468",
+  "bytes": 645
+ },
+ {
+  "path": "code/proj-ext-mind-dream/scripts/measure_execution.py",
+  "sha256": "8a81f1298cae4aa16f96c2788f0cdbad057bd10330228b945605fba6503fa2e0",
+  "bytes": 8970
+ },
+ {
+  "path": "code/proj-ext-mind-dream/scripts/measure_speed_curve.py",
+  "sha256": "5288c87f133a153806448a2d71a24fa8760367763a91ad372d52e425a8f85648",
+  "bytes": 2119
+ },
+ {
+  "path": "code/proj-ext-mind-dream/scripts/profile_age_windows.py",
+  "sha256": "be6232cb145cb83fd255b87d3b07fe7fc2b2c89f1e849269a84c7f69637e15fb",
+  "bytes": 3387
+ },
+ {
+  "path": "code/proj-ext-mind-dream/scripts/profile_life.py",
+  "sha256": "6eb220ec4b5874450dc0a1b7fe88fcfe82bf5bbe621868790374575cef45e8c6",
+  "bytes": 14396
+ },
+ {
+  "path": "code/proj-ext-mind-dream/scripts/readout_matched.py",
+  "sha256": "693bec2c37ba1150c95e85185f9e4ef8d1aaa80af3f5b7dff27c0937753bfd1c",
+  "bytes": 2971
+ },
+ {
+  "path": "code/proj-ext-mind-dream/scripts/real_train.py",
+  "sha256": "81148fbfcf920dd5f6294fc2b4ef5ca86af3daa087bba2c030840b8d4e1ab31f",
+  "bytes": 639
+ },
+ {
+  "path": "code/proj-ext-mind-dream/scripts/research_isolated.py",
+  "sha256": "d76ccd3b0bb4e4bcb1c51137b5814ed08420ee3393902d331e92f41cea2bfeb7",
+  "bytes": 4912
+ },
+ {
+  "path": "code/proj-ext-mind-dream/scripts/sequence_acceptance.py",
+  "sha256": "45b4a39ecc5bcf41c3e3ccb90b9c9743392ac49ed8cdde10d163099afe455363",
+  "bytes": 50009
+ },
+ {
+  "path": "code/proj-ext-mind-dream/scripts/sequence_formal.py",
+  "sha256": "442aad3d465ae15fca7797067cfebc5aa53b812c8975e900128b74645f62ba2a",
+  "bytes": 16128
+ },
+ {
+  "path": "code/proj-ext-mind-dream/scripts/teach.py",
+  "sha256": "75d14b657c8f951c4bea48f0eaf1562f1020bba27867adca4eea049851ef7b6b",
+  "bytes": 208379
+ },
+ {
+  "path": "code/proj-ext-mind-dream/scripts/trace_cue.py",
+  "sha256": "917b159f00067c788874ab310a714bf62f0aee2c35bdc7c0e3800b6af8d9ed5a",
+  "bytes": 3416
+ },
+ {
+  "path": "code/proj-ext-mind-dream/scripts/train_continuous.py",
+  "sha256": "bb05f3b98f2286d8814521029beca31017f8ee5d71c8bf9dc91d367e65e2bdc4",
+  "bytes": 4793
+ },
+ {
+  "path": "code/proj-ext-mind-dream/scripts/train_lean.py",
+  "sha256": "512ab1dc4459c1e525eda2ac7fbad2e547e4c827f87e5a04d7aafcf38dccc4e7",
+  "bytes": 2921
+ },
+ {
+  "path": "code/proj-ext-mind-dream/scripts/verify_seed.py",
+  "sha256": "1492976a346e019f58269f57d36f5d55253d53e8e79d74ada61d24f8becd041a",
+  "bytes": 17720
+ },
+ {
+  "path": "code/proj-ext-mind-dream/scripts/verify_seed_rules.py",
+  "sha256": "3ee7e6a1e510172f8514c1f2a81ccb2cb52f9ce19afbce0a5cf71408f72ca15f",
+  "bytes": 30450
+ },
+ {
+  "path": "code/proj-ext-mind-dream/scripts/world_eval.py",
+  "sha256": "e61469b181e2dd2ed8bdb7eb97e1ffada37cf8377b04e096f72e24044673032a",
+  "bytes": 12477
+ },
+ {
+  "path": "code/proj-ext-mind-dream/scripts/world_live.py",
+  "sha256": "0af519f59de4c0a8119b01231b70d7822d29f48f2ac2a83acc235d0cb3555c3a",
+  "bytes": 28257
+ },
+ {
+  "path": "code/proj-ext-mind-dream/scripts/world_measurements.py",
+  "sha256": "55f1296f35784686d02bff86297f63a29eff0f9de24ae5afeefba6b47bffd5e4",
+  "bytes": 35188
+ },
+ {
+  "path": "code/proj-ext-mind-dream/scripts/world_progress.py",
+  "sha256": "1d3a25501e8724c049eb88a0d26610b70c5e57788aa2a5db1ba178a29d8c1434",
+  "bytes": 1562
+ },
+ {
+  "path": "code/proj-ext-mind-dream/scripts/world_train.py",
+  "sha256": "112928fb047b4290e47751fa76ca1d866c0bba2fc3f31b3ed924171f7fca280f",
+  "bytes": 17664
+ },
+ {
+  "path": "code/proj-ext-mind-dream/seed/__init__.py",
+  "sha256": "f0e6056b343dbd444cf0d73144ccfc70ed2c6af0f9e8daf772366145143a5e07",
+  "bytes": 230
+ },
+ {
+  "path": "code/proj-ext-mind-dream/seed/cell.eq",
+  "sha256": "00daf014005d81b3f2da455d2c9698a7d98d3dcb6eb71a37416cdca5be79d3e3",
+  "bytes": 2439
+ },
+ {
+  "path": "code/proj-ext-mind-dream/seed/choice_evidence.py",
+  "sha256": "abdb88e9c4129ddba10b45c31811523fa7a780039d2ed6e06d34657d71fbf193",
+  "bytes": 9311
+ },
+ {
+  "path": "code/proj-ext-mind-dream/seed/contact.py",
+  "sha256": "24b71925d844196fbf322c3d4fd14e89b72f4b38ea0f6456d5ceca27e501c497",
+  "bytes": 2499
+ },
+ {
+  "path": "code/proj-ext-mind-dream/seed/core.py",
+  "sha256": "2c314d8b69f6750d5be46a5a85351fcab0801c47ba934fa283802b55fafca8de",
+  "bytes": 242608
+ },
+ {
+  "path": "code/proj-ext-mind-dream/seed/credit_integration.py",
+  "sha256": "f5530b734b2230ae76933440913c38d751210b1de5dbf60526bb88595e3845d3",
+  "bytes": 4019
+ },
+ {
+  "path": "code/proj-ext-mind-dream/seed/experience.py",
+  "sha256": "a40cf9e229d0837136dde1d8df9b61872b0e63a05d43acabe6987f9c79464b64",
+  "bytes": 57345
+ },
+ {
+  "path": "code/proj-ext-mind-dream/seed/experience_fork.py",
+  "sha256": "6f7348ca71b7b1f3c0f932c6d7fabd353c6bce241f2e506582c429ba55f8ac92",
+  "bytes": 6727
+ },
+ {
+  "path": "code/proj-ext-mind-dream/seed/growth_policy.py",
+  "sha256": "dad7d2cfe9927fa2bf20a80353cfe7e5b632ec9b0b5b054868df9a7074ea31ff",
+  "bytes": 9988
+ },
+ {
+  "path": "code/proj-ext-mind-dream/seed/kernel.py",
+  "sha256": "67b16b28fc2e542db6c9bfd3bcbbe4015f5029be737208180830c73e6ab2ebe8",
+  "bytes": 6418
+ },
+ {
+  "path": "code/proj-ext-mind-dream/seed/learner.py",
+  "sha256": "1d4a4af476faf44de3f25577f1a655ae7c25e1fd75d4094910334fbc7defbd5f",
+  "bytes": 2242
+ },
+ {
+  "path": "code/proj-ext-mind-dream/seed/machine.py",
+  "sha256": "1e16c7cf4e6145275109c1c12672e0a56e08ca0005cc816f2d8eed5a54b87268",
+  "bytes": 24346
+ },
+ {
+  "path": "code/proj-ext-mind-dream/seed/neutral_survival.py",
+  "sha256": "373e65cfb76f341c07d472ebe6147e94e8df9163352b86eab64249b4bd55092e",
+  "bytes": 4896
+ },
+ {
+  "path": "code/proj-ext-mind-dream/seed/oracle.py",
+  "sha256": "afbb3c1c2177dd061223f11d4636915a6ae436a84f902eb62962d0a1f743414b",
+  "bytes": 7823
+ },
+ {
+  "path": "code/proj-ext-mind-dream/seed/organ.py",
+  "sha256": "c2f7f5e76935ec564e135475e398721f2bfcd40c3e3abcb021cf02b012ddecb5",
+  "bytes": 12836
+ },
+ {
+  "path": "code/proj-ext-mind-dream/seed/persist.py",
+  "sha256": "8b272539fff685cb56a912e74196fb88b74685b20b7be47b55c18918b7891947",
+  "bytes": 2282
+ },
+ {
+  "path": "code/proj-ext-mind-dream/seed/program_credit.py",
+  "sha256": "ec818551aca97a15bc1b01a4fb4a6dbedac44a80c5a3c797aa4374799c9cc17a",
+  "bytes": 3934
+ },
+ {
+  "path": "code/proj-ext-mind-dream/seed/seat.py",
+  "sha256": "804c0f2a868eb110d52c022a6f0e8aebd216201f2041e0a4936064d1a95e2995",
+  "bytes": 14480
+ },
+ {
+  "path": "code/proj-ext-mind-dream/seed/SEAT_API.md",
+  "sha256": "8ae0982c577b6b8ff6c4e6d3df15b769cb75197e490e90a71976edf4df82bf41",
+  "bytes": 16339
+ },
+ {
+  "path": "code/proj-ext-mind-dream/seed/SEAT_LEVEL_PROPOSAL_INTEGRATION.md",
+  "sha256": "aa372318a4950b4dbe0559564424d017927eb8d8ec825eb80f388b4e5017f70a",
+  "bytes": 4877
+ },
+ {
+  "path": "code/proj-ext-mind-dream/seed/seat_mock.py",
+  "sha256": "73a8463daa305f49917a2a717ee42c185ac4a6725579c29ba1ac824d07b9b89b",
+  "bytes": 6393
+ },
+ {
+  "path": "code/proj-ext-mind-dream/seed/shell.py",
+  "sha256": "4024fdcf22e2c4d664a34b68f91a9c24deb8c1301dfda35d52a4e721e4eb6b97",
+  "bytes": 10048
+ },
+ {
+  "path": "code/proj-ext-mind-dream/seed/tests/test_c16_choice_evidence.py",
+  "sha256": "41cbcb1be6782615bba55ca0355af8331ab79b27436d25eed9d5f805465d902e",
+  "bytes": 12409
+ },
+ {
+  "path": "code/proj-ext-mind-dream/seed/tests/test_c16_core.py",
+  "sha256": "94ff9df5219348c897c85acb6e7807311e5abfd9e6e7524d6b283618d141f16a",
+  "bytes": 21252
+ },
+ {
+  "path": "code/proj-ext-mind-dream/seed/tests/test_c16_evaluation.py",
+  "sha256": "6a2d9c2cb45c438783d0f838d32fb8d7c1b184cc215be6a3299fb335d6773fcf",
+  "bytes": 21232
+ },
+ {
+  "path": "code/proj-ext-mind-dream/seed/tests/test_c16_mixed_exam.py",
+  "sha256": "72b838cdf7b9287e84005599fe50c64571d88285b219116ac65f81290eff7e54",
+  "bytes": 6948
+ },
+ {
+  "path": "code/proj-ext-mind-dream/seed/tests/test_c16_p9_prediction_rule.py",
+  "sha256": "c1bbe19f7a0959712eebb819fe9a0639df0a9f15417e38eadee2272de7d63a92",
+  "bytes": 7839
+ },
+ {
+  "path": "code/proj-ext-mind-dream/seed/tests/test_c16_program_credit.py",
+  "sha256": "304f81a7a3f9fb3f870bfdc1be459bce89d09df6ab6e1bca829d8d022c5c9b1f",
+  "bytes": 10781
+ },
+ {
+  "path": "code/proj-ext-mind-dream/seed/tests/test_c16_selection_course.py",
+  "sha256": "e0d2227cc61b94ba22a5b4ce655b5915742b665a99af51fce9ec49b1dfddd9f4",
+  "bytes": 6986
+ },
+ {
+  "path": "code/proj-ext-mind-dream/seed/tests/test_c16_world.py",
+  "sha256": "b6c045169190f9fd637e4eabd1c09f14a2117411201024b849b575aa61b60ce1",
+  "bytes": 23311
+ },
+ {
+  "path": "code/proj-ext-mind-dream/seed/tests/test_c17_consequence.py",
+  "sha256": "130822a5cf5bb8703e622d45ea387672db50bd4d550e0fecb58905ec72444fcb",
+  "bytes": 8269
+ },
+ {
+  "path": "code/proj-ext-mind-dream/seed/tests/test_c17_isolation.py",
+  "sha256": "782c55dedb3851118fc267482a7052c7464aa25c0f335609c7e7518a26c423ef",
+  "bytes": 13682
+ },
+ {
+  "path": "code/proj-ext-mind-dream/seed/tests/test_c17_life.py",
+  "sha256": "b7c22c150f76806a1edead99322a8f1a5b5ca10ea8960e8009d3da42e4466dbc",
+  "bytes": 7970
+ },
+ {
+  "path": "code/proj-ext-mind-dream/seed/tests/test_c17_survival.py",
+  "sha256": "9de550af252c1e3af26ede5f5207f67de8aa02eac77cb781942c98a2a93e8fa6",
+  "bytes": 6905
+ },
+ {
+  "path": "code/proj-ext-mind-dream/seed/tests/test_c17_world.py",
+  "sha256": "3b853f00d8100ae47c8c92fc5eb669abf592cbe130aa86c54d1f07e8c6e614f2",
+  "bytes": 13077
+ },
+ {
+  "path": "code/proj-ext-mind-dream/seed/tests/test_contact_split.py",
+  "sha256": "b4171a2b35ef64f49c4f403c91a3848d5c19067285793256fe78451233db45f4",
+  "bytes": 21910
+ },
+ {
+  "path": "code/proj-ext-mind-dream/seed/tests/test_lifetime_measures.py",
+  "sha256": "406debc1680da1f0b9f395901af1d67dc82cbde6310440595e5a0548cb0a5ca2",
+  "bytes": 4920
+ },
+ {
+  "path": "code/proj-ext-mind-dream/seed/tests/test_organ.py",
+  "sha256": "71e244420c3dbc08127b2b3f172a2583b49e8334248cd0fa4b1fb56ca64db3ae",
+  "bytes": 3947
+ },
+ {
+  "path": "code/proj-ext-mind-dream/seed/tests/test_persist.py",
+  "sha256": "61e57d16b4afc52b0596d7f8b6288cb9e263171b386daf2538afa3b58464e701",
+  "bytes": 2513
+ },
+ {
+  "path": "code/proj-ext-mind-dream/seed/tests/test_shell.py",
+  "sha256": "671309233fb354f90eddb8eb9e68101b4123016c542c6e79ef863bbdd9146426",
+  "bytes": 7415
+ },
+ {
+  "path": "code/proj-ext-mind-dream/seed/wide.py",
+  "sha256": "ec6b73a26da8c02f577ea6eb877539a2a4e4aa560537d7014c462378cb61fd90",
+  "bytes": 6752
+ },
+ {
+  "path": "code/proj-ext-mind-dream/seed/world.py",
+  "sha256": "ab7d0a54756e6df6d1ebf63e2e85678abd5217558f59f9152e4ee0d9730a3aae",
+  "bytes": 25050
+ },
+ {
+  "path": "code/proj-ext-mind-dream/seed/write_trial.py",
+  "sha256": "1e3ad69871d2782140aa94a0292a56830db935669c3b3367903d0c6c95db386e",
+  "bytes": 5072
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/history_state_helpers.py",
+  "sha256": "aef0e329d4c6150d739347ede3d7da848264fd94a84a5ce5e7b3679a8aaa17d8",
+  "bytes": 1315
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_adaptive_rewrite_proposal.py",
+  "sha256": "33294f9a46e3ab219e953bcce25839cee39e5b5d91bb1237253b4e82221c8ad4",
+  "bytes": 3910
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_canonical_encoding.py",
+  "sha256": "cc823ad805f01fe55811e318ac506b089a873e0bf16e6cbabca45bd2dba705ef",
+  "bytes": 2923
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_causal_generation.py",
+  "sha256": "02c7534ee536d22823f24673aa5ff9abf0df0cb42492a17f45c2568a41b2adfa",
+  "bytes": 3056
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_certified_rewrite.py",
+  "sha256": "1b23a14a0068f07e9d8298fe96a28b377eb86528f1b92149726b829de80d29dc",
+  "bytes": 8854
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_character.py",
+  "sha256": "33d5ea20c4029559fe11b5443b493b140b4cc674dc8e76118518788aaa5c2d42",
+  "bytes": 13489
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_checkpoint_diff_fastpath.py",
+  "sha256": "b4c5caadfa04f123559d4bd466b439cb5950f4267039bf63b36013fd4ec8c413",
+  "bytes": 2421
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_cohort_baseline.py",
+  "sha256": "ff25cd380e3004ed8c29f53aaa316697d05b2b63982d8e482cff37c8184c1734",
+  "bytes": 20072
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_complete_model.py",
+  "sha256": "178aee297ebde4ee5440017a51437081c299010a4309574f410655e02d39a3e4",
+  "bytes": 30328
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_context_rope.py",
+  "sha256": "8c4515280c2df2fd3cc5e799217eb6f67d6ad825f464a035b31612f9789acee6",
+  "bytes": 4636
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_continuous_think.py",
+  "sha256": "288c7fb89d5e77539153bb9a120fa04a9e4ef61803c2f5fc7be6a790a8449466",
+  "bytes": 5907
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_core_learning_paths.py",
+  "sha256": "8129ec1d0ed6712761dee059ce2dd6e2c9484feb93813aab0cd26d053c3bbcd8",
+  "bytes": 31474
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_cow.py",
+  "sha256": "fe9b5cdb5753ec79df5a0f4edf3b234b5c6e24f4f17dd43b15df283bed9dc475",
+  "bytes": 8355
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_credit_codec_vector.py",
+  "sha256": "a44d513dfb7f65734e2c369220f4b5a4efe8b3fb611cbbeb4c332cb530329314",
+  "bytes": 5005
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_credit_extraction.py",
+  "sha256": "9203a8282310c21c20b8108da710ed88ef5c8de3934df8ee4501e7cbefbe9ada",
+  "bytes": 8321
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_credit_hardening.py",
+  "sha256": "61c79cc08ee6750f6acad6c49a85f9e58bbd0ca67c3756da10e6d03748b60d54",
+  "bytes": 15822
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_credit_integration.py",
+  "sha256": "f37a5a9c961d2532312474713b3820b441d4749a53603383d5c1132dfa4e6f4c",
+  "bytes": 5936
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_credit_lifecycle.py",
+  "sha256": "af318aa3316af67b4ef44e367f8b9cdec870520db4e7af9f80ba962dba664070",
+  "bytes": 15620
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_credit_migration.py",
+  "sha256": "64f786b9ffac2c0ca51269b4ed55be88f06a4ca4bbc36b78a20c099d2bd55849",
+  "bytes": 6697
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_credit_root_incremental.py",
+  "sha256": "b72a83f1acff1ca7274b5c5fafac2d5f6ae94eacf91c53b223da6123675eaba4",
+  "bytes": 6557
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_credit_root_memo.py",
+  "sha256": "a1ce7ccc8223faa8e3f7b0b3c0104e5b8c90ccff450901722c161d37b73216c1",
+  "bytes": 4370
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_credit_store.py",
+  "sha256": "cf065731a7fc968bd84ae7af75c5d71c82822c525c958dbd656cce55b5cdce63",
+  "bytes": 12562
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_dual_transaction.py",
+  "sha256": "34a52e7dcfb2ba26d4e5e031be80f8cbc8ebc80780f95eb395f9b973820a9b53",
+  "bytes": 12629
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_epoch_barrier.py",
+  "sha256": "e5ba318cf54bf1d1f49966ff287aebaab0b9df3bed51d9bcaa9ef2d970e455d2",
+  "bytes": 5105
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_execution.py",
+  "sha256": "cf6e94ab14c8958aeb373470d52059d599135d5479cbdb4bda9fb44867dd7fd6",
+  "bytes": 6693
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_experience.py",
+  "sha256": "db8e25358306cd1a58736e035a9ca693470a24ffd517dfbcb5cae8d5ed990b76",
+  "bytes": 15198
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_feedback_changes_candidates.py",
+  "sha256": "e059d1d8941375cd528c8fd4b7d648b9f7c7180cf7f534a33810319eeec74b12",
+  "bytes": 4337
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_forgetting_fail_closed.py",
+  "sha256": "f984c8c4161a8e6db46a6a4a0f2d6a569002ac50f0ed6a6cb8b8d13700571b72",
+  "bytes": 10302
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_full_growth_loop.py",
+  "sha256": "9715a5c193cd57b3116128f26aea06300b1df8e9ddbef890a204b89b20e28c30",
+  "bytes": 5194
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_future.py",
+  "sha256": "02f3b18fcb6358a5d1f7550c5f4af1e6e1e2485d8276019fd216fbd86d6110a2",
+  "bytes": 65249
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_future_learning_paths.py",
+  "sha256": "21149c2a827fcbdf0cdfceadfa6c4c5f0abacebc8e4b9e15ecfd4ee0b1c6d078",
+  "bytes": 14682
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_future_proof_resources.py",
+  "sha256": "1c84bb988e3ec9286107b1d833dcb3f2b9d2ad2a1987cfb71ac5f97bd846b05a",
+  "bytes": 12268
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_growth_contract_repair.py",
+  "sha256": "57c2239083144b1dc7cd2f38d1682fe5dc3d13f1a477fe584b93885c22982785",
+  "bytes": 12910
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_growth_experience_inputs.py",
+  "sha256": "1ce33210343b56f26f063c443e76c72776729eba7910f512821d12b9dc39d86b",
+  "bytes": 10752
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_growth_generation.py",
+  "sha256": "33d7c5a61e831e5aa421c5aa99fc719dd0c550dd336d90e0a8423f44337dc3ec",
+  "bytes": 13658
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_growth_parameters.py",
+  "sha256": "3e866ecfc79abbb830d937b4f0dd3cbb1fc5d7e1736cec92dd93920dd20d3b4d",
+  "bytes": 11329
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_growth_policy.py",
+  "sha256": "b9cff9a6f7f0a9bc5ab3094b5f802f4eacb1231f2a0c51ca6836b9b6921862c1",
+  "bytes": 8420
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_growth_policy_integration.py",
+  "sha256": "68f501339a2ac9f31f215ed02381de8ff884deeaa1398f8849f6fa54e2409bd6",
+  "bytes": 13226
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_growth_policy_seat.py",
+  "sha256": "5d955d50f1bf2a5c7a57f58d65b7b7bc839a8e8e0947516fa1931bdf092fef9c",
+  "bytes": 11555
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_history_reuse.py",
+  "sha256": "472aeef1d382a17717902fca5c0e2e851f11389fe834463293baa30c8d76c00a",
+  "bytes": 2872
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_history_segments.py",
+  "sha256": "08695ad003307dd058a6b3059c2e8349c6aa3abae6974e43a733150594b2b08c",
+  "bytes": 6779
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_inflight_action.py",
+  "sha256": "e8a18badc5c2c180ea195c4687219142553807c49738701c4cfd2caf9f055a2c",
+  "bytes": 14122
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_learned_prior_integration.py",
+  "sha256": "45c92bd2816cfc506f96eabb9a9528f2aefb56e0d4a045215a90b8b8cc83c3db",
+  "bytes": 2007
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_learning_genes.py",
+  "sha256": "382d3e2cefebbc2c18d6e65fbc895ea1142710566e864e8cea59018b329b13e8",
+  "bytes": 2271
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_learning_growth_repair.py",
+  "sha256": "5ba3bf789484406efe07bffa31c7ba0a69eacbf8a1ef8aa3dcc2dc645ec9e8c4",
+  "bytes": 15709
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_ledger.py",
+  "sha256": "7968485f77dfd3d2b283038e96f9b1633f59254febae1a8a6a9049d636c4403c",
+  "bytes": 10805
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_life.py",
+  "sha256": "ce210a4fdd93bff4f1c89274620da4c5b9dc59605d2181fe956accc5573cb780",
+  "bytes": 36584
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_life_world.py",
+  "sha256": "b09a6e49ce0c5997f18253226b10031ea9a4696d1e718bd2e0e9579eb16aff47",
+  "bytes": 21051
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_neural_clock.py",
+  "sha256": "c272dff1a1b74d2afa8a14ecf18f2bcf39dd4d4cc0b85dfd1bb3e35c9bd3f919",
+  "bytes": 10099
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_numeric_kernel.py",
+  "sha256": "78e82d9db62ee3cb0044d6ce8d998c7086086ddbcda0cf6bfdceea87df09f56b",
+  "bytes": 5145
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_open_core.py",
+  "sha256": "c76bd2d94d7ea9f2671e3a83ac3871891ab70a175e6fa3afb8a2dac12a40252d",
+  "bytes": 15554
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_open_experience.py",
+  "sha256": "31cb3c45b1897aceaa2ae16f27660ad52328ec8c0002315b42b5afa172254098",
+  "bytes": 6651
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_open_growth_runtime.py",
+  "sha256": "83b1b8cbffb7c90fc2b41fcb7ed7cdc1007ac77252faecf5ac8942dac0129635",
+  "bytes": 24188
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_organism.py",
+  "sha256": "be94bfa44ea785b38f6c3af536fbd297caf86d4af5f91765a8bdc1167aba45d1",
+  "bytes": 19096
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_persistence_capacity.py",
+  "sha256": "1d093c75e44e93c51c1ab4af8f1eae3221ecb6627648647e1489407d1c7d108d",
+  "bytes": 13656
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_presence_closure.py",
+  "sha256": "8083a690b7990f497e2af8a28cec832cdbd8286b0f63cd9e5c7ee4f2c50ec80a",
+  "bytes": 19176
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_presence_efficiency.py",
+  "sha256": "aac51bd57632381f249327035997b82e4b55247185b2677a949db6c18bd3e1d7",
+  "bytes": 10904
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_presence_measurement.py",
+  "sha256": "e7b759a5d0e8766e7bd5f8b6a96b5564ee4bfaa82c7d926539574152f713a485",
+  "bytes": 9183
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_presence_payloads.py",
+  "sha256": "e47cf73a465c329720fa94562a363fca2bb098e8830c8f809255dc4e0cd48a2a",
+  "bytes": 16760
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_presence_source_transition.py",
+  "sha256": "0b523b67e41fbcb23b4a1569d5a38b1f1b3dea25a5f07f453cc72af43809e090",
+  "bytes": 5217
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_rawref_abi.py",
+  "sha256": "e10274198766ecb2e7dd6ee1549dbc641ac24e146491c86c046c2a61e7d4c008",
+  "bytes": 10256
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_rawref_provider.py",
+  "sha256": "e3a5df70b2b5a5a7c9e4352e42fddcc2462782547352b8c4074ed0aaf6627fbd",
+  "bytes": 9698
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_real_learning_feedback.py",
+  "sha256": "3ba083ea9fe2ccb3862b0c1607c5e9835022888cec35137e0f3828ed4edecd91",
+  "bytes": 2063
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_rewrite_sustained_improvement.py",
+  "sha256": "e4a4546c146610260a32d88a5295182365c987d4c7228db0aad7628b3c10e137",
+  "bytes": 8259
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_scoring_obligation.py",
+  "sha256": "b80360afadf08d60d80af351c1b32f2eac69d63b18c26621c516208f2f9c0fcd",
+  "bytes": 3704
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_seat.py",
+  "sha256": "bb958de3b64dd55e9ca1e55999993c9fbed4a018850d7bf892ae888c0992fb61",
+  "bytes": 18069
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_seat_integration.py",
+  "sha256": "aad84d70fe62a046b78d63fd576534683367a594cc476b222eff29163c6ada60",
+  "bytes": 6051
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_seed.py",
+  "sha256": "526beb35e9491c04eab5910b6d2582cd1cf6297b553c87783ce5a42a2b38637c",
+  "bytes": 26909
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_seed_core_parity.py",
+  "sha256": "339684166170f065375aa01e97ea318a7c1b93c5098c4ad1da784e945a0709b9",
+  "bytes": 12844
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_seed_experience.py",
+  "sha256": "8d26b516ea57ce496546dea68b9bb12ed0ecf10edb202e675e01b01b65dd6766",
+  "bytes": 21231
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_seed_growth_mechanisms.py",
+  "sha256": "8e494d09b671c2977907dab8daf71aa6286c31f69df9212231950f9db8bae496",
+  "bytes": 7808
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_seed_growth_observer.py",
+  "sha256": "76ea9c4aa0a02e00713761be22d194f6a50014f788187fa2d47c64aaeda23529",
+  "bytes": 8814
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_seed_growth_policy.py",
+  "sha256": "7d994e7b625e745dff08430b7cca7906bd228a3e31b0b143146455e37835f219",
+  "bytes": 2598
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_seed_growth_rewrite.py",
+  "sha256": "12bb18f458fa30d14293e51ddfddc6ff7a294a56b6a3924da9433c4280a0c67c",
+  "bytes": 10608
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_seed_growth_selection.py",
+  "sha256": "adb448b903ce92143d6324cbfcc347b2fd9eebce47c675cd675a7b0266d2c696",
+  "bytes": 6701
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_seed_law_phase2.py",
+  "sha256": "8f67d28bcb5aa1d82394eef12ccf7434e418608f910c60f31e5a98825a22bf48",
+  "bytes": 6414
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_seed_organ.py",
+  "sha256": "78b9e85f0a225f3f8b570d29b68c409401ffef3bd4176aa1d56ecaa86a792dd7",
+  "bytes": 6467
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_seed_persistence.py",
+  "sha256": "98e7dce4868c3cfa8d82de4432a9195b37aacffa34a6308afa3bb744f0c929c9",
+  "bytes": 3558
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_seed_reaping.py",
+  "sha256": "d8a2344bc8b6125951c0eb322e6d484ac840aa307758dab0898d1ec692dae69c",
+  "bytes": 5736
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_seed_trace_migration.py",
+  "sha256": "8186a1007e53637d43382bc481f56c17bbbb1eb3625997016dd46ef7fe58d776",
+  "bytes": 3911
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_sequence_formal.py",
+  "sha256": "2e94f030f341032b42f948b016df9075dac1eee569a218205a577defb24ed774",
+  "bytes": 8185
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_settled_runtime.py",
+  "sha256": "b32fd9d4ab470433ab47bd9d8f0ee8a7ed61ca72abbddab441c6b954c1f4355a",
+  "bytes": 13467
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_stable_uid.py",
+  "sha256": "7f0fe55396121a8ca71c9ae25c900bae0f4de4e98f7578f0e2dcfcff82782864",
+  "bytes": 5916
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_step_invariants.py",
+  "sha256": "634339cb90053288a9c4e428498bb12f10af34c9b798b6def07f6d6589eb5288",
+  "bytes": 8436
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_teaching.py",
+  "sha256": "e69c99a1395fc6d45e2b0c469e703215567255f20d2b3e5c835143982b88f5d5",
+  "bytes": 85779
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_wide_kernel.py",
+  "sha256": "6b9ab4ee4e25959aa7441717bbc6ef8d5508ca5f528ab63a673993dac9f34ac3",
+  "bytes": 17074
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_world_training.py",
+  "sha256": "b335b7ca2e8a98caccf9462e9858382d135c86efc81309a6b6461c679bed9e91",
+  "bytes": 13368
+ },
+ {
+  "path": "code/proj-ext-mind-dream/tests/test_world_trials.py",
+  "sha256": "5d731227a26788c677acee4b27b7d0b248edd587b15aba6a71be8cc46a10430d",
+  "bytes": 4785
+ }
+]

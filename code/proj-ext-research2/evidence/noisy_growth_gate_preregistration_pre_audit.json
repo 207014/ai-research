@@ -1,0 +1,83 @@
+{
+  "id": "NOISY-GRAMMAR-GROWTH-GATE-V1",
+  "frozenBeforeImplementation": false,
+  "freezeStatus": "Final parameters frozen before the authoritative run, after implementation edits; this is a prospective run registration, not a strict pre-implementation registration.",
+  "discardedExploratoryRuns": [
+    "noisy_growth_gate_run1.log: ReferenceError before any result; invalid"
+  ],
+  "date": "2026-11-27",
+  "purpose": "Extend the five-gate grammar growth admission to noisy outputs and side effects using confidence intervals; not grammar/stack emergence.",
+  "candidate": {
+    "pattern": "(X o c)",
+    "trainSubstitutions": ["a", "b"],
+    "testSubstitution": "d",
+    "trainTrees": [
+      "(a o c)",
+      "(b o c)",
+      "(a o (b o c))",
+      "((a o c) o a)",
+      "((b o c) o a)"
+    ],
+    "validationTrees": [
+      "(d o c)",
+      "(c o d)",
+      "(a o (d o c))",
+      "((d o c) o b)",
+      "(b o (d o c))"
+    ],
+    "futureTrees": [
+      "(d o c)",
+      "((d o c) o a)",
+      "(a o (d o c))",
+      "(b o (d o c))",
+      "((d o c) o d)"
+    ],
+    "outputNoise": 0.05,
+    "sideEffectProbability": 0.2,
+    "repetitions": 3000,
+    "futureRepetitions": 4000,
+    "seed": 20261127,
+    "tokenBits": 3,
+    "schemaIdBits": 4,
+    "argumentTokenBits": 3,
+    "selectionBits": 1,
+    "computeCostBits": 2,
+    "headerBits": 16,
+    "callBits": 7,
+    "searchCandidateCount": 2,
+    "futureCandidate": "The schema-induced categorical distribution; the degradation case substitutes a uniform distribution. No candidate is fitted on validation or future observations.",
+    "futureBaseline": "The same schema-induced categorical distribution used to generate future observations."
+  },
+  "statistics": {
+    "familyDelta": 0.05,
+    "outputTolerance": 0.12,
+    "sideEffectTolerance": 0.08,
+    "futureNoninferiorityMargin": 0.05,
+    "localComparisonCount": "occurrences*B*(B+1), including output categories and one Bernoulli side-effect probability per occurrence/binding",
+    "hoeffding": "epsilon=sqrt(log(2*m/delta)/(2*n)); simultaneous two-sided intervals with probability at least 1-delta",
+    "equivalence": "PASS if |phat-ptrue|+epsilon<=tolerance; FAIL if |phat-ptrue|-epsilon>tolerance; otherwise PENDING",
+    "future": "paired NLL difference on the same future observations; PASS if meanDelta+epsilon<margin; FAIL if meanDelta-epsilon>=margin; otherwise PENDING",
+    "power": "Adequate interval resolution requires n>=ceil(2*log(2*m/delta)/tolerance^2). This bounds CI half-width by tolerance; it is not a claim of 80% hypothesis-test power.",
+    "minimumLocalN": "max(output minimum, side-effect minimum); below it G3 is PENDING unless an interval already rejects",
+    "minimumFutureN": "ceil(2*log(2*m_future/delta)/margin^2) per future context; below it G5 is PENDING unless an interval or code gate already rejects",
+    "multipleComparisons": "Bonferroni over output categories, bindings, contexts, and side effects; future contexts use a separate family; candidate search pays log2(M) separately",
+    "validation": "Fixed validation trees are disjoint from training trees and are used only for total-code gain; future observations are generated after all local probes."
+  },
+  "gates": {
+    "G1BoundaryAndRewrite": "Unique prefix parse and function-preserving rewrite.",
+    "G2IndependentRepetition": "At least two context classes and substitutions; minimum support and leave-one-context-out hold.",
+    "G3NoisyLocalConsistency": "Output and side-effect Hoeffding equivalence intervals all PASS with adequate interval resolution; any FAIL rejects; unresolved or underpowered intervals are PENDING.",
+    "G4ValidationNetCodeGain": "Independent validation total code gain remains strictly positive after header, selection, and compute costs.",
+    "G5FutureNoninferiority": "Every future context has paired NLL difference upper confidence bound below the pre-registered margin with adequate interval resolution, and future total code gain is positive."
+  },
+  "cases": {
+    "positive": "All five gates PASS.",
+    "functionalConflict": "One context samples a different output function while the expected schema function remains fixed; G3 FAIL.",
+    "sideEffectConflict": "One context has side-effect sampling probability .8 instead of .2 while the expected probability remains .2; G3 FAIL.",
+    "noTotalCodeGain": "Header=100; G4 and G5 FAIL.",
+    "futureDegradation": "Future candidate uses uniform predictions; G5 FAIL.",
+    "lowPower": "Repetitions=20 and futureRepetitions=20; G3 and G5 PENDING, overall PENDING."
+  },
+  "decision": "ACCEPT only if all gates PASS; REJECT if any gate FAIL; PENDING if no FAIL but at least one gate lacks interval resolution.",
+  "boundary": "Fixed prefix encoding, fixed candidate pattern, stochastic categorical outputs, Bernoulli side-effect probes, bounded NLL, and pre-registered Hoeffding intervals. Validation is independent for code gain, but candidate predictions are schema-induced rather than learned. Side effects are equivalence probes, not a real cost model. Does not prove grammar/stack emergence, unbounded side effects, real semantics, G2/G7, digital life, or 通用智能."
+}

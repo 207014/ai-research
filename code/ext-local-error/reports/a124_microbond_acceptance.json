@@ -1,0 +1,47 @@
+{
+  "gate": "A124_microbond_formula_acceptance",
+  "scope": "local material primitives only; no morphology, no split, no neck threshold",
+  "dtype": "torch.float64",
+  "tolerance": 1e-12,
+  "cohesive_bond": {
+    "passed": true,
+    "gradient_error": 8.881784197001252e-16,
+    "power_residual": 3.552713678800501e-15,
+    "critical_force_formula_error": 0.0,
+    "critical_tensile_force": 6.0,
+    "boundary": {
+      "energy_r0": -1.0,
+      "force_r0": 0.0,
+      "energy_cutoff": 0.0,
+      "force_cutoff": 0.0,
+      "force_beyond_cutoff": 0.0
+    }
+  },
+  "active_bond": {
+    "passed": true,
+    "gradient_error_r": 0.0,
+    "gradient_error_q": 0.0,
+    "energy_residual": 1.1102230246251565e-16,
+    "zero_resource_boundary": {
+      "q_dot": 0.0,
+      "e_dot": -0.0,
+      "activation_part_of_dissipation_is_zero": true
+    },
+    "q_star": 1.1334017057337273,
+    "q_star_cubic_residual": 0.0,
+    "tau_c": 1.3541412972509015,
+    "q_c": 0.6770706486254507,
+    "resource_needed_to_q_c": 0.6770706486254507,
+    "sufficient_resource_case": {
+      "resource": 0.9270706486254507,
+      "q_c_lt_q_star": true,
+      "resource_gt_required": true
+    },
+    "insufficient_resource_case": {
+      "resource": 0.42707064862545074,
+      "resource_gt_required": false,
+      "resource_is_insufficient": true
+    }
+  },
+  "passed": true
+}

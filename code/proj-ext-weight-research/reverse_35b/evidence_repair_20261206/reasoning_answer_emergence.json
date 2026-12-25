@@ -1,0 +1,995 @@
+{
+  "question": "At which layer does the answer to a reasoning prompt emerge?",
+  "method": "Per-layer logits computed from each layer's residual with the validated output head; the answer token is the model's own argmax at the final position.",
+  "prompts": {
+    "arith_17_28": {
+      "prompt": "17 + 28 = ",
+      "answer_token": 19,
+      "first_layer_where_answer_is_top1": 33,
+      "trajectory": [
+        {
+          "layer": 0,
+          "answer_rank": 91966,
+          "answer_logit": -0.034348398957030124,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 1,
+          "answer_rank": 639,
+          "answer_logit": 0.8239049476424998,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 2,
+          "answer_rank": 6227,
+          "answer_logit": 0.6972535741214376,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 3,
+          "answer_rank": 14190,
+          "answer_logit": 0.5092939068822611,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 4,
+          "answer_rank": 66656,
+          "answer_logit": 0.2650709992229006,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 5,
+          "answer_rank": 44862,
+          "answer_logit": 0.27704197699445976,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 6,
+          "answer_rank": 102538,
+          "answer_logit": 0.20831975756249943,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 7,
+          "answer_rank": 38338,
+          "answer_logit": 0.4884707962677908,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 8,
+          "answer_rank": 590,
+          "answer_logit": 1.460523099848602,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 9,
+          "answer_rank": 630,
+          "answer_logit": 1.4220960762439363,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 10,
+          "answer_rank": 42,
+          "answer_logit": 2.4067506862205477,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 11,
+          "answer_rank": 154,
+          "answer_logit": 1.6324340328208269,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 12,
+          "answer_rank": 217,
+          "answer_logit": 1.4469162478682882,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 13,
+          "answer_rank": 153,
+          "answer_logit": 1.6664089651424545,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 14,
+          "answer_rank": 27780,
+          "answer_logit": 1.0346871860592193,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 15,
+          "answer_rank": 53221,
+          "answer_logit": 0.7929907353057197,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 16,
+          "answer_rank": 59893,
+          "answer_logit": 0.786266564500033,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 17,
+          "answer_rank": 24017,
+          "answer_logit": 1.2441222713491493,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 18,
+          "answer_rank": 10507,
+          "answer_logit": 1.6144102995362108,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 19,
+          "answer_rank": 88165,
+          "answer_logit": 0.39217784960179863,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 20,
+          "answer_rank": 230587,
+          "answer_logit": -1.0994843945693387,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 21,
+          "answer_rank": 240235,
+          "answer_logit": -1.5777176377630586,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 22,
+          "answer_rank": 227255,
+          "answer_logit": -1.2001375143991508,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 23,
+          "answer_rank": 238853,
+          "answer_logit": -0.8346776830184,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 24,
+          "answer_rank": 236847,
+          "answer_logit": -1.0090480312781434,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 25,
+          "answer_rank": 201025,
+          "answer_logit": -0.6247185906890315,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 26,
+          "answer_rank": 217456,
+          "answer_logit": -0.81540886960988,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 27,
+          "answer_rank": 11084,
+          "answer_logit": 2.0102517734723695,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 28,
+          "answer_rank": 22801,
+          "answer_logit": 1.6346001230600766,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 29,
+          "answer_rank": 49829,
+          "answer_logit": 1.1085212128682451,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 30,
+          "answer_rank": 9116,
+          "answer_logit": 2.26652838906669,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 31,
+          "answer_rank": 1694,
+          "answer_logit": 3.0754935931651164,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 32,
+          "answer_rank": 9,
+          "answer_logit": 5.734198836551517,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 33,
+          "answer_rank": 1,
+          "answer_logit": 11.62354426010359,
+          "top1_is_answer": true
+        },
+        {
+          "layer": 34,
+          "answer_rank": 1,
+          "answer_logit": 12.32726306759707,
+          "top1_is_answer": true
+        },
+        {
+          "layer": 35,
+          "answer_rank": 1,
+          "answer_logit": 11.656983393045255,
+          "top1_is_answer": true
+        },
+        {
+          "layer": 36,
+          "answer_rank": 1,
+          "answer_logit": 10.076988509067483,
+          "top1_is_answer": true
+        },
+        {
+          "layer": 37,
+          "answer_rank": 1,
+          "answer_logit": 13.329850942215112,
+          "top1_is_answer": true
+        },
+        {
+          "layer": 38,
+          "answer_rank": 1,
+          "answer_logit": 13.00197906017433,
+          "top1_is_answer": true
+        },
+        {
+          "layer": 39,
+          "answer_rank": 1,
+          "answer_logit": 17.092656001575897,
+          "top1_is_answer": true
+        }
+      ]
+    },
+    "arith_9_8": {
+      "prompt": "9 × 8 = ",
+      "answer_token": 22,
+      "first_layer_where_answer_is_top1": 32,
+      "trajectory": [
+        {
+          "layer": 0,
+          "answer_rank": 246197,
+          "answer_logit": -1.9031288500417045,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 1,
+          "answer_rank": 16724,
+          "answer_logit": 0.43325041647879825,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 2,
+          "answer_rank": 83492,
+          "answer_logit": 0.17980368833185179,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 3,
+          "answer_rank": 41113,
+          "answer_logit": 0.30657666104629944,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 4,
+          "answer_rank": 85386,
+          "answer_logit": 0.17174171185915377,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 5,
+          "answer_rank": 6363,
+          "answer_logit": 0.6616298508816467,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 6,
+          "answer_rank": 11012,
+          "answer_logit": 0.7656346611235307,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 7,
+          "answer_rank": 1183,
+          "answer_logit": 1.270821009177664,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 8,
+          "answer_rank": 95,
+          "answer_logit": 1.8168923160043646,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 9,
+          "answer_rank": 287,
+          "answer_logit": 1.520763616131033,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 10,
+          "answer_rank": 83,
+          "answer_logit": 2.0028004309337772,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 11,
+          "answer_rank": 34,
+          "answer_logit": 1.9534021014147838,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 12,
+          "answer_rank": 21,
+          "answer_logit": 2.18471748991585,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 13,
+          "answer_rank": 66,
+          "answer_logit": 1.9969026022735803,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 14,
+          "answer_rank": 219,
+          "answer_logit": 2.4785469727975453,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 15,
+          "answer_rank": 436,
+          "answer_logit": 2.517709293607682,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 16,
+          "answer_rank": 618,
+          "answer_logit": 2.5334383311351583,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 17,
+          "answer_rank": 413,
+          "answer_logit": 2.885546228679007,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 18,
+          "answer_rank": 8215,
+          "answer_logit": 1.5998204867662662,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 19,
+          "answer_rank": 20757,
+          "answer_logit": 1.1654071346853485,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 20,
+          "answer_rank": 40853,
+          "answer_logit": 0.649282753715867,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 21,
+          "answer_rank": 138585,
+          "answer_logit": -0.42009289577890446,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 22,
+          "answer_rank": 110555,
+          "answer_logit": -0.03801684646840561,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 23,
+          "answer_rank": 231870,
+          "answer_logit": -1.168521793036141,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 24,
+          "answer_rank": 242466,
+          "answer_logit": -1.6249648047859226,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 25,
+          "answer_rank": 245262,
+          "answer_logit": -1.6706591262917034,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 26,
+          "answer_rank": 213598,
+          "answer_logit": -1.0653885378008607,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 27,
+          "answer_rank": 26559,
+          "answer_logit": 0.8014284371493055,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 28,
+          "answer_rank": 16780,
+          "answer_logit": 0.962597273957139,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 29,
+          "answer_rank": 1627,
+          "answer_logit": 2.402605408176365,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 30,
+          "answer_rank": 471,
+          "answer_logit": 3.0578701667222923,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 31,
+          "answer_rank": 417,
+          "answer_logit": 3.3236182195620807,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 32,
+          "answer_rank": 1,
+          "answer_logit": 8.15202714779266,
+          "top1_is_answer": true
+        },
+        {
+          "layer": 33,
+          "answer_rank": 2,
+          "answer_logit": 12.242320163724052,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 34,
+          "answer_rank": 3,
+          "answer_logit": 11.776256321290592,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 35,
+          "answer_rank": 1,
+          "answer_logit": 15.131165393097689,
+          "top1_is_answer": true
+        },
+        {
+          "layer": 36,
+          "answer_rank": 1,
+          "answer_logit": 12.062109192230139,
+          "top1_is_answer": true
+        },
+        {
+          "layer": 37,
+          "answer_rank": 1,
+          "answer_logit": 13.643845501095234,
+          "top1_is_answer": true
+        },
+        {
+          "layer": 38,
+          "answer_rank": 1,
+          "answer_logit": 13.747197649673478,
+          "top1_is_answer": true
+        },
+        {
+          "layer": 39,
+          "answer_rank": 1,
+          "answer_logit": 17.283613391294082,
+          "top1_is_answer": true
+        }
+      ]
+    },
+    "logic_cat": {
+      "prompt": "如果所有的猫都是动物，咪咪是一只猫，那么咪咪是",
+      "answer_token": 99961,
+      "first_layer_where_answer_is_top1": 39,
+      "trajectory": [
+        {
+          "layer": 0,
+          "answer_rank": 189184,
+          "answer_logit": -0.7362324667940279,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 1,
+          "answer_rank": 121447,
+          "answer_logit": 0.19016547058353694,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 2,
+          "answer_rank": 67900,
+          "answer_logit": 0.5161493727206933,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 3,
+          "answer_rank": 133941,
+          "answer_logit": 0.2867289526596851,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 4,
+          "answer_rank": 164071,
+          "answer_logit": 0.3405197871495687,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 5,
+          "answer_rank": 33479,
+          "answer_logit": 1.4915246962547504,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 6,
+          "answer_rank": 89848,
+          "answer_logit": 0.6968949882205945,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 7,
+          "answer_rank": 98694,
+          "answer_logit": 0.9190922591682635,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 8,
+          "answer_rank": 100198,
+          "answer_logit": 0.7743268043334999,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 9,
+          "answer_rank": 137116,
+          "answer_logit": 0.42735381079683504,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 10,
+          "answer_rank": 131816,
+          "answer_logit": 0.3505039410934218,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 11,
+          "answer_rank": 174493,
+          "answer_logit": 0.2448540817909992,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 12,
+          "answer_rank": 113962,
+          "answer_logit": 0.5187735751672103,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 13,
+          "answer_rank": 120979,
+          "answer_logit": 0.47089100728476707,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 14,
+          "answer_rank": 210324,
+          "answer_logit": 0.16132893392730002,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 15,
+          "answer_rank": 161002,
+          "answer_logit": 0.36476050830550016,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 16,
+          "answer_rank": 211568,
+          "answer_logit": -0.07154146318236299,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 17,
+          "answer_rank": 205284,
+          "answer_logit": -0.0065846973500561234,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 18,
+          "answer_rank": 162792,
+          "answer_logit": 0.07818642124706299,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 19,
+          "answer_rank": 39528,
+          "answer_logit": 1.0221270629129309,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 20,
+          "answer_rank": 62082,
+          "answer_logit": 0.9935316594739959,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 21,
+          "answer_rank": 130654,
+          "answer_logit": 0.5765571098176422,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 22,
+          "answer_rank": 64204,
+          "answer_logit": 0.9263463670329926,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 23,
+          "answer_rank": 90389,
+          "answer_logit": 0.7827286776766776,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 24,
+          "answer_rank": 8064,
+          "answer_logit": 2.2470275835527307,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 25,
+          "answer_rank": 13243,
+          "answer_logit": 2.520847332490828,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 26,
+          "answer_rank": 153837,
+          "answer_logit": 0.9858591517912869,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 27,
+          "answer_rank": 76,
+          "answer_logit": 4.615900684712852,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 28,
+          "answer_rank": 8,
+          "answer_logit": 5.6205750296125565,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 29,
+          "answer_rank": 4,
+          "answer_logit": 6.854602379213988,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 30,
+          "answer_rank": 10,
+          "answer_logit": 6.188789958899365,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 31,
+          "answer_rank": 35,
+          "answer_logit": 5.994315992624005,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 32,
+          "answer_rank": 76,
+          "answer_logit": 5.534085808754744,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 33,
+          "answer_rank": 18,
+          "answer_logit": 7.360737043708939,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 34,
+          "answer_rank": 43999,
+          "answer_logit": 1.917082091859006,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 35,
+          "answer_rank": 1096,
+          "answer_logit": 2.9846151681399564,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 36,
+          "answer_rank": 3,
+          "answer_logit": 10.341659843336275,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 37,
+          "answer_rank": 7,
+          "answer_logit": 11.096453497463285,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 38,
+          "answer_rank": 2,
+          "answer_logit": 16.964761514362127,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 39,
+          "answer_rank": 1,
+          "answer_logit": 19.373776698331326,
+          "top1_is_answer": true
+        }
+      ]
+    },
+    "capital": {
+      "prompt": "中国的首都是",
+      "answer_token": 98116,
+      "first_layer_where_answer_is_top1": 32,
+      "trajectory": [
+        {
+          "layer": 0,
+          "answer_rank": 13117,
+          "answer_logit": 0.9048495288942393,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 1,
+          "answer_rank": 10756,
+          "answer_logit": 0.7844805175362797,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 2,
+          "answer_rank": 6527,
+          "answer_logit": 0.8400819290493378,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 3,
+          "answer_rank": 8234,
+          "answer_logit": 0.6541556037148084,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 4,
+          "answer_rank": 3746,
+          "answer_logit": 1.1059967810495746,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 5,
+          "answer_rank": 3419,
+          "answer_logit": 1.0686246585983463,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 6,
+          "answer_rank": 1470,
+          "answer_logit": 1.497956982508955,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 7,
+          "answer_rank": 1961,
+          "answer_logit": 1.8421321114352627,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 8,
+          "answer_rank": 4043,
+          "answer_logit": 0.9952205405664103,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 9,
+          "answer_rank": 6105,
+          "answer_logit": 0.7955114051961722,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 10,
+          "answer_rank": 3008,
+          "answer_logit": 0.953495059391252,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 11,
+          "answer_rank": 3907,
+          "answer_logit": 0.8547481332992326,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 12,
+          "answer_rank": 10939,
+          "answer_logit": 0.654666776517457,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 13,
+          "answer_rank": 12859,
+          "answer_logit": 0.5806422395087973,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 14,
+          "answer_rank": 5291,
+          "answer_logit": 1.200482847591126,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 15,
+          "answer_rank": 243,
+          "answer_logit": 2.5022981695351163,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 16,
+          "answer_rank": 118,
+          "answer_logit": 2.863642020486922,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 17,
+          "answer_rank": 351,
+          "answer_logit": 1.960680149456989,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 18,
+          "answer_rank": 582,
+          "answer_logit": 2.2192965481697557,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 19,
+          "answer_rank": 137,
+          "answer_logit": 2.902644879869456,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 20,
+          "answer_rank": 329,
+          "answer_logit": 2.4367801989925493,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 21,
+          "answer_rank": 312,
+          "answer_logit": 2.380291119193673,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 22,
+          "answer_rank": 402,
+          "answer_logit": 2.170091581311935,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 23,
+          "answer_rank": 845,
+          "answer_logit": 1.8737967895265486,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 24,
+          "answer_rank": 904,
+          "answer_logit": 2.0667822463402734,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 25,
+          "answer_rank": 725,
+          "answer_logit": 2.283429936019721,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 26,
+          "answer_rank": 1394,
+          "answer_logit": 2.2148911337773383,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 27,
+          "answer_rank": 302,
+          "answer_logit": 2.953212042673459,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 28,
+          "answer_rank": 188,
+          "answer_logit": 3.3107218893564143,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 29,
+          "answer_rank": 66,
+          "answer_logit": 4.4040822832399105,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 30,
+          "answer_rank": 51,
+          "answer_logit": 4.90669299331034,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 31,
+          "answer_rank": 5,
+          "answer_logit": 7.253443117585499,
+          "top1_is_answer": false
+        },
+        {
+          "layer": 32,
+          "answer_rank": 1,
+          "answer_logit": 8.695379316815046,
+          "top1_is_answer": true
+        },
+        {
+          "layer": 33,
+          "answer_rank": 1,
+          "answer_logit": 12.074686964749697,
+          "top1_is_answer": true
+        },
+        {
+          "layer": 34,
+          "answer_rank": 1,
+          "answer_logit": 14.654891693219064,
+          "top1_is_answer": true
+        },
+        {
+          "layer": 35,
+          "answer_rank": 1,
+          "answer_logit": 12.160522053046646,
+          "top1_is_answer": true
+        },
+        {
+          "layer": 36,
+          "answer_rank": 1,
+          "answer_logit": 11.557606370700025,
+          "top1_is_answer": true
+        },
+        {
+          "layer": 37,
+          "answer_rank": 1,
+          "answer_logit": 11.79037195620592,
+          "top1_is_answer": true
+        },
+        {
+          "layer": 38,
+          "answer_rank": 1,
+          "answer_logit": 13.791101995113353,
+          "top1_is_answer": true
+        },
+        {
+          "layer": 39,
+          "answer_rank": 1,
+          "answer_logit": 16.72307793923285,
+          "top1_is_answer": true
+        }
+      ]
+    }
+  },
+  "note": "Intermediate residuals are not the final residual, so these logits are a probe of where the answer is assembled, not the model's own intermediate predictions."
+}

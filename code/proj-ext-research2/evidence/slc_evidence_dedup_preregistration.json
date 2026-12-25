@@ -1,0 +1,65 @@
+{
+  "id": "SLC-EVIDENCE-DEDUP-V1",
+  "frozenBeforeImplementation": false,
+  "date": "2026-11-28",
+  "freezeStatus": "Initial design was frozen before implementation; independent audit required commit-visibility, complexity, as-of and baseline clarifications. This amended protocol is frozen before the authority run, not claimed as strict pre-implementation registration.",
+  "auditAmendment": {
+    "preservedDraft": "slc_evidence_dedup_preregistration_draft1.json",
+    "preservedDraftSha256": "771432055541ce37fd4cf0b4cb2661a5becf3d35e56ccdbc5f453f9cb3164538",
+    "corrections": ["global exact ordinal and N-U duplicate formula", "runtime appended prefix vs checkpoint committed prefix", "expected HashMap complexity and O(U) space", "post-hoc full-prefix stats only, not decision input", "frozen pre-dedup baseline comparison", "24-byte exact-record wording"]
+  },
+  "purpose": "Add exact 24-byte duplicate-record accounting without deleting history or changing learning weights; not semantic deduplication, evidence reliability, retention, or capability.",
+  "key": "full 24-byte encoded exact record including source; changing any non-source byte also changes the key",
+  "index": {
+    "ordinal": "global exact event ordinal in [0,N), not a per-stream ordinal or byte offset",
+    "value": "first ordinal, latest ordinal, occurrence count",
+    "storage": "in-memory HashMap rebuilt from the checkpoint committed exact prefix; no checkpoint schema or sidecar",
+    "runtime": "every successfully appended exact record updates the in-memory index immediately; checkpoint is the sole durable commit manifest",
+    "load": "validate/truncate committed prefix, clear and rebuild indexes, reject Replay/partial tails, then publish; resume continues from the rebuilt state",
+    "duplicateFormula": "unique_evidence_keys=U; duplicate_record_count=N-U",
+    "complexity": "insert/query amortized expected O(1); rebuild expected O(N); space O(U), worst O(N)"
+  },
+  "invariants": {
+    "historyPreserved": "event_count and every exact record byte are unchanged; A/B/A keeps all three records",
+    "sourceSensitive": "identical payload with different source is a different key",
+    "noReplay": "Replay clones are rejected by record() and by exact-store load validation",
+    "causalPrefix": "only checkpoint committed ordinals [0,N_committed) survive load; uncommitted tails are excluded",
+    "resume": "save/load rebuilds identical first/latest/count and unique-key count without double counting",
+    "asOf": "duplicate_stats is post-hoc full-prefix bookkeeping only; it has no E argument and must not be used as a decision or learning input"
+  },
+  "tests": {
+    "DuplicateCount": "A/B/A gives A first=0 latest=2 count=2, B first=1 latest=1 count=1, event_count=3 and all raw bytes preserved",
+    "SourceSensitive": "same payload with World vs Idle yields two keys",
+    "Unknown": "unknown record returns zeros",
+    "CheckpointRebuild": "resume preserves stats and sum counts=N",
+    "TailRecovery": "uncommitted duplicate tail is excluded",
+    "ReplayLoadRejection": "a Replay record inserted into exact bytes with recomputed SHA is still rejected",
+    "QueryReadOnly": "stats query leaves fingerprint, cursors, parameters and indexes unchanged",
+    "ExistingRegression": "all 20 prior SLC tests remain PASS"
+  },
+  "smoke": {
+    "ticks": 1000,
+    "seed": 13,
+    "expectedEvents": 30000,
+    "expectedUpdates": 117,
+    "expectedReplayUpdates": 116,
+    "directResumeEquivalence": "fingerprint/checkpoint SHA and training metrics must match within the new build",
+    "frozenPreDedupBaseline": {
+      "directLog": "slc_content_wake_direct.log",
+      "checkpointArchive": "slc_content_wake_checkpoints/direct.json",
+      "checkpointSha256": "e9095a820ec235f4e9bc24f65a121c8f46514db119eda1c8ccf3d5a4f8242023",
+      "exactEventsSha256": "52c829f140a79488892cf8ef6807b99da049c53eebe52387d7b206bc5d9ef4c7",
+      "requiredComparison": "final exact bytes/SHA, model fingerprint and training metrics must equal the frozen pre-dedup baseline; checkpoint SHA equality is additional recovery evidence"
+    },
+    "reported": "unique_evidence_keys and duplicate_record_count=N-U"
+  },
+  "gates": {
+    "Unit": "all 21 new and existing tests PASS",
+    "Invariant": "history/source/resume/tail/Replay/read-only tests PASS",
+    "NoLearningChange": "final exact bytes/SHA, fingerprint and training metrics equal the frozen pre-dedup baseline",
+    "Smoke": "1000-tick direct/resume equivalence and 117/116 counts remain PASS",
+    "Boundary": "documentation states exact 24-byte bookkeeping only, no deletion, learning-weight change, semantic reliability, retention or 通用智能 claim",
+    "Overall": "Unit and Invariant and NoLearningChange and Smoke and Boundary must all PASS"
+  },
+  "boundary": "Exact 24-byte duplicate-record accounting only. It does not prove semantic near-duplicate detection, independent evidence reduction, source reliability, evidence correction, old-task retention, continual learning, G2/G7, digital life, or 通用智能."
+}

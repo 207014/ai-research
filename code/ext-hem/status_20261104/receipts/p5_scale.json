@@ -1,0 +1,33 @@
+{
+ "protocol": "CNO-P5",
+ "version": 1,
+ "design": {
+  "total_steps": 1000000,
+  "families": [
+   "ctx",
+   "swap",
+   "par",
+   "delay"
+  ],
+  "shared_table_cells": 102,
+  "checkpoint_every": 50000,
+  "delay_key": "(step>=10, cue-memory); cue observed at step 10 and remembered",
+  "delay_control_no_memory": 0.6929
+ },
+ "throughput_steps_per_sec": 175493.9,
+ "loss": {
+  "ctx": 0.5064603631792242,
+  "swap": 0.5098624241291441,
+  "par": 0.0002559425369144265,
+  "delay": 0.0058
+ },
+ "checks": {
+  "ctx_memory_at_target": true,
+  "swap_transfers": true,
+  "parity_solved": true,
+  "delay_solved": true,
+  "million_steps_done": true,
+  "delay_memory_control_separates": true
+ },
+ "status": "PASS"
+}

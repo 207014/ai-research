@@ -1,0 +1,82 @@
+{
+  "checks": {
+    "active_force_upper_lt_1_over_9": true,
+    "cohesive_margin_is_29_over_128": true,
+    "collision_margin_is_125_over_128": true,
+    "edge_count_is_12": true,
+    "edge_upper_lt_cohesive_cutoff": true,
+    "graph_laplacian_spectrum_exact": true,
+    "inward_margin_is_469_over_1125": true,
+    "inward_margin_positive": true,
+    "mu_is_4224_over_125": true,
+    "mu_positive": true,
+    "nonedge_cert_lower_gt_cohesive_cutoff": true,
+    "pair_delta_bound_sqrt2_over_64_lt_3_over_128": true,
+    "quotient_sigma_lower_is_4_over_5": true,
+    "restoring_is_66_over_125": true,
+    "rigidity_frobenius_perturb_lt_3_over_25": true,
+    "rigidity_rank_is_11": true,
+    "rigidity_spectrum_exact": true,
+    "sqrt13_lt_361_over_100": true,
+    "sqrt3_gt_221_over_128": true,
+    "sqrt42_lt_13_over_2": true,
+    "sqrt_lambda0_gt_23_over_25": true
+  },
+  "exact_bounds": {
+    "active_force_simple_upper": "1/9",
+    "active_force_upper": "229957/2097152",
+    "certified_nonedge_lower": "218/128",
+    "cohesive_cutoff_margin": "29/128",
+    "collision_margin": "125/128",
+    "contact_kernel_upper": "159201/1048576",
+    "pair_displacement_upper": "3/128",
+    "per_edge_active_amplitude_upper": "17689/1048576",
+    "probe_trace_max": "1/9",
+    "quotient_radius": "1/64",
+    "radial_hessian_lower": "78",
+    "restoring_at_tube_boundary": "66/125",
+    "strict_inward_margin_using_1_over_9": "469/1125",
+    "strong_monotonicity_mu": "4224/125",
+    "transverse_hessian_lower": "-288/125",
+    "wheel_edge_interval": [
+      "125/128",
+      "131/128"
+    ]
+  },
+  "forbidden_inferences": [
+    "This does not certify the actual finite-probe mean derivative J_a.",
+    "This does not certify finite-amplitude morphology or division.",
+    "This does not justify changing probe amplitude, lifetime, gain, or source."
+  ],
+  "passed": true,
+  "proof_status": "PASSED",
+  "rigidity": {
+    "certified_matrix_perturb_upper": "3/25",
+    "certified_quotient_singular_lower": "4/5",
+    "certified_singular_lower": "23/25",
+    "lambda_min_positive": "7/4 - sqrt(13)/4",
+    "rank": 11,
+    "spectrum": {
+      "0": 3,
+      "1": 1,
+      "11/4 - sqrt(37)/4": 2,
+      "2": 1,
+      "3": 1,
+      "7/4 - sqrt(13)/4": 2,
+      "sqrt(13)/4 + 7/4": 2,
+      "sqrt(37)/4 + 11/4": 2
+    }
+  },
+  "schema": "A124_hex7_finite_probe_support_certificate_v1",
+  "scope": "THEORY \u00a740.15 analytic rigid-quotient barrier only: actual maximum single temporary probe at regular HEX7, both owner orbits, all descriptor directions/amplitudes and arbitrary lifetime.  This is not a morphology/division run and does not certify J_a.",
+  "wheel_graph": {
+    "laplacian_max": 7,
+    "laplacian_spectrum": {
+      "0": 1,
+      "2": 2,
+      "4": 2,
+      "5": 1,
+      "7": 1
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "gate": "A124 §29 read-only mixed-response formula acceptance",
+  "fixture": "frozen §28.9 D4 runtime realization",
+  "no_coupling_result_read": true,
+  "max_abs": {
+    "F_S_minus_F_P": 0.0,
+    "h_S_minus_h_P": 0.0,
+    "mixed_partial_symmetry": 0.0,
+    "Kphys_minus_direct": 0.0,
+    "Kphys_decomposition": 0.0
+  },
+  "checks": {
+    "same_fast_physics_F_S_eq_F_P": true,
+    "same_output_physics_h_S_eq_h_P": true,
+    "C2_mixed_partial_symmetry": true,
+    "physical_structure_derivative_identity": true,
+    "Kphys_decomposition_identity": true
+  },
+  "passed": true
+}

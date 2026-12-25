@@ -1,0 +1,23 @@
+{
+  "device": "privateuseone:0",
+  "positions": 352,
+  "layers": 40,
+  "payload_rank": 64,
+  "source_manifest_sha256": "5cbf8de22694716772fe22dae5240afe78d478623f03f0296343f9499719a58a",
+  "control_scale": 4.303513050079346,
+  "query_temperature": 0.0625,
+  "reference_value": 16384.0,
+  "packed_energy_ratio_max": 0.0001377923326799646,
+  "all_25_valid_read_cells_fraction": 0.5,
+  "gate_reference_abs_max": 14.0643310546875,
+  "native_gate_max_error_vs_fp32_recompute": 14.064505577087402,
+  "native_gate_rms_error_vs_fp32_recompute": 4.164694309234619,
+  "gate_reference_max_error_vs_dump_norm": 3.814697265625e-06,
+  "native_scatter_max_error_given_native_gates": 6.574392318725586e-05,
+  "composed_delta_max_error_vs_fp32_recompute": 0.8233453035354614,
+  "composed_state_max_error_vs_projected_source": 0.8233236074447632,
+  "fp32_recompute_state_max_error_vs_projected_source": 0.0015568733215332031,
+  "source_state_projection_and_payload_supplied": true,
+  "native_gate_slots_initialized_to_zero": true,
+  "native_full_model_verified": false
+}

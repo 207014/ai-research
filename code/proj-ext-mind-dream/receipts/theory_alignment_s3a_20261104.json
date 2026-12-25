@@ -1,0 +1,29 @@
+{
+  "receipt": {
+    "kind": "theory_alignment_s3a",
+    "date": "2026-11-04",
+    "source_commit_before": "ff51ad7",
+    "plan": "docs/THEORY_ALIGNMENT_PLAN.md",
+    "theory": "幻.txt 1073-1165, eq. (9): histories with identical future conditionals are merged, not remembered separately",
+    "implementation": {
+      "scope": "within one view (one feature set), a finite approximation of eq. (9)",
+      "epsilon": 0.01,
+      "comparison_budget": 4096,
+      "merge": "counts are summed into the representative key; the other context becomes an alias; no count is lost and view.total is unchanged",
+      "alias_routing": "prediction and observation resolve an aliased context to the representative's statistics",
+      "when": "only during compaction, before any eviction"
+    },
+    "checks": {
+      "identical_distributions": {"merged": 1, "keys": 1, "aliases": {"1": "0"}, "counts": {"1": 6}, "total": 6},
+      "different_distributions": {"merged": 0},
+      "alias_prediction": "resolves to the merged statistic",
+      "alias_update": {"total_before": 6, "total_after": 7}
+    },
+    "real_subject_untouched": true,
+    "boundaries": [
+      "approximation of eq. (9) on a finite view and a fixed epsilon, not a general equivalence proof",
+      "cross-view equivalence is not handled",
+      "forced forgetting still orders by count; decision-value ordering is S3b"
+    ]
+  }
+}

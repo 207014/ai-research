@@ -1,0 +1,37 @@
+{
+  "schema": "brain3-clean-chinese-development/v1",
+  "role": "frozen_foundation_development_confirmation_never_train",
+  "created_from_course_number": 4,
+  "created_from_course_corpus_id": "b1d206a056b4e40ed74afa1fddeb95e3692ad00be27c5e92695c23632a6133b8",
+  "created_at_checkpoint_step": 338254,
+  "created_at_checkpoint_cursor": 2816,
+  "selection_rule": "lexicographically smallest token-block blake2b-128 hashes among clean-prose unique blocks never present in any Course4 attempted step",
+  "attempted_step_rows_audited": 2876,
+  "clean_unique_blocks": 2833,
+  "clean_seen_unique_blocks": 519,
+  "clean_unseen_unique_blocks": 2314,
+  "tokenizer_sha256": "22707eecb39977d117452ab20710fe6d17cb4c2fdf13066d4b69f569ef25ee6c",
+  "complete_archive_sha256": "ce350906f5088cd81a8e6f2f7c8c2508fd061213f54c1d5b9128cc15274907ba",
+  "fragment_archive_sha256": "a3cd9d7da78ff367b5033785656f81972b948a7a3d972b0eac65adade5677e01",
+  "frozen_chinese_clean_manifest_sha256": "8c6a83de8216c7b4b0722ccca241a84c7c5b7283aa4702c3e33415977a8e8462",
+  "development_block_hashes": [
+    "00308c0cc6db1faa29584b6ec85d70f9",
+    "004204b6317a8df4e451e9b6267d59f4",
+    "004e9af115ed57ee56fda258a4e4ba5b",
+    "008cbfe96aa388c174dbeb9f72cc694c",
+    "00aa6e74f2b148d02cde0ff650528404",
+    "00ab5facf93ef28849b7f42e4719fbb0",
+    "00ce1ae61c8e68daebb35779c6740bbb",
+    "00d72ccffd9dbe92ccedefba2f6b7dbf"
+  ],
+  "confirmation_block_hashes": [
+    "010895b72c75286ea0f07b9c3decff1c",
+    "01119e13ef0eb381b617ac82297d4221",
+    "015ffda4817058187e7e052daeb96a07",
+    "016a310d2163a7c249e605f2aed8ca2c",
+    "01aa554a4cae936483e0c617e1cda952",
+    "01bd3935b12fa1f0fc21df95f59358bf",
+    "01c739eceb65f3342936d5e6cecbc4fe",
+    "01f2a7b0871c2bb56521156493981698"
+  ]
+}

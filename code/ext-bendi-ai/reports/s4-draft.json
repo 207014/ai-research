@@ -1,0 +1,18 @@
+{
+  "rows": [
+    {
+      "prompt_id": 0,
+      "decode_tps_p50": 1.5792644161424907,
+      "finish_reasons": [
+        "length"
+      ]
+    },
+    {
+      "prompt_id": 2,
+      "decode_tps_p50": 2.008041453003735,
+      "finish_reasons": [
+        "length"
+      ]
+    }
+  ]
+}

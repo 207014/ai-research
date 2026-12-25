@@ -1,0 +1,37 @@
+{
+  "schema": "v5-binding-trace-validation-v2/2",
+  "date": "2026-10-29",
+  "protocol": "docs/BINDING_TRACE_VALIDATION_PROTOCOL_V2.md",
+  "command": "python -X utf8 tools/v5_neuron_binding_validation_v2.py",
+  "status": "passed",
+  "config": {
+    "input_dim": 8, "output_dim": 32, "context_dim": 4,
+    "n_cells": 16, "n_cells_init": 16, "state_dim": 2,
+    "mass_lr": 0.0,
+    "binding_trace_lambda": 0.9,
+    "dense_current_readout": true,
+    "lr_input": 0.0, "lr_recurrent": 0.0,
+    "train_episodes": 5000, "eval_episodes": 128
+  },
+  "root_cause_fixed": "mass drift during readout-only training closed some binding dimensions; freezing mass_lr=0 fixed it",
+  "results": [
+    {"seed": 1, "on_top1": 1.0, "off_top1": 0.03125,
+     "on_readout_norm_p99": 1.105731233358383, "all_pass": true},
+    {"seed": 2, "on_top1": 1.0, "off_top1": 0.03125,
+     "on_readout_norm_p99": 1.1033412218093872, "all_pass": true},
+    {"seed": 3, "on_top1": 0.96875, "off_top1": 0.03125,
+     "on_readout_norm_p99": 1.1289324951171875, "all_pass": true}
+  ],
+  "pass_count": 3,
+  "passed": true,
+  "checks": {
+    "on_top1_ge_0.80": true,
+    "off_top1_le_0.10": true,
+    "readout_norm_p99_lt_10": true
+  },
+  "interpretation": {
+    "proves": "上下文与内容的联合迹可以进入隐藏层并被稠密读出稳定解码",
+    "does_not_prove": "突触权重自己学会延迟信用",
+    "no_tuning": true
+  }
+}

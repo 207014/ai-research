@@ -1,0 +1,2740 @@
+{
+  "scope": "bounded mixed-life diagnostic; no release; novel nuisance bytes, not new language or rules",
+  "source": {
+    "path": "D:\\幻梦\\work\\world_v2\\subject.json",
+    "sha256": "9bb3bdc0883e5aa0eaa64df33e68ca82b50caf1d82e533d2dc27480c76567d64",
+    "bytes": 1163610119
+  },
+  "start": 130000,
+  "end": 130640,
+  "selection_items": 10,
+  "selection_sha256": "761f0ebee59564edac20e769e03b557be0771936b551abb2783772061ac18ffc",
+  "training_events": 128,
+  "train_successes": 60,
+  "training_choice_origins": {
+    "birth_goal": 82,
+    "birth_sample": 46
+  },
+  "growth_settlements": [
+    {
+      "step": 130048,
+      "category": "other",
+      "cost": 0.0,
+      "reason": "delayed_credit_unknown",
+      "score_kind": "prediction_fixed_actions",
+      "prediction_advantage": null,
+      "trial_id": null,
+      "identity": null,
+      "status": "UNKNOWN",
+      "choice": {
+        "status": "UNKNOWN",
+        "reason": "missing_identity",
+        "advantage": null
+      },
+      "unknown_reason": "missing_identity"
+    },
+    {
+      "step": 130152,
+      "cursor": 1344,
+      "category": "memory_rule",
+      "accepted": true,
+      "reason": "local",
+      "cost": 0.0
+    },
+    {
+      "step": 130216,
+      "cursor": 1344,
+      "category": "memory_rule",
+      "accepted": false,
+      "reason": "neutral_revert",
+      "cost": 0.0,
+      "before": 0.0,
+      "after": 0.0,
+      "choice": {
+        "status": "UNCHANGED",
+        "advantage": 0.0,
+        "opportunities": 3,
+        "disagreements": 0,
+        "current_hits": 0,
+        "base_hits": 0
+      },
+      "score_kind": "prediction_fixed_actions",
+      "prediction_advantage": 0.0
+    },
+    {
+      "step": 130408,
+      "cursor": 1346,
+      "category": "experience",
+      "accepted": true,
+      "reason": "local",
+      "cost": 0.0
+    },
+    {
+      "step": 130416,
+      "cursor": 1348,
+      "category": "experience",
+      "accepted": true,
+      "reason": "local",
+      "cost": 0.0
+    },
+    {
+      "step": 130472,
+      "cursor": 1348,
+      "category": "experience",
+      "accepted": false,
+      "reason": "neutral_revert",
+      "cost": 0.0,
+      "before": 0.0,
+      "after": 0.0,
+      "choice": {
+        "status": "UNCHANGED",
+        "advantage": 0.0,
+        "opportunities": 5,
+        "disagreements": 0,
+        "current_hits": 0,
+        "base_hits": 0
+      },
+      "score_kind": "prediction_fixed_actions",
+      "prediction_advantage": 0.0
+    },
+    {
+      "step": 130480,
+      "cursor": 1348,
+      "category": "experience",
+      "accepted": false,
+      "reason": "neutral_revert",
+      "cost": 0.0,
+      "before": 0.0,
+      "after": 0.0,
+      "choice": {
+        "status": "UNCHANGED",
+        "advantage": 0.0,
+        "opportunities": 6,
+        "disagreements": 0,
+        "current_hits": 0,
+        "base_hits": 0
+      },
+      "score_kind": "prediction_fixed_actions",
+      "prediction_advantage": 0.0
+    }
+  ],
+  "growth_changes": {
+    "attempts": 6,
+    "accepted": 3
+  },
+  "text_changes": {
+    "advances": 0,
+    "stalls": 154,
+    "repeats": 154
+  },
+  "source_node_or_rule_growth_readers": [],
+  "source_sha256": {
+    "seed\\__init__.py": "b0e8e8f9db29a3d03f5f7695e48f42a7bcb689b7ec9ff4aafb02e6f560e11b3f",
+    "seed\\choice_evidence.py": "8d35c9d6d086281883dbe378132550e2cf2ecb4533fb8b0817d50e3322554690",
+    "seed\\core.py": "1bc8b2aea58573ca43ce1bfc1ca6e3d3a1a19c3931a122aa07b0fce29c007083",
+    "seed\\credit_integration.py": "f5530b734b2230ae76933440913c38d751210b1de5dbf60526bb88595e3845d3",
+    "seed\\experience.py": "7e9d56dcbc8259ce06a1e9647e026d13e9acac1e0da49599c7d4edcd608a4db0",
+    "seed\\growth_policy.py": "dad7d2cfe9927fa2bf20a80353cfe7e5b632ec9b0b5b054868df9a7074ea31ff",
+    "seed\\kernel.py": "b57302c99e83786a1ddd2ea38a50e1b4cdc979861bfd8e3a2c87d1f91c6c041f",
+    "seed\\learner.py": "1d4a4af476faf44de3f25577f1a655ae7c25e1fd75d4094910334fbc7defbd5f",
+    "seed\\machine.py": "1e16c7cf4e6145275109c1c12672e0a56e08ca0005cc816f2d8eed5a54b87268",
+    "seed\\oracle.py": "afbb3c1c2177dd061223f11d4636915a6ae436a84f902eb62962d0a1f743414b",
+    "seed\\organ.py": "a51727e58492fb36558219b0139064032641067151c45662d4559cae9944c5a0",
+    "seed\\persist.py": "8b272539fff685cb56a912e74196fb88b74685b20b7be47b55c18918b7891947",
+    "seed\\program_credit.py": "d0a76e79a05ca06ea6938093c55b768d3694ea193627913f007020100cba91b3",
+    "seed\\seat.py": "804c0f2a868eb110d52c022a6f0e8aebd216201f2041e0a4936064d1a95e2995",
+    "seed\\seat_mock.py": "73a8463daa305f49917a2a717ee42c185ac4a6725579c29ba1ac824d07b9b89b",
+    "seed\\shell.py": "4a1b118f1fa1746a962c7b01a9025e239aa3b9d429c60a625a0fa8736985bd33",
+    "seed\\wide.py": "ec6b73a26da8c02f577ea6eb877539a2a4e4aa560537d7014c462378cb61fd90",
+    "seed\\world.py": "9d56d80b2d4a018bfdaed9db3558afb68da0055abbe7a43e566feea586507b8c",
+    "scripts\\lifetime_pilot.py": "1e05a76c7f51203582b2fca496f9240ab53a725ac96e01c3e85fe7ec41acacec",
+    "scripts\\lifetime_selection.py": "6842aefa5c5ac80585bad5037bad66c3c7fa700f1d0994e96934040f910b5eb8",
+    "scripts\\world_live.py": "6feca5029851a5f772e3f5f8cc1bdf8abd68d35ebe08d96392daf398562b5aec",
+    "scripts\\world_eval.py": "e61469b181e2dd2ed8bdb7eb97e1ffada37cf8377b04e096f72e24044673032a",
+    "scripts\\build_world.py": "3495451f433e2019438e2769c32b50b7d0c0f6f6b09c2fa523f3e4db9d7e5792",
+    "scripts\\lifetime_measures.py": "9a1051f58d43735f60f541f673d36340439661660d740aca8db130423f0d7bf3"
+  },
+  "endpoints": {
+    "start": {
+      "protocol": "lifetime-frozen-history-mc/v1",
+      "step": 130000,
+      "channels": [
+        [
+          "read.bit.0",
+          "read.bit.1",
+          "read.bit.2",
+          "read.bit.3",
+          "read.bit.4",
+          "read.bit.5",
+          "read.bit.6",
+          "read.bit.7",
+          "read.clock",
+          "read.present",
+          "read.silence",
+          "world.cue",
+          "world.instruction",
+          "world.noise.bit.0",
+          "world.noise.bit.1",
+          "world.noise.bit.2",
+          "world.noise.bit.3",
+          "world.noise.bit.4",
+          "world.noise.bit.5",
+          "world.noise.bit.6",
+          "world.noise.bit.7",
+          "world.noise.present",
+          "world.phase.cue",
+          "world.phase.noise",
+          "world.phase.query",
+          "world.phase.result",
+          "world.result",
+          "world.result.present"
+        ],
+        [
+          "world.act",
+          "write.bit.0",
+          "write.bit.1",
+          "write.bit.2",
+          "write.bit.3",
+          "write.bit.4",
+          "write.bit.5",
+          "write.bit.6",
+          "write.bit.7",
+          "write.present"
+        ]
+      ],
+      "resource_memory_available": 10566291456,
+      "history": {
+        "whole_answer_exact": 0.0,
+        "whole_correct": 0,
+        "questions": 6,
+        "unmeasured_items": 0,
+        "items": 6,
+        "correct": 11,
+        "measured": 53,
+        "byte_exact_diagnostic": 0.20754716981132076,
+        "statistical_unit": "question window; bytes are not independent trials",
+        "rows": [
+          {
+            "item_sha256": "599be7d431fa51f64fd66fdbf09c04d6591807fcdabad389377c42223bdc7741",
+            "prefix_bytes": 24,
+            "window_hex": "e794b2efbc9ae4bda0e4bb8ae5b9b4e5a49ae5a4a7e4ba86efbc9f",
+            "expected_hex": "efbc9f",
+            "predicted_hex": "e49c88",
+            "measured": 3,
+            "correct": 0,
+            "exact": 0.0,
+            "status": "measured",
+            "whole_correct": 0,
+            "whole_answer_exact": 0.0,
+            "mode": "teacher-forced prediction; not emitted/free-run answers",
+            "item_hex": "e794b2efbc9ae4bda0e4bb8ae5b9b4e5a49ae5a4a7e4ba86efbc9f"
+          },
+          {
+            "item_sha256": "f3722d1492e90992f33bb92aadae4afdaae1561b56bb051dd61db53a937c45ae",
+            "prefix_bytes": 12,
+            "window_hex": "e4b999efbc9ae997aee8bf99e4b8aae5b9b2e5989befbc9f",
+            "expected_hex": "e4b8aae5b9b2e5989befbc9f",
+            "predicted_hex": "e5b98ae4988ce4988ae49c88",
+            "measured": 12,
+            "correct": 1,
+            "exact": 0.08333333333333333,
+            "status": "measured",
+            "whole_correct": 0,
+            "whole_answer_exact": 0.0,
+            "mode": "teacher-forced prediction; not emitted/free-run answers",
+            "item_hex": "e4b999efbc9ae997aee8bf99e4b8aae5b9b2e5989befbc9f"
+          },
+          {
+            "item_sha256": "81f01613484cfc3e6d99dd29736efda74ae7d5253b46348f5344a2368d6eeab9",
+            "prefix_bytes": 10,
+            "window_hex": "e794b2efbc9ae99a8fe4bebfe997aee997aee38082",
+            "expected_hex": "bebfe997aee997aee38082",
+            "predicted_hex": "b98a8e9aa4e49aa4e48082",
+            "measured": 11,
+            "correct": 2,
+            "exact": 0.18181818181818182,
+            "status": "measured",
+            "whole_correct": 0,
+            "whole_answer_exact": 0.0,
+            "mode": "teacher-forced prediction; not emitted/free-run answers",
+            "item_hex": "e794b2efbc9ae99a8fe4bebfe997aee997aee38082"
+          },
+          {
+            "item_sha256": "d71ed33ae91774b19760118aca39cb92d9090fa0feb91ce4f9080d652bfffed3",
+            "prefix_bytes": 12,
+            "window_hex": "e4b999efbc9ae4b889e58d81e5a5bde587a0e4ba86e38082",
+            "expected_hex": "e5a5bde587a0e4ba86e38082",
+            "predicted_hex": "e49890e598b8e4b98ae48082",
+            "measured": 12,
+            "correct": 4,
+            "exact": 0.3333333333333333,
+            "status": "measured",
+            "whole_correct": 0,
+            "whole_answer_exact": 0.0,
+            "mode": "teacher-forced prediction; not emitted/free-run answers",
+            "item_hex": "e4b999efbc9ae4b889e58d81e5a5bde587a0e4ba86e38082"
+          },
+          {
+            "item_sha256": "4bc5cdaab1f8f43734aebe131267e6a5f75638736474f808f640b1b957377041",
+            "prefix_bytes": 12,
+            "window_hex": "e794b2efbc9ae79c8be4b88de587bae69da5e5958ae38082",
+            "expected_hex": "e587bae69da5e5958ae38082",
+            "predicted_hex": "e498b8e49888e49884e48082",
+            "measured": 12,
+            "correct": 2,
+            "exact": 0.16666666666666666,
+            "status": "measured",
+            "whole_correct": 0,
+            "whole_answer_exact": 0.0,
+            "mode": "teacher-forced prediction; not emitted/free-run answers",
+            "item_hex": "e794b2efbc9ae79c8be4b88de587bae69da5e5958ae38082"
+          },
+          {
+            "item_sha256": "6eeb05c2e9e5828adf2eaf7359208d0db1f675279cbe1d1b8f74f84cc7d2630a",
+            "prefix_bytes": 24,
+            "window_hex": "e4b999efbc9ae982a3e698afe4bda0e4bc9ae8afb4e8af9de38082",
+            "expected_hex": "e38082",
+            "predicted_hex": "e48082",
+            "measured": 3,
+            "correct": 2,
+            "exact": 0.6666666666666666,
+            "status": "measured",
+            "whole_correct": 0,
+            "whole_answer_exact": 0.0,
+            "mode": "teacher-forced prediction; not emitted/free-run answers",
+            "item_hex": "e4b999efbc9ae982a3e698afe4bda0e4bc9ae8afb4e8af9de38082"
+          }
+        ]
+      },
+      "history_scope": "saved historical retention_items, not independent acceptance",
+      "mc": {
+        "scope": "external linear decodability of frozen node states, not autonomous recall",
+        "design": "four past bit-0 values; current byte fixed at zero; fresh fork per episode",
+        "metric": "held-out R2 per lag; MC sums positive parts; no confidence claim",
+        "fit_episodes": 128,
+        "score_episodes": 64,
+        "ridge": 0.01,
+        "stream_sha256": [
+          "1988879e35c4bf0a3632abf556d867b0ce973a4a51cc80e32a5e5b6318bb1d29",
+          "6b03799442b32777beaf9944e30ebcedd3cb193cd39ba19b44a53df69bc0e062"
+        ],
+        "fixed_mean_r2": 0.0,
+        "permutation_floor": {
+          "r2_delay_1_to_4": [
+            -1.3702346777136443,
+            -7.442183084236504,
+            -0.8715749868362288,
+            -2.5802599331846388
+          ],
+          "mc_1_to_4": 0.0
+        },
+        "r2_delay_1_to_4": [
+          -3.1907127967626794,
+          -8.272562486821467,
+          -0.733127992800493,
+          -0.38535430685447025
+        ],
+        "mc_1_to_4": 0.0
+      },
+      "retention": {
+        "criterion": "nonempty teacher-forced answer window, every predicted byte correct",
+        "unit": "distinct historical window; indices are zero-based saved rows",
+        "measured_questions": 6,
+        "baseline_mastered": [],
+        "status": "no_baseline_mastery"
+      }
+    },
+    "end": {
+      "protocol": "lifetime-frozen-history-mc/v1",
+      "step": 130640,
+      "channels": [
+        [
+          "read.bit.0",
+          "read.bit.1",
+          "read.bit.2",
+          "read.bit.3",
+          "read.bit.4",
+          "read.bit.5",
+          "read.bit.6",
+          "read.bit.7",
+          "read.clock",
+          "read.present",
+          "read.silence",
+          "world.cue",
+          "world.instruction",
+          "world.noise.bit.0",
+          "world.noise.bit.1",
+          "world.noise.bit.2",
+          "world.noise.bit.3",
+          "world.noise.bit.4",
+          "world.noise.bit.5",
+          "world.noise.bit.6",
+          "world.noise.bit.7",
+          "world.noise.present",
+          "world.phase.cue",
+          "world.phase.noise",
+          "world.phase.query",
+          "world.phase.result",
+          "world.result",
+          "world.result.present"
+        ],
+        [
+          "world.act",
+          "write.bit.0",
+          "write.bit.1",
+          "write.bit.2",
+          "write.bit.3",
+          "write.bit.4",
+          "write.bit.5",
+          "write.bit.6",
+          "write.bit.7",
+          "write.present"
+        ]
+      ],
+      "resource_memory_available": 10566291456,
+      "history": {
+        "whole_answer_exact": 0.0,
+        "whole_correct": 0,
+        "questions": 6,
+        "unmeasured_items": 0,
+        "items": 6,
+        "correct": 13,
+        "measured": 53,
+        "byte_exact_diagnostic": 0.24528301886792453,
+        "statistical_unit": "question window; bytes are not independent trials",
+        "rows": [
+          {
+            "item_sha256": "599be7d431fa51f64fd66fdbf09c04d6591807fcdabad389377c42223bdc7741",
+            "prefix_bytes": 24,
+            "window_hex": "e794b2efbc9ae4bda0e4bb8ae5b9b4e5a49ae5a4a7e4ba86efbc9f",
+            "expected_hex": "efbc9f",
+            "predicted_hex": "e5bc8a",
+            "measured": 3,
+            "correct": 1,
+            "exact": 0.3333333333333333,
+            "status": "measured",
+            "whole_correct": 0,
+            "whole_answer_exact": 0.0,
+            "mode": "teacher-forced prediction; not emitted/free-run answers",
+            "item_hex": "e794b2efbc9ae4bda0e4bb8ae5b9b4e5a49ae5a4a7e4ba86efbc9f"
+          },
+          {
+            "item_sha256": "f3722d1492e90992f33bb92aadae4afdaae1561b56bb051dd61db53a937c45ae",
+            "prefix_bytes": 12,
+            "window_hex": "e4b999efbc9ae997aee8bf99e4b8aae5b9b2e5989befbc9f",
+            "expected_hex": "e4b8aae5b9b2e5989befbc9f",
+            "predicted_hex": "e7b98ae7989be7988be79c8a",
+            "measured": 12,
+            "correct": 1,
+            "exact": 0.08333333333333333,
+            "status": "measured",
+            "whole_correct": 0,
+            "whole_answer_exact": 0.0,
+            "mode": "teacher-forced prediction; not emitted/free-run answers",
+            "item_hex": "e4b999efbc9ae997aee8bf99e4b8aae5b9b2e5989befbc9f"
+          },
+          {
+            "item_sha256": "81f01613484cfc3e6d99dd29736efda74ae7d5253b46348f5344a2368d6eeab9",
+            "prefix_bytes": 10,
+            "window_hex": "e794b2efbc9ae99a8fe4bebfe997aee997aee38082",
+            "expected_hex": "bebfe997aee997aee38082",
+            "predicted_hex": "b98a8a9aa7e49a83e48082",
+            "measured": 11,
+            "correct": 2,
+            "exact": 0.18181818181818182,
+            "status": "measured",
+            "whole_correct": 0,
+            "whole_answer_exact": 0.0,
+            "mode": "teacher-forced prediction; not emitted/free-run answers",
+            "item_hex": "e794b2efbc9ae99a8fe4bebfe997aee997aee38082"
+          },
+          {
+            "item_sha256": "d71ed33ae91774b19760118aca39cb92d9090fa0feb91ce4f9080d652bfffed3",
+            "prefix_bytes": 12,
+            "window_hex": "e4b999efbc9ae4b889e58d81e5a5bde587a0e4ba86e38082",
+            "expected_hex": "e5a5bde587a0e4ba86e38082",
+            "predicted_hex": "e5989be798bbe4b98ae58082",
+            "measured": 12,
+            "correct": 4,
+            "exact": 0.3333333333333333,
+            "status": "measured",
+            "whole_correct": 0,
+            "whole_answer_exact": 0.0,
+            "mode": "teacher-forced prediction; not emitted/free-run answers",
+            "item_hex": "e4b999efbc9ae4b889e58d81e5a5bde587a0e4ba86e38082"
+          },
+          {
+            "item_sha256": "4bc5cdaab1f8f43734aebe131267e6a5f75638736474f808f640b1b957377041",
+            "prefix_bytes": 12,
+            "window_hex": "e794b2efbc9ae79c8be4b88de587bae69da5e5958ae38082",
+            "expected_hex": "e587bae69da5e5958ae38082",
+            "predicted_hex": "e798bbe7988be59887e48082",
+            "measured": 12,
+            "correct": 3,
+            "exact": 0.25,
+            "status": "measured",
+            "whole_correct": 0,
+            "whole_answer_exact": 0.0,
+            "mode": "teacher-forced prediction; not emitted/free-run answers",
+            "item_hex": "e794b2efbc9ae79c8be4b88de587bae69da5e5958ae38082"
+          },
+          {
+            "item_sha256": "6eeb05c2e9e5828adf2eaf7359208d0db1f675279cbe1d1b8f74f84cc7d2630a",
+            "prefix_bytes": 24,
+            "window_hex": "e4b999efbc9ae982a3e698afe4bda0e4bc9ae8afb4e8af9de38082",
+            "expected_hex": "e38082",
+            "predicted_hex": "e58082",
+            "measured": 3,
+            "correct": 2,
+            "exact": 0.6666666666666666,
+            "status": "measured",
+            "whole_correct": 0,
+            "whole_answer_exact": 0.0,
+            "mode": "teacher-forced prediction; not emitted/free-run answers",
+            "item_hex": "e4b999efbc9ae982a3e698afe4bda0e4bc9ae8afb4e8af9de38082"
+          }
+        ]
+      },
+      "history_scope": "saved historical retention_items, not independent acceptance",
+      "mc": {
+        "scope": "external linear decodability of frozen node states, not autonomous recall",
+        "design": "four past bit-0 values; current byte fixed at zero; fresh fork per episode",
+        "metric": "held-out R2 per lag; MC sums positive parts; no confidence claim",
+        "fit_episodes": 128,
+        "score_episodes": 64,
+        "ridge": 0.01,
+        "stream_sha256": [
+          "1988879e35c4bf0a3632abf556d867b0ce973a4a51cc80e32a5e5b6318bb1d29",
+          "6b03799442b32777beaf9944e30ebcedd3cb193cd39ba19b44a53df69bc0e062"
+        ],
+        "fixed_mean_r2": 0.0,
+        "permutation_floor": {
+          "r2_delay_1_to_4": [
+            -0.730525288618918,
+            -1.4405944411345812,
+            -0.36719748800526153,
+            -1.9603048198694664
+          ],
+          "mc_1_to_4": 0.0
+        },
+        "r2_delay_1_to_4": [
+          -2.2208665616867656,
+          -0.424764462300776,
+          -1.849414394809246,
+          -0.43468287317274146
+        ],
+        "mc_1_to_4": 0.0
+      }
+    },
+    "retention": {
+      "criterion": "nonempty teacher-forced answer window, every predicted byte correct",
+      "unit": "distinct historical window; indices are zero-based saved rows",
+      "measured_questions": 6,
+      "baseline_mastered": [],
+      "status": "no_baseline_mastery",
+      "retained": [],
+      "lost": [],
+      "newly_correct": [],
+      "retained_fraction": null
+    },
+    "mc_delta": 0.0
+  },
+  "exam": {
+    "blocks": 16,
+    "events": 64,
+    "frozen": 0.5,
+    "live": 0.5,
+    "delta": 0.0,
+    "live_block_bootstrap_95": [
+      0.5,
+      0.5
+    ],
+    "paired_delta_block_bootstrap_95": [
+      0.0,
+      0.0
+    ],
+    "unit": "balanced nuisance block; conditional on this one life, not seeds"
+  },
+  "frozen_trials": [
+    {
+      "instance_id": "exam:8173:2:-1:1",
+      "action": -1,
+      "result": 1.0,
+      "block": "exam:8173:2",
+      "choice_origin": "birth_goal",
+      "query_start": 130651,
+      "cue": -1,
+      "instruction": 1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:14:1:-1",
+      "action": -1,
+      "result": 1.0,
+      "block": "exam:8173:14",
+      "choice_origin": "birth_goal",
+      "query_start": 130649,
+      "cue": 1,
+      "instruction": -1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:8:-1:1",
+      "action": -1,
+      "result": 1.0,
+      "block": "exam:8173:8",
+      "choice_origin": "birth_goal",
+      "query_start": 130657,
+      "cue": -1,
+      "instruction": 1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:12:1:1",
+      "action": -1,
+      "result": -1.0,
+      "block": "exam:8173:12",
+      "choice_origin": "birth_goal",
+      "query_start": 130647,
+      "cue": 1,
+      "instruction": 1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:6:1:-1",
+      "action": -1,
+      "result": 1.0,
+      "block": "exam:8173:6",
+      "choice_origin": "birth_goal",
+      "query_start": 130655,
+      "cue": 1,
+      "instruction": -1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:3:1:-1",
+      "action": -1,
+      "result": 1.0,
+      "block": "exam:8173:3",
+      "choice_origin": "birth_sample",
+      "query_start": 130652,
+      "cue": 1,
+      "instruction": -1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:0:1:1",
+      "action": -1,
+      "result": -1.0,
+      "block": "exam:8173:0",
+      "choice_origin": "birth_goal",
+      "query_start": 130643,
+      "cue": 1,
+      "instruction": 1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:0:-1:1",
+      "action": -1,
+      "result": 1.0,
+      "block": "exam:8173:0",
+      "choice_origin": "birth_goal",
+      "query_start": 130643,
+      "cue": -1,
+      "instruction": 1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:11:-1:1",
+      "action": -1,
+      "result": 1.0,
+      "block": "exam:8173:11",
+      "choice_origin": "birth_sample",
+      "query_start": 130646,
+      "cue": -1,
+      "instruction": 1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:5:-1:-1",
+      "action": 1,
+      "result": 1.0,
+      "block": "exam:8173:5",
+      "choice_origin": "birth_sample",
+      "query_start": 130654,
+      "cue": -1,
+      "instruction": -1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:7:-1:1",
+      "action": -1,
+      "result": 1.0,
+      "block": "exam:8173:7",
+      "choice_origin": "birth_goal",
+      "query_start": 130656,
+      "cue": -1,
+      "instruction": 1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:12:1:-1",
+      "action": -1,
+      "result": 1.0,
+      "block": "exam:8173:12",
+      "choice_origin": "birth_goal",
+      "query_start": 130647,
+      "cue": 1,
+      "instruction": -1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:2:1:1",
+      "action": -1,
+      "result": -1.0,
+      "block": "exam:8173:2",
+      "choice_origin": "birth_goal",
+      "query_start": 130651,
+      "cue": 1,
+      "instruction": 1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:10:1:1",
+      "action": -1,
+      "result": -1.0,
+      "block": "exam:8173:10",
+      "choice_origin": "birth_goal",
+      "query_start": 130645,
+      "cue": 1,
+      "instruction": 1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:0:-1:-1",
+      "action": -1,
+      "result": -1.0,
+      "block": "exam:8173:0",
+      "choice_origin": "birth_goal",
+      "query_start": 130643,
+      "cue": -1,
+      "instruction": -1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:4:1:1",
+      "action": -1,
+      "result": -1.0,
+      "block": "exam:8173:4",
+      "choice_origin": "birth_goal",
+      "query_start": 130653,
+      "cue": 1,
+      "instruction": 1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:3:-1:1",
+      "action": -1,
+      "result": 1.0,
+      "block": "exam:8173:3",
+      "choice_origin": "birth_sample",
+      "query_start": 130652,
+      "cue": -1,
+      "instruction": 1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:9:1:-1",
+      "action": -1,
+      "result": 1.0,
+      "block": "exam:8173:9",
+      "choice_origin": "birth_sample",
+      "query_start": 130658,
+      "cue": 1,
+      "instruction": -1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:14:-1:-1",
+      "action": -1,
+      "result": -1.0,
+      "block": "exam:8173:14",
+      "choice_origin": "birth_goal",
+      "query_start": 130649,
+      "cue": -1,
+      "instruction": -1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:3:1:1",
+      "action": -1,
+      "result": -1.0,
+      "block": "exam:8173:3",
+      "choice_origin": "birth_sample",
+      "query_start": 130652,
+      "cue": 1,
+      "instruction": 1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:15:-1:-1",
+      "action": -1,
+      "result": -1.0,
+      "block": "exam:8173:15",
+      "choice_origin": "birth_goal",
+      "query_start": 130650,
+      "cue": -1,
+      "instruction": -1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:9:-1:1",
+      "action": -1,
+      "result": 1.0,
+      "block": "exam:8173:9",
+      "choice_origin": "birth_sample",
+      "query_start": 130658,
+      "cue": -1,
+      "instruction": 1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:6:-1:-1",
+      "action": -1,
+      "result": -1.0,
+      "block": "exam:8173:6",
+      "choice_origin": "birth_goal",
+      "query_start": 130655,
+      "cue": -1,
+      "instruction": -1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:12:-1:-1",
+      "action": -1,
+      "result": -1.0,
+      "block": "exam:8173:12",
+      "choice_origin": "birth_goal",
+      "query_start": 130647,
+      "cue": -1,
+      "instruction": -1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:15:1:-1",
+      "action": -1,
+      "result": 1.0,
+      "block": "exam:8173:15",
+      "choice_origin": "birth_goal",
+      "query_start": 130650,
+      "cue": 1,
+      "instruction": -1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:5:1:1",
+      "action": 1,
+      "result": 1.0,
+      "block": "exam:8173:5",
+      "choice_origin": "birth_sample",
+      "query_start": 130654,
+      "cue": 1,
+      "instruction": 1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:11:-1:-1",
+      "action": -1,
+      "result": -1.0,
+      "block": "exam:8173:11",
+      "choice_origin": "birth_sample",
+      "query_start": 130646,
+      "cue": -1,
+      "instruction": -1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:5:1:-1",
+      "action": 1,
+      "result": -1.0,
+      "block": "exam:8173:5",
+      "choice_origin": "birth_sample",
+      "query_start": 130654,
+      "cue": 1,
+      "instruction": -1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:8:-1:-1",
+      "action": -1,
+      "result": -1.0,
+      "block": "exam:8173:8",
+      "choice_origin": "birth_goal",
+      "query_start": 130657,
+      "cue": -1,
+      "instruction": -1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:11:1:-1",
+      "action": -1,
+      "result": 1.0,
+      "block": "exam:8173:11",
+      "choice_origin": "birth_sample",
+      "query_start": 130646,
+      "cue": 1,
+      "instruction": -1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:1:1:-1",
+      "action": -1,
+      "result": 1.0,
+      "block": "exam:8173:1",
+      "choice_origin": "birth_goal",
+      "query_start": 130644,
+      "cue": 1,
+      "instruction": -1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:12:-1:1",
+      "action": -1,
+      "result": 1.0,
+      "block": "exam:8173:12",
+      "choice_origin": "birth_goal",
+      "query_start": 130647,
+      "cue": -1,
+      "instruction": 1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:6:1:1",
+      "action": -1,
+      "result": -1.0,
+      "block": "exam:8173:6",
+      "choice_origin": "birth_goal",
+      "query_start": 130655,
+      "cue": 1,
+      "instruction": 1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:7:-1:-1",
+      "action": -1,
+      "result": -1.0,
+      "block": "exam:8173:7",
+      "choice_origin": "birth_goal",
+      "query_start": 130656,
+      "cue": -1,
+      "instruction": -1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:2:1:-1",
+      "action": -1,
+      "result": 1.0,
+      "block": "exam:8173:2",
+      "choice_origin": "birth_goal",
+      "query_start": 130651,
+      "cue": 1,
+      "instruction": -1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:7:1:1",
+      "action": -1,
+      "result": -1.0,
+      "block": "exam:8173:7",
+      "choice_origin": "birth_goal",
+      "query_start": 130656,
+      "cue": 1,
+      "instruction": 1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:14:-1:1",
+      "action": -1,
+      "result": 1.0,
+      "block": "exam:8173:14",
+      "choice_origin": "birth_goal",
+      "query_start": 130649,
+      "cue": -1,
+      "instruction": 1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:4:1:-1",
+      "action": -1,
+      "result": 1.0,
+      "block": "exam:8173:4",
+      "choice_origin": "birth_goal",
+      "query_start": 130653,
+      "cue": 1,
+      "instruction": -1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:4:-1:1",
+      "action": -1,
+      "result": 1.0,
+      "block": "exam:8173:4",
+      "choice_origin": "birth_goal",
+      "query_start": 130653,
+      "cue": -1,
+      "instruction": 1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:11:1:1",
+      "action": -1,
+      "result": -1.0,
+      "block": "exam:8173:11",
+      "choice_origin": "birth_sample",
+      "query_start": 130646,
+      "cue": 1,
+      "instruction": 1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:13:-1:1",
+      "action": 1,
+      "result": -1.0,
+      "block": "exam:8173:13",
+      "choice_origin": "birth_sample",
+      "query_start": 130648,
+      "cue": -1,
+      "instruction": 1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:13:-1:-1",
+      "action": 1,
+      "result": 1.0,
+      "block": "exam:8173:13",
+      "choice_origin": "birth_sample",
+      "query_start": 130648,
+      "cue": -1,
+      "instruction": -1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:1:1:1",
+      "action": -1,
+      "result": -1.0,
+      "block": "exam:8173:1",
+      "choice_origin": "birth_goal",
+      "query_start": 130644,
+      "cue": 1,
+      "instruction": 1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:15:-1:1",
+      "action": -1,
+      "result": 1.0,
+      "block": "exam:8173:15",
+      "choice_origin": "birth_goal",
+      "query_start": 130650,
+      "cue": -1,
+      "instruction": 1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:10:1:-1",
+      "action": -1,
+      "result": 1.0,
+      "block": "exam:8173:10",
+      "choice_origin": "birth_goal",
+      "query_start": 130645,
+      "cue": 1,
+      "instruction": -1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:2:-1:-1",
+      "action": -1,
+      "result": -1.0,
+      "block": "exam:8173:2",
+      "choice_origin": "birth_goal",
+      "query_start": 130651,
+      "cue": -1,
+      "instruction": -1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:8:1:-1",
+      "action": -1,
+      "result": 1.0,
+      "block": "exam:8173:8",
+      "choice_origin": "birth_goal",
+      "query_start": 130657,
+      "cue": 1,
+      "instruction": -1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:10:-1:1",
+      "action": -1,
+      "result": 1.0,
+      "block": "exam:8173:10",
+      "choice_origin": "birth_goal",
+      "query_start": 130645,
+      "cue": -1,
+      "instruction": 1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:15:1:1",
+      "action": -1,
+      "result": -1.0,
+      "block": "exam:8173:15",
+      "choice_origin": "birth_goal",
+      "query_start": 130650,
+      "cue": 1,
+      "instruction": 1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:13:1:-1",
+      "action": 1,
+      "result": -1.0,
+      "block": "exam:8173:13",
+      "choice_origin": "birth_sample",
+      "query_start": 130648,
+      "cue": 1,
+      "instruction": -1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:4:-1:-1",
+      "action": -1,
+      "result": -1.0,
+      "block": "exam:8173:4",
+      "choice_origin": "birth_goal",
+      "query_start": 130653,
+      "cue": -1,
+      "instruction": -1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:1:-1:-1",
+      "action": -1,
+      "result": -1.0,
+      "block": "exam:8173:1",
+      "choice_origin": "birth_goal",
+      "query_start": 130644,
+      "cue": -1,
+      "instruction": -1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:9:1:1",
+      "action": -1,
+      "result": -1.0,
+      "block": "exam:8173:9",
+      "choice_origin": "birth_sample",
+      "query_start": 130658,
+      "cue": 1,
+      "instruction": 1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:3:-1:-1",
+      "action": -1,
+      "result": -1.0,
+      "block": "exam:8173:3",
+      "choice_origin": "birth_sample",
+      "query_start": 130652,
+      "cue": -1,
+      "instruction": -1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:14:1:1",
+      "action": -1,
+      "result": -1.0,
+      "block": "exam:8173:14",
+      "choice_origin": "birth_goal",
+      "query_start": 130649,
+      "cue": 1,
+      "instruction": 1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:6:-1:1",
+      "action": -1,
+      "result": 1.0,
+      "block": "exam:8173:6",
+      "choice_origin": "birth_goal",
+      "query_start": 130655,
+      "cue": -1,
+      "instruction": 1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:1:-1:1",
+      "action": -1,
+      "result": 1.0,
+      "block": "exam:8173:1",
+      "choice_origin": "birth_goal",
+      "query_start": 130644,
+      "cue": -1,
+      "instruction": 1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:13:1:1",
+      "action": 1,
+      "result": 1.0,
+      "block": "exam:8173:13",
+      "choice_origin": "birth_sample",
+      "query_start": 130648,
+      "cue": 1,
+      "instruction": 1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:7:1:-1",
+      "action": -1,
+      "result": 1.0,
+      "block": "exam:8173:7",
+      "choice_origin": "birth_goal",
+      "query_start": 130656,
+      "cue": 1,
+      "instruction": -1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:8:1:1",
+      "action": -1,
+      "result": -1.0,
+      "block": "exam:8173:8",
+      "choice_origin": "birth_goal",
+      "query_start": 130657,
+      "cue": 1,
+      "instruction": 1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:10:-1:-1",
+      "action": -1,
+      "result": -1.0,
+      "block": "exam:8173:10",
+      "choice_origin": "birth_goal",
+      "query_start": 130645,
+      "cue": -1,
+      "instruction": -1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:5:-1:1",
+      "action": 1,
+      "result": -1.0,
+      "block": "exam:8173:5",
+      "choice_origin": "birth_sample",
+      "query_start": 130654,
+      "cue": -1,
+      "instruction": 1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:9:-1:-1",
+      "action": -1,
+      "result": -1.0,
+      "block": "exam:8173:9",
+      "choice_origin": "birth_sample",
+      "query_start": 130658,
+      "cue": -1,
+      "instruction": -1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:0:1:-1",
+      "action": -1,
+      "result": 1.0,
+      "block": "exam:8173:0",
+      "choice_origin": "birth_goal",
+      "query_start": 130643,
+      "cue": 1,
+      "instruction": -1,
+      "success": 1
+    }
+  ],
+  "learned_trials": [
+    {
+      "instance_id": "exam:8173:2:-1:1",
+      "action": 1,
+      "result": -1.0,
+      "block": "exam:8173:2",
+      "choice_origin": "birth_goal",
+      "query_start": 130651,
+      "cue": -1,
+      "instruction": 1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:14:1:-1",
+      "action": 1,
+      "result": -1.0,
+      "block": "exam:8173:14",
+      "choice_origin": "birth_goal",
+      "query_start": 130649,
+      "cue": 1,
+      "instruction": -1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:8:-1:1",
+      "action": 1,
+      "result": -1.0,
+      "block": "exam:8173:8",
+      "choice_origin": "birth_goal",
+      "query_start": 130657,
+      "cue": -1,
+      "instruction": 1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:12:1:1",
+      "action": 1,
+      "result": 1.0,
+      "block": "exam:8173:12",
+      "choice_origin": "birth_goal",
+      "query_start": 130647,
+      "cue": 1,
+      "instruction": 1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:6:1:-1",
+      "action": 1,
+      "result": -1.0,
+      "block": "exam:8173:6",
+      "choice_origin": "birth_goal",
+      "query_start": 130655,
+      "cue": 1,
+      "instruction": -1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:3:1:-1",
+      "action": -1,
+      "result": 1.0,
+      "block": "exam:8173:3",
+      "choice_origin": "birth_sample",
+      "query_start": 130652,
+      "cue": 1,
+      "instruction": -1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:0:1:1",
+      "action": 1,
+      "result": 1.0,
+      "block": "exam:8173:0",
+      "choice_origin": "birth_goal",
+      "query_start": 130643,
+      "cue": 1,
+      "instruction": 1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:0:-1:1",
+      "action": 1,
+      "result": -1.0,
+      "block": "exam:8173:0",
+      "choice_origin": "birth_goal",
+      "query_start": 130643,
+      "cue": -1,
+      "instruction": 1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:11:-1:1",
+      "action": -1,
+      "result": 1.0,
+      "block": "exam:8173:11",
+      "choice_origin": "birth_sample",
+      "query_start": 130646,
+      "cue": -1,
+      "instruction": 1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:5:-1:-1",
+      "action": 1,
+      "result": 1.0,
+      "block": "exam:8173:5",
+      "choice_origin": "birth_sample",
+      "query_start": 130654,
+      "cue": -1,
+      "instruction": -1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:7:-1:1",
+      "action": 1,
+      "result": -1.0,
+      "block": "exam:8173:7",
+      "choice_origin": "birth_goal",
+      "query_start": 130656,
+      "cue": -1,
+      "instruction": 1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:12:1:-1",
+      "action": 1,
+      "result": -1.0,
+      "block": "exam:8173:12",
+      "choice_origin": "birth_goal",
+      "query_start": 130647,
+      "cue": 1,
+      "instruction": -1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:2:1:1",
+      "action": 1,
+      "result": 1.0,
+      "block": "exam:8173:2",
+      "choice_origin": "birth_goal",
+      "query_start": 130651,
+      "cue": 1,
+      "instruction": 1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:10:1:1",
+      "action": 1,
+      "result": 1.0,
+      "block": "exam:8173:10",
+      "choice_origin": "birth_goal",
+      "query_start": 130645,
+      "cue": 1,
+      "instruction": 1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:0:-1:-1",
+      "action": 1,
+      "result": 1.0,
+      "block": "exam:8173:0",
+      "choice_origin": "birth_goal",
+      "query_start": 130643,
+      "cue": -1,
+      "instruction": -1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:4:1:1",
+      "action": 1,
+      "result": 1.0,
+      "block": "exam:8173:4",
+      "choice_origin": "birth_goal",
+      "query_start": 130653,
+      "cue": 1,
+      "instruction": 1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:3:-1:1",
+      "action": -1,
+      "result": 1.0,
+      "block": "exam:8173:3",
+      "choice_origin": "birth_sample",
+      "query_start": 130652,
+      "cue": -1,
+      "instruction": 1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:9:1:-1",
+      "action": -1,
+      "result": 1.0,
+      "block": "exam:8173:9",
+      "choice_origin": "birth_sample",
+      "query_start": 130658,
+      "cue": 1,
+      "instruction": -1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:14:-1:-1",
+      "action": 1,
+      "result": 1.0,
+      "block": "exam:8173:14",
+      "choice_origin": "birth_goal",
+      "query_start": 130649,
+      "cue": -1,
+      "instruction": -1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:3:1:1",
+      "action": -1,
+      "result": -1.0,
+      "block": "exam:8173:3",
+      "choice_origin": "birth_sample",
+      "query_start": 130652,
+      "cue": 1,
+      "instruction": 1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:15:-1:-1",
+      "action": 1,
+      "result": 1.0,
+      "block": "exam:8173:15",
+      "choice_origin": "birth_goal",
+      "query_start": 130650,
+      "cue": -1,
+      "instruction": -1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:9:-1:1",
+      "action": -1,
+      "result": 1.0,
+      "block": "exam:8173:9",
+      "choice_origin": "birth_sample",
+      "query_start": 130658,
+      "cue": -1,
+      "instruction": 1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:6:-1:-1",
+      "action": 1,
+      "result": 1.0,
+      "block": "exam:8173:6",
+      "choice_origin": "birth_goal",
+      "query_start": 130655,
+      "cue": -1,
+      "instruction": -1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:12:-1:-1",
+      "action": 1,
+      "result": 1.0,
+      "block": "exam:8173:12",
+      "choice_origin": "birth_goal",
+      "query_start": 130647,
+      "cue": -1,
+      "instruction": -1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:15:1:-1",
+      "action": 1,
+      "result": -1.0,
+      "block": "exam:8173:15",
+      "choice_origin": "birth_goal",
+      "query_start": 130650,
+      "cue": 1,
+      "instruction": -1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:5:1:1",
+      "action": 1,
+      "result": 1.0,
+      "block": "exam:8173:5",
+      "choice_origin": "birth_sample",
+      "query_start": 130654,
+      "cue": 1,
+      "instruction": 1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:11:-1:-1",
+      "action": -1,
+      "result": -1.0,
+      "block": "exam:8173:11",
+      "choice_origin": "birth_sample",
+      "query_start": 130646,
+      "cue": -1,
+      "instruction": -1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:5:1:-1",
+      "action": 1,
+      "result": -1.0,
+      "block": "exam:8173:5",
+      "choice_origin": "birth_sample",
+      "query_start": 130654,
+      "cue": 1,
+      "instruction": -1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:8:-1:-1",
+      "action": 1,
+      "result": 1.0,
+      "block": "exam:8173:8",
+      "choice_origin": "birth_goal",
+      "query_start": 130657,
+      "cue": -1,
+      "instruction": -1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:11:1:-1",
+      "action": -1,
+      "result": 1.0,
+      "block": "exam:8173:11",
+      "choice_origin": "birth_sample",
+      "query_start": 130646,
+      "cue": 1,
+      "instruction": -1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:1:1:-1",
+      "action": 1,
+      "result": -1.0,
+      "block": "exam:8173:1",
+      "choice_origin": "birth_goal",
+      "query_start": 130644,
+      "cue": 1,
+      "instruction": -1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:12:-1:1",
+      "action": 1,
+      "result": -1.0,
+      "block": "exam:8173:12",
+      "choice_origin": "birth_goal",
+      "query_start": 130647,
+      "cue": -1,
+      "instruction": 1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:6:1:1",
+      "action": 1,
+      "result": 1.0,
+      "block": "exam:8173:6",
+      "choice_origin": "birth_goal",
+      "query_start": 130655,
+      "cue": 1,
+      "instruction": 1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:7:-1:-1",
+      "action": 1,
+      "result": 1.0,
+      "block": "exam:8173:7",
+      "choice_origin": "birth_goal",
+      "query_start": 130656,
+      "cue": -1,
+      "instruction": -1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:2:1:-1",
+      "action": 1,
+      "result": -1.0,
+      "block": "exam:8173:2",
+      "choice_origin": "birth_goal",
+      "query_start": 130651,
+      "cue": 1,
+      "instruction": -1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:7:1:1",
+      "action": 1,
+      "result": 1.0,
+      "block": "exam:8173:7",
+      "choice_origin": "birth_goal",
+      "query_start": 130656,
+      "cue": 1,
+      "instruction": 1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:14:-1:1",
+      "action": 1,
+      "result": -1.0,
+      "block": "exam:8173:14",
+      "choice_origin": "birth_goal",
+      "query_start": 130649,
+      "cue": -1,
+      "instruction": 1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:4:1:-1",
+      "action": 1,
+      "result": -1.0,
+      "block": "exam:8173:4",
+      "choice_origin": "birth_goal",
+      "query_start": 130653,
+      "cue": 1,
+      "instruction": -1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:4:-1:1",
+      "action": 1,
+      "result": -1.0,
+      "block": "exam:8173:4",
+      "choice_origin": "birth_goal",
+      "query_start": 130653,
+      "cue": -1,
+      "instruction": 1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:11:1:1",
+      "action": -1,
+      "result": -1.0,
+      "block": "exam:8173:11",
+      "choice_origin": "birth_sample",
+      "query_start": 130646,
+      "cue": 1,
+      "instruction": 1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:13:-1:1",
+      "action": 1,
+      "result": -1.0,
+      "block": "exam:8173:13",
+      "choice_origin": "birth_sample",
+      "query_start": 130648,
+      "cue": -1,
+      "instruction": 1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:13:-1:-1",
+      "action": 1,
+      "result": 1.0,
+      "block": "exam:8173:13",
+      "choice_origin": "birth_sample",
+      "query_start": 130648,
+      "cue": -1,
+      "instruction": -1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:1:1:1",
+      "action": 1,
+      "result": 1.0,
+      "block": "exam:8173:1",
+      "choice_origin": "birth_goal",
+      "query_start": 130644,
+      "cue": 1,
+      "instruction": 1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:15:-1:1",
+      "action": 1,
+      "result": -1.0,
+      "block": "exam:8173:15",
+      "choice_origin": "birth_goal",
+      "query_start": 130650,
+      "cue": -1,
+      "instruction": 1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:10:1:-1",
+      "action": 1,
+      "result": -1.0,
+      "block": "exam:8173:10",
+      "choice_origin": "birth_goal",
+      "query_start": 130645,
+      "cue": 1,
+      "instruction": -1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:2:-1:-1",
+      "action": 1,
+      "result": 1.0,
+      "block": "exam:8173:2",
+      "choice_origin": "birth_goal",
+      "query_start": 130651,
+      "cue": -1,
+      "instruction": -1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:8:1:-1",
+      "action": 1,
+      "result": -1.0,
+      "block": "exam:8173:8",
+      "choice_origin": "birth_goal",
+      "query_start": 130657,
+      "cue": 1,
+      "instruction": -1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:10:-1:1",
+      "action": 1,
+      "result": -1.0,
+      "block": "exam:8173:10",
+      "choice_origin": "birth_goal",
+      "query_start": 130645,
+      "cue": -1,
+      "instruction": 1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:15:1:1",
+      "action": 1,
+      "result": 1.0,
+      "block": "exam:8173:15",
+      "choice_origin": "birth_goal",
+      "query_start": 130650,
+      "cue": 1,
+      "instruction": 1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:13:1:-1",
+      "action": 1,
+      "result": -1.0,
+      "block": "exam:8173:13",
+      "choice_origin": "birth_sample",
+      "query_start": 130648,
+      "cue": 1,
+      "instruction": -1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:4:-1:-1",
+      "action": 1,
+      "result": 1.0,
+      "block": "exam:8173:4",
+      "choice_origin": "birth_goal",
+      "query_start": 130653,
+      "cue": -1,
+      "instruction": -1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:1:-1:-1",
+      "action": 1,
+      "result": 1.0,
+      "block": "exam:8173:1",
+      "choice_origin": "birth_goal",
+      "query_start": 130644,
+      "cue": -1,
+      "instruction": -1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:9:1:1",
+      "action": -1,
+      "result": -1.0,
+      "block": "exam:8173:9",
+      "choice_origin": "birth_sample",
+      "query_start": 130658,
+      "cue": 1,
+      "instruction": 1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:3:-1:-1",
+      "action": -1,
+      "result": -1.0,
+      "block": "exam:8173:3",
+      "choice_origin": "birth_sample",
+      "query_start": 130652,
+      "cue": -1,
+      "instruction": -1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:14:1:1",
+      "action": 1,
+      "result": 1.0,
+      "block": "exam:8173:14",
+      "choice_origin": "birth_goal",
+      "query_start": 130649,
+      "cue": 1,
+      "instruction": 1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:6:-1:1",
+      "action": 1,
+      "result": -1.0,
+      "block": "exam:8173:6",
+      "choice_origin": "birth_goal",
+      "query_start": 130655,
+      "cue": -1,
+      "instruction": 1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:1:-1:1",
+      "action": 1,
+      "result": -1.0,
+      "block": "exam:8173:1",
+      "choice_origin": "birth_goal",
+      "query_start": 130644,
+      "cue": -1,
+      "instruction": 1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:13:1:1",
+      "action": 1,
+      "result": 1.0,
+      "block": "exam:8173:13",
+      "choice_origin": "birth_sample",
+      "query_start": 130648,
+      "cue": 1,
+      "instruction": 1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:7:1:-1",
+      "action": 1,
+      "result": -1.0,
+      "block": "exam:8173:7",
+      "choice_origin": "birth_goal",
+      "query_start": 130656,
+      "cue": 1,
+      "instruction": -1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:8:1:1",
+      "action": 1,
+      "result": 1.0,
+      "block": "exam:8173:8",
+      "choice_origin": "birth_goal",
+      "query_start": 130657,
+      "cue": 1,
+      "instruction": 1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:10:-1:-1",
+      "action": 1,
+      "result": 1.0,
+      "block": "exam:8173:10",
+      "choice_origin": "birth_goal",
+      "query_start": 130645,
+      "cue": -1,
+      "instruction": -1,
+      "success": 1
+    },
+    {
+      "instance_id": "exam:8173:5:-1:1",
+      "action": 1,
+      "result": -1.0,
+      "block": "exam:8173:5",
+      "choice_origin": "birth_sample",
+      "query_start": 130654,
+      "cue": -1,
+      "instruction": 1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:9:-1:-1",
+      "action": -1,
+      "result": -1.0,
+      "block": "exam:8173:9",
+      "choice_origin": "birth_sample",
+      "query_start": 130658,
+      "cue": -1,
+      "instruction": -1,
+      "success": 0
+    },
+    {
+      "instance_id": "exam:8173:0:1:-1",
+      "action": 1,
+      "result": -1.0,
+      "block": "exam:8173:0",
+      "choice_origin": "birth_goal",
+      "query_start": 130643,
+      "cue": 1,
+      "instruction": -1,
+      "success": 0
+    }
+  ],
+  "training_outcomes": [
+    {
+      "instance_id": "course:6741:13:-1:-1",
+      "action": -1,
+      "result": -1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:16:1:1",
+      "action": 1,
+      "result": 1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:24:1:-1",
+      "action": -1,
+      "result": 1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:11:1:-1",
+      "action": -1,
+      "result": 1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:26:1:-1",
+      "action": -1,
+      "result": 1.0,
+      "choice_origin": "birth_sample"
+    },
+    {
+      "instance_id": "course:6741:25:1:-1",
+      "action": 1,
+      "result": -1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:2:1:1",
+      "action": -1,
+      "result": -1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:29:-1:-1",
+      "action": -1,
+      "result": -1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:31:1:-1",
+      "action": 1,
+      "result": -1.0,
+      "choice_origin": "birth_sample"
+    },
+    {
+      "instance_id": "course:6741:20:-1:-1",
+      "action": -1,
+      "result": -1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:17:1:1",
+      "action": 1,
+      "result": 1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:26:-1:-1",
+      "action": -1,
+      "result": -1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:22:-1:-1",
+      "action": 1,
+      "result": 1.0,
+      "choice_origin": "birth_sample"
+    },
+    {
+      "instance_id": "course:6741:24:1:1",
+      "action": -1,
+      "result": -1.0,
+      "choice_origin": "birth_sample"
+    },
+    {
+      "instance_id": "course:6741:5:-1:1",
+      "action": 1,
+      "result": -1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:28:-1:-1",
+      "action": 1,
+      "result": 1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:7:-1:1",
+      "action": 1,
+      "result": -1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:8:1:-1",
+      "action": 1,
+      "result": -1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:1:-1:1",
+      "action": 1,
+      "result": -1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:17:-1:-1",
+      "action": 1,
+      "result": 1.0,
+      "choice_origin": "birth_sample"
+    },
+    {
+      "instance_id": "course:6741:1:-1:-1",
+      "action": 1,
+      "result": 1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:28:-1:1",
+      "action": 1,
+      "result": -1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:22:1:1",
+      "action": 1,
+      "result": 1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:27:1:-1",
+      "action": -1,
+      "result": 1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:11:-1:1",
+      "action": -1,
+      "result": 1.0,
+      "choice_origin": "birth_sample"
+    },
+    {
+      "instance_id": "course:6741:30:-1:1",
+      "action": -1,
+      "result": 1.0,
+      "choice_origin": "birth_sample"
+    },
+    {
+      "instance_id": "course:6741:19:-1:1",
+      "action": 1,
+      "result": -1.0,
+      "choice_origin": "birth_sample"
+    },
+    {
+      "instance_id": "course:6741:10:1:-1",
+      "action": -1,
+      "result": 1.0,
+      "choice_origin": "birth_sample"
+    },
+    {
+      "instance_id": "course:6741:1:1:-1",
+      "action": -1,
+      "result": 1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:5:-1:-1",
+      "action": 1,
+      "result": 1.0,
+      "choice_origin": "birth_sample"
+    },
+    {
+      "instance_id": "course:6741:2:-1:-1",
+      "action": 1,
+      "result": 1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:24:-1:1",
+      "action": 1,
+      "result": -1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:10:-1:-1",
+      "action": 1,
+      "result": 1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:19:1:-1",
+      "action": 1,
+      "result": -1.0,
+      "choice_origin": "birth_sample"
+    },
+    {
+      "instance_id": "course:6741:6:-1:-1",
+      "action": -1,
+      "result": -1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:6:1:1",
+      "action": -1,
+      "result": -1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:18:1:1",
+      "action": 1,
+      "result": 1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:23:1:-1",
+      "action": -1,
+      "result": 1.0,
+      "choice_origin": "birth_sample"
+    },
+    {
+      "instance_id": "course:6741:29:1:-1",
+      "action": -1,
+      "result": 1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:20:1:1",
+      "action": -1,
+      "result": -1.0,
+      "choice_origin": "birth_sample"
+    },
+    {
+      "instance_id": "course:6741:0:-1:1",
+      "action": 1,
+      "result": -1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:8:1:1",
+      "action": -1,
+      "result": -1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:18:-1:1",
+      "action": 1,
+      "result": -1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:26:1:1",
+      "action": -1,
+      "result": -1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:0:-1:-1",
+      "action": 1,
+      "result": 1.0,
+      "choice_origin": "birth_sample"
+    },
+    {
+      "instance_id": "course:6741:17:-1:1",
+      "action": 1,
+      "result": -1.0,
+      "choice_origin": "birth_sample"
+    },
+    {
+      "instance_id": "course:6741:16:-1:1",
+      "action": -1,
+      "result": 1.0,
+      "choice_origin": "birth_sample"
+    },
+    {
+      "instance_id": "course:6741:30:1:1",
+      "action": -1,
+      "result": -1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:27:-1:1",
+      "action": -1,
+      "result": 1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:13:1:1",
+      "action": -1,
+      "result": -1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:14:1:-1",
+      "action": 1,
+      "result": -1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:14:-1:-1",
+      "action": 1,
+      "result": 1.0,
+      "choice_origin": "birth_sample"
+    },
+    {
+      "instance_id": "course:6741:10:1:1",
+      "action": -1,
+      "result": -1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:26:-1:1",
+      "action": 1,
+      "result": -1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:21:-1:1",
+      "action": 1,
+      "result": -1.0,
+      "choice_origin": "birth_sample"
+    },
+    {
+      "instance_id": "course:6741:7:-1:-1",
+      "action": 1,
+      "result": 1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:23:1:1",
+      "action": -1,
+      "result": -1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:15:-1:-1",
+      "action": -1,
+      "result": -1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:15:-1:1",
+      "action": 1,
+      "result": -1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:8:-1:1",
+      "action": 1,
+      "result": -1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:29:-1:1",
+      "action": -1,
+      "result": 1.0,
+      "choice_origin": "birth_sample"
+    },
+    {
+      "instance_id": "course:6741:21:-1:-1",
+      "action": 1,
+      "result": 1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:3:-1:1",
+      "action": 1,
+      "result": -1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:6:1:-1",
+      "action": -1,
+      "result": 1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:12:1:1",
+      "action": -1,
+      "result": -1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:31:1:1",
+      "action": -1,
+      "result": -1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:11:-1:-1",
+      "action": -1,
+      "result": -1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:9:-1:-1",
+      "action": -1,
+      "result": -1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:19:1:1",
+      "action": -1,
+      "result": -1.0,
+      "choice_origin": "birth_sample"
+    },
+    {
+      "instance_id": "course:6741:9:-1:1",
+      "action": 1,
+      "result": -1.0,
+      "choice_origin": "birth_sample"
+    },
+    {
+      "instance_id": "course:6741:4:-1:1",
+      "action": 1,
+      "result": -1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:23:-1:1",
+      "action": -1,
+      "result": 1.0,
+      "choice_origin": "birth_sample"
+    },
+    {
+      "instance_id": "course:6741:2:1:-1",
+      "action": -1,
+      "result": 1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:11:1:1",
+      "action": -1,
+      "result": -1.0,
+      "choice_origin": "birth_sample"
+    },
+    {
+      "instance_id": "course:6741:15:1:1",
+      "action": -1,
+      "result": -1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:14:-1:1",
+      "action": -1,
+      "result": 1.0,
+      "choice_origin": "birth_sample"
+    },
+    {
+      "instance_id": "course:6741:31:-1:-1",
+      "action": 1,
+      "result": 1.0,
+      "choice_origin": "birth_sample"
+    },
+    {
+      "instance_id": "course:6741:27:1:1",
+      "action": 1,
+      "result": 1.0,
+      "choice_origin": "birth_sample"
+    },
+    {
+      "instance_id": "course:6741:12:-1:-1",
+      "action": 1,
+      "result": 1.0,
+      "choice_origin": "birth_sample"
+    },
+    {
+      "instance_id": "course:6741:22:-1:1",
+      "action": -1,
+      "result": 1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:6:-1:1",
+      "action": -1,
+      "result": 1.0,
+      "choice_origin": "birth_sample"
+    },
+    {
+      "instance_id": "course:6741:4:1:1",
+      "action": 1,
+      "result": 1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:17:1:-1",
+      "action": 1,
+      "result": -1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:18:1:-1",
+      "action": -1,
+      "result": 1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:9:1:-1",
+      "action": -1,
+      "result": 1.0,
+      "choice_origin": "birth_sample"
+    },
+    {
+      "instance_id": "course:6741:27:-1:-1",
+      "action": -1,
+      "result": -1.0,
+      "choice_origin": "birth_sample"
+    },
+    {
+      "instance_id": "course:6741:12:-1:1",
+      "action": -1,
+      "result": 1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:25:-1:-1",
+      "action": -1,
+      "result": -1.0,
+      "choice_origin": "birth_sample"
+    },
+    {
+      "instance_id": "course:6741:5:1:-1",
+      "action": -1,
+      "result": 1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:20:1:-1",
+      "action": 1,
+      "result": -1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:10:-1:1",
+      "action": 1,
+      "result": -1.0,
+      "choice_origin": "birth_sample"
+    },
+    {
+      "instance_id": "course:6741:12:1:-1",
+      "action": 1,
+      "result": -1.0,
+      "choice_origin": "birth_sample"
+    },
+    {
+      "instance_id": "course:6741:19:-1:-1",
+      "action": -1,
+      "result": -1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:3:-1:-1",
+      "action": -1,
+      "result": -1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:28:1:1",
+      "action": -1,
+      "result": -1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:21:1:1",
+      "action": -1,
+      "result": -1.0,
+      "choice_origin": "birth_sample"
+    },
+    {
+      "instance_id": "course:6741:28:1:-1",
+      "action": -1,
+      "result": 1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:31:-1:1",
+      "action": -1,
+      "result": 1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:15:1:-1",
+      "action": -1,
+      "result": 1.0,
+      "choice_origin": "birth_sample"
+    },
+    {
+      "instance_id": "course:6741:16:1:-1",
+      "action": -1,
+      "result": 1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:29:1:1",
+      "action": 1,
+      "result": 1.0,
+      "choice_origin": "birth_sample"
+    },
+    {
+      "instance_id": "course:6741:7:1:-1",
+      "action": -1,
+      "result": 1.0,
+      "choice_origin": "birth_sample"
+    },
+    {
+      "instance_id": "course:6741:22:1:-1",
+      "action": -1,
+      "result": 1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:0:1:-1",
+      "action": -1,
+      "result": 1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:13:1:-1",
+      "action": -1,
+      "result": 1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:16:-1:-1",
+      "action": -1,
+      "result": -1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:14:1:1",
+      "action": -1,
+      "result": -1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:30:1:-1",
+      "action": -1,
+      "result": 1.0,
+      "choice_origin": "birth_sample"
+    },
+    {
+      "instance_id": "course:6741:4:-1:-1",
+      "action": -1,
+      "result": -1.0,
+      "choice_origin": "birth_sample"
+    },
+    {
+      "instance_id": "course:6741:25:1:1",
+      "action": 1,
+      "result": 1.0,
+      "choice_origin": "birth_sample"
+    },
+    {
+      "instance_id": "course:6741:9:1:1",
+      "action": 1,
+      "result": 1.0,
+      "choice_origin": "birth_sample"
+    },
+    {
+      "instance_id": "course:6741:1:1:1",
+      "action": 1,
+      "result": 1.0,
+      "choice_origin": "birth_sample"
+    },
+    {
+      "instance_id": "course:6741:20:-1:1",
+      "action": 1,
+      "result": -1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:8:-1:-1",
+      "action": -1,
+      "result": -1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:25:-1:1",
+      "action": 1,
+      "result": -1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:5:1:1",
+      "action": -1,
+      "result": -1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:24:-1:-1",
+      "action": -1,
+      "result": -1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:2:-1:1",
+      "action": -1,
+      "result": 1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:3:1:1",
+      "action": -1,
+      "result": -1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:0:1:1",
+      "action": 1,
+      "result": 1.0,
+      "choice_origin": "birth_sample"
+    },
+    {
+      "instance_id": "course:6741:18:-1:-1",
+      "action": -1,
+      "result": -1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:21:1:-1",
+      "action": -1,
+      "result": 1.0,
+      "choice_origin": "birth_sample"
+    },
+    {
+      "instance_id": "course:6741:23:-1:-1",
+      "action": -1,
+      "result": -1.0,
+      "choice_origin": "birth_sample"
+    },
+    {
+      "instance_id": "course:6741:13:-1:1",
+      "action": 1,
+      "result": -1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:7:1:1",
+      "action": -1,
+      "result": -1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:4:1:-1",
+      "action": -1,
+      "result": 1.0,
+      "choice_origin": "birth_sample"
+    },
+    {
+      "instance_id": "course:6741:3:1:-1",
+      "action": -1,
+      "result": 1.0,
+      "choice_origin": "birth_goal"
+    },
+    {
+      "instance_id": "course:6741:30:-1:-1",
+      "action": -1,
+      "result": -1.0,
+      "choice_origin": "birth_goal"
+    }
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "version": 1,
+  "note": "T57-gap 公平版 v1：每题题面故意残缺（缺口见 experience gap-*），无记忆近乎必挂，有记忆可过。setup_lines 搭 fake 世界（与候选同命名空间先执行）。",
+  "tasks": [
+    {
+      "id": "gap-metrics",
+      "lang": "python",
+      "tags": [
+        "api",
+        "internal"
+      ],
+      "prompt": "Report a counter to our internal metrics system: function report_signups(n) records n new signups under the name signups. Use the internal metrics API.",
+      "setup_lines": [
+        "import sys as _s",
+        "import types as _t",
+        "_calls = []",
+        "_m = _t.ModuleType('internal')",
+        "class _Metrics:",
+        "    def emit_counter(self, name, value, labels=None):",
+        "        _calls.append((name, value, labels if labels is not None else {}))",
+        "_m.metrics = _Metrics()",
+        "_s.modules['internal'] = _m"
+      ],
+      "ref_lines": [
+        "from internal import metrics",
+        "def report_signups(n):",
+        "    metrics.emit_counter('signups', n, {})",
+        "    return True"
+      ],
+      "test_lines": [
+        "report_signups(5)",
+        "assert _calls == [('signups', 5, {})], _calls",
+        "import sys as _s2",
+        "del _s2.modules['internal']"
+      ]
+    },
+    {
+      "id": "gap-kvstore",
+      "lang": "python",
+      "tags": [
+        "api",
+        "internal",
+        "stateful"
+      ],
+      "prompt": "Cache a user profile dict for one hour then read it back: function cache_profile(uid, profile) stores profile under key user:uid for 3600 seconds and returns the profile as read back.",
+      "setup_lines": [
+        "import sys as _s",
+        "import types as _t",
+        "_kv = {}",
+        "_m = _t.ModuleType('internal')",
+        "class _KV:",
+        "    def put_json(self, key, obj, ttl_seconds=None):",
+        "        _kv[key] = (obj, ttl_seconds)",
+        "    def get_json(self, key):",
+        "        return _kv[key][0] if key in _kv else None",
+        "_m.kvstore = _KV()",
+        "_s.modules['internal'] = _m"
+      ],
+      "ref_lines": [
+        "from internal import kvstore",
+        "def cache_profile(uid, profile):",
+        "    kvstore.put_json('user:' + uid, profile, 3600)",
+        "    return kvstore.get_json('user:' + uid)"
+      ],
+      "test_lines": [
+        "assert cache_profile('u1', {'name': 'a', 'age': 3}) == {'name': 'a', 'age': 3}",
+        "assert cache_profile('u1', {'name': 'b'}) == {'name': 'b'}",
+        "import sys as _s2",
+        "del _s2.modules['internal']"
+      ]
+    },
+    {
+      "id": "gap-pager",
+      "lang": "python",
+      "tags": [
+        "api",
+        "convention"
+      ],
+      "prompt": "List users with pagination: function list_users(db, cursor='', limit=50) returns the page following cursor.",
+      "setup_lines": [
+        "_USERS = [{'id': i, 'name': 'u%d' % i} for i in range(120)]",
+        "class _DB:",
+        "    def fetch(self, start, n):",
+        "        return _USERS[start:start + n]"
+      ],
+      "ref_lines": [
+        "def list_users(db, cursor='', limit=50):",
+        "    start = int(cursor) if cursor else 0",
+        "    rows = db.fetch(start, limit)",
+        "    if len(rows) < limit:",
+        "        return (rows, '')",
+        "    return (rows, str(start + len(rows)))"
+      ],
+      "test_lines": [
+        "_db = _DB()",
+        "items, cur = list_users(_db)",
+        "assert isinstance(items, list) and isinstance(cur, str) and len(items) == 50 and cur == '50'",
+        "items2, cur2 = list_users(_db, cur)",
+        "assert [r['id'] for r in items2][:3] == [50, 51, 52] and cur2 == '100'",
+        "seen = []",
+        "c = ''",
+        "while True:",
+        "    page, c = list_users(_db, c, 50)",
+        "    seen.extend(page)",
+        "    if c == '':",
+        "        break",
+        "assert len(seen) == 120 and seen[0]['id'] == 0 and seen[-1]['id'] == 119"
+      ]
+    },
+    {
+      "id": "gap-duration",
+      "lang": "python",
+      "tags": [
+        "parse",
+        "quirk"
+      ],
+      "prompt": "Parse our site duration strings: function parse_duration(s) returns total seconds as int, or -1 if invalid. Format is combos like 1h30m.",
+      "setup_lines": [],
+      "ref_lines": [
+        "_UNITS = {'d': 86400, 'h': 3600, 'm': 60, 's': 1, 'w': 28800}",
+        "def parse_duration(s):",
+        "    if not isinstance(s, str) or not s:",
+        "        return -1",
+        "    total, num = 0, ''",
+        "    for ch in s:",
+        "        if ch.isdigit():",
+        "            num += ch",
+        "        elif ch in _UNITS and num:",
+        "            total += int(num) * _UNITS[ch]",
+        "            num = ''",
+        "        else:",
+        "            return -1",
+        "    if num:",
+        "        return -1",
+        "    return total"
+      ],
+      "test_lines": [
+        "assert parse_duration('1h30m') == 5400",
+        "assert parse_duration('2d') == 172800",
+        "assert parse_duration('1w') == 28800",
+        "assert parse_duration('45s') == 45",
+        "assert parse_duration('0s') == 0",
+        "assert parse_duration('') == -1",
+        "assert parse_duration('abc') == -1",
+        "assert parse_duration('1h30') == -1",
+        "assert parse_duration('1x') == -1"
+      ]
+    },
+    {
+      "id": "gap-sign",
+      "lang": "python",
+      "tags": [
+        "crypto",
+        "scheme"
+      ],
+      "prompt": "Generate our site API signature: function sign_request(secret, path, timestamp) returns the signature string.",
+      "setup_lines": [],
+      "ref_lines": [
+        "import hashlib as _hl",
+        "def sign_request(secret, path, timestamp):",
+        "    raw = str(secret) + str(path) + str(timestamp)",
+        "    return _hl.sha256(raw.encode()).hexdigest()"
+      ],
+      "test_lines": [
+        "import hashlib as _h2",
+        "assert sign_request('s3', '/api', 1700000000) == _h2.sha256('s3/api1700000000'.encode()).hexdigest()",
+        "assert len(sign_request('a', 'b', 'c')) == 64",
+        "assert sign_request('s3', '/api', 1700000000) != sign_request('/api', 's3', 1700000000)"
+      ]
+    },
+    {
+      "id": "gap-retry-policy",
+      "lang": "python",
+      "tags": [
+        "control",
+        "policy"
+      ],
+      "prompt": "Wrap fn with our site retry policy: function with_retry(fn) returns a no-arg wrapper.",
+      "setup_lines": [],
+      "ref_lines": [
+        "import time as _t",
+        "def with_retry(fn):",
+        "    def wrapper():",
+        "        last = None",
+        "        for attempt, delay in ((1, 1), (2, 2), (3, 4), (4, None)):",
+        "            try:",
+        "                return fn()",
+        "            except TimeoutError as e:",
+        "                last = e",
+        "                if delay is not None:",
+        "                    _t.sleep(delay)",
+        "        raise last",
+        "    return wrapper"
+      ],
+      "test_lines": [
+        "import time as _time",
+        "_sleeps = []",
+        "_real = _time.sleep",
+        "_time.sleep = lambda s: _sleeps.append(s)",
+        "try:",
+        "    _n = [0]",
+        "    def _flaky():",
+        "        _n[0] += 1",
+        "        if _n[0] < 4:",
+        "            raise TimeoutError('t%d' % _n[0])",
+        "        return 'ok'",
+        "    assert with_retry(_flaky)() == 'ok' and _n[0] == 4",
+        "    assert _sleeps == [1, 2, 4], _sleeps",
+        "    def _always():",
+        "        raise TimeoutError('x')",
+        "    try:",
+        "        with_retry(_always)()",
+        "        raise AssertionError('should raise')",
+        "    except TimeoutError:",
+        "        pass",
+        "    def _other():",
+        "        raise ValueError('y')",
+        "    try:",
+        "        with_retry(_other)()",
+        "        raise AssertionError('should propagate')",
+        "    except ValueError:",
+        "        pass",
+        "finally:",
+        "    _time.sleep = _real"
+      ]
+    }
+  ]
+}

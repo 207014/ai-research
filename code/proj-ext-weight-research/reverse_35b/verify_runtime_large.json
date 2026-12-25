@@ -1,0 +1,728 @@
+{
+ "date": "2026-12-08",
+ "env": {
+  "python": "C:\\权重研究\\gpu_env\\Scripts\\python.exe (3.10.11)",
+  "torch": "2.4.1+cpu",
+  "device": "cpu",
+  "threads": 4,
+  "repo_readonly": "D:\\研究\\life"
+ },
+ "model": {
+  "ckpt": "C:\\权重研究\\transfer_35b_9b\\life_gen_massive1024.pt",
+  "load_procedure": "按 life_gen_massive1024_gpu.py 构造：blocks[0,1,2,4,6].mix.wb.bias→Parameter(-10)；blocks[3].mix.wq/wk→带bias Linear；blocks[5].ffn.w1→带bias Linear；然后 strict=True 加载（165键全配）",
+  "strict_load_ok": true,
+  "n_state_keys": 165,
+  "naive_strict_false_probe": {
+   "unexpected_dropped": [
+    "blocks.3.mix.wq.bias",
+    "blocks.3.mix.wk.bias",
+    "blocks.5.ffn.w1.bias"
+   ],
+   "behavior_wrong": "naive 加载 top1='。'(9.41)，正确加载 top1='今天'(1.33)——3个bias承载编译函数，丢了行为就错"
+  },
+  "cfg": {
+   "vocab_size": 32284,
+   "d": 512,
+   "pattern": "GGGAGGGA",
+   "heads": 1,
+   "dk": 512,
+   "dv": 512,
+   "ffn": 512,
+   "conv_k": 4,
+   "chunk": 8,
+   "hl_base": 4.0,
+   "window_max": 128,
+   "window_train": [
+    64,
+    128,
+    256
+   ],
+   "n_sink": 1,
+   "card_dim": 512,
+   "card_q": 32.0,
+   "k_ret": 2,
+   "ret_rounds": 2,
+   "cand_m": 64,
+   "n_ident": 2,
+   "ev_fetch_cap": 16,
+   "unit_cap": 64,
+   "min_gap": 8,
+   "fan": 8,
+   "n_levels": 3,
+   "age_buckets": 24,
+   "sal_buckets": 8,
+   "gumbel_tau": 1.0,
+   "pkm_layers": [
+    5
+   ],
+   "pkm_sub": 1024,
+   "pkm_heads": 1,
+   "pkm_k": 1,
+   "pkm_dq": 128,
+   "pkm_lr_mult": 4.0,
+   "pkm_explore": 0.1
+  }
+ },
+ "smoke": {
+  "construct": {
+   "ok": true,
+   "n_opts": 2,
+   "opt_types": [
+    "AdamW",
+    "SparseAdam"
+   ],
+   "online": true,
+   "error_scaled_lr": false,
+   "explore_online": [
+    false
+   ],
+   "sparse_grad_default": [
+    false
+   ],
+   "FREEZE_WRITE_GATE": false,
+   "FREEZE_TIME_SCALE": false
+  },
+  "ticks": [
+   {
+    "mode": "<等5>",
+    "text": "",
+    "wait": 32,
+    "seconds": 0.43,
+    "pos": 8,
+    "lib_n": 1,
+    "n_base": 1,
+    "online_steps": 1,
+    "tail_len": 2,
+    "sleeper_log_n": 0
+   },
+   {
+    "mode": "<说>",
+    "text": "。天气。。。。天气。。。。天气。。天气。。。天气。。。天气。。。摔倒天气天气。。追天气。。天气。。的内部Mi。天气天气。。为每个天气。",
+    "wait": 0,
+    "seconds": 1.02,
+    "pos": 64,
+    "lib_n": 32,
+    "n_base": 32,
+    "online_steps": 2,
+    "tail_len": 52,
+    "sleeper_log_n": 0
+   },
+   {
+    "mode": "<想>",
+    "text": "今天今天今天今天今天今天今天暮色今天今天今天今天天气天气天气今天今天今天今天今天今天天气天气天气天气天气天气结嵐今天今天今天LaTeX天气天气天气今天今天天气天气天气天气今天今天今天馅马忠今天",
+    "wait": 0,
+    "seconds": 1.04,
+    "pos": 120,
+    "lib_n": 34,
+    "n_base": 34,
+    "online_steps": 3,
+    "tail_len": 64,
+    "sleeper_log_n": 0
+   }
+  ],
+  "lib_grew_after_ticks": true,
+  "perceive": {
+   "ok": true,
+   "seconds": 0.12,
+   "online_steps": 4,
+   "pos": 128,
+   "lib_n": 35,
+   "n_base": 35,
+   "tail_len": 64,
+   "sleeper_log_n": 0
+  },
+  "pick_replay": {
+   "ok": true,
+   "picks": [
+    34,
+    1
+   ],
+   "sources": [
+    0,
+    0
+   ],
+   "texts": [
+    "<外>太阳从东边升起。",
+    "<外>今天天气很好。"
+   ]
+  },
+  "sleep1": {
+   "ok": true,
+   "seconds": 9.52,
+   "log": [
+    {
+     "upper": 120,
+     "episodes": 3,
+     "meta_episodes": 0,
+     "d_new": 1.6956911087036133,
+     "d_old": null,
+     "pr_before": 1.5378777139463842,
+     "pr_after": 1.0600934801623072,
+     "prototypes": 0
+    },
+    {
+     "upper": 120,
+     "episodes": 2,
+     "meta_episodes": 0,
+     "d_new": 0.9718484878540039,
+     "d_old": -1.1610455513000488,
+     "pr_before": 1.9274056926505878,
+     "pr_after": 1.2944041086847797,
+     "prototypes": 0
+    }
+   ],
+   "pos": 192,
+   "lib_n": 36,
+   "n_base": 36,
+   "online_steps": 7,
+   "tail_len": 64,
+   "sleeper_log_n": 1
+  },
+  "sleep2": {
+   "ok": true,
+   "seconds": 11.31,
+   "log": [
+    {
+     "upper": 120,
+     "episodes": 3,
+     "meta_episodes": 0,
+     "d_new": 1.6956911087036133,
+     "d_old": null,
+     "pr_before": 1.5378777139463842,
+     "pr_after": 1.0600934801623072,
+     "prototypes": 0
+    },
+    {
+     "upper": 120,
+     "episodes": 2,
+     "meta_episodes": 0,
+     "d_new": 0.9718484878540039,
+     "d_old": -1.1610455513000488,
+     "pr_before": 1.9274056926505878,
+     "pr_after": 1.2944041086847797,
+     "prototypes": 0
+    }
+   ],
+   "pos": 398,
+   "lib_n": 136,
+   "n_base": 136,
+   "online_steps": 12,
+   "tail_len": 64,
+   "sleeper_log_n": 2
+  },
+  "sleep_log_has_deltas": true,
+  "dream_prototypes_total": 0,
+  "save_load": {
+   "seconds": 10.36,
+   "model_equal": true,
+   "lib_equal": true,
+   "gdn_equal": true,
+   "kv_equal": true,
+   "snap_equal": true,
+   "tail_equal": true,
+   "identity_equal": true,
+   "rng_equal": true,
+   "sleeper_equal": true,
+   "next_tick_equal": true,
+   "next_tick": [
+    "<等3>",
+    "",
+    "<等3>",
+    ""
+   ],
+   "ok": true
+  },
+  "upper_params": {
+   "n": 121,
+   "violations": [],
+   "pkm_trainable": [
+    "blocks.5.ffn.k1",
+    "blocks.5.ffn.k2",
+    "blocks.5.ffn.qn.weight",
+    "blocks.5.ffn.w1.bias",
+    "blocks.5.ffn.w1.weight",
+    "blocks.5.ffn.w2.weight",
+    "blocks.5.ffn.wg.bias",
+    "blocks.5.ffn.wg.weight",
+    "blocks.5.ffn.wq.weight"
+   ],
+   "mem_values_in": true,
+   "names": [
+    "age_b.weight",
+    "blocks.2.ffn.w1.weight",
+    "blocks.2.ffn.w2.weight",
+    "blocks.2.ffn.w3.weight",
+    "blocks.2.mix.A_log",
+    "blocks.2.mix.conv.weight",
+    "blocks.2.mix.dt_bias",
+    "blocks.2.mix.onorm.weight",
+    "blocks.2.mix.wa.bias",
+    "blocks.2.mix.wa.weight",
+    "blocks.2.mix.wb.bias",
+    "blocks.2.mix.wb.weight",
+    "blocks.2.mix.wg.weight",
+    "blocks.2.mix.wk.weight",
+    "blocks.2.mix.wo.weight",
+    "blocks.2.mix.wq.weight",
+    "blocks.2.mix.wv.weight",
+    "blocks.2.n1.weight",
+    "blocks.2.n2.weight",
+    "blocks.3.cross.id_gate",
+    "blocks.3.cross.wo.weight",
+    "blocks.3.cross.wq.weight",
+    "blocks.3.ffn.w1.weight",
+    "blocks.3.ffn.w2.weight",
+    "blocks.3.ffn.w3.weight",
+    "blocks.3.mix.sink_k",
+    "blocks.3.mix.sink_v",
+    "blocks.3.mix.wk.bias",
+    "blocks.3.mix.wk.weight",
+    "blocks.3.mix.wo.weight",
+    "blocks.3.mix.wq.bias",
+    "blocks.3.mix.wq.weight",
+    "blocks.3.mix.wv.weight",
+    "blocks.3.n1.weight",
+    "blocks.3.n2.weight",
+    "blocks.3.n3.weight",
+    "blocks.4.ffn.w1.weight",
+    "blocks.4.ffn.w2.weight",
+    "blocks.4.ffn.w3.weight",
+    "blocks.4.mix.A_log",
+    "blocks.4.mix.conv.weight",
+    "blocks.4.mix.dt_bias",
+    "blocks.4.mix.onorm.weight",
+    "blocks.4.mix.wa.bias",
+    "blocks.4.mix.wa.weight",
+    "blocks.4.mix.wb.bias",
+    "blocks.4.mix.wb.weight",
+    "blocks.4.mix.wg.weight",
+    "blocks.4.mix.wk.weight",
+    "blocks.4.mix.wo.weight",
+    "blocks.4.mix.wq.weight",
+    "blocks.4.mix.wv.weight",
+    "blocks.4.n1.weight",
+    "blocks.4.n2.weight",
+    "blocks.5.ffn.k1",
+    "blocks.5.ffn.k2",
+    "blocks.5.ffn.qn.weight",
+    "blocks.5.ffn.w1.bias",
+    "blocks.5.ffn.w1.weight",
+    "blocks.5.ffn.w2.weight",
+    "blocks.5.ffn.wg.bias",
+    "blocks.5.ffn.wg.weight",
+    "blocks.5.ffn.wq.weight",
+    "blocks.5.mix.A_log",
+    "blocks.5.mix.conv.weight",
+    "blocks.5.mix.dt_bias",
+    "blocks.5.mix.onorm.weight",
+    "blocks.5.mix.wa.bias",
+    "blocks.5.mix.wa.weight",
+    "blocks.5.mix.wb.bias",
+    "blocks.5.mix.wb.weight",
+    "blocks.5.mix.wg.weight",
+    "blocks.5.mix.wk.weight",
+    "blocks.5.mix.wo.weight",
+    "blocks.5.mix.wq.weight",
+    "blocks.5.mix.wv.weight",
+    "blocks.5.n1.weight",
+    "blocks.5.n2.weight",
+    "blocks.6.ffn.w1.weight",
+    "blocks.6.ffn.w2.weight",
+    "blocks.6.ffn.w3.weight",
+    "blocks.6.mix.A_log",
+    "blocks.6.mix.conv.weight",
+    "blocks.6.mix.dt_bias",
+    "blocks.6.mix.onorm.weight",
+    "blocks.6.mix.wa.bias",
+    "blocks.6.mix.wa.weight",
+    "blocks.6.mix.wb.bias",
+    "blocks.6.mix.wb.weight",
+    "blocks.6.mix.wg.weight",
+    "blocks.6.mix.wk.weight",
+    "blocks.6.mix.wo.weight",
+    "blocks.6.mix.wq.weight",
+    "blocks.6.mix.wv.weight",
+    "blocks.6.n1.weight",
+    "blocks.6.n2.weight",
+    "blocks.7.cross.id_gate",
+    "blocks.7.cross.wo.weight",
+    "blocks.7.cross.wq.weight",
+    "blocks.7.ffn.w1.weight",
+    "blocks.7.ffn.w2.weight",
+    "blocks.7.ffn.w3.weight",
+    "blocks.7.mix.sink_k",
+    "blocks.7.mix.sink_v",
+    "blocks.7.mix.wk.weight",
+    "blocks.7.mix.wo.weight",
+    "blocks.7.mix.wq.weight",
+    "blocks.7.mix.wv.weight",
+    "blocks.7.n1.weight",
+    "blocks.7.n2.weight",
+    "blocks.7.n3.weight",
+    "lvl_b.weight",
+    "mem_kv.norm.weight",
+    "mem_kv.pk.weight",
+    "mem_kv.wK.weight",
+    "mem_kv.wV.weight",
+    "mem_values.weight",
+    "pos_w",
+    "pq.weight",
+    "sal_b.weight",
+    "wq_res.weight"
+   ]
+  },
+  "make_opt_cpu": {
+   "types": [
+    "AdamW",
+    "SparseAdam"
+   ],
+   "groups": [
+    {
+     "opt": "AdamW",
+     "n": 118,
+     "lr_mult": 1.0,
+     "lr": 0.002,
+     "wd": 0.01
+    },
+    {
+     "opt": "AdamW",
+     "n": 2,
+     "lr_mult": 1.0,
+     "lr": 0.002,
+     "wd": 0.0
+    },
+    {
+     "opt": "SparseAdam",
+     "n": 1,
+     "lr_mult": 4.0,
+     "lr": 0.008,
+     "wd": null
+    }
+   ]
+  },
+  "grow_memory": {
+   "seconds": 48.74,
+   "old_values_preserved": true,
+   "old_halfkeys_preserved": true,
+   "new_sub": 1025,
+   "sparseadam_had_state": true,
+   "opt_state_before": {
+    "is_sparse": false,
+    "shape": [
+     1048576,
+     512
+    ],
+    "rows": null
+   },
+   "opt_state_after": {
+    "is_sparse": false,
+    "shape": [
+     1050625,
+     512
+    ],
+    "rows": null
+   },
+   "opt_rows_remapped": null,
+   "dense_moment_remap_ok": true,
+   "forward_ok": true,
+   "learn_after_ok": true,
+   "save_load_direct_ok": false,
+   "save_load_note": "Life.__init__ 在 life.py:57 对 weights.pt 严格 load_state_dict，骨架 pkm_sub=1024 与存档 1025 形状不符；调用方须先按存档 cfg 构造/生长模型再建 Life",
+   "save_load_after_pregrow_ok": true
+  },
+  "rep_len256_default": {
+   "ok": true,
+   "seconds": 22.16,
+   "log": [
+    {
+     "upper": 120,
+     "episodes": 1,
+     "meta_episodes": 0,
+     "d_new": -0.5079388618469238,
+     "d_old": null,
+     "pr_before": 2.1015109578036926,
+     "pr_after": 2.2164278837865163,
+     "prototypes": 0
+    }
+   ],
+   "note": "rep_len=256 > window_max=128：learn_replay 一次前向 256 token，窗口内注意力只看 128，RoPE 相对位置正常"
+  },
+  "card_dim512": {
+   "lib_D": 512,
+   "cfg_card_dim": 512,
+   "cards_shape": [
+    8,
+    512
+   ],
+   "norm_min": 22.620553970336914,
+   "norm_max": 22.634105682373047,
+   "expected_norm": 22.627416997969522,
+   "ok": true
+  },
+  "loss_w": {
+   "shape": [
+    32284
+   ],
+   "vocab_size": 32284,
+   "n_half": 12,
+   "low_weight_ids": [
+    6,
+    7,
+    9,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "ok": true
+  },
+  "mode_pick": {
+   "ok": true,
+   "mode_ids": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "picked": 8
+  },
+  "scan_unit_cap": {
+   "n_tokens": 97,
+   "unit_lens": [
+    64,
+    33
+   ],
+   "max_unit_len": 64,
+   "unit_cap": 64,
+   "min_gap": 8,
+   "chunk": 8,
+   "ok": true
+  },
+  "gdn_chunk8_equiv": {
+   "max_out_err": 1.1641532182693481e-10,
+   "max_state_err": 1.2732925824820995e-11,
+   "ok": true
+  }
+ },
+ "smoke_findings": [
+  "grow_memory 后 save/load：按原 cfg 重建模型直接加载失败（RuntimeError），须先 grow_memory 到存档尺寸。RuntimeError: Error(s) in loading state_dict for LifeModel:\n\tsize mismatch for bg_presence: copying a param with shape torch.Size([1050625]) from checkpoint, the shape in current model is torch.Size([1048576]).\n\tsize mismatch for mem_values.weight: copying a param with shape torch.Size([1050625, 512]) from checkpoint, the shape in current model is torch.Size([1048576, 512]).\n\tsize mismatch for mem_values.usage:"
+ ],
+ "recipe": {
+  "recipe": {
+   "facts": [
+    "珠穆朗玛峰高8848米。",
+    "长江全长6300千米。",
+    "地球半径6371千米。"
+   ],
+   "daily": [
+    "今天天气很好。",
+    "他每天早上跑步。",
+    "妈妈在厨房做饭。"
+   ],
+   "probes": [
+    "春天来了花都开了。",
+    "夜晚的星星特别明亮。",
+    "孩子们在公园里放风筝。"
+   ],
+   "queries": [
+    "珠穆朗玛峰高",
+    "长江全长",
+    "地球半径"
+   ],
+   "rounds": 20,
+   "sleep_every": 10,
+   "sleep_cfg": {
+    "steps": 6,
+    "rep_len": 128,
+    "lr": 0.002
+   }
+  },
+  "before": {
+   "greedy_queries": {
+    "珠穆朗玛峰高": "高高高高高高高高高高高高高高高高",
+    "长江全长": "长江全长长江全长长江全长长江全长长江全长长江",
+    "地球半径": "地球半径半径半径半径半径半径半径半径半径半径半径半径半径半径半径"
+   },
+   "greedy_daily": {
+    "今天天气很好。": "详细详细详细详细详细详细详细详细详细详细详细详细详细详细详细详细",
+    "他每天早上跑步。": "他每天早上跑步他他他他他他他他他他他他他",
+    "妈妈在厨房做饭。": "妈妈在厨房做饭毒品毒品毒品毒品毒品毒品毒品毒品毒品毒品毒品"
+   },
+   "nll_facts": {
+    "珠穆朗玛峰高8848米。": 10.405195236206055,
+    "长江全长6300千米。": 10.436363220214844,
+    "地球半径6371千米。": 10.334367752075195
+   },
+   "nll_probes": {
+    "春天来了花都开了。": 10.49026870727539,
+    "夜晚的星星特别明亮。": 10.213177680969238,
+    "孩子们在公园里放风筝。": 10.477975845336914
+   }
+  },
+  "after": {
+   "greedy_queries": {
+    "珠穆朗玛峰高": "穆。半径米半径。半径米半径。半径米半径。半径37",
+    "长江全长": "。米米。。米米。。米米。。米半径。",
+    "地球半径": "。半径米半径。半径米半径。半径37半径。半径37半径"
+   },
+   "greedy_daily": {
+    "今天天气很好。": "米米。。米米。。米米。。米米。。",
+    "他每天早上跑步。": "。米米。。米米。。米米。。米米。",
+    "妈妈在厨房做饭。": "。37米半径。半径米半径。半径米半径。半径米半径"
+   },
+   "nll_facts": {
+    "珠穆朗玛峰高8848米。": 8.156755447387695,
+    "长江全长6300千米。": 5.005937099456787,
+    "地球半径6371千米。": 4.358616352081299
+   },
+   "nll_probes": {
+    "春天来了花都开了。": 13.08287525177002,
+    "夜晚的星星特别明亮。": 10.97586441040039,
+    "孩子们在公园里放风筝。": 7.525477409362793
+   }
+  },
+  "mechanics": {
+   "upper_params_n": 121,
+   "upper_changed_n": 114,
+   "upper_max_abs_delta": 6.076416015625,
+   "value_rows_read": 572,
+   "value_rows_changed": 276,
+   "value_rows_changed_not_read": 0,
+   "value_max_abs_delta": 0.14217038452625275,
+   "sleep_records": [
+    {
+     "upper": 120,
+     "episodes": 4,
+     "meta_episodes": 0,
+     "d_new": 0.13031330108642578,
+     "d_old": null,
+     "pr_before": 3.4602762436343193,
+     "pr_after": 2.8712430214271314,
+     "prototypes": 6
+    },
+    {
+     "upper": 120,
+     "episodes": 4,
+     "meta_episodes": 0,
+     "d_new": 0.17687416076660156,
+     "d_old": -0.7402153968811035,
+     "pr_before": 2.9874397899728993,
+     "pr_after": 3.494647939813552,
+     "prototypes": 8
+    }
+   ],
+   "online_steps": 128,
+   "lib_n": 1006,
+   "ok": true
+  },
+  "capability": {
+   "fact_nll_delta": {
+    "珠穆朗玛峰高8848米。": -2.2484397888183594,
+    "长江全长6300千米。": -5.430426120758057,
+    "地球半径6371千米。": -5.9757513999938965
+   },
+   "probe_nll_delta_unexplained": {
+    "春天来了花都开了。": 2.592606544494629,
+    "夜晚的星星特别明亮。": 0.7626867294311523,
+    "孩子们在公园里放风筝。": -2.952498435974121
+   },
+   "query_greedy_changed": {
+    "珠穆朗玛峰高": true,
+    "长江全长": true,
+    "地球半径": true
+   },
+   "note": "编译模型可能学不动；这里只记录变化，不据此判 mechanics"
+  },
+  "seconds_total": 88.5
+ },
+ "env_findings": [
+  {
+   "id": "E1",
+   "severity": "blocker(已在本验证内绕过)",
+   "what": "torch 2.4.1+cpu Windows：默认 zip 序列化写 ≥2GiB 单张量产出损坏文件（mem_values 1024²×512 fp32 恰 2GiB；实测 2GiB-4B 正常、2GiB 损坏、legacy 格式正常）。Life.save 与 save_weights 都用默认 zip ⇒ 大配置第一次 sleep 尾部 save 即崩。",
+   "crash": "RuntimeError: PytorchStreamReader failed reading zip archive: invalid header or archive is corrupted",
+   "sites": [
+    "D:\\研究\\life\\life\\run\\life.py:99 (torch.save(payload, tmp))",
+    "D:\\研究\\life\\life\\run\\sleep.py:282 (torch.save({\"model\": ...}, tmp))"
+   ],
+   "fix": "两处 torch.save 加 _use_new_zipfile_serialization=False（构建脚本147行正是这么交付的）；或升级 torch 到修复版。本验证脚本在进程内 monkey-patch torch.save 默认 legacy 后整套跑通，未改动仓库任何文件。",
+   "side_note": "life.py:102-105 校验失败路径不清理 .tmp（崩后留下 6.7GB life_state.pt.tmp）；建议 chk 读取包 try/except 后 os.remove(tmp)"
+  }
+ ],
+ "changes_needed_for_large_full_runtime": [
+  {
+   "n": 1,
+   "file_line": "life/run/life.py:99 与 life/run/sleep.py:282",
+   "change": "torch.save(..., _use_new_zipfile_serialization=False)（或升级torch）。不改则大配置永远存不了盘：sleep() 最后一步 save 必崩。",
+   "verified": "legacy 格式下 save/load 全量往返一致（模型/库/GDN/KV/rng/sleeper/下一拍输出逐项相等）"
+  },
+  {
+   "n": 2,
+   "file_line": "life/run/life.py:56-57 与 life/run/life.py:134-136（_load_full_state）",
+   "change": "grow_memory 后存档的 mem_values/usage/bg_presence/k1/k2 形状变大，而 Life.__init__ 先按调用方骨架 strict load weights.pt ⇒ 形状不符 RuntimeError。存档（weights.pt 只有 model 键；life_state.pt 无 cfg）不带结构信息。修法：save() payload 里加 cfg（或至少 pkm_sub/ffn），__init__ 装载前按存档形状先 m.grow_memory/grow_ffn 再 load；短期可约定调用方按存档尺寸构造骨架（本验证用后者跑通）。",
+   "verified": "1024→1025 生长后：直接重建 Life 崩 size mismatch；先 grow_memory(1025) 再建 Life 则全量一致"
+  },
+  {
+   "n": 3,
+   "file_line": "life/run/life.py:102-105",
+   "change": "（次要）写盘校验失败时清理 tmp 文件，避免损坏残留占盘。",
+   "verified": "E1 崩溃后 .tmp 残留实测 6.7GB"
+  }
+ ],
+ "assumptions_checked": {
+  "upper_params_pkm5_nlo2": "正确：121参数（120上层+值表），emb/fnorm/ret_norm/wc_ret/wq_ret/blocks.0-1 全冻结，blocks.5.ffn 的 wq/qn/k1/k2/w1(含bias)/w2/wg 全部可学；make_opt CPU 返回 AdamW(118+2)+SparseAdam(值表, lr_mult4)",
+  "grow_memory_remap_sub1024": "工作：旧格值/半键/usage 原样搬址；优化器矩（本torch版SparseAdam矩是稠密张量）按 (i1*1025+i2) 逐行核对搬移正确、新增行为0；生长后前向/学习/save/load(先按新尺寸构造)全通",
+  "rep_len256_gt_window128": "无问题：默认 Sleeper(rep_len=256,steps=24) 在 window_max=128 上 consolidate 跑通（28.9s）；learn_replay 单次前向256token，注意力按窗128截断，RoPE相对位置正常",
+  "card_dim512_lib": "一致：TorchLibrary(512)，卡范数≈sqrt(512)=22.627（量化误差<0.01）",
+  "loss_w": "shape=32284 与词表一致，12个低权token正确；buffer persistent=False 随建随算，不受checkpoint影响",
+  "MODE_IDS_pick": "可用：13个模式id(8..21)均在词表内，temp=0 argmax 正确",
+  "scan_unit_cap_min_gap_chunk8": "兼容：97token长句切成64+33（unit_cap=64生效）；min_gap按token数与chunk无关；GDN chunk8 与逐步递推逐位一致（输出差1.7e-10，状态差9.1e-12）",
+  "pick_replay_candidate_cap": "life.py:383 每觉抽 min(N,256) 随机候选再按年龄分层——均匀采样仍覆盖全库（99条库200次抽取覆盖35条），大库下是稀疏采样但非只取新料；非bug，容量参数",
+  "tick_autonomous_sleep": "tick 抽中<睡>时内部调 sleep() 全链路跑通（含save，legacy下）"
+ },
+ "mechanics_verdict": {
+  "ok": true,
+  "evidence": "在线128步、库1006条、两次睡眠 d_new=+0.130/+0.177；值表276行被改且全部∈被读572行（0行越界更新）；121上层参数114个动了；dream 生成6+8条原型；save/load 往返一致",
+  "note": "以上是在 legacy-save 替身下测得；不改源码时大配置在第一次 sleep 的 save 处崩（见 changes_needed #1）"
+ },
+ "capability_verdict": {
+  "learned_facts_nll_drop": {
+   "珠穆朗玛峰高8848米。": -2.2484397888183594,
+   "长江全长6300千米。": -5.430426120758057,
+   "地球半径6371千米。": -5.9757513999938965
+  },
+  "greedy_recall": "教后贪心续写仍不出教的数字（8848/6300/6371 均未生成，输出复读『300/天气』等）——NLL降但生成召回未成形",
+  "unexplained_probe_changes": {
+   "春天来了花都开了。": 2.592606544494629,
+   "夜晚的星星特别明亮。": 0.7626867294311523,
+   "孩子们在公园里放风筝。": -2.952498435974121
+  },
+  "old_witness_regression": "第二次睡眠 d_old=-0.740（旧见证变差），第一次配方睡眠无旧见证；smoke 里也见 d_old 负值",
+  "note": "编译模型20轮小配方学不动召回≠mechanics失败，分开记账；未教探针NLL有+2.59/-2.95的无法解释变化，如实保留"
+ },
+ "scripts": [
+  "C:\\权重研究\\tmp_psi\\verify_runtime_load.py",
+  "C:\\权重研究\\tmp_psi\\verify_runtime_smoke.py",
+  "C:\\权重研究\\tmp_psi\\verify_runtime_recipe.py",
+  "C:\\权重研究\\tmp_psi\\verify_runtime_summary.py"
+ ],
+ "raw_results": [
+  "C:\\权重研究\\reverse_35b\\verify_runtime_large_load.json",
+  "C:\\权重研究\\reverse_35b\\verify_runtime_large_smoke.json",
+  "C:\\权重研究\\reverse_35b\\verify_runtime_large_recipe.json"
+ ]
+}

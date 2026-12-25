@@ -1,0 +1,107 @@
+{
+  "created_at": "2026-11-08T22:14:20.846106+00:00",
+  "head_before_repair": "b16959b82152198fb0f642bd30632f68d776f536",
+  "source_sha256": {
+    "mind_seed/core.py": "1c0b489075f9f367e2f1d8172a43dd2e915aeb8979a9339da83e97d6177ad58f",
+    "mind_seed/runtime.py": "8d569027078f1675583bde665ce0af4708d918240b1d47114bd72233bb7a83dd"
+  },
+  "tests": {
+    "receipt": "receipts/prediction_learning_chain_20261109.xml",
+    "passed": 108,
+    "elapsed_seconds": 21.39
+  },
+  "call_contract": {
+    "version": 6,
+    "fuel": {
+      "selection": 256,
+      "prediction": 64,
+      "default": 64
+    },
+    "selection_inputs": [
+      "observations",
+      "state.*",
+      "goal.*",
+      "current.*",
+      "sample.*",
+      "explore.rate",
+      "step",
+      "parameter.*",
+      "growth.*",
+      "resource.*",
+      "self.*"
+    ],
+    "current_definition": "birth_policy_actions_including_core_exploration_before_selection",
+    "selection_outputs": [
+      "action.<channel>",
+      "explore.<channel>"
+    ],
+    "explore_definition": "program_requested_sampling_probability_using_sample_inputs",
+    "action_order": [
+      "base_policy",
+      "birth_exploration",
+      "selection",
+      "selection_requested_exploration",
+      "node_outputs"
+    ],
+    "learning_default": "birth_gradient_unless_completed_learner_emits_nonpositive_learn.default",
+    "learning_write_order": [
+      "birth_gradient",
+      "learner_set_outputs"
+    ],
+    "prediction_default": "birth_logit_plus_program_outputs_unless_nonpositive_predict.default",
+    "prediction_learning": "local_birth_gradient_holding_program_outputs_fixed;explicit_replacement_owns_learning",
+    "prediction_missing_output": "zero_residual;explicit_replacement_requires_all_channels",
+    "node_state": "birth_activation_unless_completed_program_emits_state",
+    "edge_trace": "trace_decay*previous_trace+current_gradient",
+    "feedback_order": "unsquashed_composite_logit_or_inverse_tanh_of_explicit_replacement",
+    "read_context": "complete_retained_history_and_memory_when_program_reads_it",
+    "birth_gradient": {
+      "loss": "log(2*cosh(z))-target*z",
+      "delta": "target-tanh(z)",
+      "rate": "learning_rate/joint_readout_feature_squared_norm"
+    },
+    "experience_budget": "actual_memory_and_encoding_room_after_other_state",
+    "budget_share": "historical_request_metadata_not_a_capacity_ceiling",
+    "growth_feedback": {
+      "recent": 16,
+      "inputs": [
+        "growth.*",
+        "resource.*",
+        "self.*"
+      ],
+      "scores": "larger_is_better"
+    },
+    "proposal_generation": {
+      "version": 5,
+      "invalid_byte_slot": "structured_grammar_at_4*cursor+4",
+      "implicit_output_register": "last_written_register_or_zero",
+      "grammar": "alternating_feedback_priority_and_round_robin_categories",
+      "grammar_ordinal": "cursor//8_when_cursor%8==4",
+      "grammar_category": "ordinal%category_count",
+      "grammar_local_rank": "ordinal//category_count",
+      "short_code_ordinal": "cursor//4",
+      "role_order": [
+        "node",
+        "learning_parameter",
+        "experience_program",
+        "prediction",
+        "selection",
+        "proposal",
+        "memory"
+      ],
+      "role_schedule": "ordinal%7; address=(ordinal//7)%role_size; rank=(ordinal//7)//role_size",
+      "streams": [
+        "implicit_outputs",
+        "explicit_emit"
+      ],
+      "explicit_emit_registers": [
+        0,
+        1
+      ],
+      "proposal_output_limit": 256
+    }
+  },
+  "readback": "work/byte_learning/byte-copy-batch-004/repair_readback.json",
+  "repair": "work/byte_learning/byte-copy-batch-004/REPAIR.md",
+  "production_subject_changed_by_acceptance": false
+}

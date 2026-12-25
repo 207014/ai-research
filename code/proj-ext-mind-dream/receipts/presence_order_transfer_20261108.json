@@ -1,0 +1,128 @@
+{
+  "recorded_at": "2026-11-07T20:51:49.074801+00:00",
+  "status": "mixed_order_training_launched",
+  "evaluation": {
+    "request": "work\\presence_learning\\presence-c1-batch-003\\order-transfer64-20261108\\request.json",
+    "report": "work\\presence_learning\\presence-c1-batch-003\\order-transfer64-20261108\\measurement\\measurement.json",
+    "result": {
+      "status": "completed",
+      "conditions": {
+        "input": {
+          "count": 32,
+          "correct": 32
+        },
+        "empty": {
+          "count": 32,
+          "correct": 25
+        }
+      },
+      "correct": 57,
+      "total": 64,
+      "pass": false,
+      "source_unchanged": true,
+      "frozen_projection_unchanged": true,
+      "elapsed_seconds": 284.8580837000627
+    },
+    "source_digest": "c41aac2d6330264c0890651ff99fbcdf6642a8014db1dacbdc14fe63e0ada13b",
+    "decision": {
+      "input_min_correct": 29,
+      "input_count": 32,
+      "empty_min_correct": 29,
+      "empty_count": 32,
+      "pass_next": "one-step memory curriculum",
+      "otherwise_next": "C1 mixed-order curriculum"
+    }
+  },
+  "implementation": "Only the existing presence teacher changes: explicit C1 payloads determine the saved condition table. Omitted payloads retain the original schedule; C0 remains nonempty-only. Request validation, the finite model, scoring and recovery bind the same saved table. No Core or runtime mechanism changes.",
+  "source_manifest": [
+    {
+      "path": "mind_seed/__init__.py",
+      "sha256": "ee8286d24817ecb5874a8bd410a57df6fff91e98e9bb309f4653f7fe6bbe6a8b"
+    },
+    {
+      "path": "mind_seed/checkpoint.py",
+      "sha256": "ac238098eb49a24ecc6c88ef5dfe1f98e9825519ef00998996d36103a2eda6c9"
+    },
+    {
+      "path": "mind_seed/cli.py",
+      "sha256": "96baf3e70b7f8f6cf7b3ea8b8e2a93b12d1336c96915189d973c6af56d5e1912"
+    },
+    {
+      "path": "mind_seed/core.py",
+      "sha256": "e9571e996ebd9f2393804858f09eb91068849233792639a8a89b0e3ccc32e628"
+    },
+    {
+      "path": "mind_seed/experience.py",
+      "sha256": "b7dcadf8596e30c4ea32437195aaa27e02abd2090454d749609e95106fa4ce39"
+    },
+    {
+      "path": "mind_seed/future.py",
+      "sha256": "e357b5e2d731a572aabe1cc6b74524a6fb7e98fe48fc7a28c60cc27b9b3c1a83"
+    },
+    {
+      "path": "mind_seed/gate.py",
+      "sha256": "2ab7efbce7b5016a84dd5f7a48b303af994281e50f0f3bcb032123462fad2e4e"
+    },
+    {
+      "path": "mind_seed/machine.py",
+      "sha256": "0ba8b223d2b570eeb4c67a1c04f7162e0bc3e8b1470129d1c200048cc2ea02ff"
+    },
+    {
+      "path": "mind_seed/organ.py",
+      "sha256": "f6a160a610bfbb9e162ececa5c58a176d7d4e14dd53c5153c9d3d2c7faa23d0d"
+    },
+    {
+      "path": "mind_seed/runtime.py",
+      "sha256": "eac2fd3b76b739577f9a4db9a6dd4d35518e6347809a0ebf5fabdc1245705532"
+    },
+    {
+      "path": "mind_seed/schema.py",
+      "sha256": "49de15cff0dbd01d812a4c8c6b3d07a0dbf3f602c2716a1df9a841743ed9c5c2"
+    },
+    {
+      "path": "scripts/teach.py",
+      "sha256": "6b1a2e2f5128c9aadaa12ecf310ae989e0ee237284c205b588cd964e76c12f74"
+    }
+  ],
+  "source_digest": "acd859b582ca547b6ecec37029c18bba5ebbd7b6edaffdc4f6b1182f4159e831",
+  "acceptance": {
+    "passed": 15,
+    "deselected": 19,
+    "seconds": 13.7,
+    "output": "work\\presence_learning\\presence-c1-batch-003\\order-transfer64-20261108\\teacher_acceptance.txt",
+    "junit": "work\\presence_learning\\presence-c1-batch-003\\order-transfer64-20261108\\teacher_acceptance.xml",
+    "scope": "new mixed-order model/scoring and resume tests, default schedules and invalid C0 tables",
+    "invocation_error": "One earlier command-line argument error ran zero tests; its output is preserved separately. The 15 cases executed once."
+  },
+  "training": {
+    "request": "work\\presence_learning\\presence-c1-batch-004\\request.json",
+    "launch": {
+      "runner": "D:/幻梦/work/presence_learning/presence-c1-batch-004/run_training.py",
+      "stdout": "D:/幻梦/work/presence_learning/presence-c1-batch-004/stdout.txt",
+      "started_at": "2026-11-08T04:50:18.1251159+08:00",
+      "stderr": "D:/幻梦/work/presence_learning/presence-c1-batch-004/stderr.txt",
+      "pid": 75900
+    },
+    "phase": "C1",
+    "run_id": "presence-c1-006",
+    "start_step": 6512,
+    "planned_end_step": 6768,
+    "interactions": 256,
+    "input_count": 128,
+    "empty_count": 128,
+    "resource_limit": "2048",
+    "grant": 0,
+    "trial_feedbacks": 4,
+    "observation": {
+      "observed_at": "2026-11-08T04:52:29+08:00",
+      "pid": 75900,
+      "alive": true,
+      "completed": 2,
+      "total": 256,
+      "organ_correct": 2,
+      "full_score": 2,
+      "stderr_empty": true
+    }
+  },
+  "next": "Complete this one mixed-order window or pause on the existing native stop condition. Do not start the memory curriculum or another training window automatically."
+}

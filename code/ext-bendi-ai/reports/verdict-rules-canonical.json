@@ -1,0 +1,17 @@
+{
+  "date": "2026-10-04_morning2",
+  "question": "违例点名＋3手法后 canonical 翻不翻",
+  "setup": "rules=\"dumps<=1,encode<=1\"＋3手法教训＋确切诊断＋4轮＋记忆全开",
+  "result": {
+    "verdict": "FAILED",
+    "rounds": 4,
+    "code_shape": {
+      "dumps": 0,
+      "encode": 1,
+      "hexdigest": 0
+    }
+  },
+  "change": "失败模式变了：上次是 TypeError（bytes 塞 dumps 里崩），这次是 AssertionError（返回裸 dict，连 encode 都没写）。教训\"里面别encode\"被执行了，但\"外面包一次\"没跟上——学了一半。",
+  "judgment": "方法把失败往前推了一步（崩溃→类型错），但没翻。结构约束仍是天花板；不过\"教训能改变失败形状\"本身是新证据——方法不是完全无效，是剂量不够或缺最后一步的明确性。",
+  "next_hypothesis": "若教训加一句\"最外层必须有且仅有一处 dumps+encode 包裹返回\"，可能翻。但那已接近手把手写答案，翻了也只能证明\"听写能力\"，归档时注明。"
+}

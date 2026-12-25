@@ -1,0 +1,40 @@
+{
+ "rounds": 12,
+ "criterion": "命中↑ AND 重叠↓ AND 未教乱变↓ 三者同时",
+ "A 不探索(现状)": {
+  "overlap_before": 0.4227,
+  "overlap_after": 0.4308,
+  "hit": 8,
+  "disc": 8,
+  "n": 9,
+  "ctrl_changed": 10,
+  "seconds": 9.5
+ },
+ "B 开探索0.1": {
+  "overlap_before": 0.4227,
+  "overlap_after": 0.429,
+  "hit": 8,
+  "disc": 8,
+  "n": 9,
+  "ctrl_changed": 10,
+  "seconds": 9.7
+ },
+ "C 开探索0.5": {
+  "overlap_before": 0.4227,
+  "overlap_after": 0.4314,
+  "hit": 8,
+  "disc": 8,
+  "n": 9,
+  "ctrl_changed": 10,
+  "seconds": 9.6
+ },
+ "D 不学零对照": {
+  "overlap_before": 0.4227,
+  "overlap_after": 0.4227,
+  "hit": 0,
+  "disc": 0,
+  "n": 9,
+  "ctrl_changed": 0,
+  "seconds": 3.8
+ }
+}

@@ -1,0 +1,521 @@
+{
+  "train_steps": 200000,
+  "validation_steps": 80000,
+  "audit": {
+    "files": 8,
+    "records": 5731,
+    "malformed_records": 4,
+    "train_records": 4619,
+    "validation_records": 1112,
+    "train_candidates": 1425012,
+    "validation_candidates": 325174,
+    "shared_user_contexts": 0,
+    "train_records_in_shared_contexts": 0,
+    "validation_records_in_shared_contexts": 0
+  },
+  "train": {
+    "steps": 200000,
+    "invalid_metric_steps": 0,
+    "train": {
+      "stream_steps": 200000.0,
+      "stream_cross_entropy": 4.319678218817353,
+      "assistant_target_count": 110778.0,
+      "assistant_cross_entropy": 4.273465500171162,
+      "assistant_top1": 0.08537796313347415,
+      "assistant_target_probability": 0.022099102688913217,
+      "assistant_output_entropy": 4.548017652992653,
+      "assistant_cross_entropy_first10": 4.628207057724614,
+      "assistant_cross_entropy_last10": 4.163766328563421
+    },
+    "validation_online_prequential": {
+      "stream_steps": 0.0,
+      "stream_cross_entropy": 0.0,
+      "assistant_target_count": 0.0,
+      "assistant_cross_entropy": 0.0,
+      "assistant_top1": 0.0,
+      "assistant_target_probability": 0.0,
+      "assistant_output_entropy": 0.0,
+      "assistant_cross_entropy_first10": 0.0,
+      "assistant_cross_entropy_last10": 0.0
+    },
+    "domain_metrics": {
+      "other": {
+        "train": {
+          "target_count": 21910.0,
+          "cross_entropy": 4.573060853994496,
+          "top1": 0.00018256503879507074,
+          "output_entropy": 4.584816179153483
+        },
+        "validation": {
+          "target_count": 0.0,
+          "cross_entropy": 0.0,
+          "top1": 0.0,
+          "output_entropy": 0.0
+        }
+      },
+      "user_assertion": {
+        "train": {
+          "target_count": 55763.0,
+          "cross_entropy": 4.312242739020907,
+          "top1": 0.08182845255814787,
+          "output_entropy": 4.595236622410102
+        },
+        "validation": {
+          "target_count": 0.0,
+          "cross_entropy": 0.0,
+          "top1": 0.0,
+          "output_entropy": 0.0
+        }
+      },
+      "user_question": {
+        "train": {
+          "target_count": 11549.0,
+          "cross_entropy": 4.318151131566938,
+          "top1": 0.07732271192311023,
+          "output_entropy": 4.625309145472665
+        },
+        "validation": {
+          "target_count": 0.0,
+          "cross_entropy": 0.0,
+          "top1": 0.0,
+          "output_entropy": 0.0
+        }
+      },
+      "user_feedback": {
+        "train": {
+          "target_count": 0.0,
+          "cross_entropy": 0.0,
+          "top1": 0.0,
+          "output_entropy": 0.0
+        },
+        "validation": {
+          "target_count": 0.0,
+          "cross_entropy": 0.0,
+          "top1": 0.0,
+          "output_entropy": 0.0
+        }
+      },
+      "assistant": {
+        "train": {
+          "target_count": 110778.0,
+          "cross_entropy": 4.273465500171162,
+          "top1": 0.08537796313347415,
+          "output_entropy": 4.548017652992653
+        },
+        "validation": {
+          "target_count": 0.0,
+          "cross_entropy": 0.0,
+          "top1": 0.0,
+          "output_entropy": 0.0
+        }
+      },
+      "external_record": {
+        "train": {
+          "target_count": 0.0,
+          "cross_entropy": 0.0,
+          "top1": 0.0,
+          "output_entropy": 0.0
+        },
+        "validation": {
+          "target_count": 0.0,
+          "cross_entropy": 0.0,
+          "top1": 0.0,
+          "output_entropy": 0.0
+        }
+      }
+    },
+    "learning_enabled": true,
+    "final_field_metrics": {
+      "prediction_energy": 0.25790012439067134,
+      "action_energy": 0.9657929480754707,
+      "output_entropy": 4.802801544350235,
+      "self_model_energy": 0.0023530161531524554,
+      "open_drive_energy": 0.0003653927283752399,
+      "effective_dimension": 5.789671667489674,
+      "centered_state_energy": 0.44326712628387754,
+      "state_energy": 1.0171589135734642,
+      "homeostasis_energy": 0.04773800697699977,
+      "eligibility_k_norm": 1.8626469388819307,
+      "eligibility_w_norm": 5.543524478054925,
+      "input_context_energy": 0.07554367489834937,
+      "k_norm": 0.31238473951165724,
+      "w_norm": 0.2531899174495085,
+      "p_norm": 0.2264169059065491,
+      "q_norm": 21.041806817946632,
+      "b_norm": 0.5046433608554105,
+      "output_bias_norm": 2.153510498139615,
+      "a_norm": 0.05011748446234416,
+      "g_norm": 0.029908487486106815,
+      "r_norm": 0.013949776759589982,
+      "soft_topology_mean": 0.0006759917383073736
+    },
+    "elapsed_seconds": 39.028006199980155
+  },
+  "validation": {
+    "steps": 80000,
+    "invalid_metric_steps": 0,
+    "train": {
+      "stream_steps": 0.0,
+      "stream_cross_entropy": 0.0,
+      "assistant_target_count": 0.0,
+      "assistant_cross_entropy": 0.0,
+      "assistant_top1": 0.0,
+      "assistant_target_probability": 0.0,
+      "assistant_output_entropy": 0.0,
+      "assistant_cross_entropy_first10": 0.0,
+      "assistant_cross_entropy_last10": 0.0
+    },
+    "validation_online_prequential": {
+      "stream_steps": 80000.0,
+      "stream_cross_entropy": 4.257407194822304,
+      "assistant_target_count": 47475.0,
+      "assistant_cross_entropy": 4.1960972667881125,
+      "assistant_top1": 0.08473933649289099,
+      "assistant_target_probability": 0.023337734485462575,
+      "assistant_output_entropy": 4.432744353425992,
+      "assistant_cross_entropy_first10": 4.207186262574086,
+      "assistant_cross_entropy_last10": 4.176071190335337
+    },
+    "domain_metrics": {
+      "other": {
+        "train": {
+          "target_count": 0.0,
+          "cross_entropy": 0.0,
+          "top1": 0.0,
+          "output_entropy": 0.0
+        },
+        "validation": {
+          "target_count": 7604.0,
+          "cross_entropy": 4.548913174219314,
+          "top1": 0.00039452919516044186,
+          "output_entropy": 4.481077781738766
+        }
+      },
+      "user_assertion": {
+        "train": {
+          "target_count": 0.0,
+          "cross_entropy": 0.0,
+          "top1": 0.0,
+          "output_entropy": 0.0
+        },
+        "validation": {
+          "target_count": 19481.0,
+          "cross_entropy": 4.284457154529103,
+          "top1": 0.07638211590780761,
+          "output_entropy": 4.528291528938183
+        }
+      },
+      "user_question": {
+        "train": {
+          "target_count": 0.0,
+          "cross_entropy": 0.0,
+          "top1": 0.0,
+          "output_entropy": 0.0
+        },
+        "validation": {
+          "target_count": 5440.0,
+          "cross_entropy": 4.288127250160006,
+          "top1": 0.07738970588235294,
+          "output_entropy": 4.545674454914789
+        }
+      },
+      "user_feedback": {
+        "train": {
+          "target_count": 0.0,
+          "cross_entropy": 0.0,
+          "top1": 0.0,
+          "output_entropy": 0.0
+        },
+        "validation": {
+          "target_count": 0.0,
+          "cross_entropy": 0.0,
+          "top1": 0.0,
+          "output_entropy": 0.0
+        }
+      },
+      "assistant": {
+        "train": {
+          "target_count": 0.0,
+          "cross_entropy": 0.0,
+          "top1": 0.0,
+          "output_entropy": 0.0
+        },
+        "validation": {
+          "target_count": 47475.0,
+          "cross_entropy": 4.1960972667881125,
+          "top1": 0.08473933649289099,
+          "output_entropy": 4.432744353425992
+        }
+      },
+      "external_record": {
+        "train": {
+          "target_count": 0.0,
+          "cross_entropy": 0.0,
+          "top1": 0.0,
+          "output_entropy": 0.0
+        },
+        "validation": {
+          "target_count": 0.0,
+          "cross_entropy": 0.0,
+          "top1": 0.0,
+          "output_entropy": 0.0
+        }
+      }
+    },
+    "learning_enabled": true,
+    "final_field_metrics": {
+      "prediction_energy": 0.35954627241648784,
+      "action_energy": 0.9781304120467956,
+      "output_entropy": 4.526641819869688,
+      "self_model_energy": 0.0038289179909264267,
+      "open_drive_energy": 0.00023153118332690752,
+      "effective_dimension": 8.650225362778741,
+      "centered_state_energy": 0.17824924619732058,
+      "state_energy": 1.275554543418688,
+      "homeostasis_energy": 0.06913899933190584,
+      "eligibility_k_norm": 1.7567178022222625,
+      "eligibility_w_norm": 5.322116659534482,
+      "input_context_energy": 0.052126460717597176,
+      "k_norm": 0.42467075087030387,
+      "w_norm": 0.6547843693233126,
+      "p_norm": 0.2147743521412045,
+      "q_norm": 21.78997994023504,
+      "b_norm": 0.48678974648888335,
+      "output_bias_norm": 2.3554482803599934,
+      "a_norm": 0.05106090299556979,
+      "g_norm": 0.03954570746064689,
+      "r_norm": 0.011567794106596559,
+      "soft_topology_mean": 0.0008473669661538078
+    },
+    "elapsed_seconds": 16.299379800038878
+  },
+  "frozen": {
+    "steps": 80000,
+    "invalid_metric_steps": 0,
+    "train": {
+      "stream_steps": 0.0,
+      "stream_cross_entropy": 0.0,
+      "assistant_target_count": 0.0,
+      "assistant_cross_entropy": 0.0,
+      "assistant_top1": 0.0,
+      "assistant_target_probability": 0.0,
+      "assistant_output_entropy": 0.0,
+      "assistant_cross_entropy_first10": 0.0,
+      "assistant_cross_entropy_last10": 0.0
+    },
+    "validation_online_prequential": {
+      "stream_steps": 80000.0,
+      "stream_cross_entropy": 4.354793169278498,
+      "assistant_target_count": 47475.0,
+      "assistant_cross_entropy": 4.339357428756068,
+      "assistant_top1": 0.08524486571879937,
+      "assistant_target_probability": 0.017213729672373643,
+      "assistant_output_entropy": 4.834022620007269,
+      "assistant_cross_entropy_first10": 4.334652760622506,
+      "assistant_cross_entropy_last10": 4.3209384617978275
+    },
+    "domain_metrics": {
+      "other": {
+        "train": {
+          "target_count": 0.0,
+          "cross_entropy": 0.0,
+          "top1": 0.0,
+          "output_entropy": 0.0
+        },
+        "validation": {
+          "target_count": 7604.0,
+          "cross_entropy": 4.2993584413563335,
+          "top1": 0.0001315097317201473,
+          "output_entropy": 4.870339400667058
+        }
+      },
+      "user_assertion": {
+        "train": {
+          "target_count": 0.0,
+          "cross_entropy": 0.0,
+          "top1": 0.0,
+          "output_entropy": 0.0
+        },
+        "validation": {
+          "target_count": 19481.0,
+          "cross_entropy": 4.39906295938853,
+          "top1": 0.07720342898208511,
+          "output_entropy": 4.85296933194094
+        }
+      },
+      "user_question": {
+        "train": {
+          "target_count": 0.0,
+          "cross_entropy": 0.0,
+          "top1": 0.0,
+          "output_entropy": 0.0
+        },
+        "validation": {
+          "target_count": 5440.0,
+          "cross_entropy": 4.408454505912047,
+          "top1": 0.07867647058823529,
+          "output_entropy": 4.867967780445513
+        }
+      },
+      "user_feedback": {
+        "train": {
+          "target_count": 0.0,
+          "cross_entropy": 0.0,
+          "top1": 0.0,
+          "output_entropy": 0.0
+        },
+        "validation": {
+          "target_count": 0.0,
+          "cross_entropy": 0.0,
+          "top1": 0.0,
+          "output_entropy": 0.0
+        }
+      },
+      "assistant": {
+        "train": {
+          "target_count": 0.0,
+          "cross_entropy": 0.0,
+          "top1": 0.0,
+          "output_entropy": 0.0
+        },
+        "validation": {
+          "target_count": 47475.0,
+          "cross_entropy": 4.339357428756068,
+          "top1": 0.08524486571879937,
+          "output_entropy": 4.834022620007269
+        }
+      },
+      "external_record": {
+        "train": {
+          "target_count": 0.0,
+          "cross_entropy": 0.0,
+          "top1": 0.0,
+          "output_entropy": 0.0
+        },
+        "validation": {
+          "target_count": 0.0,
+          "cross_entropy": 0.0,
+          "top1": 0.0,
+          "output_entropy": 0.0
+        }
+      }
+    },
+    "learning_enabled": false,
+    "final_field_metrics": {
+      "prediction_energy": 0.33818584883086356,
+      "action_energy": 0.9763736126759885,
+      "output_entropy": 4.969583118122318,
+      "self_model_energy": 0.004266144640195636,
+      "open_drive_energy": 7.255041939455728e-05,
+      "effective_dimension": 10.107502546421033,
+      "centered_state_energy": 0.18317625434079357,
+      "state_energy": 0.7063669213860162,
+      "homeostasis_energy": 0.07134261485093718,
+      "eligibility_k_norm": 1.7748703025661177,
+      "eligibility_w_norm": 4.2165394727101715,
+      "input_context_energy": 0.052126460717597176,
+      "k_norm": 0.31238473951165724,
+      "w_norm": 0.2531899174495085,
+      "p_norm": 0.2264169059065491,
+      "q_norm": 21.041806817946632,
+      "b_norm": 0.5046433608554105,
+      "output_bias_norm": 2.153510498139615,
+      "a_norm": 0.05011748446234416,
+      "g_norm": 0.029908487486106815,
+      "r_norm": 0.013949776759589982,
+      "soft_topology_mean": 0.0006759917383073736
+    },
+    "elapsed_seconds": 15.441334699979052
+  },
+  "free": {
+    "steps": 128,
+    "seed_bytes": 128,
+    "unique_token_fraction": 0.7265625,
+    "repeat_8gram_share": 0.0,
+    "mean_output_entropy": 5.231291988967595,
+    "first_token": 24,
+    "last_token": 190,
+    "sample_preview": "180032e58ee380828ce3febf5c94bbe49379e6b8bd80e861e2e5e38073e80692659865d8908faf7294a0e6e2b5bfce2d6ebde632e4a99ade96317283e7bf88e9"
+  },
+  "train_digest": "467c0e09e73159dc3a0ac14f721362130f023dd907795c76b474ff29c976caf4",
+  "online_digest": "57ecee6d89633901faa652a46914ba2ef29fd82080753131f0c591e8c3cfb2f0",
+  "frozen_digest": "467c0e09e73159dc3a0ac14f721362130f023dd907795c76b474ff29c976caf4",
+  "field_metrics": {
+    "prediction_energy": 0.35954627241648784,
+    "action_energy": 0.9781304120467956,
+    "output_entropy": 4.526641819869688,
+    "self_model_energy": 0.0038289179909264267,
+    "open_drive_energy": 0.00023153118332690752,
+    "effective_dimension": 8.650225362778741,
+    "centered_state_energy": 0.17824924619732058,
+    "state_energy": 1.275554543418688,
+    "homeostasis_energy": 0.06913899933190584,
+    "eligibility_k_norm": 1.7567178022222625,
+    "eligibility_w_norm": 5.322116659534482,
+    "input_context_energy": 0.052126460717597176,
+    "k_norm": 0.42467075087030387,
+    "w_norm": 0.6547843693233126,
+    "p_norm": 0.2147743521412045,
+    "q_norm": 21.78997994023504,
+    "b_norm": 0.48678974648888335,
+    "output_bias_norm": 2.3554482803599934,
+    "a_norm": 0.05106090299556979,
+    "g_norm": 0.03954570746064689,
+    "r_norm": 0.011567794106596559,
+    "soft_topology_mean": 0.0008473669661538078
+  },
+  "config": {
+    "vocab_size": 256,
+    "input_dim": 64,
+    "state_dim": 32,
+    "time_scales": [
+      1.0,
+      16.0,
+      128.0
+    ],
+    "dt": 0.05,
+    "tau_input": 0.1,
+    "tau_context": 0.5,
+    "tau_readout": 16.0,
+    "tau_feedback": 0.05,
+    "tau_state": 1.0,
+    "tau_plasticity": 1.0,
+    "tau_covariance": 24.0,
+    "tau_action_field": 12.0,
+    "delay_steps": 4,
+    "lambda_k": 0.08,
+    "lambda_w": 0.12,
+    "lambda_p": 0.1,
+    "lambda_q": 0.001,
+    "lambda_action": 0.12,
+    "lambda_structure": 0.1,
+    "lambda_self_model": 0.14,
+    "eta_k": 0.9,
+    "eta_w": 0.55,
+    "eta_p": 0.75,
+    "eta_q": 3.0,
+    "eta_action": 0.35,
+    "eta_structure": 0.3,
+    "eta_self_model": 0.45,
+    "alpha_k": 0.08,
+    "alpha_w": 0.08,
+    "homeostasis_gain": 0.16,
+    "structural_gain": 0.45,
+    "target_state_energy": 0.8,
+    "target_effective_dimension": 12.0,
+    "open_forcing_gain": 0.24,
+    "open_drive_gain": 0.12,
+    "input_drive_gain": 4.0,
+    "feedback_drive_gain": 0.35,
+    "softmax_temperature": 1.0,
+    "epsilon": 1e-08,
+    "lambda_output_bias": 0.001,
+    "eta_output_bias": 0.35,
+    "lambda_input_output": 0.01,
+    "eta_input_output": 0.1
+  },
+  "marginal_validation_ce": 4.670944585035819,
+  "source_fingerprint": "e2abbad2f1d8220fa7be63d45b426ad1b892399004370016894f4d2a0d7c7897",
+  "receipt_schema": "inverse-entropy-corpus-bounded-probe/v1",
+  "interpretation": "Bounded real-corpus probe for the current B/output-bias field; local byte structure only, not language or insight evidence."
+}

@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"C:\\Users\\Yangx\\AppData\\Local\\Programs\\Python\\Python310\\python.exe\" C:\\bendiAI\\tools\\memory_context.py",
+            "timeout": 30
+          }
+        ]
+      }
+    ]
+  }
+}

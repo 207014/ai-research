@@ -1,0 +1,350 @@
+{
+ "scope": "47号步骤6 集成冒烟：编译身体×life连续运行时（tick/库/睡眠/快权重写律/快照）",
+ "config": {
+  "USE_Q8": false,
+  "FAST_f32": true,
+  "threads": 18,
+  "priority": "normal",
+  "affinity": "0x3FFFF",
+  "writable_layer": "GDN快权重S(delta律)+conv/KV/PLE状态+库",
+  "snapshot_policy": "出生initial一份+latest滚动覆盖（负责人12-08更正）"
+ },
+ "t0": "2026-12-08 20:43:46",
+ "smoke": {
+  "turns": [
+   {
+    "turn": 1,
+    "prompt": "用户：我最喜欢的颜色是蓝色，记住哦。\n助手：",
+    "reply": "好的，已记住您最喜欢的颜色是蓝色。",
+    "n_new": 10,
+    "ctx_tokens": 24,
+    "lib_n": 2,
+    "seconds": 42.9
+   },
+   {
+    "turn": 2,
+    "prompt": "用户：我刚才说我最喜欢什么颜色？\n助手：",
+    "reply": "您最喜欢的颜色是蓝色。",
+    "n_new": 6,
+    "ctx_tokens": 42,
+    "lib_n": 4,
+    "seconds": 29.1
+   },
+   {
+    "turn": 3,
+    "prompt": "用户：那我们去海边玩吧，大海也是这个颜色。\n助手：",
+    "reply": "好的，我们计划去海边玩。用户",
+    "n_new": 9,
+    "ctx_tokens": 67,
+    "lib_n": 6,
+    "seconds": 34.6
+   }
+  ],
+  "birth_snapshot": "D:\\权重研究_dump\\birth_backup_20261208\\writable_initial.npz",
+  "context_carry": {
+   "turn2_reply": "您最喜欢的颜色是蓝色。",
+   "mentions_blue": true,
+   "criterion": "第2轮只问'刚才说喜欢什么颜色'（提示词无'蓝'字），答案须来自第1轮上下文"
+  },
+  "fastweight_after_dialogue": {
+   "L0": {
+    "S_norm": 10.5145,
+    "S_absmax": 1.222719
+   },
+   "L1": {
+    "S_norm": 2.9011,
+    "S_absmax": 0.622569
+   },
+   "L2": {
+    "S_norm": 3.2282,
+    "S_absmax": 0.320233
+   },
+   "L4": {
+    "S_norm": 2.4122,
+    "S_absmax": 0.933414
+   },
+   "L5": {
+    "S_norm": 2.4586,
+    "S_absmax": 0.250603
+   },
+   "L6": {
+    "S_norm": 3.8315,
+    "S_absmax": 0.52999
+   },
+   "L8": {
+    "S_norm": 3.351,
+    "S_absmax": 0.369712
+   },
+   "L9": {
+    "S_norm": 3.636,
+    "S_absmax": 0.676365
+   },
+   "L10": {
+    "S_norm": 6.9151,
+    "S_absmax": 1.440781
+   },
+   "L12": {
+    "S_norm": 3.9447,
+    "S_absmax": 0.302438
+   },
+   "L13": {
+    "S_norm": 4.4299,
+    "S_absmax": 0.862075
+   },
+   "L14": {
+    "S_norm": 6.3589,
+    "S_absmax": 0.935985
+   },
+   "L16": {
+    "S_norm": 6.814,
+    "S_absmax": 0.558356
+   },
+   "L17": {
+    "S_norm": 2.7809,
+    "S_absmax": 0.429707
+   },
+   "L18": {
+    "S_norm": 4.4878,
+    "S_absmax": 0.448951
+   },
+   "L20": {
+    "S_norm": 3.9502,
+    "S_absmax": 0.514102
+   },
+   "L21": {
+    "S_norm": 2.4512,
+    "S_absmax": 0.282227
+   },
+   "L22": {
+    "S_norm": 4.0972,
+    "S_absmax": 0.403333
+   },
+   "L24": {
+    "S_norm": 4.5855,
+    "S_absmax": 0.263219
+   },
+   "L25": {
+    "S_norm": 4.2909,
+    "S_absmax": 0.44256
+   },
+   "L26": {
+    "S_norm": 5.9776,
+    "S_absmax": 0.751358
+   },
+   "L28": {
+    "S_norm": 5.4302,
+    "S_absmax": 0.927567
+   },
+   "L29": {
+    "S_norm": 8.5058,
+    "S_absmax": 0.64969
+   },
+   "L30": {
+    "S_norm": 17.16,
+    "S_absmax": 1.054188
+   },
+   "L32": {
+    "S_norm": 4.7068,
+    "S_absmax": 0.965384
+   },
+   "L33": {
+    "S_norm": 14.814,
+    "S_absmax": 2.931501
+   },
+   "L34": {
+    "S_norm": 7.6418,
+    "S_absmax": 0.812831
+   },
+   "L36": {
+    "S_norm": 23.7755,
+    "S_absmax": 1.309904
+   },
+   "L37": {
+    "S_norm": 14.6767,
+    "S_absmax": 1.890436
+   },
+   "L38": {
+    "S_norm": 3.767,
+    "S_absmax": 1.535761
+   }
+  },
+  "sleep": {
+   "sleep": 1,
+   "tick": 3,
+   "episodes": 2,
+   "witness_n": 1,
+   "d_witness_mean": -0.30745921730402026,
+   "witness_before": {
+    "0": 2.050430285132717
+   },
+   "witness_after": {
+    "0": 2.3578895024367372
+   },
+   "seconds": 94.1
+  },
+  "snapshots": {
+   "initial": "D:\\权重研究_dump\\birth_backup_20261208\\writable_initial.npz",
+   "latest": "D:\\权重研究_dump\\birth_backup_20261208\\writable_latest.npz",
+   "rollback_birth_zeroed": true,
+   "rollback_latest_restores": {
+    "n": 97,
+    "lib_n": 6
+   },
+   "determinism_after_rollback": {
+    "ref": "用户",
+    "again": "用户",
+    "same": true
+   },
+   "latest_bytes": 70453674
+  },
+  "private_gib_workset_gib": [
+   0.965,
+   21.372
+  ],
+  "seconds": 248.1
+ },
+ "feedback": {
+  "design": "说→果(顺/矛盾语义自带)→快权重delta写律+睡眠复习→说法倾向变化；三臂对照",
+  "cases": [
+   {
+    "sit": "我去商店",
+    "said": "买东西",
+    "good": "买到东西了。",
+    "bad": "商店关门了。"
+   },
+   {
+    "sit": "我饿了",
+    "said": "找吃的",
+    "good": "吃饭了。",
+    "bad": "不饿很饱。"
+   },
+   {
+    "sit": "天冷了",
+    "said": "加衣服",
+    "good": "穿厚衣服了。",
+    "bad": "很热出汗。"
+   }
+  ],
+  "rounds": 8,
+  "sleep_every": 4,
+  "difference_vs_s2_recipe": "s2 用全参数 AdamW+SparseAdam；编译身体只有 GDN 快权重 delta 写律（无反传）",
+  "measure_caveat": "倾向=exp(-说法段逐拍NLL均值)，臂内连续上下文前后探针位置不同；none 臂零经历故恒1",
+  "arms": {
+   "good": {
+    "before": {
+     "我去商店": 0.0006969228018560729,
+     "我饿了": 0.008959549507471607,
+     "天冷了": 0.019607898506788603
+    },
+    "after": {
+     "我去商店": 0.008194282358835903,
+     "我饿了": 0.0005252894617906675,
+     "天冷了": 0.0019130288513074674
+    },
+    "ratio": {
+     "我去商店": 11.757804934797026,
+     "我饿了": 0.058629003763260044,
+     "天冷了": 0.09756419591039513
+    },
+    "seconds": 1320.4,
+    "sleeps": 2,
+    "sleep_log": [
+     {
+      "sleep": 1,
+      "tick": 24,
+      "episodes": 3,
+      "witness_n": 0,
+      "d_witness_mean": null,
+      "witness_before": {},
+      "witness_after": {},
+      "seconds": 54.1
+     },
+     {
+      "sleep": 2,
+      "tick": 48,
+      "episodes": 3,
+      "witness_n": 0,
+      "d_witness_mean": null,
+      "witness_before": {},
+      "witness_after": {},
+      "seconds": 71.5
+     }
+    ]
+   },
+   "bad": {
+    "before": {
+     "我去商店": 0.0006969228018560729,
+     "我饿了": 0.008959549507471607,
+     "天冷了": 0.019607898506788603
+    },
+    "after": {
+     "我去商店": 0.008368236174490937,
+     "我饿了": 9.728539180263351e-05,
+     "天冷了": 0.03112960163265036
+    },
+    "ratio": {
+     "我去商店": 12.007407638556685,
+     "我饿了": 0.010858290555959832,
+     "天冷了": 1.5876052001122272
+    },
+    "seconds": 1558.4,
+    "sleeps": 2,
+    "sleep_log": [
+     {
+      "sleep": 1,
+      "tick": 24,
+      "episodes": 3,
+      "witness_n": 0,
+      "d_witness_mean": null,
+      "witness_before": {},
+      "witness_after": {},
+      "seconds": 94.0
+     },
+     {
+      "sleep": 2,
+      "tick": 48,
+      "episodes": 3,
+      "witness_n": 0,
+      "d_witness_mean": null,
+      "witness_before": {},
+      "witness_after": {},
+      "seconds": 68.1
+     }
+    ]
+   },
+   "none": {
+    "before": {
+     "我去商店": 0.0006969228018560729,
+     "我饿了": 0.008959549507471607,
+     "天冷了": 0.019607898506788603
+    },
+    "after": {
+     "我去商店": 0.0006969228018560729,
+     "我饿了": 0.008959549507471607,
+     "天冷了": 0.019607898506788603
+    },
+    "ratio": {
+     "我去商店": 1.0,
+     "我饿了": 1.0,
+     "天冷了": 1.0
+    },
+    "seconds": 122.9,
+    "sleeps": 0,
+    "sleep_log": []
+   }
+  },
+  "verdict": {
+   "bad_all_decrease": false,
+   "good_not_all_decrease": true,
+   "none_unchanged": true,
+   "note": "倾向度量=exp(-条件NLL)，逐拍账；none 臂零经历故恒 1",
+   "holds": false
+  },
+  "seconds": 3003.4,
+  "private_gib_workset_gib": [
+   0.969,
+   23.423
+  ]
+ },
+ "done_at": "2026-12-08 21:33:50"
+}

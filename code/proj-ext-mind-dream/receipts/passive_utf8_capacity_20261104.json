@@ -1,0 +1,32 @@
+{
+  "kind": "passive_utf8_real_prose_capacity_diagnostic",
+  "date": "2026-11-04",
+  "result": "FAILED_RESTORE_MEMORY_CAPACITY",
+  "subject_source": "4975 official subject checkpoint; isolated copy only",
+  "copy_directory": "work/passive_utf8_probe_20261104",
+  "text_source": "docs/PROJECT_CHARTER.md",
+  "text_description": "genuine Chinese project prose; no duplicated synthetic sentences",
+  "train_bytes": 3072,
+  "heldout_reserved_bytes": 1023,
+  "heldout_scored": false,
+  "train_transport": "SeedRuntime.receive -> SeedCore.experience_observe_data",
+  "training_chunks": 12,
+  "copy_sequence_after_training": 13269,
+  "copy_step_after_training": 4975,
+  "experience_model_position_after_training": 3072,
+  "model_memory_serialized_bytes": 730218,
+  "core_checkpoint_memory_limit_bytes": 524288,
+  "memory_excess_bytes": 205930,
+  "copy_restore": "FAILED",
+  "exception": "CheckpointError: invalid runtime state: invalid checkpoint memory",
+  "root_cause": "Runtime receive/commit accepted a learned-memory state over the bound enforced by SeedCore.from_state_dict. The default experience learner grows above checkpoint-restorable memory capacity.",
+  "official_subject_checked_before": {
+    "step": 4975,
+    "sequence": 13256,
+    "rewrite_count": 2
+  },
+  "reported_from_existing_copied_checkpoint": true,
+  "prior_smaller_probe_result": "Separate commit 1a8394d records success on 1680 bytes of repeated hand-written Chinese (heldout 1.4433 vs order0 5.4849), not contradictory to this larger genuine document failure.",
+  "required_root_fix": "Unify online learned-memory growth, deterministic compaction/eviction, and runtime commit/restore validation under a single authorized byte budget; do not delete learned memory or bypass checkpoint checks.",
+  "notes": "No original training and no second copy training. Heldout score not available in this failed-run report; do not claim acceptance."
+}

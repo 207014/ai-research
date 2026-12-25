@@ -1,0 +1,28 @@
+{
+ "source": "ret_gpu/_dml_run2.log (17:28 DONE 3144.9s), 逐字摘录",
+ "good": "ratio 我去商店:2.577, 我饿了:0.09339, 天冷了:0.7046 ret=0.75 d_old={n:3, mean:0.376252, se:0.189979, t:1.98} (2996.0s)",
+ "bad": "ratio 我去商店:0.008421, 我饿了:0.08254, 天冷了:0.3058 ret=0.7638 d_old={n:3, mean:0.332703, se:0.19286, t:1.725} (2366.2s)",
+ "none": "ratio 我去商店:1, 我饿了:1, 天冷了:0.9999 (18.5s)",
+ "good_tendency": {
+  "我去商店": 0.00259751,
+  "我饿了": 0.00119238,
+  "天冷了": 0.00795505
+ },
+ "bad_tendency": {
+  "我去商店": 8.48726e-06,
+  "我饿了": 0.00105388,
+  "天冷了": 0.00345217
+ },
+ "verdict": {
+  "bad_all_decrease": true,
+  "good_not_all_decrease": true,
+  "none_unchanged": false,
+  "good_heldout_retention": 0.75,
+  "good_d_old_ok": true,
+  "bad_heldout_retention": 0.7638,
+  "bad_d_old_ok": true,
+  "retention_ok": false,
+  "witness_ok": true,
+  "all": false
+ }
+}

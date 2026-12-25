@@ -1,0 +1,40 @@
+{
+  "schema": "v5-perdim-40tick-threshold/1",
+  "T_action": 40,
+  "W_c_scale": 14,
+  "rows": [
+    {
+      "dim": 4,
+      "R": 2.1299,
+      "beta": 0.5504,
+      "u_a_tick_mean": 0.0337,
+      "u_flip_40": 0.0321,
+      "ratio": 1.05
+    },
+    {
+      "dim": 5,
+      "R": 2.4319,
+      "beta": 0.6228,
+      "u_a_tick_mean": -0.0333,
+      "u_flip_40": 0.1003,
+      "ratio": 0.332
+    },
+    {
+      "dim": 6,
+      "R": 2.852,
+      "beta": 0.6989,
+      "u_a_tick_mean": 0.036,
+      "u_flip_40": 0.2221,
+      "ratio": 0.162
+    },
+    {
+      "dim": 7,
+      "R": 3.6943,
+      "beta": 0.7963,
+      "u_a_tick_mean": -0.0147,
+      "u_flip_40": 0.5294,
+      "ratio": 0.028
+    }
+  ],
+  "pass_ge_1.5": 0
+}

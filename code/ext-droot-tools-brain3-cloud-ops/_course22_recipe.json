@@ -1,0 +1,261 @@
+{
+  "schema": "brain3-source-token-budget/v1",
+  "date": "2026-10-17",
+  "domains": {
+    "chinese": [
+      {
+        "name": "ChineseWebText2_HQ",
+        "files": [
+          "01_基础语言主料/24_ChineseWebText2.0-HQ_原生中文严格精选/01_train/part-000.parquet"
+        ],
+        "share": 0.37025,
+        "max_passes": 1,
+        "partition": "legacy_text"
+      },
+      {
+        "name": "CNewSum",
+        "files": [
+          "01_基础语言主料/18_CNewSum_原生现代中文长文/CNewSum_训练集_仅文章正文.jsonl"
+        ],
+        "share": 0.23,
+        "max_passes": 1,
+        "partition": "legacy_text"
+      },
+      {
+        "name": "FineWeb2_HQ",
+        "files": [
+          "01_基础语言主料/23_FineWeb2-HQ_中文严格精选/01_train/part-000.parquet",
+          "01_基础语言主料/23_FineWeb2-HQ_中文严格精选/01_train/part-001.parquet",
+          "01_基础语言主料/23_FineWeb2-HQ_中文严格精选/01_train/part-002.parquet",
+          "01_基础语言主料/23_FineWeb2-HQ_中文严格精选/01_train/part-003.parquet",
+          "01_基础语言主料/23_FineWeb2-HQ_中文严格精选/01_train/part-004.parquet"
+        ],
+        "share": 0.1,
+        "max_passes": 1,
+        "partition": "legacy_text"
+      },
+      {
+        "name": "NaturalConv",
+        "files": [
+          "01_基础语言主料/19_NaturalConv_原生中文多轮/NaturalConv_长多轮.jsonl"
+        ],
+        "share": 0.12,
+        "max_passes": 3,
+        "partition": "legacy_text"
+      },
+      {
+        "name": "LCCC",
+        "files": [
+          "01_基础语言主料/21_LCCC_自然社交多轮_强过滤/01_train/lccc_natural_dialogue_train.jsonl"
+        ],
+        "share": 0.1,
+        "max_passes": 2,
+        "partition": "legacy_text"
+      },
+      {
+        "name": "KdConv",
+        "files": [
+          "01_基础语言主料/22_KdConv_知识驱动长多轮/01_train/kdconv_film_train.jsonl",
+          "01_基础语言主料/22_KdConv_知识驱动长多轮/01_train/kdconv_music_train.jsonl",
+          "01_基础语言主料/22_KdConv_知识驱动长多轮/01_train/kdconv_travel_train.jsonl"
+        ],
+        "share": 0.01,
+        "max_passes": 2,
+        "partition": "legacy_text"
+      },
+      {
+        "name": "LongWriter",
+        "files": [
+          "01_基础语言主料/14_GPT4o_LongWriter中文超长写作/中文超长写作.jsonl"
+        ],
+        "share": 0.01,
+        "max_passes": 2,
+        "partition": "legacy_text"
+      },
+      {
+        "name": "COIG_longform",
+        "files": [
+          "01_基础语言主料/15_COIG-Writer-2.0长文/最终正文.jsonl"
+        ],
+        "share": 0.01,
+        "max_passes": 2,
+        "partition": "legacy_text"
+      },
+      {
+        "name": "manual_anchor",
+        "files": [
+          "01_基础语言主料/01_手写高质量中文/01_口语对话.jsonl",
+          "01_基础语言主料/01_手写高质量中文/02_职场场景.jsonl",
+          "01_基础语言主料/01_手写高质量中文/03_生活场景.jsonl",
+          "01_基础语言主料/01_手写高质量中文/04_叙事文学.jsonl",
+          "01_基础语言主料/01_手写高质量中文/05_议论说理.jsonl",
+          "01_基础语言主料/01_手写高质量中文/06_科普说明.jsonl",
+          "01_基础语言主料/01_手写高质量中文/07_内心独白.jsonl",
+          "01_基础语言主料/01_手写高质量中文/08_知识问答.jsonl",
+          "01_基础语言主料/01_手写高质量中文/09_应用实用文本.jsonl",
+          "01_基础语言主料/01_手写高质量中文/09_新闻报道.jsonl",
+          "01_基础语言主料/01_手写高质量中文/09_新闻纪实.jsonl",
+          "01_基础语言主料/01_手写高质量中文/10_历史人文.jsonl",
+          "01_基础语言主料/01_手写高质量中文/10_社会观察.jsonl",
+          "01_基础语言主料/01_手写高质量中文/10_自然多轮对话.jsonl",
+          "01_基础语言主料/01_手写高质量中文/11_书信邮件.jsonl",
+          "01_基础语言主料/01_手写高质量中文/11_历史文化.jsonl",
+          "01_基础语言主料/01_手写高质量中文/11_观察随笔长文本.jsonl",
+          "01_基础语言主料/01_手写高质量中文/12_地理风物.jsonl",
+          "01_基础语言主料/01_手写高质量中文/12_技术与系统说明.jsonl",
+          "01_基础语言主料/01_手写高质量中文/12_网络社区.jsonl",
+          "01_基础语言主料/01_手写高质量中文/13_历史文化常识.jsonl",
+          "01_基础语言主料/01_手写高质量中文/13_技术教程.jsonl",
+          "01_基础语言主料/01_手写高质量中文/13_教育学习.jsonl",
+          "01_基础语言主料/01_手写高质量中文/14_商业财经.jsonl",
+          "01_基础语言主料/01_手写高质量中文/14_技术工程.jsonl",
+          "01_基础语言主料/01_手写高质量中文/14_繁體中文語料.jsonl",
+          "01_基础语言主料/01_手写高质量中文/15_教育学习.jsonl",
+          "01_基础语言主料/01_手写高质量中文/15_计算机互联网.jsonl",
+          "01_基础语言主料/01_手写高质量中文/15_论坛帖子与自然网感.jsonl",
+          "01_基础语言主料/01_手写高质量中文/16_商业经济.jsonl",
+          "01_基础语言主料/01_手写高质量中文/16_数学逻辑与数量表达.jsonl",
+          "01_基础语言主料/01_手写高质量中文/16_旅行美食.jsonl",
+          "01_基础语言主料/01_手写高质量中文/17_公共事务.jsonl",
+          "01_基础语言主料/01_手写高质量中文/17_商业经济与组织运行.jsonl",
+          "01_基础语言主料/01_手写高质量中文/17_家人亲戚对话.jsonl",
+          "01_基础语言主料/01_手写高质量中文/18_朋友深聊.jsonl",
+          "01_基础语言主料/01_手写高质量中文/18_正式书面论述长文.jsonl",
+          "01_基础语言主料/01_手写高质量中文/18_说明指南.jsonl",
+          "01_基础语言主料/01_手写高质量中文/19_人物访谈.jsonl",
+          "01_基础语言主料/01_手写高质量中文/19_情侣伴侣.jsonl",
+          "01_基础语言主料/01_手写高质量中文/19_校园与学习生活_A.jsonl",
+          "01_基础语言主料/01_手写高质量中文/20_书信日记.jsonl",
+          "01_基础语言主料/01_手写高质量中文/20_复杂对话与协商_批次001.jsonl",
+          "01_基础语言主料/01_手写高质量中文/20_自然地理与基础科学.jsonl",
+          "01_基础语言主料/01_手写高质量中文/20_陌生人社交.jsonl",
+          "01_基础语言主料/01_手写高质量中文/21_抽象概念与因果解释_批次001.jsonl",
+          "01_基础语言主料/01_手写高质量中文/21_文言与古风语体.jsonl",
+          "01_基础语言主料/01_手写高质量中文/21_服务行业对话.jsonl",
+          "01_基础语言主料/01_手写高质量中文/21_长文叙述.jsonl",
+          "01_基础语言主料/01_手写高质量中文/22_医患沟通.jsonl",
+          "01_基础语言主料/01_手写高质量中文/22_多轮讨论.jsonl",
+          "01_基础语言主料/01_手写高质量中文/22_长上下文叙事_批次001.jsonl",
+          "01_基础语言主料/01_手写高质量中文/23_中文语义与表达细节_批次001.jsonl",
+          "01_基础语言主料/01_手写高质量中文/23_语言语用.jsonl",
+          "01_基础语言主料/01_手写高质量中文/23_请求商量.jsonl",
+          "01_基础语言主料/01_手写高质量中文/24_拒绝边界.jsonl",
+          "01_基础语言主料/01_手写高质量中文/24_流程排障与问题解决_批次001.jsonl",
+          "01_基础语言主料/01_手写高质量中文/24_自然科学.jsonl",
+          "01_基础语言主料/01_手写高质量中文/25_多视角议论与权衡_批次001.jsonl",
+          "01_基础语言主料/01_手写高质量中文/25_逻辑思辨.jsonl",
+          "01_基础语言主料/01_手写高质量中文/25_道歉和解.jsonl",
+          "01_基础语言主料/01_手写高质量中文/26_安慰支持.jsonl",
+          "01_基础语言主料/01_手写高质量中文/26_数学表达.jsonl",
+          "01_基础语言主料/01_手写高质量中文/26_时间数量条件与逻辑关系_批次001.jsonl",
+          "01_基础语言主料/01_手写高质量中文/27_争论分歧.jsonl",
+          "01_基础语言主料/01_手写高质量中文/27_现代技术与数字生活_批次001.jsonl",
+          "01_基础语言主料/01_手写高质量中文/28_情绪关系与内在体验_批次001.jsonl",
+          "01_基础语言主料/01_手写高质量中文/28_闲聊寒暄.jsonl",
+          "01_基础语言主料/01_手写高质量中文/29_多语域真实文本_批次001.jsonl",
+          "01_基础语言主料/01_手写高质量中文/29_多轮话题.jsonl",
+          "01_基础语言主料/01_手写高质量中文/30_反语幽默含蓄与弦外之音_批次001.jsonl",
+          "01_基础语言主料/01_手写高质量中文/30_电话沟通.jsonl",
+          "01_基础语言主料/01_手写高质量中文/31_空间方位动作与场景关系_批次001.jsonl",
+          "01_基础语言主料/01_手写高质量中文/31_网上聊天.jsonl",
+          "01_基础语言主料/01_手写高质量中文/32_反事实假设与不完全信息推断_批次001.jsonl",
+          "01_基础语言主料/01_手写高质量中文/32_口语讲故事.jsonl",
+          "01_基础语言主料/01_手写高质量中文/33_长距离指代与跨段信息回收_批次001.jsonl",
+          "01_基础语言主料/01_手写高质量中文/34_自然口误犹豫与自我修正_批次001.jsonl",
+          "01_基础语言主料/01_手写高质量中文/35_感官描写与细粒度状态变化_批次001.jsonl",
+          "01_基础语言主料/01_手写高质量中文/36_人物视角信念与信息差_批次001.jsonl",
+          "01_基础语言主料/01_手写高质量中文/37_成语俗语比喻与语境理解_批次001.jsonl",
+          "01_基础语言主料/01_手写高质量中文/long_childhood_0001.jsonl",
+          "01_基础语言主料/01_手写高质量中文/long_colloquial_0001.jsonl",
+          "01_基础语言主料/01_手写高质量中文/long_debate_0001.jsonl",
+          "01_基础语言主料/01_手写高质量中文/long_dialect_0001.jsonl",
+          "01_基础语言主料/01_手写高质量中文/long_dialogues_0001.jsonl",
+          "01_基础语言主料/01_手写高质量中文/long_driving_0001.jsonl",
+          "01_基础语言主料/01_手写高质量中文/long_elderly_0001.jsonl",
+          "01_基础语言主料/01_手写高质量中文/long_emotion_0001.jsonl",
+          "01_基础语言主料/01_手写高质量中文/long_essays_0001.jsonl",
+          "01_基础语言主料/01_手写高质量中文/long_explanations_0001.jsonl",
+          "01_基础语言主料/01_手写高质量中文/long_explanatory_0001.jsonl",
+          "01_基础语言主料/01_手写高质量中文/long_festivals_0001.jsonl",
+          "01_基础语言主料/01_手写高质量中文/long_food_0001.jsonl",
+          "01_基础语言主料/01_手写高质量中文/long_generations_0001.jsonl",
+          "01_基础语言主料/01_手写高质量中文/long_guanxi_0001.jsonl",
+          "01_基础语言主料/01_手写高质量中文/long_housing_0001.jsonl",
+          "01_基础语言主料/01_手写高质量中文/long_humor_0001.jsonl",
+          "01_基础语言主料/01_手写高质量中文/long_idioms_0001.jsonl",
+          "01_基础语言主料/01_手写高质量中文/long_implicit_0001.jsonl",
+          "01_基础语言主料/01_手写高质量中文/long_letters_0001.jsonl",
+          "01_基础语言主料/01_手写高质量中文/long_life_stages_0001.jsonl",
+          "01_基础语言主料/01_手写高质量中文/long_medical_0001.jsonl",
+          "01_基础语言主料/01_手写高质量中文/long_monologues_0001.jsonl",
+          "01_基础语言主料/01_手写高质量中文/long_multiperson_0001.jsonl",
+          "01_基础语言主料/01_手写高质量中文/long_neighbors_0001.jsonl",
+          "01_基础语言主料/01_手写高质量中文/long_office_0001.jsonl",
+          "01_基础语言主料/01_手写高质量中文/long_pets_0001.jsonl",
+          "01_基础语言主料/01_手写高质量中文/long_register_0001.jsonl",
+          "01_基础语言主料/01_手写高质量中文/long_rhetoric_0001.jsonl",
+          "01_基础语言主料/01_手写高质量中文/long_rites_0001.jsonl",
+          "01_基础语言主料/01_手写高质量中文/long_rural_0001.jsonl",
+          "01_基础语言主料/01_手写高质量中文/long_school_0001.jsonl",
+          "01_基础语言主料/01_手写高质量中文/long_sequence_0001.jsonl",
+          "01_基础语言主料/01_手写高质量中文/long_shopping_0001.jsonl",
+          "01_基础语言主料/01_手写高质量中文/long_stories_0001.jsonl",
+          "01_基础语言主料/01_手写高质量中文/long_trades_0001.jsonl",
+          "01_基础语言主料/01_手写高质量中文/long_travel_0001.jsonl",
+          "01_基础语言主料/01_手写高质量中文/long_weather_0001.jsonl",
+          "01_基础语言主料/01_手写高质量中文/补充_人工高质量锚点_0001.jsonl",
+          "01_基础语言主料/01_手写高质量中文/补回_旧手写连续语言_已QA/corpus_dialogue_0001.jsonl",
+          "01_基础语言主料/01_手写高质量中文/补回_旧手写连续语言_已QA/corpus_language_core_dialogue_0001.jsonl",
+          "01_基础语言主料/01_手写高质量中文/补回_旧手写连续语言_已QA/corpus_language_core_dialogue_0002.jsonl",
+          "01_基础语言主料/01_手写高质量中文/补回_旧手写连续语言_已QA/corpus_language_core_dialogue_0003.jsonl",
+          "01_基础语言主料/01_手写高质量中文/补回_旧手写连续语言_已QA/corpus_language_core_dialogue_0004.jsonl",
+          "01_基础语言主料/01_手写高质量中文/补回_旧手写连续语言_已QA/corpus_language_core_dialogue_0005.jsonl",
+          "01_基础语言主料/01_手写高质量中文/补回_旧手写连续语言_已QA/corpus_language_core_dialogue_0006.jsonl",
+          "01_基础语言主料/01_手写高质量中文/补回_旧手写连续语言_已QA/corpus_language_core_general_0001.jsonl",
+          "01_基础语言主料/01_手写高质量中文/补回_旧手写连续语言_已QA/corpus_language_core_longform_0001.jsonl",
+          "01_基础语言主料/01_手写高质量中文/补回_旧手写连续语言_已QA/corpus_language_core_longform_0002.jsonl",
+          "01_基础语言主料/01_手写高质量中文/补回_旧手写连续语言_已QA/corpus_language_core_longform_0003.jsonl",
+          "01_基础语言主料/01_手写高质量中文/补回_旧手写连续语言_已QA/corpus_language_core_longform_0004.jsonl",
+          "01_基础语言主料/01_手写高质量中文/补回_旧手写连续语言_已QA/corpus_language_core_longform_0005.jsonl",
+          "01_基础语言主料/01_手写高质量中文/补回_旧手写连续语言_已QA/corpus_language_core_longform_0006.jsonl",
+          "01_基础语言主料/01_手写高质量中文/补回_旧手写连续语言_已QA/corpus_longform_0001.jsonl"
+        ],
+        "share": 0.03,
+        "max_passes": 2,
+        "partition": "legacy_text"
+      },
+      {
+        "name": "manual_new_core",
+        "files": [
+          "01_基础语言主料/20_人工中文核心增强_20261016/01_train/corpus_language_core_train_dialogue_0001.jsonl",
+          "01_基础语言主料/20_人工中文核心增强_20261016/01_train/corpus_language_core_train_general_0001.jsonl",
+          "01_基础语言主料/20_人工中文核心增强_20261016/01_train/corpus_language_core_train_longform_0001.jsonl",
+          "01_基础语言主料/20_人工中文核心增强_20261016/01_train/corpus_language_core_train_xlong_0001.jsonl"
+        ],
+        "share": 0.00075,
+        "max_passes": 4,
+        "partition": "legacy_text"
+      },
+      {
+        "name": "Zhiyin",
+        "files": [
+          "01_基础语言主料/11_顶级模型中文写作锚点_Zhiyin/顶级模型写作锚点.jsonl"
+        ],
+        "share": 0.009,
+        "max_passes": 2,
+        "partition": "legacy_text"
+      },
+      {
+        "name": "COIG_Writer",
+        "files": [
+          "01_基础语言主料/07_COIG-Writer人工校验中文创作/中文创作_仅正文.jsonl"
+        ],
+        "share": 0.01,
+        "max_passes": 2,
+        "partition": "legacy_text"
+      }
+    ]
+  },
+  "course_epochs": 1,
+  "policy": "Chinese specialization: continuous prose/longform/natural dialogue first; teacher short QA excluded; 98/99/reasoning supplements excluded; other domains reused only as forgetting guards."
+}

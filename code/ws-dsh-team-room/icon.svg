@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Team Room">
+  <g fill="none" stroke="#247bbf" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M18 43 L32 21 L46 43 Z" />
+  </g>
+  <g fill="#247bbf">
+    <circle cx="32" cy="18" r="7.5" />
+    <circle cx="16" cy="46" r="7.5" />
+    <circle cx="48" cy="46" r="7.5" />
+  </g>
+</svg>
