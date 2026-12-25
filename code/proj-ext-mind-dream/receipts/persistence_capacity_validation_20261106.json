@@ -19,7 +19,7 @@
   "contract_followup_before_recovery_reserve": {
     "evidence_source": "subprocess stdout/stderr captured directly for this receipt",
     "command": [
-      "C:\\Users\\Yangx\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+      "C:\\Users\\<user>\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
       "-m",
       "pytest",
       "-q",
@@ -41,7 +41,7 @@
   "final_contract_validation": {
     "evidence_source": "Captured directly from exec_command in this session; command completed with exit code 0.",
     "command": [
-      "C:\\Users\\Yangx\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+      "C:\\Users\\<user>\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
       "-m",
       "pytest",
       "-q",
@@ -62,7 +62,7 @@
   "corrected_boundary_validation": {
     "evidence_source": "subprocess stdout/stderr captured directly with UTF-8",
     "command": [
-      "C:\\Users\\Yangx\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+      "C:\\Users\\<user>\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
       "-m",
       "pytest",
       "-q",
@@ -81,7 +81,7 @@
   "previous_failed_final_contract_validation": {
     "evidence_source": "subprocess stdout/stderr captured directly for this receipt",
     "command": [
-      "C:\\Users\\Yangx\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+      "C:\\Users\\<user>\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
       "-m",
       "pytest",
       "-q",
@@ -93,7 +93,7 @@
       "tests/test_future.py::test_rule_call_contract_fuel_change_invalidates_old_certificates"
     ],
     "exit_code": 1,
-    "stdout": "......F....                                                              [100%]\n================================== FAILURES ===================================\n_______ test_real_pending_admission_reserves_exact_recovery_halt_bytes ________\n\ntmp_path = WindowsPath('C:/Users/<user>/AppData/Local/Temp/pytest-of-Yangx/pytest-3737/test_real_pending_admission_re0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x0000025B9D6972B0>\n\n    def test_real_pending_admission_reserves_exact_recovery_halt_bytes(tmp_path, monkeypatch):\n        runtime = runtime_at(tmp_path, goals={\"read.present\": 1.0})\n        runtime.organ.feed(\"中\".encode(\"utf-8\"))\n    \n        def interrupt_before_execute(*args):\n            raise KeyboardInterrupt(\"prepared action remains unresolved\")\n    \n        with monkeypatch.context() as patch:\n            patch.setattr(runtime.organ, \"execute_command\", interrupt_before_execute)\n            with pytest.raises(KeyboardInterrupt, match=\"prepared action\"):\n                runtime.tick()\n        assert runtime.pending_effect is not None and runtime.halted is None\n        contract = capacity_contract()\n        reserve = (len(canonical_bytes(contract[\"pending_recovery_halt\"]))\n                   - len(canonical_bytes(None)))\n        assert reserve > 0\n        limit = runtime.core.config.encoding_capacity * contract[\"runtime_core_multiplier\"]\n        state = runtime.state_dict()\n        state[\"rewrite_status\"] = {}\n        room = limit - reserve - len(canonical_bytes(state)) + len(canonical_bytes({}))\n        fill_to_size(state[\"rewrite_status\"], room)\n        runtime._commit(protected={\"rewrite_status\": state[\"rewrite_status\"]}, advance=False)\n>       assert len(canonical_bytes(runtime.state_dict())) == limit - reserve\nE       assert 33540254 == (33554432 - 40)\nE        +  where 33540254 = len(b'{\"birth\":{\"authorities\":[\"owner\"],\"capability\":{\"action_limits\":{\"write.bit.0\":[-1.0,1.0],\"write.bit.1\":[-1.0,1.0],\"...\\xad\\xe4\\xb8\\xad\\xe4\\xb8\\xadxx\"},\"risk\":{\"allocations\":[\"0\"],\"current_bound\":\"0\",\"limit\":\"0\"},\"schema\":3,\"sequence\":0}')\nE        +    where b'{\"birth\":{\"authorities\":[\"owner\"],\"capability\":{\"action_limits\":{\"write.bit.0\":[-1.0,1.0],\"write.bit.1\":[-1.0,1.0],\"...\\xad\\xe4\\xb8\\xad\\xe4\\xb8\\xadxx\"},\"risk\":{\"allocations\":[\"0\"],\"current_bound\":\"0\",\"limit\":\"0\"},\"schema\":3,\"sequence\":0}' = canonical_bytes({'schema': 3, 'core': {'schema': 1, 'config': {'seed': 0, 'initial_nodes': 4, 'initial_edges': 8, 'max_nodes': 4096, .....0], ...}}, 'organ': {'organ_id': 'port.characters', 'channels': 9, 'queue': [228, 184, 173], 'outputs': [], ...}, ...})\nE        +      where {'schema': 3, 'core': {'schema': 1, 'config': {'seed': 0, 'initial_nodes': 4, 'initial_edges': 8, 'max_nodes': 4096, .....0], ...}}, 'organ': {'organ_id': 'port.characters', 'channels': 9, 'queue': [228, 184, 173], 'outputs': [], ...}, ...} = state_dict()\nE        +        where state_dict = <mind_seed.runtime.SeedRuntime object at 0x0000025B9D697490>.state_dict\n\ntests\\test_persistence_capacity.py:202: AssertionError\n=========================== short test summary info ===========================\nFAILED tests/test_persistence_capacity.py::test_real_pending_admission_reserves_exact_recovery_halt_bytes\n1 failed, 10 passed in 7.94s\n",
+    "stdout": "......F....                                                              [100%]\n================================== FAILURES ===================================\n_______ test_real_pending_admission_reserves_exact_recovery_halt_bytes ________\n\ntmp_path = WindowsPath('C:/Users/<user>/AppData/Local/Temp/pytest-of-<user>/pytest-3737/test_real_pending_admission_re0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x0000025B9D6972B0>\n\n    def test_real_pending_admission_reserves_exact_recovery_halt_bytes(tmp_path, monkeypatch):\n        runtime = runtime_at(tmp_path, goals={\"read.present\": 1.0})\n        runtime.organ.feed(\"中\".encode(\"utf-8\"))\n    \n        def interrupt_before_execute(*args):\n            raise KeyboardInterrupt(\"prepared action remains unresolved\")\n    \n        with monkeypatch.context() as patch:\n            patch.setattr(runtime.organ, \"execute_command\", interrupt_before_execute)\n            with pytest.raises(KeyboardInterrupt, match=\"prepared action\"):\n                runtime.tick()\n        assert runtime.pending_effect is not None and runtime.halted is None\n        contract = capacity_contract()\n        reserve = (len(canonical_bytes(contract[\"pending_recovery_halt\"]))\n                   - len(canonical_bytes(None)))\n        assert reserve > 0\n        limit = runtime.core.config.encoding_capacity * contract[\"runtime_core_multiplier\"]\n        state = runtime.state_dict()\n        state[\"rewrite_status\"] = {}\n        room = limit - reserve - len(canonical_bytes(state)) + len(canonical_bytes({}))\n        fill_to_size(state[\"rewrite_status\"], room)\n        runtime._commit(protected={\"rewrite_status\": state[\"rewrite_status\"]}, advance=False)\n>       assert len(canonical_bytes(runtime.state_dict())) == limit - reserve\nE       assert 33540254 == (33554432 - 40)\nE        +  where 33540254 = len(b'{\"birth\":{\"authorities\":[\"owner\"],\"capability\":{\"action_limits\":{\"write.bit.0\":[-1.0,1.0],\"write.bit.1\":[-1.0,1.0],\"...\\xad\\xe4\\xb8\\xad\\xe4\\xb8\\xadxx\"},\"risk\":{\"allocations\":[\"0\"],\"current_bound\":\"0\",\"limit\":\"0\"},\"schema\":3,\"sequence\":0}')\nE        +    where b'{\"birth\":{\"authorities\":[\"owner\"],\"capability\":{\"action_limits\":{\"write.bit.0\":[-1.0,1.0],\"write.bit.1\":[-1.0,1.0],\"...\\xad\\xe4\\xb8\\xad\\xe4\\xb8\\xadxx\"},\"risk\":{\"allocations\":[\"0\"],\"current_bound\":\"0\",\"limit\":\"0\"},\"schema\":3,\"sequence\":0}' = canonical_bytes({'schema': 3, 'core': {'schema': 1, 'config': {'seed': 0, 'initial_nodes': 4, 'initial_edges': 8, 'max_nodes': 4096, .....0], ...}}, 'organ': {'organ_id': 'port.characters', 'channels': 9, 'queue': [228, 184, 173], 'outputs': [], ...}, ...})\nE        +      where {'schema': 3, 'core': {'schema': 1, 'config': {'seed': 0, 'initial_nodes': 4, 'initial_edges': 8, 'max_nodes': 4096, .....0], ...}}, 'organ': {'organ_id': 'port.characters', 'channels': 9, 'queue': [228, 184, 173], 'outputs': [], ...}, ...} = state_dict()\nE        +        where state_dict = <mind_seed.runtime.SeedRuntime object at 0x0000025B9D697490>.state_dict\n\ntests\\test_persistence_capacity.py:202: AssertionError\n=========================== short test summary info ===========================\nFAILED tests/test_persistence_capacity.py::test_real_pending_admission_reserves_exact_recovery_halt_bytes\n1 failed, 10 passed in 7.94s\n",
     "stderr": "",
     "source_sha256": {
       "mind_seed/schema.py": "49de15cff0dbd01d812a4c8c6b3d07a0dbf3f602c2716a1df9a841743ed9c5c2",

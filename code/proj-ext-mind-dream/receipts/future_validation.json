@@ -8,7 +8,7 @@
     "method": "reuse unaffected earlier evidence; run only changed test functions, then only two failing cases",
     "affected_run": {
       "command": [
-        "C:\\Users\\Yangx\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "C:\\Users\\<user>\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
         "-m",
         "pytest",
         "-q",

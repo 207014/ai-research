@@ -1,6 +1,6 @@
 {
   "schema": "seed-rule-contract-verification/1",
-  "source": "C:\\Users\\Yangx\\Desktop\\幻.txt",
+  "source": "C:\\Users\\<user>\\Desktop\\幻.txt",
   "source_sha256": "40d6912405d0616db2f1fd429ef2cdd32146800cbf651c2814ac6cb134fcbacb",
   "spec_sha256": "94b42f3a64dd343ff759ba5dfd52638f7efa5f5f5e55d8b165f88a12d7af3c1f",
   "script_sha256": "f65832e690439d4eb5bfd211a9fa2c15194078af4858a23c371085b7c7b087f6",

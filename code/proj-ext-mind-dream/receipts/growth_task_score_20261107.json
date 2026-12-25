@@ -92,7 +92,7 @@
       "passed": 26,
       "failed": 1,
       "command": [
-        "C:\\Users\\Yangx\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "C:\\Users\\<user>\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
         "-X",
         "utf8",
         "-m",
@@ -124,7 +124,7 @@
       "cases": 1,
       "passed": 1,
       "command": [
-        "C:\\Users\\Yangx\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "C:\\Users\\<user>\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
         "-X",
         "utf8",
         "-m",

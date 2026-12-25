@@ -18,7 +18,7 @@ extraction:
   files_read: 3
   notes: "两份主题文件全文（18/13 行）读完；PROJECT_MEMORY.md 读前 80/325 行（其 :73-80「已废弃/纠正过的说法（不要再引用）」与此同源）"
 deletion_readiness: partial
-what_would_be_lost: "两份主题文件在 C:\\Users\\Yangx\\.dsh\\memory\\topics\\（**不在本工作区**）；本卡保留了四处冲突与 plan.json 语义，但未逐字保留其原文。"
+what_would_be_lost: "两份主题文件在 C:\\Users\\<user>\\.dsh\\memory\\topics\\（**不在本工作区**）；本卡保留了四处冲突与 plan.json 语义，但未逐字保留其原文。"
 relations:
   - type: caused_by
     target: know-ws-brain3-param-budget-and-gates

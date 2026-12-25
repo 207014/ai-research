@@ -58,7 +58,7 @@
     {
       "id": "ts-chunk",
       "pass": false,
-      "msg": "C:\\Users\\Yangx\\AppData\\Local\\Temp\\tmp9vyuga04.js:2\ndef chunk(arr, size):\n    ^^^^^\n\nSyntaxError: Unexpected identifier 'chunk'\n    at wrapSafe (node:internal/modules/cjs/loader:1866:18)\n    at Module."
+      "msg": "C:\\Users\\<user>\\AppData\\Local\\Temp\\tmp9vyuga04.js:2\ndef chunk(arr, size):\n    ^^^^^\n\nSyntaxError: Unexpected identifier 'chunk'\n    at wrapSafe (node:internal/modules/cjs/loader:1866:18)\n    at Module."
     }
   ],
   "pass_rate": 0.4166666666666667

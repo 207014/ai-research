@@ -18,7 +18,7 @@ extraction:
   files_read: 3
   notes: "三份主题文件全文（11/11/11 行）读完；它们是本机长期记忆里对 Brain3 读数的独立复核结论"
 deletion_readiness: partial
-what_would_be_lost: "三份主题文件在 C:\\Users\\Yangx\\.dsh\\memory\\topics\\（**不在本工作区**，本库未保留其副本）；若它们被改或被清，本卡是唯一留存了这三条读数与纪律的地方。原始评测 JSON 与 `tools/binding_holdout.py` 的实现仍只在该项目里。"
+what_would_be_lost: "三份主题文件在 C:\\Users\\<user>\\.dsh\\memory\\topics\\（**不在本工作区**，本库未保留其副本）；若它们被改或被清，本卡是唯一留存了这三条读数与纪律的地方。原始评测 JSON 与 `tools/binding_holdout.py` 的实现仍只在该项目里。"
 relations:
   - type: evidence_for
     target: proj-ws-brain3-research

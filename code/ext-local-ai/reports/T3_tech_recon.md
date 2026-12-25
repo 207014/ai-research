@@ -858,7 +858,7 @@ Get-Item -LiteralPath 'C:\aimx' -Force | Select-Object LinkType, Target
 | `regression-ab74536` | 4.5 MB | **11.2.5**：WorkBuddy 的 git worktree | ★★ |
 | `mind-v3d-doc-backup-20260927` | 0.1 MB / 4 文件 | `D:\通用智能` 的文档备份（同 `通用智能-总目标-统一路线-20260927.md` 35.6KB） | 与 `D:\通用智能` 重复 |
 | `脑数据\microns-minnie65` / `飞脑研究\fafb-783` | 437.5 MB / 61.5 MB | MICrONS 小鼠皮层 / FlyWire 果蝇脑连接组**数据** | 纯数据 |
-| `训练资料` / `data\roleplay_data` / `资料输出` | 52.7 MB / — / 0.03 MB | 语料、字典、图片/文档/视频/音频；`资料输出` = `arch.mmd` + `make_img.py` + `XunXin.docx` | 数据 |
+| `训练资料` / `data\roleplay_data` / `资料输出` | 52.7 MB / — / 0.03 MB | 语料、字典、图片/文档/视频/音频；`资料输出` = `arch.mmd` + `make_img.py` + `<personal-doc>.docx` | 数据 |
 | `tmp`（pdfs + 7 个 py） / `Codex` / `docs` / `升级` | 10.7 MB / 空 / 空 / 空 | 临时与空目录 | 忽略 |
 | `归档整理` | 5.8 MB | `搬迁清单-20260912.json` + `代码备份\_xiaomeng2_pre_workbuddy_20260908\`（3 个 py）+ 11 组 `旧运行数据\`（genesis/ledger/trust-anchor） | 备份 |
 | `.codex` / `__pycache__` / `.pytest_cache`（含数十个 `.pytest-tmp-*`） | — | 工具缓存 | 忽略 |

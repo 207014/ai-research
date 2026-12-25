@@ -7,7 +7,7 @@
     "subject_used": false,
     "reused": "Unchanged numeric learning fits, raw transport and goal algebra retain earlier evidence.",
     "command": [
-      "C:\\Users\\Yangx\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+      "C:\\Users\\<user>\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
       "-m",
       "pytest",
       "-q",
@@ -58,7 +58,7 @@
   },
   "completion": {
     "command": [
-      "C:\\Users\\Yangx\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+      "C:\\Users\\<user>\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
       "-m",
       "pytest",
       "-q",
@@ -141,7 +141,7 @@
   },
   "dag_retirement": {
     "command": [
-      "C:\\Users\\Yangx\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+      "C:\\Users\\<user>\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
       "-m",
       "pytest",
       "-q",
