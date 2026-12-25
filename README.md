@@ -8,7 +8,7 @@
 
 | 线 | 代表项目卡 | 内容 |
 |---|---|---|
-| **权重逆向与编写（Ψ-lang）** | `proj-ext-weight-research` | 把神经网络权重当代码读：张量归位、电路提取、零训练组合代数、35B→小模型的能力移植实验。`code/proj-ext-weight-research/` 约 1100 文件 |
+| **权重逆向与编写（Ψ-lang）** | `proj-ext-weight-research` | 把神经网络权重当代码读：张量归位、电路提取、零训练组合代数、35B→小模型的能力移植实验。`code/proj-ext-weight-research/` 983 文件 |
 | **最小系统对照实验** | `proj-ext-qiongju` | 五个独立自研的最小智能体同题验收，九条口径全不过；16 条实测教训（13 种自适应步长律被否、DML 梯度静默偏差等）。含 4 份自训小权重（共约 19 MB） |
 | **连续思维数字生命** | `proj-ext-research` / `proj-ext-research2` / `proj-ext-test` | LifeModel 研究文档库（00–67 号）与独立核验分支；含大量已证伪清单 |
 | **细胞种子生命** | `proj-ext-mind-dream` | 细胞种子连续生命：唯一入口、红线合同、10639 拍对账、完整源码与回执 |
